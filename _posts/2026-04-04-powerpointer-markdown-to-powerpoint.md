@@ -94,13 +94,13 @@ python md_to_pptx.py slides.md presentation.pptx --insecure
 
 ### Slide-splitting modes
 
-<div class="mermaid">
+```mermaid
 flowchart TD
     rule["--split rule (default)\nnew slide on ---"]
     h1["--split h1\nnew slide on --- or # heading"]
     h2["--split h2\nnew slide on ---, # heading, or ## heading"]
     rule --> h1 --> h2
-</div>
+```
 
 ---
 
@@ -160,13 +160,13 @@ sequenceDiagram
 
 Which, rendered here, looks like:
 
-<div class="mermaid">
+```mermaid
 sequenceDiagram
     User->>Script: python md_to_pptx.py slides.md out.pptx
     Script->>mermaid.ink: POST diagram code
     mermaid.ink-->>Script: PNG bytes
     Script->>out.pptx: embed Picture shape
-</div>
+```
 
 ### Syntax-highlighted code blocks
 
@@ -263,13 +263,3 @@ Powerpointer/
 ---
 
 *The [full source is on GitHub](https://github.com/KrisvanderMast/Powerpointer). Drop a ⭐ if it saves you an hour of slide-wrangling.*
-
-<!-- Mermaid.js for GitHub Pages themes that don't bundle it -->
-<script>
-  if (typeof mermaid === 'undefined') {
-    var s = document.createElement('script');
-    s.src = 'https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js';
-    s.onload = function() { mermaid.initialize({ startOnLoad: true }); };
-    document.head.appendChild(s);
-  }
-</script>
