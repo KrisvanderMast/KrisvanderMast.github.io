@@ -11,8 +11,8 @@ show_on_front: true
 last_modified_at: 2014-03-25T16:30:47.088582-04:00
 ---
 
-If you’re interested in the [Visual Studio 2013 launch demo apps then be sure to take a look here](/images/MyCompany-demo-applications-eedab900 "Visual Studio 2013 launch demo apps"). There are six as we speak and each comes with an interesting showcase and quick architecture overview like this one for example:
+If you’re interested in the [Visual Studio 2013 launch demo apps then be sure to take a look here](http://code.msdn.microsoft.com/windowsazure/MyCompany-demo-applications-eedab900 "Visual Studio 2013 launch demo apps"). There are six as we speak and each comes with an interesting showcase and quick architecture overview like this one for example:
 
-[![Simplified Architecture](/images/Simplified%20Architecture_thumb.png "Simplified Architecture")](/images/Simplified%20Architecture_2.png)
+[![Simplified Architecture](/images/Simplified_Architecture_thumb.png "Simplified Architecture")](/images/Simplified_Architecture_2.png)
 
 Grz, Kris.

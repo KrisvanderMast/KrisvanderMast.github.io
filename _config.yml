@@ -58,9 +58,7 @@ social:
 
 # Analytics
 analytics:
-  provider               : "google" # false (default), "google", "google-universal", "custom"
-  google:
-    tracking_id          : "UA-11685861-1"
+  provider               : false # Google Universal Analytics (UA-11685861-1) removed: UA stopped processing data in July 2023. See _maintenance/site-report.md for replacement options.
 
 # Google AdSense
 google_ad_client         :

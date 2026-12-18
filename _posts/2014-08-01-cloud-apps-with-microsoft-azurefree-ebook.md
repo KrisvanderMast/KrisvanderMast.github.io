@@ -13,13 +13,13 @@ last_modified_at: 2014-08-01T06:28:13.197413-04:00
 
 When you look outside of the window and you notice the weather’s not making you feel to go and sit outside to enjoy it you might as well read a good book. Microsoft released an ebook that’ll go well with the cloudy weather but will at least make you fee more happy than the actual weather does.
 
-To grab a copy go over to [Cloud apps with Microsoft Azure](/images/free-ebook-building-cloud-apps-with-microsoft-azure.aspx "Cloud apps with Microsoft Azure"): *Best practices for DevOps, data storage, high availability, and more*, by Scott Guthrie, Mark Simms, Tom Dykstra, Rick Anderson, and Mike Wasson..
+To grab a copy go over to [Cloud apps with Microsoft Azure](http://blogs.msdn.com/b/microsoft_press/archive/2014/07/23/free-ebook-building-cloud-apps-with-microsoft-azure.aspx "Cloud apps with Microsoft Azure"): *Best practices for DevOps, data storage, high availability, and more*, by Scott Guthrie, Mark Simms, Tom Dykstra, Rick Anderson, and Mike Wasson..
 
 You can opt to go for these choices:
 
-* [pdf](/images/CloudApps_PDF "Building Cloud Apps with Microsoft Azure")
-* [epub](/images/CloudApps_EPUB "Building Cloud Apps with Microsoft Azure")
-* [mobi](/images/CloudApps_MOBI "Building Cloud Apps with Microsoft Azure")
+* [pdf](http://aka.ms/CloudApps_PDF "Building Cloud Apps with Microsoft Azure")
+* [epub](http://aka.ms/CloudApps_EPUB "Building Cloud Apps with Microsoft Azure")
+* [mobi](http://aka.ms/CloudApps_MOBI "Building Cloud Apps with Microsoft Azure")
 
 [![3617.9780735695658f_58F7BB03](/images/3617.9780735695658f_58F7BB03_thumb.jpg "3617.9780735695658f_58F7BB03")](/images/3617.9780735695658f_58F7BB03_2.jpg)
 

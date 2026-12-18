@@ -11,7 +11,7 @@ show_on_front: true
 last_modified_at: 2006-06-04T01:57:02.727125-07:00
 ---
 
-While reading through the blogs I'm subscribed to, for the ones interested I use RSSBandit, I found these interesting links(/images/1) on the blog of [Smetty's Soapbox](/images/www.smetty.be).
+While reading through the blogs I'm subscribed to, for the ones interested I use RSSBandit, I found these interesting links(1) on the blog of [Smetty's Soapbox](http://www.smetty.be/).
 
 On figure 1 you can clearly see that the forename **Kris** was quite popular in that time. On figure 2 you'll see that my last name **van der Mast** is most popular where I live. For the ones who know a bit about the geography of Belgium: I live in Essen which is at the top of the red colored part on the map.
 
@@ -23,4 +23,4 @@ On figure 1 you can clearly see that the forename **Kris** was quite popular in 
 
 Grz, Kris.
 
-(/images/1): [Forename](/images/?pag=34) & [Lastname](/images/?pag=36&lang=NL).
+(1): [Forename](http://www.wegenerdm.be/?pag=34) & [Lastname](http://www.wegenerdm.be/?pag=36&lang=NL).

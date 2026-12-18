@@ -11,12 +11,12 @@ show_on_front: true
 last_modified_at: 2011-08-03T08:57:40.222098-04:00
 ---
 
-A couple of weeks ago you could already find yourself getting knowledge about [Windows Phone 7 Mango and Visual Studio 2010 ALM](/images/NewSummerNewMSDNSummerCourses.aspx).
+A couple of weeks ago you could already find yourself getting knowledge about [Windows Phone 7 Mango and Visual Studio 2010 ALM](/2011/07/22/new-summer-new-msdn-summer-courses.html).
 
-Because there’s always more to learn Microsoft put a new summer course online: [Dive into HTML 5 this summer](/images/ff793345?ocid=nlc-n-be-loc--sumdevhtml5msdnflashnl "Dive into HTML 5 this summer"). Cool and refreshing, so what are you waiting for to get your feet wet. Happy diving!
+Because there’s always more to learn Microsoft put a new summer course online: [Dive into HTML 5 this summer](http://msdn.microsoft.com/nl-be/ff793345?ocid=nlc-n-be-loc--sumdevhtml5msdnflashnl "Dive into HTML 5 this summer"). Cool and refreshing, so what are you waiting for to get your feet wet. Happy diving!
 
-[![html5](/images/html5_3.jpg "html5")](/images/ "HTML 5")
+[![html5](/images/html5_3.jpg "html5")](http://www.w3.org/TR/html5/ "HTML 5")
 
-[![ff718229_header](/images/ff718229_header_3.jpg "ff718229_header")](/images/ff793345?ocid=nlc-n-be-loc--sumdevhtml5msdnflashnl "Dive into HTML 5 this summer")
+[![ff718229_header](/images/ff718229_header_3-fdc7fc06.jpg "ff718229_header")](http://msdn.microsoft.com/nl-be/ff793345?ocid=nlc-n-be-loc--sumdevhtml5msdnflashnl "Dive into HTML 5 this summer")
 
 Grz, Kris.

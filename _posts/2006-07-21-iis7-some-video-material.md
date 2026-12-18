@@ -13,8 +13,8 @@ last_modified_at: 2006-07-21T01:13:00.840720-07:00
 
 IIS7 hasn't shipped yet but will be available in Vista and Longhorn server. It provides better ways to extend it and configure it. There's also already some nice video content about the subject:
 
-* [How developers can extend IIS7](/images/ShowPost.aspx?PostID=215282)* [Installing IIS7 on Windows Vista](/images/Showpost.aspx?postid=206237)* [The .NET show: IIS7](/images/manifest.xml)
+* [How developers can extend IIS7](http://channel9.msdn.com/ShowPost.aspx?PostID=215282)* [Installing IIS7 on Windows Vista](http://channel9.msdn.com/Showpost.aspx?postid=206237)* [The .NET show: IIS7](http://msdn.microsoft.com/theshow/episode.aspx?xml=theshow/en/Episode056/manifest.xml)
 
-Microsoft also provides the possibility to [test drive it on one of their Virtual Labs](/images/iisnet).
+Microsoft also provides the possibility to [test drive it on one of their Virtual Labs](http://www.microsoftvirtuallabs.com/iisnet/).
 
 Grz, Kris.

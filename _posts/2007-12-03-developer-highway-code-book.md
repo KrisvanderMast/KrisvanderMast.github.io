@@ -15,6 +15,6 @@ last_modified_at: 2007-12-03T04:03:54.775596-08:00
  
 These security engineering activities have been developed by Microsoft patterns & practices to build on, refine and extend core lifecycle activities with a set of security-specific activities. These include identifying security objectives, applying design guidelines for security, threat modelling, security architecture and design reviews, security code reviews and security deployment reviews.*
 
-It's not a book that you would read but rather a security best practices checklist. [Download the free eBook if you're interested](/images/The%20Developer%20Highway%20Code.pdf).
+It's not a book that you would read but rather a security best practices checklist. [Download the free eBook if you're interested](http://download.microsoft.com/documents/uk/msdn/security/The%20Developer%20Highway%20Code.pdf).
 
 Grz, Kris.

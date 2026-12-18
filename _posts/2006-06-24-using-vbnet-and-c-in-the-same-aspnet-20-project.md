@@ -15,24 +15,21 @@ You know that your collegue has created a class with interesting method that you
 
 So for example you add these subfolders to the App\_Code folder: CSharp and VB.
 
-In the web.config you put these lines in the element:
+In the web.config you put these lines in the <compilation> element:
 
-<system.web>
+```xml
+  <system.web>
+    <compilation debug="true">
+      <codeSubDirectories>
+        <add directoryName="CSharp"/>
+        <add directoryName="VB"/>
+      </codeSubDirectories>
+    </compilation>
 
- <compilation debug="true">
 
- <codeSubDirectories>
+  </system.web>
+```
 
- <add directoryName="CSharp"/>
-
- <add directoryName="VB"/>
-
- codeSubDirectories>
-
- compilation>
-
- system.web>
-
-Another nice thing about this is that you could also use it to organise your classes somewhat better. For example you can create several subdirectories which hold business classes that belong together and make them known in the element.
+Another nice thing about this is that you could also use it to organise your classes somewhat better. For example you can create several subdirectories which hold business classes that belong together and make them known in the <codeSubDirectories> element.
 
 Grz, Kris.

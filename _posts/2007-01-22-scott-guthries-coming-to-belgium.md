@@ -29,6 +29,6 @@ This session will provide some great tips and tricks on how to improve your web 
 
 Attendance is free in case you're wondering.
 
-You can register here: [http://www.visug.be/ScottGuthrieEvent/tabid/69/Default.aspx](/images/Default.aspx "http://www.visug.be/ScottGuthrieEvent/tabid/69/Default.aspx").
+You can register here: [http://www.visug.be/ScottGuthrieEvent/tabid/69/Default.aspx](http://www.visug.be/ScottGuthrieEvent/tabid/69/Default.aspx "http://www.visug.be/ScottGuthrieEvent/tabid/69/Default.aspx").
 
 Grz, Kris.

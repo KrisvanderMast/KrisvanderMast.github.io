@@ -13,7 +13,7 @@ last_modified_at: 2014-01-20T13:52:16.753778-05:00
 
 Recently we upgraded to Visual Studio 2013 at my client. This morning my colleague came over and had a small problem. Some of the .svc services gave 404 errors. As I had another solution open of which I knew the in project .svc services simply worked I sat down with him. Some searching on the internet, trying out http activation, reregistering WCF, … it didn’t work out.
 
-The difference between both solutions was that the one I was looking at was Webforms while the other one was MVC4 based. Aha! I used [Nuget](/images/ "Nuget") to include [routedebugger](/images/ "routedebugger Nuget package"). A super handy package for, well, debugging MVC routes. However since the .svc files themselves were put into a /Services subfolder I had to make it up like this:
+The difference between both solutions was that the one I was looking at was Webforms while the other one was MVC4 based. Aha! I used [Nuget](http://www.nuget.org/ "Nuget") to include [routedebugger](http://www.nuget.org/packages/routedebugger/ "routedebugger Nuget package"). A super handy package for, well, debugging MVC routes. However since the .svc files themselves were put into a /Services subfolder I had to make it up like this:
 
 ```
 routes.IgnoreRoute("Services/{resource}.svc/{*pathInfo}");

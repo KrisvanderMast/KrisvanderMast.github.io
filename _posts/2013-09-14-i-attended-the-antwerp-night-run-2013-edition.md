@@ -11,22 +11,22 @@ show_on_front: true
 last_modified_at: 2013-09-15T07:34:26.566427-04:00
 ---
 
-Last evening 5 colleagues from [ae](/images/www.ae.be "application engineers") and me went out for an adventure: to run 9 km in het Rivierenhof without the comfort of lights except the headlights all 5700 runners were wearing. It was raining, muddy, slippery from time to time but it was awesome fun! As I only started training somewhere in August after having not been running for a couple of years I was glad that I was able to tackle this run down in 54:40 ![Smile](/images/wlEmoticon-smile_2.png).
+Last evening 5 colleagues from [ae](http://www.ae.be "application engineers") and me went out for an adventure: to run 9 km in het Rivierenhof without the comfort of lights except the headlights all 5700 runners were wearing. It was raining, muddy, slippery from time to time but it was awesome fun! As I only started training somewhere in August after having not been running for a couple of years I was glad that I was able to tackle this run down in 54:40 ![Smile](/images/wlEmoticon-smile_2-bf0e5ffc.png).
 
-To give you an impression of how the start looked like (/images/I’m somewhere one of those shiny lights as well):
+To give you an impression of how the start looked like (I’m somewhere one of those shiny lights as well):
 
 [![7-000-lopers-trotseren-slechte-weer-op-night-run-id4879835-1000x800-n](/images/7-000-lopers-trotseren-slechte-weer-op-night-run-id4879835-1000x800-n_thumb.jpg "7-000-lopers-trotseren-slechte-weer-op-night-run-id4879835-1000x800-n")](/images/7-000-lopers-trotseren-slechte-weer-op-night-run-id4879835-1000x800-n_2.jpg)
 
-Picture originally shared on the [GVA website](/images/7-000-lopers-trotseren-slecht-weer-op-night-run.aspx).
+Picture originally shared on the [GVA website](http://www.gva.be/regio-antwerpen-stad/deurne/7-000-lopers-trotseren-slecht-weer-op-night-run.aspx).
 
 I look forward to doing it again next year as well together with my awesome colleagues.
 
 Update: the other pictures came online and these are my colleagues:
 
-[![ae colleagues at Antwerp Night Run 2013](/images/ae%20colleagues%20at%20Antwerp%20Night%20Run%202013_thumb.jpg "ae colleagues at Antwerp Night Run 2013")](/images/ae%20colleagues%20at%20Antwerp%20Night%20Run%202013_2.jpg)
+[![ae colleagues at Antwerp Night Run 2013](/images/ae_colleagues_at_Antwerp_Night_Run_2013_thumb.jpg "ae colleagues at Antwerp Night Run 2013")](/images/ae_colleagues_at_Antwerp_Night_Run_2013_2.jpg)
 
 And me: at around 7km, still going well:
 
-[![Kris van der Mast Night Run 2013 Antwerpen](/images/Kris%20van%20der%20Mast%20Night%20Run%202013%20Antwerpen_thumb.jpg "Kris van der Mast Night Run 2013 Antwerpen")](/images/Kris%20van%20der%20Mast%20Night%20Run%202013%20Antwerpen_2.jpg)
+[![Kris van der Mast Night Run 2013 Antwerpen](/images/Kris_van_der_Mast_Night_Run_2013_Antwerpen_thumb.jpg "Kris van der Mast Night Run 2013 Antwerpen")](/images/Kris_van_der_Mast_Night_Run_2013_Antwerpen_2.jpg)
 
 Grz, Kris.

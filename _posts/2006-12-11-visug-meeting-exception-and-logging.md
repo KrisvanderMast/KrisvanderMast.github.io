@@ -15,6 +15,6 @@ Yesterday I attended the meeting of Visug, a Belgian user group of which I'm a m
 
 It was very interesting to hear different oppinions because of the mixed audiance: architects, developers and even an IT pro who wanted to learn more about .NET and see what the impact could be to the servers he maintains.
 
-I'm already looking forward to the Geek Dinner next week in Antwerp with the fellow members of Visug. If you want more information you can [take a look at the site.](/images/ "VISUG")
+I'm already looking forward to the Geek Dinner next week in Antwerp with the fellow members of Visug. If you want more information you can [take a look at the site.](http://www.visug.be/ "VISUG")
 
 Grz, Kris.

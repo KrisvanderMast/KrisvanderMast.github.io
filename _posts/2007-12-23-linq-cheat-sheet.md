@@ -11,6 +11,6 @@ show_on_front: true
 last_modified_at: 2007-12-23T11:21:48.158875-08:00
 ---
 
-Milan Negovan did it again. After several cheat sheets about ASP.NET AJAX he has now created a [cheat sheet about LINQ](/images/linq_standard_query_operators.pdf).
+Milan Negovan did it again. After several cheat sheets about ASP.NET AJAX he has now created a [cheat sheet about LINQ](http://aspnetresources.com/downloads/linq_standard_query_operators.pdf).
 
 Grz, Kris.

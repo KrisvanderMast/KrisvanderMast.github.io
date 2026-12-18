@@ -11,7 +11,7 @@ show_on_front: true
 last_modified_at: 2011-11-27T13:17:07.126266-05:00
 ---
 
-Last week [Orchard](/images/ "Orchard CMS"), the new cool CMS system from the Microsoft stables, was migrated to the cloud. More precisely to [Windows Azure](/images/ "Windows Azure"). That’s of course great news as it shows that this puppy is growing up fast as [I stated in my live meeting a couple of weeks ago](/images/MyFirstLiveMeetingIsOnline.aspx "My first live meeting for Microsoft is online").
+Last week [Orchard](http://orchardproject.net/ "Orchard CMS"), the new cool CMS system from the Microsoft stables, was migrated to the cloud. More precisely to [Windows Azure](http://www.microsoft.com/windowsazure/ "Windows Azure"). That’s of course great news as it shows that this puppy is growing up fast as [I stated in my live meeting a couple of weeks ago](/2011/11/10/my-first-live-meeting-is-online.html "My first live meeting for Microsoft is online").
 
 However with the migration it turns out to be that the default Gallery service url doesn’t function anymore and you get to see something like the following when trying to either install a module or a theme:
 
@@ -19,11 +19,11 @@ However with the migration it turns out to be that the default Gallery service u
 
 To change the Gallery url go to the Dashboard > Settings > Gallery
 
-Add a new feed and provide the following url: [http://packages.orchardproject.net/FeedService.svc/](/images/ "http://packages.orchardproject.net/FeedService.svc/"). So you’ll end up with the following:
+Add a new feed and provide the following url: [http://packages.orchardproject.net/FeedService.svc/](http://packages.orchardproject.net/FeedService.svc/ "http://packages.orchardproject.net/FeedService.svc/"). So you’ll end up with the following:
 
 [![ChangeTheGalleryFeedUrl](/images/ChangeTheGalleryFeedUrl_thumb.png "ChangeTheGalleryFeedUrl")](/images/ChangeTheGalleryFeedUrl_2.png)
 
-Now delete the first, original, url (/images/FeedService.svc>).
+Now delete the first, original, url (<http://orchardproject.net/gallery/server/FeedService.svc>).
 
 You’re now back in control to add new modules and themes.
 

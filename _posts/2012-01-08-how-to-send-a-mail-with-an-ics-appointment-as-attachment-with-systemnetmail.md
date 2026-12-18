@@ -19,77 +19,77 @@ First part of the recipe are the helper classes which hold the functionality for
 
 ### The Mailing class:
 
-```
+```csharp
 using System.Net.Mail;
 using System.Web.Configuration;
 
 namespace IcsAsMailAttachment.Controllers
 {
- public class Mailing
- {
- public void SendMail(/images/string from, string to, string subject, string body, Attachment attachment)
- {
- using (/images/MailMessage mailClient = new MailMessage(from, to, subject, body))
- {
- mailClient.Attachments.Add(/images/attachment);
- mailClient.IsBodyHtml = true;
+    public class Mailing
+    {
+        public void SendMail(string from, string to, string subject, string body, Attachment attachment)
+        {
+            using (MailMessage mailClient = new MailMessage(from, to, subject, body))
+            {
+                mailClient.Attachments.Add(attachment);
+                mailClient.IsBodyHtml = true;
 
- SmtpClient smtp = new SmtpClient(/images/WebConfigurationManager.AppSettings["mailserver"]);
+                SmtpClient smtp = new SmtpClient(WebConfigurationManager.AppSettings["mailserver"]);
 
- smtp.Send(/images/mailClient);
- }
- }
- }
+                smtp.Send(mailClient);
+            }
+        }
+    }
 }
 ```
 
-This class does the actual sending. The mailserver, on line 15, is retrieved from the web.config file appSettings section. This makes it easy for the site admin to change the mail server without having to adjust and redeploy the code (/images/saving time and money).
+This class does the actual sending. The mailserver, on line 15, is retrieved from the web.config file appSettings section. This makes it easy for the site admin to change the mail server without having to adjust and redeploy the code (saving time and money).
 
 ### The Appointment class:
 
-```
+```csharp
 using System;
 using System.Text;
 
 namespace IcsAsMailAttachment.Controllers
 {
- public class Appointment
- {
- private string GetFormatedDate(/images/DateTime date)
- {
- return string.Format("{0:00}{1:00}{2:00}", date.Year, date.Month, date.Day);
- }
+    public class Appointment
+    {
+        private string GetFormatedDate(DateTime date)
+        {
+             return string.Format("{0:00}{1:00}{2:00}", date.Year, date.Month, date.Day);
+        }
 
- private string GetFormattedTime(/images/DateTime dateTime)
- {
- return string.Format("T{0:00}{1:00}{2:00}", dateTime.Hour, dateTime.Minute, dateTime.Second);
- }
+        private string GetFormattedTime(DateTime dateTime)
+        {
+            return string.Format("T{0:00}{1:00}{2:00}", dateTime.Hour, dateTime.Minute, dateTime.Second);
+        }
 
- public string CreateIcs(/images/string subject, string location, DateTime startDate, DateTime endDate)
- {
- StringBuilder sb = new StringBuilder();
+        public string CreateIcs(string subject, string location, DateTime startDate, DateTime endDate)
+        {
+            StringBuilder sb = new StringBuilder();
 
- sb.AppendLine("BEGIN:VCALENDAR");
- sb.AppendLine("VERSION:2.0");
- sb.AppendLine("PRODID:-//hacksw/handcal//NONSGML v1.0//EN");
- sb.AppendLine("BEGIN:VEVENT");
+            sb.AppendLine("BEGIN:VCALENDAR");
+            sb.AppendLine("VERSION:2.0");
+            sb.AppendLine("PRODID:-//hacksw/handcal//NONSGML v1.0//EN");
+            sb.AppendLine("BEGIN:VEVENT");
 
- string startDay = string.Format("VALUE=DATE:{0}{1}",
- GetFormatedDate(/images/startDate), GetFormattedTime(/images/startDate));
+            string startDay = string.Format("VALUE=DATE:{0}{1}",
+                GetFormatedDate(startDate), GetFormattedTime(startDate));
 
- string endDay = string.Format("VALUE=DATE:{0}{1}", 
- GetFormatedDate(/images/endDate), GetFormattedTime(/images/endDate));
+            string endDay = string.Format("VALUE=DATE:{0}{1}",
+                GetFormatedDate(endDate), GetFormattedTime(endDate));
 
- sb.AppendLine("DTSTART;" + startDay);
- sb.AppendLine("DTEND;" + endDay);
- sb.AppendLine("SUMMARY:" + subject);
- sb.AppendLine("LOCATION:" + location);
- sb.AppendLine("END:VEVENT");
- sb.AppendLine("END:VCALENDAR");
+            sb.AppendLine("DTSTART;" + startDay);
+            sb.AppendLine("DTEND;" + endDay);
+            sb.AppendLine("SUMMARY:" + subject);
+            sb.AppendLine("LOCATION:" + location);
+            sb.AppendLine("END:VEVENT");
+            sb.AppendLine("END:VCALENDAR");
 
- return sb.ToString();
- }
- }
+            return sb.ToString();
+        }
+    }
 }
 ```
 
@@ -97,7 +97,7 @@ The Appointment class does the heavy lifting of generating the string needed for
 
 ### The SendMailController class:
 
-```
+```csharp
 using System;
 using System.IO;
 using System.Net.Mail;
@@ -106,31 +106,31 @@ using System.Web.Mvc;
 
 namespace IcsAsMailAttachment.Controllers
 {
- public class SendMailController : Controller
- {
- //
- // GET: /SendMail/
+    public class SendMailController : Controller
+    {
+        //
+        // GET: /SendMail/
 
- public ActionResult Index()
- {
- string ics = new Appointment().CreateIcs("A great meeting to attend!", "In the cloud",
- new DateTime(/images/2012, 2, 3, 18, 0, 0), new DateTime(/images/2012, 2, 3, 22, 15, 0));
+        public ActionResult Index()
+        {
+            string ics = new Appointment().CreateIcs("A great meeting to attend!", "In the cloud",
+                new DateTime(2012, 2, 3, 18, 0, 0), new DateTime(2012, 2, 3, 22, 15, 0));
 
- MemoryStream ms = new MemoryStream();
- UTF8Encoding enc = new UTF8Encoding();
- byte[] arrBytData = enc.GetBytes(/images/ics);
- ms.Write(/images/arrBytData, 0, arrBytData.Length);
- ms.Position = 0;
+            MemoryStream ms = new MemoryStream();
+            UTF8Encoding enc = new UTF8Encoding();
+            byte[] arrBytData = enc.GetBytes(ics);
+            ms.Write(arrBytData, 0, arrBytData.Length);
+            ms.Position = 0;
 
- // Be sure to give the name a .ics extension here, otherwise it will not work.
- Attachment attachment = new Attachment(/images/ms, "Appointment.ics");
+            // Be sure to give the name a .ics extension here, otherwise it will not work.
+            Attachment attachment = new Attachment(ms, "Appointment.ics");
 
- new Mailing().SendMail("from@contoso.com", "to@ymca.com", 
- "The subject", "Welcome to the cloud!", attachment);
+            new Mailing().SendMail("from@contoso.com", "to@ymca.com",
+                "The subject", "<strong>Welcome to the cloud!</strong>", attachment);
 
- return View();
- }
- }
+            return View();
+        }
+    }
 }
 ```
 
@@ -140,8 +140,17 @@ When testing this you might want to send it directly via a mail server. However 
 
 ### Email settings in web.config:
 
-```
-xml version="1.0"?
+```xml
+<?xml version="1.0"?>
+
+<configuration>
+  <system.net>
+    <mailSettings>
+      <smtp deliveryMethod="SpecifiedPickupDirectory">
+        <specifiedPickupDirectory pickupDirectoryLocation="C:\temp\mails" />
+      </smtp>
+    </mailSettings>
+  </system.net>
 ```
 
 ### 

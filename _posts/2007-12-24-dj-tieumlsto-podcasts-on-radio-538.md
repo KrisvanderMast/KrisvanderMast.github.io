@@ -11,6 +11,6 @@ show_on_front: true
 last_modified_at: 2007-12-24T01:05:35.841611-08:00
 ---
 
-If you like DJ Tiësto and the type of music he presents you can grab [free podcasts at Radio 538](/images/podcast.xml). If you have iTunes installed on your computer you can open it, navigate to Advanced | Subscribe to podcast and then [fill in the url](/images/podcast.xml) and get downloading.
+If you like DJ Tiësto and the type of music he presents you can grab [free podcasts at Radio 538](http://www.radio538.nl/clublife/podcast.xml). If you have iTunes installed on your computer you can open it, navigate to Advanced | Subscribe to podcast and then [fill in the url](http://www.radio538.nl/clublife/podcast.xml) and get downloading.
 
 Grz, Kris.

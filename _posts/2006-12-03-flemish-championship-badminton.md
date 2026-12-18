@@ -15,6 +15,6 @@ Today I went to see the A & B ranked badminton competitors in the Flemish Badmin
 
 If you don't know the sport or haven't tried it yet I can really recommend it. It requires technique, you use practically every musscle in your body and it helps you to focus better.
 
-You can learn more about it on [wikipedia](/images/Badminton).
+You can learn more about it on [wikipedia](http://en.wikipedia.org/wiki/Badminton).
 
 Grz, Kris.

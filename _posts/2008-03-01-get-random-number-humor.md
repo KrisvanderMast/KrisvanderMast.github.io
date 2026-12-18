@@ -13,6 +13,6 @@ last_modified_at: 2008-03-01T12:30:36.716750-08:00
 
 This is something that can make me laugh:
 
-[![random_number](/images/random_number_3.png)](/images/221)
+[![random_number](/images/random_number_3.png)](http://xkcd.com/221/)
 
 Grz, Kris.

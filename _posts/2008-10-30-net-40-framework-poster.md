@@ -13,7 +13,7 @@ last_modified_at: 2008-10-30T00:40:22.343750-07:00
 
 Cool! In the past Microsoft already released similar posters but this time you can also Deepzoom to view it. Looks great.
 
-* [The pdf version](/images/PDC2008-NETFX4PDF)
-* [The Deepzoom version](/images/DotNetFramework4PosterDeepZoom)
+* [The pdf version](http://tinyurl.com/PDC2008-NETFX4PDF)
+* [The Deepzoom version](http://tinyurl.com/DotNetFramework4PosterDeepZoom)
 
 Grz, Kris.

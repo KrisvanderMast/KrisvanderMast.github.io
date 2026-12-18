@@ -11,4 +11,4 @@ show_on_front: true
 last_modified_at: 2006-09-04T00:27:12.075250-07:00
 ---
 
-[You can find the downloadmanager here](/images/details.aspx?FamilyId=19E21845-F5E3-4387-95FF-66788825C1AF&displaylang=en).
+[You can find the downloadmanager here](http://www.microsoft.com/downloads/details.aspx?FamilyId=19E21845-F5E3-4387-95FF-66788825C1AF&displaylang=en).

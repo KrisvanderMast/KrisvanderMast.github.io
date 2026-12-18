@@ -13,6 +13,6 @@ last_modified_at: 2017-03-30T07:31:55.035772-04:00
 
 If you would like to keep up date with Microsoft Azure and can spare some hours watching videos this might be something for you:
 
-[Azure Skills Training](/images/azure-skills-training.aspx)
+[Azure Skills Training](https://www.microsoft.com/en-us/learning/azure-skills-training.aspx)
 
 Grz, Kris.

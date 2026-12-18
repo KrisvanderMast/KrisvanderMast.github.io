@@ -13,6 +13,6 @@ last_modified_at: 2016-04-08T15:37:51.775192-04:00
 
 Hi,
 
-when you’re a developer from around Belgium you might have heard about our user group [AZUG](/images/www.azug.be). Well, we also have our own [Facebook page](/images/AZUGBelgium) so be sure to check that one out. Also be sure to follow our [Twitter account](/images/azugbe). See you there at one of our next gatherings! Actually, that’s going to be on the 16th of April.
+when you’re a developer from around Belgium you might have heard about our user group [AZUG](http://www.azug.be/). Well, we also have our own [Facebook page](https://www.facebook.com/AZUGBelgium/) so be sure to check that one out. Also be sure to follow our [Twitter account](http://www.twitter.com/azugbe). See you there at one of our next gatherings! Actually, that’s going to be on the 16th of April.
 
 Grz, Kris.

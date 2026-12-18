@@ -11,7 +11,7 @@ show_on_front: true
 last_modified_at: 2012-03-11T14:26:02.308934-04:00
 ---
 
-[![banner385x201](/images/banner385x201_3.jpg "banner385x201")](/images/index.html "Windows 8 Developer Day and Night of Windows 8")
+[![banner385x201](/images/banner385x201_3.jpg "banner385x201")](http://www.microsoft.com/belux/msdn/win8devday/index.html "Windows 8 Developer Day and Night of Windows 8")
 
 Likely you already found out that recently Windows 8 preview got released showing off some of the new ways Windows 8 will work for you and your company. Microsoft Belgium jumps on the bandwagon and organizes a cool concept: study at day, hack and code at night.
 

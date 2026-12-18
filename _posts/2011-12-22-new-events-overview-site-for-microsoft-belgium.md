@@ -18,6 +18,6 @@ Recently Microsoft released a new web site where you can see what will be covere
 * Community events
 * …
 
-Be sure to check it out at [www.msdn-events.be](/images/www.msdn-events.be "Events for developers").
+Be sure to check it out at [www.msdn-events.be](http://www.msdn-events.be "Events for developers").
 
 Grz, Kris.

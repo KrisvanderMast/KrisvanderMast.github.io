@@ -13,11 +13,11 @@ last_modified_at: 2010-01-26T23:33:33.697500-08:00
 
 From the Swiss MSDN blog:
 
-*In this 108 page hands-on lab you will learn how to use Beta 2 of Visual Studio 2010 and Beta 1 of Microsoft Silverlight 4 to create a data driven line of business style rich internet application that implements many of the new features that Silverlight 4 introduces. We will base our solution on the Windows Communication Foundation (/images/WCF) RIA Servic*es.
+*In this 108 page hands-on lab you will learn how to use Beta 2 of Visual Studio 2010 and Beta 1 of Microsoft Silverlight 4 to create a data driven line of business style rich internet application that implements many of the new features that Silverlight 4 introduces. We will base our solution on the Windows Communication Foundation (WCF) RIA Servic*es.
 
 *The solution will be an order-management system that shows a list of orders in a data grid and details of a selected order in a details pane. The system will validate user entries and have the capabilities of printing order reports and exporting order lists to Microsoft Excel.*
 
-*[Download the hands-on lab manual in PDF and Word format, the database and the final sample solution.](/images/SL4-LOB-RIA-Lab.zip "Silverlight 4 and WCF RIA services Hand-on lab")*
+*[Download the hands-on lab manual in PDF and Word format, the database and the final sample solution.](http://download.microsoft.com/download/7/4/D/74D51112-BC02-46DA-ACDD-E6138940306A/SL4-LOB-RIA-Lab.zip "Silverlight 4 and WCF RIA services Hand-on lab")*
 
 *These features are implemented in the lab:*
 

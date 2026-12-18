@@ -11,7 +11,7 @@ show_on_front: true
 last_modified_at: 2009-11-28T07:46:26.084500-08:00
 ---
 
-I got this question in one of the [new forums over at ASP.NET](/images/1213.aspx "Visual Studio 2010"). I took a bit of time to search and this is the result I came up with:
+I got this question in one of the [new forums over at ASP.NET](http://forums.asp.net/1213.aspx "Visual Studio 2010"). I took a bit of time to search and this is the result I came up with:
 
 **Default**:
 

@@ -13,8 +13,8 @@ last_modified_at: 2007-12-11T03:47:15.703125-08:00
 
 I found a couple of fine links: 
 
-* [Numeral Systems and Numbers Conversion in SQL](/images/numeral-systems-and-numbers-conversion-in-sql)
-* [SliderExtender layout and custom appearance](/images/sliderextender-layout-and-custom-appearance.aspx)
+* [Numeral Systems and Numbers Conversion in SQL](http://www.simple-talk.com/sql/t-sql-programming/numeral-systems-and-numbers-conversion-in-sql/)
+* [SliderExtender layout and custom appearance](http://aspadvice.com/blogs/garbin/archive/2007/12/10/sliderextender-layout-and-custom-appearance.aspx)
 
  
 Grz, Kris.

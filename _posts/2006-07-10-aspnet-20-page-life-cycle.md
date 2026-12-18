@@ -17,4 +17,4 @@ When ASP.NET 2.0 was still out of reach for most people I already found on the i
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](/images/ASPNET20PageLifeCycle.aspx)](/images/ASPNET20PageLifeCycle.aspx)
+[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/ASPNET20PageLifeCycle.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/ASPNET20PageLifeCycle.aspx)

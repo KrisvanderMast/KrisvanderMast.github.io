@@ -11,24 +11,24 @@ show_on_front: true
 last_modified_at: 2010-11-16T14:16:00.689122-05:00
 ---
 
-Recently Microsoft presented quite a lot of sessions on PDC10. Unfortunately for a lot of adepts there was one technology missing somewhat: Silverlight. Quite soon a lot of news was spread around that Silverlight was dead or near to death… Not so actually. Microsoft apparently took the time to brew some new stuff for Silverlight vNext and will have a full dedicated day of presentations during the [Silverlight Firestarter on December 2nd](/images/ "Silverlight Firestarter on December 2nd").
+Recently Microsoft presented quite a lot of sessions on PDC10. Unfortunately for a lot of adepts there was one technology missing somewhat: Silverlight. Quite soon a lot of news was spread around that Silverlight was dead or near to death… Not so actually. Microsoft apparently took the time to brew some new stuff for Silverlight vNext and will have a full dedicated day of presentations during the [Silverlight Firestarter on December 2nd](http://www.silverlight.net/news/events/firestarter/ "Silverlight Firestarter on December 2nd").
 
-[![Silverlight-Firestarter-2-December-2010-LandingPage-Banner](/images/Silverlight-Firestarter-2-December-2010-LandingPage-Banner_3.jpg "Silverlight-Firestarter-2-December-2010-LandingPage-Banner")](/images/firestarter)
+[![Silverlight-Firestarter-2-December-2010-LandingPage-Banner](/images/Silverlight-Firestarter-2-December-2010-LandingPage-Banner_3.jpg "Silverlight-Firestarter-2-December-2010-LandingPage-Banner")](http://www.silverlight.net/news/events/firestarter/)
 
 The following agenda will dominate this exciting day jam packed with demos:
 
 | Time | Presenter | Session Details |
 | --- | --- | --- |
 | **8:00 am** | | Breakfast |
-| **9:00 am** | Scott Guthrie [Scott Guthrie](/images/scottgu) | The Future of Silverlight |
-| **10:45 am** | Jesse Liberty [Jesse Liberty](/images/jesseliberty.com) | Data Binding Strategies with Silverlight and WP7 |
+| **9:00 am** | Scott Guthrie [Scott Guthrie](http://weblogs.asp.net/scottgu/) | The Future of Silverlight |
+| **10:45 am** | Jesse Liberty [Jesse Liberty](http://jesseliberty.com/) | Data Binding Strategies with Silverlight and WP7 |
 | **11:30 am** | Yavor Georgiev Yavor Georgiev | Building Compelling Apps with WCF using REST and LINQ |
 | **12:15 pm** | alt | Lunch |
 | **1:00 pm** | Dan Wahlin Dan Wahlin | Building Feature Rich Business Apps Today with RIA Services |
-| **1:45 pm** | John Papa [John Papa](/images/johnpapa.net) | MVVM: Why and How? Tips and Patterns using MVVM and Service Patterns with Silverlight and WP7 |
-| **2:45 pm** | Tim Heuer [Tim Heuer](/images/timheuer.com) | Tips and Tricks for a Great Installation Experience |
+| **1:45 pm** | John Papa [John Papa](http://johnpapa.net) | MVVM: Why and How? Tips and Patterns using MVVM and Service Patterns with Silverlight and WP7 |
+| **2:45 pm** | Tim Heuer [Tim Heuer](http://timheuer.com) | Tips and Tricks for a Great Installation Experience |
 | **3:30 pm** | Scott Guthrie Mike Cook & Jossef Goldberg | Tune Your Application: Profiling and Performance Tips |
-| **4:30 pm** | Jaime Rodriguez [Jaime Rodriguez](/images/jaimer) | Performance Tips for Silverlight Windows Phone 7 |
+| **4:30 pm** | Jaime Rodriguez [Jaime Rodriguez](http://blogs.msdn.com/b/jaimer/) | Performance Tips for Silverlight Windows Phone 7 |
 | **5:15 pm** | alt | After Party! |
 
 ##### Keynote : The Future of Silverlight
@@ -49,7 +49,7 @@ Silverlight provides many different options for accessing distributed data inclu
 
 ##### MVVM: Why and How? Tips and Patterns using MVVM and Service Patterns
 
-See how good patterns and practices apply to Silverlight applications on the desktop, in the browser or on the phone. Learn how to integrate MVVM, Service Providers, design time data (/images/aka Blendability), into your Silverlight applications to promote code reuse and create a highly maintainable application.
+See how good patterns and practices apply to Silverlight applications on the desktop, in the browser or on the phone. Learn how to integrate MVVM, Service Providers, design time data (aka Blendability), into your Silverlight applications to promote code reuse and create a highly maintainable application.
 
 ##### Tips and Tricks for a Great Installation Experience
 

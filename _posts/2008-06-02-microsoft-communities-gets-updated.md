@@ -11,6 +11,6 @@ show_on_front: true
 last_modified_at: 2008-06-02T04:50:17.606347-07:00
 ---
 
-I used [**this site**](/images/www.mscommunities.com) already before but then it only showed just plain links to blog articles or channel 9 videos. When I just took a look it was completely restyled. The Silverlight usage for the ticker looks pretty interesting but seems to lack content at the moment of writing. 
+I used [**this site**](http://www.mscommunities.com/) already before but then it only showed just plain links to blog articles or channel 9 videos. When I just took a look it was completely restyled. The Silverlight usage for the ticker looks pretty interesting but seems to lack content at the moment of writing. 
  
 Grz, Kris.

@@ -18,6 +18,6 @@ We're still a Microsoft Gold Certified Partner and the quality we deliver hasn't
 
 Check out the site and the new logo:
 
-[![](/images/QFrameLogo11.png)](/images/www.qframe.be)
+[![](/images/QFrameLogo11.png)](http://www.qframe.be/)
 
 Grz, Kris.

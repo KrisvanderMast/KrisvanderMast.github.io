@@ -15,24 +15,27 @@ More and more CSS 3 technology starts to come natively to modern browsers. One o
 
 ### column-count
 
-Setting the column-layout will, for the selection made, make up the content in a column layout without you having to mess around with tables and trying to get things right. For text I simply made use of [lipsum](/images/www.lipsum.com "Lorem Ipsum") and wrapped it in a div:
+Setting the column-layout will, for the selection made, make up the content in a column layout without you having to mess around with tables and trying to get things right. For text I simply made use of [lipsum](http://www.lipsum.com "Lorem Ipsum") and wrapped it in a div:
 
 ```
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla dignissim 
-mattis justo, sit amet volutpat turpis convallis vel. Etiam pulvinar tincidunt diam, sit amet 
-ornare justo aliquam sed. Aliquam augue tortor, lacinia a sodales in, fermentum vitae sapien. 
+<div id="test">
+	<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla dignissim
+mattis justo, sit amet volutpat turpis convallis vel. Etiam pulvinar tincidunt diam, sit amet
+ornare justo aliquam sed. Aliquam augue tortor, lacinia a sodales in, fermentum vitae sapien.
 Nulla pellentesque nisl at mauris aliquet in condimentum neque ullamcorper...
+        </p>
+</div>
 ```
 
 For the CSS part I made up this part which makes the selection on the div element with id test:
 
-```
+```css
 #test {
- column-count: 3;
+    column-count: 3;
 }
 ```
 
-I tested this in browsers like Internet Explorer 10 (/images/on Windows 8) and Opera which work already fine out of the box without browser specific prefixes like (/images/-moz, -ms, -webkit):
+I tested this in browsers like Internet Explorer 10 (on Windows 8) and Opera which work already fine out of the box without browser specific prefixes like (-moz, -ms, -webkit):
 
 [![columncount](/images/columncount_thumb.png "columncount")](/images/columncount_2.png)
 
@@ -40,10 +43,10 @@ I tested this in browsers like Internet Explorer 10 (/images/on Windows 8) and O
 
 Making several columns up with practically no effort is nice but sometimes you want to have a small improvement in readability and add small guidelines in between to better separate the different columns. With the column-rule you can add these. The syntax follows the same easy to remember format like we’re used to from setting a border:
 
-```
+```css
 #test {
- column-count: 3;
- column-rule: 1px solid black;
+    column-count: 3;
+    column-rule: 1px solid black;
 }
 ```
 
@@ -53,10 +56,10 @@ Which results in:
 
 Of course you can also go for a 5px dotted red approach if you like to:
 
-```
+```css
 #test {
- column-count: 3;
- column-rule: 5px dotted red;
+    column-count: 3;
+    column-rule: 5px dotted red;
 }
 ```
 
@@ -66,11 +69,11 @@ Of course you can also go for a 5px dotted red approach if you like to:
 
 In the previous samples we noticed that the text was pretty close to the borders of the columns. If this is not the desired effect you can set the column-gap to chime in that nice piece of extra space:
 
-```
+```css
 #test {
- column-count: 3;
- column-rule: 1px solid black;
- column-gap:80px;
+    column-count: 3;
+    column-rule: 1px solid black;
+    column-gap:80px;
 }
 ```
 

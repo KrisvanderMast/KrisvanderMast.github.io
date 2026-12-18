@@ -11,6 +11,6 @@ show_on_front: true
 last_modified_at: 2008-06-05T00:48:59.312500-07:00
 ---
 
-Wow, someone has been busy. There just appeared [**46 brand new AJAX Control Toolkit tutorials**](/images/ajax-control-toolkit). They're nice and short to show specific topics and needs. Nicely done. 
+Wow, someone has been busy. There just appeared [**46 brand new AJAX Control Toolkit tutorials**](http://www.asp.net/learn/ajax-control-toolkit/). They're nice and short to show specific topics and needs. Nicely done. 
  
 Grz, Kris.

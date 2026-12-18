@@ -11,8 +11,8 @@ show_on_front: true
 last_modified_at: 2007-05-19T05:40:27.414875-07:00
 ---
 
-I didn't had much time to play around with PowerShell myself but I noticed yesterday evening that [Gill](/images/English+Version+Of+Windows+PowerShell+Course+Book+Available.aspx) posted about a free eBook on the topic.
+I didn't had much time to play around with PowerShell myself but I noticed yesterday evening that [Gill](http://www.snowball.be/English+Version+Of+Windows+PowerShell+Course+Book+Available.aspx) posted about a free eBook on the topic.
 
-It's a [small download](/images/Windows%20Powershell%20-%20EN.zip) but is a nice to have if the technology interests you.
+It's a [small download](http://download.microsoft.com/download/a/9/4/a94270c7-ed16-4c72-8280-658c66315719/Windows%20Powershell%20-%20EN.zip) but is a nice to have if the technology interests you.
 
 Grz, Kris.

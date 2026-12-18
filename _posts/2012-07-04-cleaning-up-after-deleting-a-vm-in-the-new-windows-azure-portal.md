@@ -23,7 +23,7 @@ However when I tried to do so I got the following:
 
 Clicking the i for more information it gave me the following error message:
 
-**Storage account portalvhds0xgvcb5chg1gf has 1 container(/images/s) which have an active image and/or disk artifacts. Ensure those artifacts are removed from the image repository before deleting this storage account.**
+**Storage account portalvhds0xgvcb5chg1gf has 1 container(s) which have an active image and/or disk artifacts. Ensure those artifacts are removed from the image repository before deleting this storage account.**
 
 Descriptive, but not really showing what I needed. It turned out to be that there’s also still a disk attached to the VM, but there was no indication in the portal that there was still something lying around. Simply navigating to **Virtual Machines** > **Disks** showed the associated disk:
 

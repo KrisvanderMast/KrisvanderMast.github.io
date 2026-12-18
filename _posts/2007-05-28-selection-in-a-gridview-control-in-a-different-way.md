@@ -17,46 +17,46 @@ Well, a neat solution's to add a TemplateField and in the ItemTemplate place an 
 
 Here's a small example to show what I mean:
 
-```
+```html
 <%@ Page Language="C#" %>
 
-DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" 
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+       "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 
 <script runat="server">
 
-script>
+</script>
 
 <html xmlns="http://www.w3.org/1999/xhtml" >
 <head runat="server">
- <title>Untitled Pagetitle>
-head>
+    <title>Untitled Page</title>
+</head>
 <body>
- <form id="form1" runat="server">
- <div>
- <asp:GridView ID="GridView1" runat="server" AutoGenerateColumns="False" 
- DataSourceID="SqlDataSource1">
- <Columns>
- <asp:CommandField ShowSelectButton="True" />
- <asp:BoundField DataField="LastName" HeaderText="LastName" SortExpression="LastName" />
- <asp:BoundField DataField="FirstName" HeaderText="FirstName" SortExpression="FirstName" />
- <asp:BoundField DataField="Title" HeaderText="Title" SortExpression="Title" />
- <asp:TemplateField>
- <ItemTemplate>
- <asp:ImageButton ID="ImageButton1" CommandName="Select" runat="server" 
- ImageUrl="../App_Themes/Black/Images/bullet-1.gif" />
- ItemTemplate>
- asp:TemplateField>
- Columns>
- <SelectedRowStyle BackColor="Red" />
- asp:GridView>
- <asp:SqlDataSource ID="SqlDataSource1" runat="server" 
- ConnectionString="<%$ ConnectionStrings:NorthwindConnectionString %>"
- SelectCommand="SELECT [LastName], [FirstName], [Title] FROM [Employees]">asp:SqlDataSource>
- div>
- form>
-body>
-html>
+    <form id="form1" runat="server">
+    <div>
+        <asp:GridView ID="GridView1" runat="server" AutoGenerateColumns="False"
+                 DataSourceID="SqlDataSource1">
+            <Columns>
+                <asp:CommandField ShowSelectButton="True" />
+                <asp:BoundField DataField="LastName" HeaderText="LastName" SortExpression="LastName" />
+                <asp:BoundField DataField="FirstName" HeaderText="FirstName" SortExpression="FirstName" />
+                <asp:BoundField DataField="Title" HeaderText="Title" SortExpression="Title" />
+                <asp:TemplateField>
+                    <ItemTemplate>
+                        <asp:ImageButton ID="ImageButton1" CommandName="Select" runat="server"
+                             ImageUrl="../App_Themes/Black/Images/bullet-1.gif" />
+                    </ItemTemplate>
+                </asp:TemplateField>
+            </Columns>
+            <SelectedRowStyle BackColor="Red" />
+        </asp:GridView>
+        <asp:SqlDataSource ID="SqlDataSource1" runat="server"
+            ConnectionString="<%$ ConnectionStrings:NorthwindConnectionString %>"
+            SelectCommand="SELECT [LastName], [FirstName], [Title] FROM [Employees]"></asp:SqlDataSource>
+        </div>
+    </form>
+</body>
+</html>
 ```
 
 Grz, Kris.

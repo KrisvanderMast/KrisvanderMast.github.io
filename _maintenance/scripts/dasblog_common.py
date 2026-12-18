@@ -1,0 +1,61 @@
+"""Shared helpers for reading the original dasBlog export and the current Jekyll posts."""
+import html
+import re
+import xml.etree.ElementTree as ET
+from datetime import datetime
+from pathlib import Path
+
+OLD_BLOG = Path(r"C:\Users\SD883979\OneDrive - SD Worx\Documents\old_laptop\blog\oldblog")
+REPO = Path(__file__).resolve().parents[2]
+POSTS = REPO / "_posts"
+IMAGES = REPO / "images"
+NS = {"d": "urn:newtelligence-com:dasblog:runtime:data"}
+LOCAL_SITE = "http://127.0.0.1:4000"
+
+
+def load_old_entries():
+    """Return {guid(lowercase): entry dict} from every *.dayentry.xml in the old dasBlog folder."""
+    entries = {}
+    for xml_file in sorted(OLD_BLOG.glob("*.dayentry.xml")):
+        root = ET.parse(xml_file).getroot()
+        for e in root.findall("d:Entries/d:Entry", NS):
+            t = lambda tag: e.findtext(f"d:{tag}", namespaces=NS) or ""
+            guid = t("EntryId").lower()
+            entries[guid] = {
+                "guid": guid,
+                "title": t("Title"),
+                "created": datetime.fromisoformat(t("Created")),
+                # ElementTree already decoded the XML escaping once; a second unescape would turn literal "&lt;" text into real tags.
+                "html": t("Content"),
+                "categories": t("Categories"),
+                "xml_file": xml_file.name,
+            }
+    return entries
+
+
+FRONT_RE = re.compile(r"\A---\r?\n(.*?)\r?\n---\r?\n", re.S)
+
+
+def split_post(path: Path):
+    """Return (front_matter_text, body_text) for a Jekyll post."""
+    text = path.read_text(encoding="utf-8")
+    m = FRONT_RE.match(text)
+    if not m:
+        return "", text
+    return m.group(1), text[m.end():]
+
+
+def front_value(front: str, key: str):
+    m = re.search(rf'^{key}:\s*"?(.*?)"?\s*$', front, re.M)
+    return m.group(1) if m else None
+
+
+def load_current_posts():
+    """Return {guid(lowercase): path} for current posts that carry a dasBlog guid."""
+    result = {}
+    for p in sorted(POSTS.glob("*.md")):
+        front, _ = split_post(p)
+        g = front_value(front, "guid")
+        if g:
+            result[g.lower()] = p
+    return result

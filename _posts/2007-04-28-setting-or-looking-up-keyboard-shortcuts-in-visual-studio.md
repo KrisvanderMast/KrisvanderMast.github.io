@@ -17,20 +17,20 @@ First you go to Tools | Customize and click the button Keyboard...
 
 The following screen appears:
 
-[![](/images/keyboardcustomization_thumb%5B7%5D.png)](/images/keyboardcustomization%5B11%5D.png)
+[![](/images/keyboardcustomization_thumb-7.png)](/images/keyboardcustomization-11.png)
 
 If you want to check out which shortcut corresponds to which command you can point the cursor to the textbox at **1**. There you can type in the keyboard shortcut like ctrl + K, ctrl + D. In the dropdownlist at the bottom you can then see where the shortcut is used at that moment like in the following figure:
 
-[![](/images/keyboardcustomization2_thumb%5B1%5D.png)](/images/keyboardcustomization2%5B3%5D.png)
+[![](/images/keyboardcustomization2_thumb-1.png)](/images/keyboardcustomization2-3.png)
 
 You can clearly see that the command in the Text editor, that's where you type your code, is the Edit.FormatDocument which outlines your code properly.
 
-The other way around can also be done. If you type into **2** the command you're after, in my example Edit.FormatDocument you get to see which shortcut combination in the dropdownlist right underneath it (/images/Shortcuts for selected command). If you're not satisfied with it you can then, in textbox 1, type in your own shortcut combination and click the Assign button.
+The other way around can also be done. If you type into **2** the command you're after, in my example Edit.FormatDocument you get to see which shortcut combination in the dropdownlist right underneath it (Shortcuts for selected command). If you're not satisfied with it you can then, in textbox 1, type in your own shortcut combination and click the Assign button.
 
 If you want to fine grain where a certain keyboard combination is used you can select where to use it in the dropdownlist "Use new shortcut in".
 
 Grz, Kris.
 
-Technorati tags: [Visual Studio 2005](/images/Visual%20Studio%202005), [Keyboard shortcuts](/images/Keyboard%20shortcuts)
+Technorati tags: [Visual Studio 2005](http://technorati.com/tags/Visual%20Studio%202005), [Keyboard shortcuts](http://technorati.com/tags/Keyboard%20shortcuts)
 
-[![kick it on DotNetKicks.com](/images/SettingOrLookingUpKeyboardShortcutsInVisualStudio.aspx)](/images/SettingOrLookingUpKeyboardShortcutsInVisualStudio.aspx)
+[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/SettingOrLookingUpKeyboardShortcutsInVisualStudio.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/SettingOrLookingUpKeyboardShortcutsInVisualStudio.aspx)

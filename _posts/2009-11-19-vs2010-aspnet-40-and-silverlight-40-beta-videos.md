@@ -13,9 +13,9 @@ last_modified_at: 2009-11-19T01:23:57.210875-08:00
 
 A lot of cool stuff's coming out soon and there are already beta bits available. With beta bits there are also already videos available to look at and get familiar with what will be available.
 
-* [Visual Studio 2010 quick hit videos](/images/vs2010-quick-hit-videos)
-* [ASP.NET 4.0 quick hit videos](/images/aspnet-4-quick-hit-videos)
-* [Silverlight 4.0 beta videos](/images/ "Silverlight 4.0 beta videos")
+* [Visual Studio 2010 quick hit videos](http://www.asp.net/learn/vs2010-quick-hit-videos/)
+* [ASP.NET 4.0 quick hit videos](http://www.asp.net/learn/aspnet-4-quick-hit-videos/)
+* [Silverlight 4.0 beta videos](http://www.silverlight.net/learn/videos/silverlight-4-beta-videos/ "Silverlight 4.0 beta videos")
 
 Enjoy watching them.
 

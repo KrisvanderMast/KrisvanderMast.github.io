@@ -11,6 +11,6 @@ show_on_front: true
 last_modified_at: 2011-04-01T10:38:12.821292-04:00
 ---
 
-I just got the great news that I’m renewed as a Microsoft MVP (/images/Most Valuable Professional). I’m of course very happy about and feel honored by it. Woohoo!!
+I just got the great news that I’m renewed as a Microsoft MVP (Most Valuable Professional). I’m of course very happy about and feel honored by it. Woohoo!!
 
 Grz, Kris.

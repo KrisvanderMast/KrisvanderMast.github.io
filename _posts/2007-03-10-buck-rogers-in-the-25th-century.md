@@ -15,7 +15,7 @@ Aah, pure youth sentiment. I bought a couple of weeks ago the first season, and 
 
 [![](/images/buck_rogers_thumb11.jpg)](/images/buck_rogers13.jpg)
 
-Part of the success of the series was probably due to the actors, ladiesman Buck Rogers played by [Gil Gerard](/images/ "Gil Gerard - Buck Rogers"), Wilma Deering played by [Erin Gray](/images/ "Erin Gray - Wilma Deering") and Princess Ardala played by [Pamely Hensley](/images/ "Pamela Hensley - Princess Ardal").
+Part of the success of the series was probably due to the actors, ladiesman Buck Rogers played by [Gil Gerard](http://www.imdb.com/name/nm0001266/ "Gil Gerard - Buck Rogers"), Wilma Deering played by [Erin Gray](http://www.imdb.com/name/nm0001292/ "Erin Gray - Wilma Deering") and Princess Ardala played by [Pamely Hensley](http://www.imdb.com/name/nm0002135/ "Pamela Hensley - Princess Ardal").
 
 I don't remember correctly if it was this serie or Battlestar Galactica that I could read by myself. Let me explain that a bit because some of my English speaking friends found this odd. In Belgium, where I live, foreign series/movies are only seldom dubbed to Dutch. This means that we get the chance to hear quite a lot of different languages on television while the translation is shown as subtext. I also remember that before I could read an American comedy was quite famous around here: Arnold. The star actor from that serie also played in 2 episodes of Buck Rogers. I couldn't read at that time so my dad had to read them for me. I guess the urge to learn to read certainly had something to do with understanding myself what was being said in those great series.
 
@@ -31,6 +31,6 @@ Wilma Deering:
 
 Princess Ardala:
 
-[![](/images/princess_Ardala_thumb%5B3%5D.png)](/images/princess_Ardala%5B5%5D.png)
+[![](/images/princess_Ardala_thumb-3.png)](/images/princess_Ardala-5.png)
 
 Grz, Kris.

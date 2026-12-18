@@ -11,8 +11,8 @@ show_on_front: true
 last_modified_at: 2006-09-28T23:12:35.563000-07:00
 ---
 
-Unfortunately I don't understand Portugese. The reason why? There are a [bunch of video downloads available right here](/images/default.aspx).
+Unfortunately I don't understand Portugese. The reason why? There are a [bunch of video downloads available right here](http://curtas.pontonetpt.com/default.aspx).
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](/images/VideoMaterialAboutAtlas.aspx)](/images/VideoMaterialAboutAtlas.aspx)
+[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/VideoMaterialAboutAtlas.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/VideoMaterialAboutAtlas.aspx)

@@ -15,6 +15,6 @@ It’s not the first time I speak in the Netherlands but I was happy to get aske
 
 The session itself about Azure Web Jobs, same like what I gave the day before in Poland, went great and I had quite some attendees.
 
-In the evening there was a cozy speaker dinner with climbing wall at [XPirit](/images/xpirit.com).
+In the evening there was a cozy speaker dinner with climbing wall at [XPirit](https://xpirit.com/).
 
 Grz, Kris.

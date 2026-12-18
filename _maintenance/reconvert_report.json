@@ -1,0 +1,640 @@
+{
+ "flags": [
+  [
+   "internal-link-unresolved",
+   "Some new video material on Visual Studio 2008, .NET 3.5 and LINQ",
+   "/learn/videos_orcas.aspx"
+  ],
+  [
+   "internal-link-unresolved",
+   "Some new video material on Visual Studio 2008, .NET 3.5 and LINQ",
+   "/learn/videos_linq.aspx"
+  ],
+  [
+   "internal-link-unresolved",
+   "I'll be attending MIX Essentials Belgium",
+   "speakers.html#steveballmer"
+  ],
+  [
+   "internal-link-unresolved",
+   "Orchard CMS Hands On Lab for free",
+   "http://www.krisvandermast.com/downloads.html"
+  ],
+  [
+   "internal-link-unresolved",
+   "First steps to a newer site",
+   "http://www.krisvandermast.com/About.html"
+  ],
+  [
+   "internal-link-unresolved",
+   "First steps to a newer site",
+   "http://www.krisvandermast.com/downloads.html"
+  ],
+  [
+   "internal-link-unresolved",
+   "WebMatrix 2 presentation at PHL Hasselt",
+   "http://www.krisvandermast.com/downloads.html"
+  ],
+  [
+   "internal-link-unresolved",
+   "Presentation about Windows Azure Web Sites",
+   "http://www.krisvandermast.com/downloads.html"
+  ],
+  [
+   "internal-link-unresolved",
+   "Node.js Web Application using the Windows Azure Table Service working example",
+   "http://www.krisvandermast.com/downloads.html"
+  ],
+  [
+   "internal-link-unresolved",
+   "Visual Studio 2017 launch poster",
+   "$VisualStudio2017_ProductLaunchPoster.pdf"
+  ]
+ ],
+ "no_post": [],
+ "copied": [],
+ "code": [
+  {
+   "title": "Autonumbering ASP.NET grid controls.",
+   "file": "2006-06-05-autonumbering-aspnet-grid-controls.md",
+   "blocks": [
+    {
+     "lang": "html",
+     "source": "div",
+     "lines": 71
+    }
+   ]
+  },
+  {
+   "title": "Be sure to put in some default value when testing with Nullable types in .NET 2.0",
+   "file": "2006-06-18-be-sure-to-put-in-some-default-value-when-testing-with-nullable-types-in-net-20.md",
+   "blocks": [
+    {
+     "lang": "html",
+     "source": "div",
+     "lines": 79
+    }
+   ]
+  },
+  {
+   "title": "Using VB.NET and C# in the same ASP.NET 2.0 project",
+   "file": "2006-06-24-using-vbnet-and-c-in-the-same-aspnet-20-project.md",
+   "blocks": [
+    {
+     "lang": "xml",
+     "source": "div",
+     "lines": 10
+    }
+   ]
+  },
+  {
+   "title": "Adding a dynamic control to a placeholder control and wire up the event.",
+   "file": "2006-06-25-adding-a-dynamic-control-to-a-placeholder-control-and-wire-up-the-event.md",
+   "blocks": [
+    {
+     "lang": "html",
+     "source": "div",
+     "lines": 50
+    },
+    {
+     "lang": "html",
+     "source": "div",
+     "lines": 53
+    }
+   ]
+  },
+  {
+   "title": "Testing upon Nullable types in C# 2.0",
+   "file": "2006-06-28-testing-upon-nullable-types-in-c-20.md",
+   "blocks": [
+    {
+     "lang": "csharp",
+     "source": "div",
+     "lines": 50
+    }
+   ]
+  },
+  {
+   "title": "Creating custom macros for dasBlog",
+   "file": "2006-07-07-creating-custom-macros-for-dasblog.md",
+   "blocks": [
+    {
+     "lang": "csharp",
+     "source": "div",
+     "lines": 78
+    },
+    {
+     "lang": "text",
+     "source": "div",
+     "lines": 1
+    }
+   ]
+  },
+  {
+   "title": "Setting properties on a User Control declaratively",
+   "file": "2006-07-21-setting-properties-on-a-user-control-declaratively.md",
+   "blocks": [
+    {
+     "lang": "html",
+     "source": "div",
+     "lines": 12
+    },
+    {
+     "lang": "html",
+     "source": "div",
+     "lines": 24
+    }
+   ]
+  },
+  {
+   "title": "Use parenthesis when using the null coalescing operator, operator precedence alert...",
+   "file": "2006-08-18-use-parenthesis-when-using-the-null-coalescing-operator-operator-precedence-alert.md",
+   "blocks": [
+    {
+     "lang": "csharp",
+     "source": "div",
+     "lines": 35
+    }
+   ]
+  },
+  {
+   "title": "Attributes.Add()",
+   "file": "2006-08-29-attributesadd.md",
+   "blocks": [
+    {
+     "lang": "html",
+     "source": "div",
+     "lines": 40
+    }
+   ]
+  },
+  {
+   "title": "Setting the Width of a Control",
+   "file": "2006-10-23-setting-the-width-of-a-control.md",
+   "blocks": [
+    {
+     "lang": "html",
+     "source": "div",
+     "lines": 50
+    }
+   ]
+  },
+  {
+   "title": "How To: Running the built in webserver of Visual Studio 2005 yourself",
+   "file": "2006-10-29-how-to-running-the-built-in-webserver-of-visual-studio-2005-yourself.md",
+   "blocks": [
+    {
+     "lang": "html",
+     "source": "div",
+     "lines": 23
+    }
+   ]
+  },
+  {
+   "title": "First experiments with ASP.NET AJAX",
+   "file": "2007-01-06-first-experiments-with-aspnet-ajax.md",
+   "blocks": [
+    {
+     "lang": "text",
+     "source": "div",
+     "lines": 5
+    },
+    {
+     "lang": "text",
+     "source": "div",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "title": "EnableGlobalization property on the ScriptManager",
+   "file": "2007-04-21-enableglobalization-property-on-the-scriptmanager.md",
+   "blocks": [
+    {
+     "lang": "html",
+     "source": "div",
+     "lines": 25
+    },
+    {
+     "lang": "csharp",
+     "source": "div",
+     "lines": 25
+    }
+   ]
+  },
+  {
+   "title": "Using a comma delimited string with id's as input parameter for a SQL query",
+   "file": "2007-05-02-using-a-comma-delimited-string-with-ids-as-input-parameter-for-a-sql-query.md",
+   "blocks": [
+    {
+     "lang": "sql",
+     "source": "pre",
+     "lines": 41
+    },
+    {
+     "lang": "sql",
+     "source": "pre",
+     "lines": 8
+    },
+    {
+     "lang": "html",
+     "source": "pre",
+     "lines": 87
+    }
+   ]
+  },
+  {
+   "title": "Selection in a GridView Control in a different way",
+   "file": "2007-05-28-selection-in-a-gridview-control-in-a-different-way.md",
+   "blocks": [
+    {
+     "lang": "html",
+     "source": "pre",
+     "lines": 39
+    }
+   ]
+  },
+  {
+   "title": "Using Access instead of SQL server for your ASP.NET Application Services",
+   "file": "2007-09-09-using-access-instead-of-sql-server-for-your-aspnet-application-services.md",
+   "blocks": [
+    {
+     "lang": "xml",
+     "source": "pre",
+     "lines": 3
+    },
+    {
+     "lang": "text",
+     "source": "pre",
+     "lines": 3
+    },
+    {
+     "lang": "text",
+     "source": "pre",
+     "lines": 17
+    }
+   ]
+  },
+  {
+   "title": "ASP.NET AJAX Control toolkit Modalpopupextender control",
+   "file": "2009-06-29-aspnet-ajax-control-toolkit-modalpopupextender-control.md",
+   "blocks": [
+    {
+     "lang": "html",
+     "source": "pre",
+     "lines": 47
+    },
+    {
+     "lang": "csharp",
+     "source": "pre",
+     "lines": 22
+    },
+    {
+     "lang": "html",
+     "source": "pre",
+     "lines": 58
+    },
+    {
+     "lang": "javascript",
+     "source": "pre",
+     "lines": 6
+    },
+    {
+     "lang": "html",
+     "source": "pre",
+     "lines": 78
+    }
+   ]
+  },
+  {
+   "title": "In what order does HttpRequest go through the collections?",
+   "file": "2009-11-17-in-what-order-does-httprequest-go-through-the-collections.md",
+   "blocks": [
+    {
+     "lang": "csharp",
+     "source": "pre",
+     "lines": 27
+    }
+   ]
+  },
+  {
+   "title": "Getting the name of the table in which a column with specified name appears",
+   "file": "2009-11-24-getting-the-name-of-the-table-in-which-a-column-with-specified-name-appears.md",
+   "blocks": [
+    {
+     "lang": "sql",
+     "source": "pre",
+     "lines": 1
+    }
+   ]
+  },
+  {
+   "title": "Using a hidden field to pass javascript variables to the codebehind of an ASP.NET webform",
+   "file": "2009-12-02-using-a-hidden-field-to-pass-javascript-variables-to-the-codebehind-of-an-aspnet-webform.md",
+   "blocks": [
+    {
+     "lang": "html",
+     "source": "pre",
+     "lines": 32
+    },
+    {
+     "lang": "csharp",
+     "source": "pre",
+     "lines": 12
+    },
+    {
+     "lang": "html",
+     "source": "pre",
+     "lines": 1
+    }
+   ]
+  },
+  {
+   "title": "Using jQuery ajax to load a partial view in ASP.NET MVC 2 and then retrieve the input on the server again",
+   "file": "2010-04-19-using-jquery-ajax-to-load-a-partial-view-in-asp-net-mvc-2-an.md",
+   "blocks": [
+    {
+     "lang": "csharp",
+     "source": "pre",
+     "lines": 13
+    },
+    {
+     "lang": "csharp",
+     "source": "pre",
+     "lines": 33
+    },
+    {
+     "lang": "html",
+     "source": "pre",
+     "lines": 38
+    },
+    {
+     "lang": "html",
+     "source": "pre",
+     "lines": 38
+    },
+    {
+     "lang": "javascript",
+     "source": "pre",
+     "lines": 3
+    },
+    {
+     "lang": "css",
+     "source": "pre",
+     "lines": 11
+    },
+    {
+     "lang": "javascript",
+     "source": "pre",
+     "lines": 5
+    }
+   ]
+  },
+  {
+   "title": "Important: ASP.NET Security Vulnerability",
+   "file": "2010-09-18-important-aspnet-security-vulnerability.md",
+   "blocks": [
+    {
+     "lang": "xml",
+     "source": "pre",
+     "lines": 5
+    },
+    {
+     "lang": "xml",
+     "source": "pre",
+     "lines": 5
+    },
+    {
+     "lang": "html",
+     "source": "pre",
+     "lines": 29
+    },
+    {
+     "lang": "html",
+     "source": "pre",
+     "lines": 27
+    }
+   ]
+  },
+  {
+   "title": "Creating a horizontal menu with some simple CSS, a Datalist control and a sitemap in ASP.NET",
+   "file": "2010-11-20-creating-a-horizontal-menu-with-some-simple-css-a-datalist-control-and-a-sitemap-in-aspnet.md",
+   "blocks": [
+    {
+     "lang": "xml",
+     "source": "pre",
+     "lines": 7
+    },
+    {
+     "lang": "html",
+     "source": "pre",
+     "lines": 41
+    },
+    {
+     "lang": "html",
+     "source": "pre",
+     "lines": 50
+    },
+    {
+     "lang": "csharp",
+     "source": "pre",
+     "lines": 4
+    },
+    {
+     "lang": "html",
+     "source": "pre",
+     "lines": 45
+    }
+   ]
+  },
+  {
+   "title": "How to send a mail with an ics appointment as attachment with System.Net.Mail",
+   "file": "2012-01-08-how-to-send-a-mail-with-an-ics-appointment-as-attachment-with-systemnetmail.md",
+   "blocks": [
+    {
+     "lang": "csharp",
+     "source": "pre",
+     "lines": 21
+    },
+    {
+     "lang": "csharp",
+     "source": "pre",
+     "lines": 43
+    },
+    {
+     "lang": "csharp",
+     "source": "pre",
+     "lines": 34
+    },
+    {
+     "lang": "xml",
+     "source": "pre",
+     "lines": 10
+    }
+   ]
+  },
+  {
+   "title": "CSS 3 new column module",
+   "file": "2012-01-17-css-3-new-column-module.md",
+   "blocks": [
+    {
+     "lang": "text",
+     "source": "pre",
+     "lines": 7
+    },
+    {
+     "lang": "css",
+     "source": "pre",
+     "lines": 3
+    },
+    {
+     "lang": "css",
+     "source": "pre",
+     "lines": 4
+    },
+    {
+     "lang": "css",
+     "source": "pre",
+     "lines": 4
+    },
+    {
+     "lang": "css",
+     "source": "pre",
+     "lines": 5
+    }
+   ]
+  },
+  {
+   "title": "Playing around with the new HTML 5 range input type and CSS 3 column module",
+   "file": "2012-01-18-playing-around-with-the-new-html-5-range-input-type-and-css-3-column-module.md",
+   "blocks": [
+    {
+     "lang": "css",
+     "source": "pre",
+     "lines": 5
+    },
+    {
+     "lang": "xml",
+     "source": "pre",
+     "lines": 7
+    },
+    {
+     "lang": "javascript",
+     "source": "pre",
+     "lines": 8
+    }
+   ]
+  },
+  {
+   "title": "Just installed the update of Webmatrix 2 beta",
+   "file": "2012-03-05-just-installed-the-update-of-webmatrix-2-beta.md",
+   "blocks": [
+    {
+     "lang": "xml",
+     "source": "pre",
+     "lines": 1
+    },
+    {
+     "lang": "xml",
+     "source": "pre",
+     "lines": 1
+    }
+   ]
+  },
+  {
+   "title": "SQL Server Compact to the rescue when VS11 Beta doesn\u2019t want to play nicely with LocalDB",
+   "file": "2012-05-07-sql-server-compact-to-the-rescue-when-vs11-beta-doesnt-want-to-play-nicely-with-localdb.md",
+   "blocks": [
+    {
+     "lang": "csharp",
+     "source": "pre",
+     "lines": 12
+    }
+   ]
+  },
+  {
+   "title": "Find out which version of node.js currently runs on Windows Azure Web Sites",
+   "file": "2012-10-02-find-out-which-version-of-nodejs-currently-runs-on-windows-azure-web-sites.md",
+   "blocks": [
+    {
+     "lang": "javascript",
+     "source": "pre",
+     "lines": 5
+    }
+   ]
+  },
+  {
+   "title": "Setting up a chat with PersistentConnection in SignalR 1.0 rc2",
+   "file": "2013-01-21-setting-up-a-chat-with-persistentconnection-in-signalr-10-rc2.md",
+   "blocks": [
+    {
+     "lang": "csharp",
+     "source": "pre",
+     "lines": 13
+    },
+    {
+     "lang": "csharp",
+     "source": "pre",
+     "lines": 13
+    },
+    {
+     "lang": "xml",
+     "source": "pre",
+     "lines": 36
+    }
+   ]
+  },
+  {
+   "title": "RouteConfig part for WCF svc files in MVC to avoid the 404 http status code",
+   "file": "2014-01-20-routeconfig-part-for-wcf-svc-files-in-mvc-to-avoid-the-404-http-status-code.md",
+   "blocks": [
+    {
+     "lang": "text",
+     "source": "pre",
+     "lines": 1
+    }
+   ]
+  },
+  {
+   "title": "Visual Studio 2015 and Gulp",
+   "file": "2015-01-14-visual-studio-2015-and-gulp.md",
+   "blocks": [
+    {
+     "lang": "text",
+     "source": "pre",
+     "lines": 9
+    },
+    {
+     "lang": "text",
+     "source": "pre",
+     "lines": 2
+    },
+    {
+     "lang": "css",
+     "source": "pre",
+     "lines": 13
+    },
+    {
+     "lang": "javascript",
+     "source": "pre",
+     "lines": 11
+    },
+    {
+     "lang": "css",
+     "source": "pre",
+     "lines": 9
+    },
+    {
+     "lang": "javascript",
+     "source": "pre",
+     "lines": 12
+    },
+    {
+     "lang": "css",
+     "source": "pre",
+     "lines": 1
+    }
+   ]
+  }
+ ]
+}

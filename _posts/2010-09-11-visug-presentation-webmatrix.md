@@ -15,8 +15,8 @@ On Wednesday I performed a presentation about WebMatrix and its components: Razo
 
 Here are the slides:
 
-**[WebMatrix](/images/webmatrix "WebMatrix")**
+**[WebMatrix](http://www.slideshare.net/KrisvdM/webmatrix "WebMatrix")**
 
-View more [presentations](/images/www.slideshare.net) from [Kris van der Mast](/images/KrisvdM).
+View more [presentations](http://www.slideshare.net/) from [Kris van der Mast](http://www.slideshare.net/KrisvdM).
 
 Grz, Kris.

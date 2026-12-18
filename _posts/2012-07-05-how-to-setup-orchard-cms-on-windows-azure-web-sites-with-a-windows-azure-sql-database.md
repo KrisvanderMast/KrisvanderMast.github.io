@@ -15,7 +15,7 @@ I noticed on Twitter several people asking for this. However if you know the ste
 
 ### Preparation step – Set up a database
 
-Normally one would simply deploy Orchard, make use of the built in SQL CE database and get going. However if you want to scale out, which is very easy in [Windows Azure Web Sites](/images/ "Windows Azure Web Sites"), then it’s nothing more but logical to make use of a dedicated database for all deployed instances to keep your data in sync.
+Normally one would simply deploy Orchard, make use of the built in SQL CE database and get going. However if you want to scale out, which is very easy in [Windows Azure Web Sites](http://www.windowsazure.com/en-us/home/scenarios/web-sites/ "Windows Azure Web Sites"), then it’s nothing more but logical to make use of a dedicated database for all deployed instances to keep your data in sync.
 
 To accomplish this simply navigate to the portal and select from the left side menu the option **SQL DATABASES**. Click on the **CREATE A SQL DATABASE**.
 
@@ -23,7 +23,7 @@ Give it a meaningful name:
 
 [![orchardonazure02](/images/orchardonazure02_thumb.png "orchardonazure02")](/images/orchardonazure02_2.png)
 
-Then provide a login name and a password (/images/make sure to make up a good one):
+Then provide a login name and a password (make sure to make up a good one):
 
 [![orchardonazure03](/images/orchardonazure03_thumb.png "orchardonazure03")](/images/orchardonazure03_2.png)
 
@@ -71,7 +71,7 @@ Ok, we made it this far already which is great. Now select in the left hand menu
 
 [![orchardonazure12](/images/orchardonazure12_thumb.png "orchardonazure12")](/images/orchardonazure12_2.png)
 
-This is the oh-so-familiar startup screen of Orchard CMS itself. Fill in the required fields but instead of opting for the standard selected SQL Server Compact, select **Use an existing SQL Server (/images/or SQL Express) database**.
+This is the oh-so-familiar startup screen of Orchard CMS itself. Fill in the required fields but instead of opting for the standard selected SQL Server Compact, select **Use an existing SQL Server (or SQL Express) database**.
 
 Remember I told you to copy the connection string earlier on? Well, here’s where it’s needed. Fill in the connectionstring and make sure you fill in the right password as well. I chose for the default recipe for Orchard in my case and then clicked the **Finish Setup** button. Let the recipe cook up the Orchard CMS website and you’re in business:
 

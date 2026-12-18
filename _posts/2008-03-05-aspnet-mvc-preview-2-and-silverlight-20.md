@@ -11,6 +11,6 @@ show_on_front: true
 last_modified_at: 2008-03-05T12:31:17.660875-08:00
 ---
 
-It's MIX and that always means great stuff coming to web developers. This year it's the [ASP.NET MVC Preview 2](/images/details.aspx?familyid=38cc4cf1-773a-47e1-8125-ba3369bf54a3&displaylang=en&tm) and [Silverlight 2](/images/installationfiles.aspx?v=2.0). Great times are ahead of us.
+It's MIX and that always means great stuff coming to web developers. This year it's the [ASP.NET MVC Preview 2](http://www.microsoft.com/downloads/details.aspx?familyid=38cc4cf1-773a-47e1-8125-ba3369bf54a3&displaylang=en&tm) and [Silverlight 2](http://www.microsoft.com/silverlight/resources/installationfiles.aspx?v=2.0). Great times are ahead of us.
 
 Grz, Kris.

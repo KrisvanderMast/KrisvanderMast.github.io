@@ -21,6 +21,6 @@ Tomorrow’s Community day in Belgium. Meaning: a day full of great content prov
 * Building an enterprise application with Silverlight and NHibernate
 * Developing Windows Phone applications with Silverlight
 
-[![blogblinglarge](/images/blogblinglarge_3.png "blogblinglarge")](/images/Default.aspx "Community Day 2010")
+[![blogblinglarge](/images/blogblinglarge_3.png "blogblinglarge")](http://www.communityday.be/cd/tabid/36/Default.aspx "Community Day 2010")
 
 Grz, Kris.

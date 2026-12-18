@@ -15,12 +15,12 @@ Woohoo!!
 
 I just found out that the RTM bits are available for download:
 
-[ASP.NET AJAX Extensions](/images/details.aspx?FamilyID=ca9d90fa-e8c9-42e3-aa19-08e2c027f5d6&DisplayLang=en "ASP.NET AJAX") 
-[ASP.NET AJAX Futures CTP January](/images/details.aspx?FamilyID=4cb52ea3-9548-4064-8137-09b96af97617&displaylang=en "ASP.NET AJAX Futures CTP January") 
-[ASP.NET AJAX Control Toolkit](/images/ProjectReleases.aspx?ProjectName=AtlasControlToolkit "ASP.NET AJAX Control Toolkit")
+[ASP.NET AJAX Extensions](http://www.microsoft.com/downloads/details.aspx?FamilyID=ca9d90fa-e8c9-42e3-aa19-08e2c027f5d6&DisplayLang=en "ASP.NET AJAX") 
+[ASP.NET AJAX Futures CTP January](http://www.microsoft.com/downloads/details.aspx?FamilyID=4cb52ea3-9548-4064-8137-09b96af97617&displaylang=en "ASP.NET AJAX Futures CTP January") 
+[ASP.NET AJAX Control Toolkit](http://www.codeplex.com/Release/ProjectReleases.aspx?ProjectName=AtlasControlToolkit "ASP.NET AJAX Control Toolkit")
 
-Update: Scott Guthrie also wrote a, more lengthy, [article about it on his blog](/images/asp-net-ajax-1-0-released.aspx). Apparently they're also releasing the source code of the Extensions (/images/UpdatePanel, UpdateProgress, ...). Personally I think this is great news and could help in the adoption of this AJAX framework.
+Update: Scott Guthrie also wrote a, more lengthy, [article about it on his blog](http://weblogs.asp.net/scottgu/archive/2007/01/23/asp-net-ajax-1-0-released.aspx). Apparently they're also releasing the source code of the Extensions (UpdatePanel, UpdateProgress, ...). Personally I think this is great news and could help in the adoption of this AJAX framework.
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](/images/ASPNETAJAXGoneRTM.aspx)](/images/ASPNETAJAXGoneRTM.aspx)
+[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/ASPNETAJAXGoneRTM.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/ASPNETAJAXGoneRTM.aspx)

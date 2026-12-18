@@ -15,7 +15,7 @@ I develop on several different pc's like the one that's provided by the customer
 
 **Exporting**:
 
-Go to Tools | Import and Export Settings... and the following screen will appear (/images/Figure 1):
+Go to Tools | Import and Export Settings... and the following screen will appear (Figure 1):
 
 [![](/images/ImportExportSettingsWizard_thumb6.png)](/images/ImportExportSettingsWizard10.png) 
 **Figure 1**: Import and Export Settings Wizard
@@ -51,4 +51,4 @@ After that you choose Finish and let Visual Studio 2005 import the settings.
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](/images/ExportingAndImportingVisualStudio2005Settings.aspx)](/images/ExportingAndImportingVisualStudio2005Settings.aspx)
+[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/ExportingAndImportingVisualStudio2005Settings.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/ExportingAndImportingVisualStudio2005Settings.aspx)

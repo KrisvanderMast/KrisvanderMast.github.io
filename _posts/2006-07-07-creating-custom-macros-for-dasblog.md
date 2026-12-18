@@ -23,7 +23,7 @@ So, as I already mentioned, creating macros is just like creating a class librar
 [![](/images/dasBlogMacro_01_th.png)](/images/dasBlogMacro_01.png) 
 **Figure 1**: Create a new project based upon the Class Library template.
 
-If you haven't downloaded the code for dasBlog now's a good time to do so. You can download the bits from the official site(/images/1) or you can use the guideline to get the latest bits and pieces(/images/2) like I did.
+If you haven't downloaded the code for dasBlog now's a good time to do so. You can download the bits from the official site(1) or you can use the guideline to get the latest bits and pieces(2) like I did.
 
 Now we have to add 3 references in order to be able to create our custom macro. You do this by right clicking in the Solution Explorer of Visual Studio.NET on the References node. Take a look at Figure 2 to choose *System.Web*, and Figure 3 to choose 2 assemblies that are from dasBlog itself. These 2 are *newTelligence.DasBlog.Runtime* and *newTelligence.DasBlog.Web.Core*. The result is shown in Figure 4.
 
@@ -38,174 +38,101 @@ Now we have to add 3 references in order to be able to create our custom macro. 
 
 In Figure 4 you can also see that I deleted the default Class1.cs file and added a new class with the name *Macros.cs*. This is the only class we'll need for the moment. Here's the code for the Macros class:
 
-1 using System;
-
- 2 using System.Collections.Generic;
-
- 3 using System.Text;
-
- 4 using System.Web.UI;
-
- 5 using newtelligence.DasBlog.Runtime;
-
- 6 using newtelligence.DasBlog.Web.Core;
-
- 7
-
- 8 namespace MydasBlogMacros
-
- 9 {
-
- 10 public class MyMacros
-
- 11 {
-
- 12 protected SharedBasePage sharedBasePage;
-
- 13 protected Entry currentEntry;
-
- 14
-
- 15 public MyMacros(/images/SharedBasePage page, Entry entry)
-
- 16 {
-
- 17 sharedBasePage = page;
-
- 18 currentEntry = entry;
-
- 19 }
-
- 20
-
- 21 public virtual Control EmailIt(/images/string linkText, string cssStyle)
-
- 22 {
-
- 23 if (/images/this.currentEntry != null)
-
- 24 {
-
- 25 string link = this.currentEntry.Link != null
-
- 26 ? this.currentEntry.Link : Utils.GetPermaLinkUrl(/images/this.currentEntry);
-
- 27
-
- 28 return new LiteralControl(" [+ this.currentEntry.Title +](/images/"mailto:?subject="</SPAN)
-
- 29 "&body=I found this to be a great read: " + link +
-
- 30 ". Hope you like it too.\" class=\"" +
-
- 31 cssStyle + "\">" + linkText + "");
-
- 32 }
-
- 33
-
- 34 return new LiteralControl("");
-
- 35 }
-
- 36
-
- 37 public virtual Control Delicious(/images/string linkText, string cssStyle)
-
- 38 {
-
- 39 if (/images/this.currentEntry != null)
-
- 40 {
-
- 41 string link = this.currentEntry.Link != null
-
- 42 ? this.currentEntry.Link : Utils.GetPermaLinkUrl(/images/this.currentEntry);
-
- 43
-
- 44 return new LiteralControl(" [+ link](/images/"http://del.icio.us/post?url="</SPAN)
-
- 45 + "&title=" + this.currentEntry.Title + "\" class=\"" + cssStyle + "\">"
-
- 46 + linkText + "");
-
- 47 }
-
- 48
-
- 49 return new LiteralControl("");
-
- 50 }
-
- 51
-
- 52 public virtual Control Digg(/images/string linkText, string cssStyle)
-
- 53 {
-
- 54 string link = this.currentEntry.Link != null
-
- 55 ? this.currentEntry.Link : Utils.GetPermaLinkUrl(/images/this.currentEntry);
-
- 56
-
- 57 return new LiteralControl(" [+ link +](/images/"http://www.digg.com/submit?url="</SPAN)
-
- 58 "\" class=\"" + cssStyle + "\">"
-
- 59 + linkText + "");
-
- 60 }
-
- 61
-
- 62 public virtual Control Technorati(/images/string linkText, string cssStyle)
-
- 63 {
-
- 64 if (/images/this.currentEntry != null)
-
- 65 {
-
- 66 string link = this.currentEntry.Link != null
-
- 67 ? this.currentEntry.Link : Utils.GetPermaLinkUrl(/images/this.currentEntry);
-
- 68
-
- 69 return new LiteralControl(" [+](/images/"http://www.technorati.com/search/"</SPAN)
-
- 70 this.currentEntry.Title +
-
- 71 "\" class=\"" + cssStyle + "\">"
-
- 72 + linkText + "");
-
- 73 }
-
- 74
-
- 75 return new LiteralControl("");
-
- 76 }
-
- 77 }
-
- 78 }
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Text;
+using System.Web.UI;
+using newtelligence.DasBlog.Runtime;
+using newtelligence.DasBlog.Web.Core;
+
+namespace MydasBlogMacros
+{
+   public class MyMacros
+   {
+       protected SharedBasePage sharedBasePage;
+       protected Entry currentEntry;
+
+       public MyMacros(SharedBasePage page, Entry entry)
+       {
+           sharedBasePage = page;
+           currentEntry = entry;
+       }
+
+       public virtual Control EmailIt(string linkText, string cssStyle)
+       {
+           if (this.currentEntry != null)
+           {
+               string link = this.currentEntry.Link != null
+                   ? this.currentEntry.Link : Utils.GetPermaLinkUrl(this.currentEntry);
+
+               return new LiteralControl("<a href=\"mailto:?subject=" + this.currentEntry.Title +
+                   "&body=I found this to be a great read: " + link +
+                   ". Hope you like it too.\" class=\"" +
+                   cssStyle + "\">" + linkText + "</a>");
+           }
+
+           return new LiteralControl("");
+       }
+
+       public virtual Control Delicious(string linkText, string cssStyle)
+       {
+           if (this.currentEntry != null)
+           {
+               string link = this.currentEntry.Link != null
+                   ? this.currentEntry.Link : Utils.GetPermaLinkUrl(this.currentEntry);
+
+               return new LiteralControl("<a href=\"http://del.icio.us/post?url=" + link
+                   +  "&title=" + this.currentEntry.Title + "\" class=\"" + cssStyle + "\">"
+                   + linkText + "</a>");
+           }
+
+           return new LiteralControl("");
+       }
+
+       public virtual Control Digg(string linkText, string cssStyle)
+       {
+           string link = this.currentEntry.Link != null
+                   ? this.currentEntry.Link : Utils.GetPermaLinkUrl(this.currentEntry);
+
+           return new LiteralControl("<a href=\"http://www.digg.com/submit?url=" + link +
+               "\" class=\"" + cssStyle + "\">"
+               + linkText + "</a>");
+       }
+
+       public virtual Control Technorati(string linkText, string cssStyle)
+       {
+           if (this.currentEntry != null)
+           {
+               string link = this.currentEntry.Link != null
+                   ? this.currentEntry.Link : Utils.GetPermaLinkUrl(this.currentEntry);
+
+               return new LiteralControl("<a href=\"http://www.technorati.com/search/" +
+                   this.currentEntry.Title +
+                   "\" class=\"" + cssStyle + "\">"
+                   + linkText + "</a>");
+           }
+
+           return new LiteralControl("");
+       }
+   }
+}
+```
 
 Note that the signature in the constructor is required in order to let the macros work! 
-Besides the constructor I created 4 methods, which will be the macros eventually, the first one EmailIt is for creating a link with the url of the current item in the body so someone can easily mail it to someone whom (/images/s)he thinks will also be interested in the article. The other 3 are for well known web 2.0 services: del.icio.us, digg and technorati.
+Besides the constructor I created 4 methods, which will be the macros eventually, the first one EmailIt is for creating a link with the url of the current item in the body so someone can easily mail it to someone whom (s)he thinks will also be interested in the article. The other 3 are for well known web 2.0 services: del.icio.us, digg and technorati.
 
 The methods/macros take all 2 input parameters: the string to appear in the link and the css style that will go in the class attribute of the rendered tag. Separating content and layout has several benefits: it's easy to update in a single place and an external .css file can be cached on the client.
 
-After compiling the source code, preferably in Release mode, and after that open windows explorer and navigate to where the .dll file is created. By default this will be the place where you created your project and in there the subfolders /bin/Release. Now copy the .dll file to the /bin subfolder of the dasBlog solution (/images/this is the same folder where you got your references from).
+After compiling the source code, preferably in Release mode, and after that open windows explorer and navigate to where the .dll file is created. By default this will be the place where you created your project and in there the subfolders /bin/Release. Now copy the .dll file to the /bin subfolder of the dasBlog solution (this is the same folder where you got your references from).
 
 Configure dasBlog:
 
 We created our macros assembly, dropped it in the /bin folder of the dasBlog folder, but we still need to configure dasBlog in such a way that it knows of the existance of our macros. This is entirely done in the web.config file that can be found in the root folder of dasBlog. Open it with your favorite IDE and uncomment the following line at the top of the web.config:
 
+```
 <section name="newtelligence.DasBlog.Macros" type="newtelligence.DasBlog.Web.Core.MacroSectionHandler, newtelligence.DasBlog.Web.Core" />
+```
 
 Now navigate to the tag <newtelligence.DasBlog.Macros>, uncomment it and add this line:
 
@@ -225,13 +152,13 @@ The call can be easily identified, it's the first macro in our example EmailIt. 
 
 Resources:
 
-- (/images/1): [dasBlog download](/images/showfiles.php?group_id=127624). 
-- (/images/2): [Compiling the dasBlog source code](/images/RePost+Of+Compiling+The+DasBlog+Source+Code+From+DasBloginfo.aspx). 
+- (1): [dasBlog download](https://sourceforge.net/project/showfiles.php?group_id=127624). 
+- (2): [Compiling the dasBlog source code](http://robosapient.com/2006/06/07/RePost+Of+Compiling+The+DasBlog+Source+Code+From+DasBloginfo.aspx). 
 - The class FooMacros in the dasBlog total solution. 
-- [Creating dasBlog macros](/images/CreatingMacrosForDasBlog.aspx).
+- [Creating dasBlog macros](http://www.vasanth.in/2006/02/01/CreatingMacrosForDasBlog.aspx).
 
 Well that's it for this article. I hope you found it interesting and if you create new macros yourself or have questions feel free to use the Comments field to let me know.
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](/images/CreatingCustomMacrosForDasBlog.aspx)](/images/CreatingCustomMacrosForDasBlog.aspx)
+[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/CreatingCustomMacrosForDasBlog.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/CreatingCustomMacrosForDasBlog.aspx)

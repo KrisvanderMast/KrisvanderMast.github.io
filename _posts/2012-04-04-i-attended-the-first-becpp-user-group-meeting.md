@@ -11,7 +11,7 @@ show_on_front: true
 last_modified_at: 2012-04-04T13:13:33.797921-04:00
 ---
 
-It’s been something like 10 years that I didn’t write C++ code myself anymore. When I heard my friend [Marc Gregoire](/images/main.php) started up his own user group [BeCPP](/images/blog) I decided to go and watch what’s happened over that decade. Frankly, a lot has seemed to happen. I was introduced to the new stuff that shipped with the latest C++ version and a second sessoin about the new move stuff. At some points I had to dig again on the information but overall I could still follow along.
+It’s been something like 10 years that I didn’t write C++ code myself anymore. When I heard my friend [Marc Gregoire](http://www.nuonsoft.com/main.php) started up his own user group [BeCPP](http://becpp.org/blog/) I decided to go and watch what’s happened over that decade. Frankly, a lot has seemed to happen. I was introduced to the new stuff that shipped with the latest C++ version and a second sessoin about the new move stuff. At some points I had to dig again on the information but overall I could still follow along.
 
 A picture of both speakers: Marc Gregoire and Francisco Almeida:
 

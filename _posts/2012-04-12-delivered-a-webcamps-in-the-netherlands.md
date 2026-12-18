@@ -15,15 +15,15 @@ Yesterday I was the main presenter at Microsoft WebCamps in Utrecht, The Netherl
 
 Here are some action shots:
 
-[![Kris van der Mast Webcamps 2012 Utrecht 02](/images/Kris-van-der-Mast-Webcamps-2012-Utre%5B2%5D_thumb.jpg "Kris van der Mast Webcamps 2012 Utrecht Netherlands - Talking about ASP.NET Web API")](/images/Kris-van-der-Mast-Webcamps-2012-Utre%5B2%5D.jpg)
+[![Kris van der Mast Webcamps 2012 Utrecht 02](/images/Kris-van-der-Mast-Webcamps-2012-Utre-2_thumb.jpg "Kris van der Mast Webcamps 2012 Utrecht Netherlands - Talking about ASP.NET Web API")](/images/Kris-van-der-Mast-Webcamps-2012-Utre-2.jpg)
 
-[![Kris van der Mast Webcamps 2012 Utrecht 05](/images/Kris-van-der-Mast-Webcamps-2012-Utre%5B1%5D_thumb.jpg "Kris van der Mast Webcamps 2012 Utrecht Netherlands - View of the audience")](/images/Kris-van-der-Mast-Webcamps-2012-Utre%5B1%5D.jpg)
+[![Kris van der Mast Webcamps 2012 Utrecht 05](/images/Kris-van-der-Mast-Webcamps-2012-Utre-1_thumb.jpg "Kris van der Mast Webcamps 2012 Utrecht Netherlands - View of the audience")](/images/Kris-van-der-Mast-Webcamps-2012-Utre-1.jpg)
 
-[![Kris van der Mast Webcamps 2012 Utrecht 06](/images/Kris-van-der-Mast-Webcamps-2012-Utre%5B14%5D_thumb.jpg "Kris van der Mast Webcamps 2012 Utrecht Netherlands - Talking about ASP.NET Web API")](/images/Kris-van-der-Mast-Webcamps-2012-Utre%5B14%5D.jpg)
+[![Kris van der Mast Webcamps 2012 Utrecht 06](/images/Kris-van-der-Mast-Webcamps-2012-Utre-14_thumb.jpg "Kris van der Mast Webcamps 2012 Utrecht Netherlands - Talking about ASP.NET Web API")](/images/Kris-van-der-Mast-Webcamps-2012-Utre-14.jpg)
 
-[![Kris van der Mast Webcamps 2012 Utrecht 07](/images/Kris-van-der-Mast-Webcamps-2012-Utre%5B9%5D_thumb.jpg "Kris van der Mast Webcamps 2012 Utrecht Netherlands - Talking about the new features in HTML 5")](/images/Kris-van-der-Mast-Webcamps-2012-Utre%5B9%5D.jpg)
+[![Kris van der Mast Webcamps 2012 Utrecht 07](/images/Kris-van-der-Mast-Webcamps-2012-Utre-9_thumb.jpg "Kris van der Mast Webcamps 2012 Utrecht Netherlands - Talking about the new features in HTML 5")](/images/Kris-van-der-Mast-Webcamps-2012-Utre-9.jpg)
 
-[![Kris van der Mast Webcamps 2012 Utrecht 09](/images/Kris-van-der-Mast-Webcamps-2012-Utre%5B5%5D_thumb.jpg "Kris van der Mast Webcamps 2012 Utrecht Netherlands - Giving assistance during the Hands On Labs")](/images/Kris-van-der-Mast-Webcamps-2012-Utre%5B5%5D.jpg)
+[![Kris van der Mast Webcamps 2012 Utrecht 09](/images/Kris-van-der-Mast-Webcamps-2012-Utre-5_thumb.jpg "Kris van der Mast Webcamps 2012 Utrecht Netherlands - Giving assistance during the Hands On Labs")](/images/Kris-van-der-Mast-Webcamps-2012-Utre-5.jpg)
 
 The agenda of the day itself was:
 

@@ -11,7 +11,7 @@ show_on_front: true
 last_modified_at: 2008-01-08T04:31:16.297875-08:00
 ---
 
-Because [Heroes happen {here}](/images/default.aspx). 
+Because [Heroes happen {here}](http://www.microsoft.com/belux/heroeshappenhere/default.aspx). 
  
 
 *March 11 sees the official launch of brand new versions of Windows Server

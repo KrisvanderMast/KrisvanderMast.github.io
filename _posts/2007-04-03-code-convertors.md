@@ -11,14 +11,14 @@ show_on_front: true
 last_modified_at: 2007-04-03T22:42:08.977375-07:00
 ---
 
-I just found out that Telerik's creating a code conversion tool: [http://converter.telerik.com/](/images/ "http://converter.telerik.com/"). It looks pretty slick with AJAX integration. No wonder because Telerik's been very busy on that part.
+I just found out that Telerik's creating a code conversion tool: [http://converter.telerik.com/](http://converter.telerik.com/ "http://converter.telerik.com/"). It looks pretty slick with AJAX integration. No wonder because Telerik's been very busy on that part.
 
-Another conversion tool that I used during the last couple of years are these: [C# to VB.NET](/images/convertcsharptovb.aspx) and [VB.NET to C#](/images/convertvbtocsharp.aspx).
+Another conversion tool that I used during the last couple of years are these: [C# to VB.NET](http://www.developerfusion.co.uk/Utilities/convertcsharptovb.aspx) and [VB.NET to C#](http://www.developerfusion.co.uk/Utilities/convertvbtocsharp.aspx).
 
-Update: [Gill](/images/www.snowball.be) pointed out in the comments that [#Develop](/images/Default.aspx) also has this functionality.
+Update: [Gill](http://www.snowball.be) pointed out in the comments that [#Develop](http://www.sharpdevelop.com/OpenSource/SD/Default.aspx) also has this functionality.
 
 Grz, Kris.
 
-Technorati tags: [C#](/images/C#), [VB.NET](/images/VB.NET), [Convert](/images/Convert), [Conversion tools](/images/Conversion%20tools)
+Technorati tags: [C#](http://technorati.com/tags/C#), [VB.NET](http://technorati.com/tags/VB.NET), [Convert](http://technorati.com/tags/Convert), [Conversion tools](http://technorati.com/tags/Conversion%20tools)
 
-[![kick it on DotNetKicks.com](/images/CodeConvertors.aspx)](/images/CodeConvertors.aspx)
+[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/CodeConvertors.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/CodeConvertors.aspx)

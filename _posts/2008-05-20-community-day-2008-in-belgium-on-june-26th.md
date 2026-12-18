@@ -11,7 +11,7 @@ show_on_front: true
 last_modified_at: 2008-05-20T02:26:44.222375-07:00
 ---
 
-In case you're still unaware of it, **[Community day](/images/CD)** is going to be held on June 26th. This is a free day with interesting technical content provided by the combined forces of several **[Belgian user groups](/images/Default.aspx)**. Be sure to check out the **[agenda](/images/Default.aspx)** of what's provided that day.
+In case you're still unaware of it, **[Community day](http://www.communityday.be/CD/)** is going to be held on June 26th. This is a free day with interesting technical content provided by the combined forces of several **[Belgian user groups](http://www.communityday.be/CD/Usergroups/tabid/59/Default.aspx)**. Be sure to check out the **[agenda](http://www.communityday.be/CD/Agenda/tabid/57/Default.aspx)** of what's provided that day.
 
 I'm also going to be there so if you'd like to say, hi just come over and do so.
 

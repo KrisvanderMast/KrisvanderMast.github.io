@@ -15,6 +15,6 @@ Last summer I was asked if I could write an article for SDN, a Dutch organizatio
 
 The article itself is an introduction about the new AppFabric Caching services on Windows Azure.
 
-[![VP_cloud_SE](/images/VP_cloud_SE_3.jpg "VP_cloud_SE")](/images/SDN-Magazine_Cloud_SE.pdf)
+[![VP_cloud_SE](/images/VP_cloud_SE_3.jpg "VP_cloud_SE")](http://www.sdn.nl/Portals/0/Upload/Images/Magazine/SDN-Magazine_Cloud_SE.pdf)
 
 Grz, Kris.

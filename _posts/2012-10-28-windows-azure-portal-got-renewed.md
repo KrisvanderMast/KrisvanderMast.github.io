@@ -11,7 +11,7 @@ show_on_front: true
 last_modified_at: 2012-10-28T06:45:23.217212-04:00
 ---
 
-I just opened the [Preview portal](/images/ "Windows Azure portal") and was welcomed by a small guidance wizard with a quick tour. After that I noticed that there were some new icons and that the +NEW menu got an upgrade as well.
+I just opened the [Preview portal](https://manage.windowsazure.com/ "Windows Azure portal") and was welcomed by a small guidance wizard with a quick tour. After that I noticed that there were some new icons and that the +NEW menu got an upgrade as well.
 
 So in the main menu there’s a new add-ons item:
 

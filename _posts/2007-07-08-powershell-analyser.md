@@ -11,6 +11,6 @@ show_on_front: true
 last_modified_at: 2007-07-08T01:02:30.452375-07:00
 ---
 
-Currently it's still in Beta phase but it sure does look promising to me after seeing this demo video: [http://www.powershellanalyzer.com/demos/psaintrowmv.html](/images/psaintrowmv.html "http://www.powershellanalyzer.com/demos/psaintrowmv.html").
+Currently it's still in Beta phase but it sure does look promising to me after seeing this demo video: [http://www.powershellanalyzer.com/demos/psaintrowmv.html](http://www.powershellanalyzer.com/demos/psaintrowmv.html "http://www.powershellanalyzer.com/demos/psaintrowmv.html").
 
 Grz, Kris.

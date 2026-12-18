@@ -11,7 +11,7 @@ show_on_front: true
 last_modified_at: 2011-10-13T16:39:32.104088-04:00
 ---
 
-Great to see that Azure gets better each time. Today I noticed [an interesting blog post](/images/sql-azure-databases-will-be-expanded-3x-from-50-gb-to-150-gb-and-sql-azure-reporting-amp-sql-azure-data-sync-ctp.aspx?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+AvkashChauhansBlog+%28Avkash+Chauhan%27s+Blog%29) which stated that SQL Azure databases can become 150Gb in size instead of the limitation of 50Gb nowadays.
+Great to see that Azure gets better each time. Today I noticed [an interesting blog post](http://blogs.msdn.com/b/avkashchauhan/archive/2011/10/13/sql-azure-databases-will-be-expanded-3x-from-50-gb-to-150-gb-and-sql-azure-reporting-amp-sql-azure-data-sync-ctp.aspx?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+AvkashChauhansBlog+%28Avkash+Chauhan%27s+Blog%29) which stated that SQL Azure databases can become 150Gb in size instead of the limitation of 50Gb nowadays.
 
 What I did find cool to find out is the new item in the portal quick navigation links:
 
@@ -29,8 +29,8 @@ New functionality is always great and I see this one coming in handy to sync bet
 
 To see more information about SQL Azure Data Sync:
 
-* [http://social.technet.microsoft.com/wiki/contents/articles/sql-azure-data-sync-overview.aspx](/images/sql-azure-data-sync-overview.aspx "http://social.technet.microsoft.com/wiki/contents/articles/sql-azure-data-sync-overview.aspx")
-* [http://social.technet.microsoft.com/wiki/contents/articles/sql-azure-data-sync-faq.aspx](/images/sql-azure-data-sync-faq.aspx "http://social.technet.microsoft.com/wiki/contents/articles/sql-azure-data-sync-faq.aspx")
+* [http://social.technet.microsoft.com/wiki/contents/articles/sql-azure-data-sync-overview.aspx](http://social.technet.microsoft.com/wiki/contents/articles/sql-azure-data-sync-overview.aspx "http://social.technet.microsoft.com/wiki/contents/articles/sql-azure-data-sync-overview.aspx")
+* [http://social.technet.microsoft.com/wiki/contents/articles/sql-azure-data-sync-faq.aspx](http://social.technet.microsoft.com/wiki/contents/articles/sql-azure-data-sync-faq.aspx "http://social.technet.microsoft.com/wiki/contents/articles/sql-azure-data-sync-faq.aspx")
 
 The management portal of SQL Azure also changed as you can see from the following picture. It’s becoming more and more professional:
 
@@ -49,7 +49,7 @@ The new CTP states these nice features:
 
 To get to know more about SQL Azure Reporting Services be sure to take a look at:
 
-* [http://blogs.msdn.com/b/windowsazure/archive/2011/10/13/announcing-sql-azure-reporting-preview-release.aspx](/images/announcing-sql-azure-reporting-preview-release.aspx "http://blogs.msdn.com/b/windowsazure/archive/2011/10/13/announcing-sql-azure-reporting-preview-release.aspx")
-* [http://social.technet.microsoft.com/wiki/contents/articles/sql-azure-reporting-overview.aspx](/images/sql-azure-reporting-overview.aspx "http://social.technet.microsoft.com/wiki/contents/articles/sql-azure-reporting-overview.aspx")
+* [http://blogs.msdn.com/b/windowsazure/archive/2011/10/13/announcing-sql-azure-reporting-preview-release.aspx](http://blogs.msdn.com/b/windowsazure/archive/2011/10/13/announcing-sql-azure-reporting-preview-release.aspx "http://blogs.msdn.com/b/windowsazure/archive/2011/10/13/announcing-sql-azure-reporting-preview-release.aspx")
+* [http://social.technet.microsoft.com/wiki/contents/articles/sql-azure-reporting-overview.aspx](http://social.technet.microsoft.com/wiki/contents/articles/sql-azure-reporting-overview.aspx "http://social.technet.microsoft.com/wiki/contents/articles/sql-azure-reporting-overview.aspx")
 
 Grz, Kris.

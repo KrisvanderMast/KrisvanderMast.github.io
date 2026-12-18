@@ -13,10 +13,10 @@ last_modified_at: 2006-06-30T12:49:54.005807-07:00
 
 There are already several nice videos on Atlas available today:
 
-[Building real world apps with Atlas](/images/id-292013.html)
+[Building real world apps with Atlas](http://www.wrox.com/WileyCDA/Section/id-292013.html)
 
-[Over at Scott Guthries blog there's also a nice overview](/images/More-Atlas-Resources-_2800_Videos_2C00_-Articles_2C00_-WebCasts-and-Books_2900_.aspx).
+[Over at Scott Guthries blog there's also a nice overview](http://weblogs.asp.net/scottgu/archive/2006/06/19/More-Atlas-Resources-_2800_Videos_2C00_-Articles_2C00_-WebCasts-and-Books_2900_.aspx).
 
-[Or the videos available on the Atlas site](/images/default.aspx?tabid=47&subtabid=478).
+[Or the videos available on the Atlas site](http://atlas.asp.net/default.aspx?tabid=47&subtabid=478).
 
 Grz, Kris.

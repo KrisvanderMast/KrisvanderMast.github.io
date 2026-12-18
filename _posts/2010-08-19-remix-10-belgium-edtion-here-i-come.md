@@ -11,7 +11,7 @@ show_on_front: true
 last_modified_at: 2010-08-19T14:00:06.186630-04:00
 ---
 
-I subscribed today to attend [Remix10 on September 28th](/images/ff923221.aspx "Remix10 Belgium"). Last editions were always very interesting and when I take a look at the overview of what’s already known about the agenda, still some dev sessions need to be confirmed, it’s going to be great again this year as well.
+I subscribed today to attend [Remix10 on September 28th](http://msdn.microsoft.com/nl-be/ff923221.aspx "Remix10 Belgium"). Last editions were always very interesting and when I take a look at the overview of what’s already known about the agenda, still some dev sessions need to be confirmed, it’s going to be great again this year as well.
 
 I hope to see you there.
 

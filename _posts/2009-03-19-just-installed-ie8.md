@@ -11,7 +11,7 @@ show_on_front: true
 last_modified_at: 2009-03-19T10:30:29.238250-07:00
 ---
 
-Grab it here: [www.microsoft.com/ie8](/images/ie8). Better security included, faster rendering on pages and more standards based.
+Grab it here: [www.microsoft.com/ie8](http://www.microsoft.com/ie8). Better security included, faster rendering on pages and more standards based.
 
 I only hope that gmail and facebook update their CSS quite rapidly as they don’t render too well at the moment.
 

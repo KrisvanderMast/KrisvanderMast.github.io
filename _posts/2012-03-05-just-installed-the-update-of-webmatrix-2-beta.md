@@ -11,18 +11,18 @@ show_on_front: true
 last_modified_at: 2012-03-05T16:01:53.625984-05:00
 ---
 
-Just as of today there’s a new update of [WebMatrix 2 Beta for download](/images/betafeatures.aspx "WebMatrix 2 Beta for download"). One of the direct changes that one can see is that WebPages 2 coolness dripped into it too.
+Just as of today there’s a new update of [WebMatrix 2 Beta for download](http://www.microsoft.com/web/webmatrix/betafeatures.aspx "WebMatrix 2 Beta for download"). One of the direct changes that one can see is that WebPages 2 coolness dripped into it too.
 
 For example, in the past one had to write:
 
-```
-Order Now
+```xml
+<a class="order-button" href="@Href("~/order", featured.Id)" title="Order @featured.Name">Order Now</a>
 ```
 
 And now that has become:
 
-```
-Order Now
+```xml
+<a class="order-button" href="~/order/@featured.Id" title="Order @featured.Name">Order Now</a>
 ```
 
 Notice the difference? Cool huh? And WebPages 2 holds more nifty cool features that will help out web developers all around the globe.

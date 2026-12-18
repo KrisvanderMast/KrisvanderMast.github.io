@@ -11,8 +11,8 @@ show_on_front: true
 last_modified_at: 2012-05-09T02:49:47.541141-04:00
 ---
 
-It’s becoming one of those yearly traditions in Belgium: rainy weather, great beers, … and since the last years also the yearly [Community Day](/images/ "Community Day 2012 Belgium"). This year there will be 40 sessions in total with 6 tracks! I’ll be there as well and hope to see a lot of community people. Azug, the user group of which I’m a board member will also be doing several sessions.
+It’s becoming one of those yearly traditions in Belgium: rainy weather, great beers, … and since the last years also the yearly [Community Day](http://www.communityday.be/ "Community Day 2012 Belgium"). This year there will be 40 sessions in total with 6 tracks! I’ll be there as well and hope to see a lot of community people. Azug, the user group of which I’m a board member will also be doing several sessions.
 
-[![CommunityDayBelgium2012](/images/CommunityDayBelgium2012_3.png "CommunityDayBelgium2012")](/images/ "Community Day 2012 Belgium")
+[![CommunityDayBelgium2012](/images/CommunityDayBelgium2012_3.png "CommunityDayBelgium2012")](http://www.communityday.be/ "Community Day 2012 Belgium")
 
 Grz, Kris.

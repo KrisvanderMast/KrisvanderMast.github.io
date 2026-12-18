@@ -15,8 +15,8 @@ Hi,
 
 I used these myself in the past and thought it would be nice to share them:
 
-* <http://www.pmob.co.uk/>* <http://www.thenoodleincident.com/tutorials/box_lesson/boxes.html>* [Microsoft design templates](/images/default.aspx)* [Building ASP.NET 2.0 Web Sites Using Web Standards](/images/aspnetusstan.asp)
+* <http://www.pmob.co.uk/>* <http://www.thenoodleincident.com/tutorials/box_lesson/boxes.html>* [Microsoft design templates](http://msdn.microsoft.com/asp.net/reference/design/templates/default.aspx)* [Building ASP.NET 2.0 Web Sites Using Web Standards](http://msdn.microsoft.com/asp.net/reference/design/default.aspx?pull=/library/en-us/dnaspp/html/aspnetusstan.asp)
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](/images/SomeGreatResourcesForCSSBasedLayouts.aspx)](/images/SomeGreatResourcesForCSSBasedLayouts.aspx)
+[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/SomeGreatResourcesForCSSBasedLayouts.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/SomeGreatResourcesForCSSBasedLayouts.aspx)

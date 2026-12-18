@@ -11,9 +11,9 @@ show_on_front: true
 last_modified_at: 2006-07-31T12:01:56.577375-07:00
 ---
 
-I got these via [Tom Mertens' blog](/images/MSDNsShowtimeNETFramework30.aspx):
+I got these via [Tom Mertens' blog](http://www.vsdotnet.be/blogs/tommer/2006/07/29/MSDNsShowtimeNETFramework30.aspx):
 
-* [Introducing Windows Presentation Foundation (/images/WPF), CardSpaces (/images/previously InfoCard) and Windows Communication Foundation (/images/WCF)](/images/sessionh.aspx?videoid=258)
-* [Introducing Windows Workflow Foundation (/images/WF)](/images/sessionh.aspx?videoid=259)
+* [Introducing Windows Presentation Foundation (WPF), CardSpaces (previously InfoCard) and Windows Communication Foundation (WCF)](http://www.microsoft.com/emea/msdnshowtime/sessionh.aspx?videoid=258)
+* [Introducing Windows Workflow Foundation (WF)](http://www.microsoft.com/emea/msdnshowtime/sessionh.aspx?videoid=259)
 
 Grz, Kris.

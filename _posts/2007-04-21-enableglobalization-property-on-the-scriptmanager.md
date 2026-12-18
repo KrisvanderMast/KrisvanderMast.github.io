@@ -19,110 +19,66 @@ I added a TextBox control and a Calendar extender but it always gave me US notat
 
 This was my little test code:
 
-1 <%@ Page Language="C#" AutoEventWireup="true" CodeFile="culturewithoutsettingscriptmanager.aspx.cs" Inherits="culturewithoutsettingscriptmanager" %>
+```html
+<%@ Page Language="C#" AutoEventWireup="true" CodeFile="culturewithoutsettingscriptmanager.aspx.cs" Inherits="culturewithoutsettingscriptmanager" %>
+<%@ Register Assembly="AjaxControlToolkit" Namespace="AjaxControlToolkit" TagPrefix="ajaxToolkit" %>
 
- 2 <%@ Register Assembly="AjaxControlToolkit" Namespace="AjaxControlToolkit" TagPrefix="ajaxToolkit" %>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 
- 3
-
- 4 DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-
- 5
-
- 6 <html xmlns="http://www.w3.org/1999/xhtml" >
-
- 7 <head runat="server">
-
- 8 <title>Untitled Pagetitle>
-
- 9 head>
-
- 10 <body>
-
- 11 <form id="form1" runat="server">
-
- 12 <div>
-
- 13 <asp:ScriptManager ID="ScriptManager1" runat="server" **EnableScriptGlobalization****="true"**>
-
- 14 asp:ScriptManager>
-
- 15 <asp:TextBox runat="server" ID="TextBoxDate" Width="116px" />
-
- 16 <asp:Button runat="server" ID="ButtonSave" OnClick="ButtonSave\_Click" Text="Save" />
-
- 17 <br />
-
- 18 <asp:Label ID="LabelDate" runat="server">asp:Label>
-
- 19 <ajaxToolkit:CalendarExtender runat="server" ID="Calendar1"
-
- 20 FirstDayOfWeek="Monday"
-
- 21 TargetControlID="TextBoxDate" />
-
- 22 div>
-
- 23 form>
-
- 24 body>
-
- 25 html>
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head runat="server">
+   <title>Untitled Page</title>
+</head>
+<body>
+   <form id="form1" runat="server">
+   <div>
+       <asp:ScriptManager ID="ScriptManager1" runat="server" EnableScriptGlobalization="true">
+       </asp:ScriptManager>
+       <asp:TextBox runat="server" ID="TextBoxDate" Width="116px" />
+       <asp:Button runat="server" ID="ButtonSave" OnClick="ButtonSave_Click" Text="Save" />
+       <br />
+       <asp:Label ID="LabelDate" runat="server"></asp:Label>
+       <ajaxToolkit:CalendarExtender runat="server" ID="Calendar1"
+       FirstDayOfWeek="Monday"
+       TargetControlID="TextBoxDate" />
+   </div>
+   </form>
+</body>
+</html>
+```
 
 And the CodeFile:
 
-1 using System;
+```csharp
+using System;
+using System.Data;
+using System.Configuration;
+using System.Collections;
+using System.Web;
+using System.Web.Security;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using System.Web.UI.WebControls.WebParts;
+using System.Web.UI.HtmlControls;
 
- 2 using System.Data;
+public partial class culturewithoutsettingscriptmanager : System.Web.UI.Page
+{
+   protected void Page_Load(object sender, EventArgs e)
+   {
 
- 3 using System.Configuration;
+   }
+   protected void ButtonSave_Click(object sender, EventArgs e)
+   {
+       DateTime dt;
+       DateTime.TryParse(TextBoxDate.Text.Trim(), out dt);
 
- 4 using System.Collections;
-
- 5 using System.Web;
-
- 6 using System.Web.Security;
-
- 7 using System.Web.UI;
-
- 8 using System.Web.UI.WebControls;
-
- 9 using System.Web.UI.WebControls.WebParts;
-
- 10 using System.Web.UI.HtmlControls;
-
- 11
-
- 12 public partial class culturewithoutsettingscriptmanager : System.Web.UI.Page
-
- 13 {
-
- 14 protected void Page\_Load(/images/object sender, EventArgs e)
-
- 15 {
-
- 16
-
- 17 }
-
- 18 protected void ButtonSave\_Click(/images/object sender, EventArgs e)
-
- 19 {
-
- 20 DateTime dt;
-
- 21 DateTime.TryParse(/images/TextBoxDate.Text.Trim(), out dt);
-
- 22
-
- 23 LabelDate.Text = dt.ToShortDateString();
-
- 24 }
-
- 25 }
+       LabelDate.Text = dt.ToShortDateString();
+   }
+}
+```
 
 Testing it with my birthdate, 13/06/1975, I got the expected result in LabelDate.
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](/images/EnableGlobalizationPropertyOnTheScriptManager.aspx)](/images/EnableGlobalizationPropertyOnTheScriptManager.aspx)
+[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/EnableGlobalizationPropertyOnTheScriptManager.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/EnableGlobalizationPropertyOnTheScriptManager.aspx)

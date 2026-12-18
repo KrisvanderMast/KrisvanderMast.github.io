@@ -11,6 +11,6 @@ show_on_front: true
 last_modified_at: 2007-11-04T10:01:23.772625-08:00
 ---
 
-Just found out about this one thanks to [this blogpost](/images/poster-of-net-framework-3-5-namespaces.aspx). [You can download the full size poster as a pdf right here](/images/NET35_Namespaces_Poster_LORES.pdf).
+Just found out about this one thanks to [this blogpost](http://blogs.microsoft.co.il/blogs/tamir/archive/2007/11/04/poster-of-net-framework-3-5-namespaces.aspx). [You can download the full size poster as a pdf right here](http://download.microsoft.com/download/4/a/3/4a3c7c55-84ab-4588-84a4-f96424a7d82d/NET35_Namespaces_Poster_LORES.pdf).
 
 Grz, Kris.

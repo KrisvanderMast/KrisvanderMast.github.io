@@ -13,6 +13,6 @@ last_modified_at: 2007-01-15T00:19:48.362000-08:00
 
 Hi,
 
-[last saturday I already wrote about the new anti XSS library](/images/AntiCrossSiteScriptingLibrary.aspx "Anti XSS Library") and I just found out there's a dedicated forum for all your question available. Take a look here: [Anti-Cross Site Scripting Library.](/images/ShowForum.aspx)
+[last saturday I already wrote about the new anti XSS library](/2007/01/13/anti-cross-site-scripting-library.html "Anti XSS Library") and I just found out there's a dedicated forum for all your question available. Take a look here: [Anti-Cross Site Scripting Library.](http://forums.asp.net/1107/ShowForum.aspx)
 
 Grz, Kris.

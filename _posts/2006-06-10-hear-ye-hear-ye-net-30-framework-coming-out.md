@@ -11,12 +11,12 @@ show_on_front: true
 last_modified_at: 2006-06-11T04:46:39.871125-07:00
 ---
 
-Just read [.NET Framework 3.0](/images/624300.aspx) at Somasegar's blog.
+Just read [.NET Framework 3.0](http://blogs.msdn.com/somasegar/archive/2006/06/09/624300.aspx) at Somasegar's blog.
 
-It's just rebranding of the name Microsoft pushed as WinFX, because behind the scenes it seems to be the same .NET 2.0 framework as we're having now, but with added value: Windows Presentation Foundation (/images/WPF), Windows Communication Foundation (/images/WCF), Windows Workflow Foundation (/images/WF) and Windows CardSpace (/images/WCS).
+It's just rebranding of the name Microsoft pushed as WinFX, because behind the scenes it seems to be the same .NET 2.0 framework as we're having now, but with added value: Windows Presentation Foundation (WPF), Windows Communication Foundation (WCF), Windows Workflow Foundation (WF) and Windows CardSpace (WCS).
 
 I'm already looking forward to .NET 4.0. Are you?
 
-Update: another article by Brad Abrams is online too: [Toward .NET Framework 3.0...](/images/625717.aspx).
+Update: another article by Brad Abrams is online too: [Toward .NET Framework 3.0...](http://blogs.msdn.com/brada/archive/2006/06/10/625717.aspx).
 
 Grz, Kris.

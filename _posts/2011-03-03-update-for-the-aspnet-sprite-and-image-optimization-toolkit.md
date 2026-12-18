@@ -11,9 +11,9 @@ show_on_front: true
 last_modified_at: 2011-03-04T15:50:41.693002-05:00
 ---
 
-Last year the [ASP.NET](/images/asp.net) team released a Sprite and Image Optimization Toolkit which allows [ASP.NET](/images/asp.net) web sites to be optimized for higher performance where applicable by merging images together and lowering the number of request the browser must make to serve a page. Microsoft just released a new version of the toolkit today with many enhancements including support for MVC 3 and Web Pages 1. Here is a short list of the updates:
+Last year the [ASP.NET](http://asp.net/) team released a Sprite and Image Optimization Toolkit which allows [ASP.NET](http://asp.net/) web sites to be optimized for higher performance where applicable by merging images together and lowering the number of request the browser must make to serve a page. Microsoft just released a new version of the toolkit today with many enhancements including support for MVC 3 and Web Pages 1. Here is a short list of the updates:
 
-* Updated to support Web Pages 1 and MVC 3 (/images/still support Web Forms as well)
+* Updated to support Web Pages 1 and MVC 3 (still support Web Forms as well)
 * No module registration required for machines with Web Pages 1 / MVC 3 installed, dropping assembly in BIN just works
 * Automatic namespace registration in Web Pages, dropping in BIN automatically registers the namespace
 * Fully updated documentation

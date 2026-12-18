@@ -13,6 +13,6 @@ last_modified_at: 2011-12-27T14:43:51.655981-05:00
 
 Hi,
 
-recently I gave a WebCamps for Microsoft and for that I created a custom hands on lab about Orchard CMS. I put this online for everyone to enjoy. You can [download it here](/images/downloads.html "Download Orchard CMS Hands on lab for free").
+recently I gave a WebCamps for Microsoft and for that I created a custom hands on lab about Orchard CMS. I put this online for everyone to enjoy. You can [download it here](http://www.krisvandermast.com/downloads.html "Download Orchard CMS Hands on lab for free").
 
 Grz, Kris.

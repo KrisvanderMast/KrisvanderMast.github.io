@@ -20,8 +20,8 @@ Well, just after last week SQL Server 2008 was released, SP1 for Visual Studio 2
 * ASP.NET Dynamic Data
 * ...
 
-I noticed the links on the MSDN subscription pages and you can also [download the goods here](/images/cc533448.aspx). 
+I noticed the links on the MSDN subscription pages and you can also [download the goods here](http://msdn.microsoft.com/en-us/vstudio/cc533448.aspx). 
  
-[Here](/images/cc533447.aspx) you can read more about what's inside. 
+[Here](http://msdn.microsoft.com/en-us/vstudio/products/cc533447.aspx) you can read more about what's inside. 
  
 Grz, Kris.

@@ -11,7 +11,7 @@ show_on_front: true
 last_modified_at: 2008-09-24T04:43:22.343000-07:00
 ---
 
-Just noticed that I just wrote my 10.000th post on the [ASP.NET forums](/images/forums.asp.net). Cool! Well I hope many people enjoyed my replies and possible answers during those years. 
+Just noticed that I just wrote my 10.000th post on the [ASP.NET forums](http://forums.asp.net/). Cool! Well I hope many people enjoyed my replies and possible answers during those years. 
  
 ![](/images/10000posts.jpg) 
  

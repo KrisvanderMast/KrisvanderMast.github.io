@@ -11,6 +11,6 @@ show_on_front: true
 last_modified_at: 2013-09-06T09:59:13.868538-04:00
 ---
 
-Get it while it’s still hot people! You can [download the .NET universe 2013 poster here](/images/details.aspx?id=39952 "Microsoft .NET universe 2013 poster").
+Get it while it’s still hot people! You can [download the .NET universe 2013 poster here](http://www.microsoft.com/en-us/download/details.aspx?id=39952 "Microsoft .NET universe 2013 poster").
 
 Grz, Kris.

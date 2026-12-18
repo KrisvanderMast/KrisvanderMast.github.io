@@ -11,6 +11,6 @@ show_on_front: true
 last_modified_at: 2007-08-21T02:57:13.067375-07:00
 ---
 
-Always fun to know what those names stand/stood for and what they became when the product got actually released. Take a look here: [Microsoft codenames](/images/List_of_Microsoft_codenames "Microsoft codenames").
+Always fun to know what those names stand/stood for and what they became when the product got actually released. Take a look here: [Microsoft codenames](http://en.wikipedia.org/wiki/List_of_Microsoft_codenames "Microsoft codenames").
 
 Grz, Kris.

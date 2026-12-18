@@ -11,8 +11,8 @@ show_on_front: true
 last_modified_at: 2007-12-17T13:46:08.315573-08:00
 ---
 
-I noticed on Gill's blog that there's an [interesting contest](/images/Announcing+The+1st+Silverlight+Challenge.aspx).
+I noticed on Gill's blog that there's an [interesting contest](http://www.snowball.be/Announcing+The+1st+Silverlight+Challenge.aspx).
 
-[![Header_ESC_thumb](/images/Header_ESC_thumb_3.jpg)](/images/Announcing+The+1st+Silverlight+Challenge.aspx)
+[![Header_ESC_thumb](/images/Header_ESC_thumb_3.jpg)](http://www.snowball.be/Announcing+The+1st+Silverlight+Challenge.aspx)
 
 Grz, Kris.

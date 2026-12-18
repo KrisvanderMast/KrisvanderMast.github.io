@@ -13,7 +13,7 @@ last_modified_at: 2012-09-19T09:57:03.570555-04:00
 
 If you like to create apps for Windows 8 and want to join the community as one big happy group in Belgium then be sure not to miss the next app-a-thon on September 28.
 
-[If you haven’t registered yet be sure to do so here](/images/september-28-windows-8-app-a-thon-at-microsoft-belgium.aspx).
+[If you haven’t registered yet be sure to do so here](http://blogs.msdn.com/b/belux/archive/2012/09/19/september-28-windows-8-app-a-thon-at-microsoft-belgium.aspx).
 
 There are some nice prices involved like:
 
@@ -21,6 +21,6 @@ There are some nice prices involved like:
 2. Deluxe App’ero Bongo Box
 3. Professional Sharp Knife Set
 
-[![Microsoft_App-a-thon](/images/Microsoft_App-a-thon_3.jpg "Microsoft_App-a-thon")](/images/EventDetail.aspx?EventID=1032527516&Culture=en-us "Windows 8 App-a-thon September 28")
+[![Microsoft_App-a-thon](/images/Microsoft_App-a-thon_3.jpg "Microsoft_App-a-thon")](https://msevents.microsoft.com/CUI/EventDetail.aspx?EventID=1032527516&Culture=en-us "Windows 8 App-a-thon September 28")
 
 Grz, Kris.

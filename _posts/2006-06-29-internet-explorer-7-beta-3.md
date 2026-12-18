@@ -13,6 +13,6 @@ last_modified_at: 2006-06-29T13:14:35.593750-07:00
 
 Get it while it's hot: <http://www.microsoft.com/downloads/details.aspx?familyid=4C1A8FBE-FB6A-47AC-867D-BB1F17E477EE&displaylang=en>.
 
-Be sure to first uninstall previous versions of the beta before you install this one. Also [check out the announcement on the IEBlog](/images/649910.aspx).
+Be sure to first uninstall previous versions of the beta before you install this one. Also [check out the announcement on the IEBlog](http://blogs.msdn.com/ie/archive/2006/06/29/649910.aspx).
 
 Grz, Kris.

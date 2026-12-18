@@ -11,7 +11,7 @@ show_on_front: true
 last_modified_at: 2013-09-16T03:13:55.113730-04:00
 ---
 
-You want to know more about ASP.NET MVC (/images/4) and Web API? Well tomorrow you can do just that. Simply join the Microsoft Virtual Academy broadcast and enjoy the ride of these awesome technologies.
+You want to know more about ASP.NET MVC (4) and Web API? Well tomorrow you can do just that. Simply join the Microsoft Virtual Academy broadcast and enjoy the ride of these awesome technologies.
 
 This will be covered during the course:
 
@@ -38,16 +38,16 @@ This will be covered during the course:
  + Creating a site on Windows Azure Web Sites
  + Deploying an ASP.NET MVC Application with Visual Studio Web Deploy
 * What’s Next and Resources
- + Sneak peak at Visual Studio 2013 (/images/Preview) and ASP.NET MVC 5 tooling
+ + Sneak peak at Visual Studio 2013 (Preview) and ASP.NET MVC 5 tooling
  + A look at real-time communications with SignalR
  + Resources for keeping up with new ASP.NET releases
 
-Simply register here: [http://www.microsoftvirtualacademy.com/liveevents/developing-asp-net-mvc4-web-applications-jump-start#fbid=r4qO—FJ7Ye](/images/developing-asp-net-mvc4-web-applications-jump-start#fbid=r4qO—FJ7Ye "Developing asp.net mvc4 web applications jump start").
+Simply register here: [http://www.microsoftvirtualacademy.com/liveevents/developing-asp-net-mvc4-web-applications-jump-start#fbid=r4qO—FJ7Ye](http://www.microsoftvirtualacademy.com/liveevents/developing-asp-net-mvc4-web-applications-jump-start#fbid=r4qO—FJ7Ye "Developing asp.net mvc4 web applications jump start").
 
 For more information about these technologies also be sure to read about them here:
 
-* [ASP.NET MVC](/images/mvc "ASP.NET MVC")
-* [Web API](/images/web-api "Web API")
-* [SignalR](/images/signalr "SignalR")
+* [ASP.NET MVC](http://www.asp.net/mvc "ASP.NET MVC")
+* [Web API](http://www.asp.net/web-api "Web API")
+* [SignalR](http://www.asp.net/signalr "SignalR")
 
 Grz, Kris.

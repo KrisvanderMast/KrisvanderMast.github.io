@@ -11,8 +11,8 @@ show_on_front: true
 last_modified_at: 2006-06-06T12:35:00.296875-07:00
 ---
 
-Anyone who knows me, knows that I like Star Wars. I was quite amused when I found out about this little flash movie: [Store Wars](/images/index.html).
+Anyone who knows me, knows that I like Star Wars. I was quite amused when I found out about this little flash movie: [Store Wars](http://www.storewars.com/flash/index.html).
 
-[![](/images/storewars.png)](/images/index.html)
+[![](/images/storewars.png)](http://www.storewars.org/flash/index.html)
 
 Grz, Kris.

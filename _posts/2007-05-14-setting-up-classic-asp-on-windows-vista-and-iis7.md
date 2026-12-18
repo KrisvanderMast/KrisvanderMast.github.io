@@ -15,10 +15,10 @@ Since I'm going to be doing some months of development with classic ASP on my Wi
 
 Go to control panel | Programs | Turn Windows featurs on or off | Internet Information Services | World Wide Web Services | Application Development Features | ASP.
 
-![](/images/IISClassicASPSettings%5B5%5D.png)
+![](/images/IISClassicASPSettings-5.png)
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](/images/SettingUpClassicASPOnWindowsVistaAndIIS7.aspx)](/images/SettingUpClassicASPOnWindowsVistaAndIIS7.aspx)
+[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/SettingUpClassicASPOnWindowsVistaAndIIS7.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/SettingUpClassicASPOnWindowsVistaAndIIS7.aspx)
 
-Technorati tags: [IIS7](/images/IIS7), [Windows](/images/Windows), [Vista](/images/Vista)
+Technorati tags: [IIS7](http://technorati.com/tags/IIS7), [Windows](http://technorati.com/tags/Windows), [Vista](http://technorati.com/tags/Vista)

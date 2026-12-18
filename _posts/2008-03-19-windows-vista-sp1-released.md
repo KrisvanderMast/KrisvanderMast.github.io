@@ -11,6 +11,6 @@ show_on_front: true
 last_modified_at: 2008-03-19T02:43:29.573750-07:00
 ---
 
-Finally the cat's out of the bag: [Service Pack 1 for Windows Vista has been released](/images/windows-vista-sp1-released-to-windows-update.aspx). MSDN subscribers could already download and install it. I tried a couple of weeks ago on my Macbook Pro (/images/on which I run Windows Vista Ultimate thanks to bootcamp) and it worked out nicely for me. 
+Finally the cat's out of the bag: [Service Pack 1 for Windows Vista has been released](http://windowsvistablog.com/blogs/windowsvista/archive/2008/03/18/windows-vista-sp1-released-to-windows-update.aspx). MSDN subscribers could already download and install it. I tried a couple of weeks ago on my Macbook Pro (on which I run Windows Vista Ultimate thanks to bootcamp) and it worked out nicely for me. 
  
 Grz, Kris.

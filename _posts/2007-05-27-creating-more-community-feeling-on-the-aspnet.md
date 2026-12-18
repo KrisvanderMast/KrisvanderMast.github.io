@@ -17,6 +17,6 @@ If you're a member reading this you can enable it by clicking on the **Edit Prof
 
 Then click the Add as friend link and go back to your public profile and voila, the person appears in your friends list.
 
-[![](/images/forums_add_as_friend_thumb.png)](/images/forums_add_as_friend%5B2%5D.png)
+[![](/images/forums_add_as_friend_thumb.png)](/images/forums_add_as_friend-2.png)
 
 Grz, Kris.

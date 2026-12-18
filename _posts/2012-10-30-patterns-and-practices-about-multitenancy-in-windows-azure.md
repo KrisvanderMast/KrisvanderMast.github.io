@@ -23,6 +23,6 @@ The following document in the Microsoft Patterns & Practices about Windows Azure
 
 Best of all, it also comes with sample code.
 
-If you’re interested then [download it over here](/images/94988).
+If you’re interested then [download it over here](http://wag.codeplex.com/releases/view/94988).
 
 Grz, Kris.

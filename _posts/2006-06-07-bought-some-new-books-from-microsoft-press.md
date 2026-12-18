@@ -17,13 +17,13 @@ May:
 
 ![](/images/6522.png)
 
-$blank(/images/6522.asp,CLR via C# Second Edition)
+$blank(www.microsoft.com/mspress/books/6522.asp,CLR via C# Second Edition)
 
 June:
 
 ![](/images/8377.png)
 
-$blank(/images/8377.asp,Programming Microsoft ASP.NET 2.0 Applications: Advanced Topics)
+$blank(www.microsoft.com/MSPress/books/8377.asp,Programming Microsoft ASP.NET 2.0 Applications: Advanced Topics)
 
 The weather's finally getting better in Belgium so I can relax and read some interesting stuff the next couple of weeks.
 

@@ -21,6 +21,6 @@ MEET gets the explicit support of Microsoft Belgium and Luxembourg.
 
 Of course I’m honored by receiving this award.
 
-[![MEET logo long](/images/MEET%20logo%20long_3.jpg "MEET logo long")](/images/hh560770?ocid=ban-n-be-loc--meetmsdnnl#krisvandermast "Kris van der Mast is a Microsoft Extended Experts Team member")
+[![MEET logo long](/images/MEET_logo_long_3.jpg "MEET logo long")](http://msdn.microsoft.com/nl-be/hh560770?ocid=ban-n-be-loc--meetmsdnnl#krisvandermast "Kris van der Mast is a Microsoft Extended Experts Team member")
 
 Grz, Kris.

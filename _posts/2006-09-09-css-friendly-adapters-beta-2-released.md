@@ -11,15 +11,15 @@ show_on_front: true
 last_modified_at: 2006-09-09T08:12:21.296875-07:00
 ---
 
-Just found this on the blog of [Brian Goldfarb](/images/746510.aspx). [Get the goods here](/images/cssadapters).
+Just found this on the blog of [Brian Goldfarb](http://blogs.msdn.com/bgold/archive/2006/09/08/746510.aspx). [Get the goods here](http://www.asp.net/cssadapters/).
 
 A small overview of what's new in the Beta 2 release:
 
 * More adapters
- + [GridView](/images/GridView.aspx)+ [Login](/images/Login.aspx)+ [ChangePassword](/images/ChangePassword.aspx)+ [PasswordRecovery](/images/PasswordRecovery.aspx)+ [CreateUserWizard](/images/CreateUserWizard.aspx)+ [LoginStatus](/images/LoginStatus.aspx)* Menu adapter now supports:
- + [Postback.](/images/WalkThrough.aspx#SimpleMenu)+ Static and dynamic item templates.+ [Distinct classes to mark the selected menu item, its parents and children](/images/WalkThrough.aspx#SimpleMenu)+ [Automatic masking of underlying peek-a-boo content (/images/like tags)](/images/Menu.aspx)* TreeView adapter now supports
- + [Checkboxes.](/images/WalkThrough.aspx#CheckboxesTreeView)+ [Populate-on-demand](/images/WalkThrough.aspx#PopulateOnDemandTreeView)+ [Postback (/images/including emulation of the SelectedNodeChanged, TreeNodeCheckChanged and TreeNodePopulate events)](/images/WalkThrough.aspx#SimpleTreeView)+ [Automatic re-expansion to the selected node upon postback](/images/WalkThrough.aspx#SimpleTreeView)+ [Distinct classes to mark the selected menu item, its parents and children](/images/WalkThrough.aspx#SimpleTreeView)* Dozens and dozens of fixes and enhancements requested via the [forum](/images/ShowForum.aspx).
+ + [GridView](http://www.asp.net/GridView.aspx)+ [Login](http://www.asp.net/Membership/Login.aspx)+ [ChangePassword](http://www.asp.net/Membership/ChangePassword.aspx)+ [PasswordRecovery](http://www.asp.net/Membership/PasswordRecovery.aspx)+ [CreateUserWizard](http://www.asp.net/Membership/CreateUserWizard.aspx)+ [LoginStatus](http://www.asp.net/Membership/LoginStatus.aspx)* Menu adapter now supports:
+ + [Postback.](http://www.asp.net/WalkThru/WalkThrough.aspx#SimpleMenu)+ Static and dynamic item templates.+ [Distinct classes to mark the selected menu item, its parents and children](http://www.asp.net/WalkThru/WalkThrough.aspx#SimpleMenu)+ [Automatic masking of underlying peek-a-boo content (like <select> tags)](http://www.asp.net/Menu.aspx)* TreeView adapter now supports
+ + [Checkboxes.](http://www.asp.net/WalkThru/WalkThrough.aspx#CheckboxesTreeView)+ [Populate-on-demand](http://www.asp.net/WalkThru/WalkThrough.aspx#PopulateOnDemandTreeView)+ [Postback (including emulation of the SelectedNodeChanged, TreeNodeCheckChanged and TreeNodePopulate events)](http://www.asp.net/WalkThru/WalkThrough.aspx#SimpleTreeView)+ [Automatic re-expansion to the selected node upon postback](http://www.asp.net/WalkThru/WalkThrough.aspx#SimpleTreeView)+ [Distinct classes to mark the selected menu item, its parents and children](http://www.asp.net/WalkThru/WalkThrough.aspx#SimpleTreeView)* Dozens and dozens of fixes and enhancements requested via the [forum](http://forums.asp.net/1018/ShowForum.aspx).
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](/images/CSSFriendlyAdaptersBeta2Released.aspx)](/images/CSSFriendlyAdaptersBeta2Released.aspx)
+[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/CSSFriendlyAdaptersBeta2Released.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/CSSFriendlyAdaptersBeta2Released.aspx)

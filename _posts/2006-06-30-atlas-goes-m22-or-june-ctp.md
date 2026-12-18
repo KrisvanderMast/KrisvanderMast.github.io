@@ -13,7 +13,7 @@ last_modified_at: 2006-06-30T12:37:44.833932-07:00
 
 Dynamic updatepanels, bugfixes, ...
 
-I just read it on [Nikhil's blog](/images/Entry.aspx?id=134) and downloaded it from the the [Atlas site](/images/default.aspx?tabid=47&subtabid=471).
+I just read it on [Nikhil's blog](http://www.nikhilk.net/Entry.aspx?id=134) and downloaded it from the the [Atlas site](http://atlas.asp.net/default.aspx?tabid=47&subtabid=471).
 
 Details of the new CTP:
 
@@ -23,11 +23,11 @@ UpdatePanel:
 
 Networking:
 
-* ServiceMethod uses default error handler if none specified.* XsltBridgeTransformer now works with VirtualPathProviders* DBNull.Value now should be serialized as null* ServiceReferences now support optional InlineProxy attribute for generating service proxies in the page rather than through a serviceurl/js script reference.* Fix for scenarios where web service proxy contained the wrong port (/images/webfarms, port forwarding)
+* ServiceMethod uses default error handler if none specified.* XsltBridgeTransformer now works with VirtualPathProviders* DBNull.Value now should be serialized as null* ServiceReferences now support optional InlineProxy attribute for generating service proxies in the page rather than through a serviceurl/js script reference.* Fix for scenarios where web service proxy contained the wrong port (webfarms, port forwarding)
 
 Drag and Drop:
 
-* Drag and drop will no longer produce debug output* Interactive HTML elements (/images/input, button, textarea, select, label, anchors with an href) can no longer be dragged directly
+* Drag and drop will no longer produce debug output* Interactive HTML elements (input, button, textarea, select, label, anchors with an href) can no longer be dragged directly
 
 Miscellaneous Changes:
 

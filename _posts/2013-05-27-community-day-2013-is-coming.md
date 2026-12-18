@@ -15,6 +15,6 @@ Hi,
 
 just in case you haven’t heard about it yet: community day 2013 is around the corner. I hope to see many of the Belgian/European community over there.
 
-[![communityday2013](/images/communityday2013_3.png "communityday2013")](/images/ "Community day 2013 - Belgium")
+[![communityday2013](/images/communityday2013_3.png "communityday2013")](http://www.communityday.be/ "Community day 2013 - Belgium")
 
 Grz, Kris.

@@ -13,8 +13,8 @@ last_modified_at: 2008-01-03T08:39:04.692125-08:00
 
 Always nice to start the year like this. 2 of my friends I know of became MVP recently: 
 
-* [Frederik Vandeputte](/images/yoohoo-i-am-mvp.html)
-* [Gill Cleeren](/images/WOW+I+Just+Became+An+MVP+Visual+Web+Developer+ASPNET.aspx)
+* [Frederik Vandeputte](http://www.vandeputte.org/2008/01/yoohoo-i-am-mvp.html)
+* [Gill Cleeren](http://www.snowball.be/WOW+I+Just+Became+An+MVP+Visual+Web+Developer+ASPNET.aspx)
 
 Congratulations boys! 
  

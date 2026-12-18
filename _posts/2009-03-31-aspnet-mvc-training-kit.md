@@ -11,6 +11,6 @@ show_on_front: true
 last_modified_at: 2009-03-31T00:35:32.279750-07:00
 ---
 
-Just found on [twitter](/images/KvdM) about the release of the [ASP.NET MVC Training kit](/images/details.aspx?displaylang=en&FamilyID=1e0be0b2-910a-4676-9f3a-41e4d9c0fc08#tm).
+Just found on [twitter](http://www.twitter.com/KvdM) about the release of the [ASP.NET MVC Training kit](http://www.microsoft.com/downloads/details.aspx?displaylang=en&FamilyID=1e0be0b2-910a-4676-9f3a-41e4d9c0fc08#tm).
 
 Grz, Kris.

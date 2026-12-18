@@ -11,8 +11,8 @@ show_on_front: true
 last_modified_at: 2011-09-09T16:58:55.196947-04:00
 ---
 
-Be sure to check it out on [http://bodil.github.com/coffeescript/](/images/ "http://bodil.github.com/coffeescript/").
+Be sure to check it out on [http://bodil.github.com/coffeescript/](http://bodil.github.com/coffeescript/ "http://bodil.github.com/coffeescript/").
 
-So CoffeeScript looks great but now what? Well, recently Scott Hanselman wrote about some cool support for Coffeescript inside Visual Studio: [CoffeeScript, Sass and LESS support for Visual Studio and ASP.NET with the Mindscape Web Workbench](/images/CoffeeScriptSassAndLESSSupportForVisualStudioAndASPNETWithTheMindscapeWebWorkbench.aspx). Cool stuff happening.
+So CoffeeScript looks great but now what? Well, recently Scott Hanselman wrote about some cool support for Coffeescript inside Visual Studio: [CoffeeScript, Sass and LESS support for Visual Studio and ASP.NET with the Mindscape Web Workbench](http://www.hanselman.com/blog/CoffeeScriptSassAndLESSSupportForVisualStudioAndASPNETWithTheMindscapeWebWorkbench.aspx). Cool stuff happening.
 
 Grz, Kris.

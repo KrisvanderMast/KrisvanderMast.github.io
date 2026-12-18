@@ -11,29 +11,29 @@ show_on_front: true
 last_modified_at: 2012-11-02T14:09:01.972737-04:00
 ---
 
-I couldn’t attend [Orchard Harvest](/images/agenda "Orchard Harvest") myself unfortunately however more and more of the recordings are coming online for us to watch:
+I couldn’t attend [Orchard Harvest](http://harvest.orchardproject.net/agenda "Orchard Harvest") myself unfortunately however more and more of the recordings are coming online for us to watch:
 
 ### Day 1
 
-[Orchard Harvest 2012 Keynote](/images/watch?v=DECkbKRJeyw "Orchard Harvest 2012 Keynote") 
+[Orchard Harvest 2012 Keynote](http://www.youtube.com/watch?v=DECkbKRJeyw "Orchard Harvest 2012 Keynote") 
 The future of Orchard 
 Commerce 
-[Case study – Media garden](/images/watch?v=PfudAmPr6Q4 "Case study – Media garden") 
-[Module development](/images/watch?v=MH9mcodTX-U "Module development") 
-[Localization](/images/watch?v=_sBU3qjb0-w "Localization") 
+[Case study – Media garden](http://www.youtube.com/watch?v=PfudAmPr6Q4 "Case study – Media garden") 
+[Module development](http://www.youtube.com/watch?v=MH9mcodTX-U "Module development") 
+[Localization](http://www.youtube.com/watch?v=_sBU3qjb0-w "Localization") 
 Panel
 
 ### Day 2
 
 Building and managing a community 
 Theming 
-[Projections](/images/watch?v=Ka55wTTXZg8 "Projections") 
-[Migrating a website to Orchard](/images/watch?v=GTbqnBeFElw "Migrating a website to Orchard") 
+[Projections](http://www.youtube.com/watch?v=Ka55wTTXZg8 "Projections") 
+[Migrating a website to Orchard](http://www.youtube.com/watch?v=GTbqnBeFElw "Migrating a website to Orchard") 
 Performance and deployment 
-[Search engine optimization](/images/watch?v=twOJ5CoRJag "Search engine optimization")
+[Search engine optimization](http://www.youtube.com/watch?v=twOJ5CoRJag "Search engine optimization")
 
 I do hope that the rest of the videos come online soon as well.
 
-Btw, in case you didn’t know it yet, Orchard 1.6 recently came out. You can download the source from [Codeplex](/images/ "Orchard CMS on Codeplex") or get a running site via [WebPI](/images/platform.aspx "Web Platform Installer") or [WebMatrix](/images/ "WebMatrix").
+Btw, in case you didn’t know it yet, Orchard 1.6 recently came out. You can download the source from [Codeplex](http://orchard.codeplex.com/ "Orchard CMS on Codeplex") or get a running site via [WebPI](http://www.microsoft.com/web/downloads/platform.aspx "Web Platform Installer") or [WebMatrix](http://www.microsoft.com/web/webmatrix/ "WebMatrix").
 
 Grz, Kris.

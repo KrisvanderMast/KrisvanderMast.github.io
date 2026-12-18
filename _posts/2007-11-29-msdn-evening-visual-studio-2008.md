@@ -11,7 +11,7 @@ show_on_front: true
 last_modified_at: 2007-12-01T02:26:05.418875-08:00
 ---
 
-Yesterday evening I and several colleagues attended the MSDN evening about Visual Studio 2008. It was most of the time an introduction of the possibilities of the new IDE and there was a whole lot of talk about the enhancements to the C# language. Not that I mind because that's also my language of choice. Especially the principle of extension methods look great and very interesting. Too bad however that the new enhancements of VB.NET weren't shown as that's also a language that's used very often. My current project (/images/winforms, .NET 2.0, NHibernate, SQL Server 2005) also is created with VB.NET.
+Yesterday evening I and several colleagues attended the MSDN evening about Visual Studio 2008. It was most of the time an introduction of the possibilities of the new IDE and there was a whole lot of talk about the enhancements to the C# language. Not that I mind because that's also my language of choice. Especially the principle of extension methods look great and very interesting. Too bad however that the new enhancements of VB.NET weren't shown as that's also a language that's used very often. My current project (winforms, .NET 2.0, NHibernate, SQL Server 2005) also is created with VB.NET.
 
 Most of the stuff that they showed, enhancements for web developers, great integration of tools for CSS that I already used with Expression Web, I already knew off. The thing that I didn't saw before is the cool VSTO ribbon designer. No more crafting with custom xml files anymore, just design. Cool. I guess several of my colleagues, that are mainly using VSTO, were glad when they saw this.
 

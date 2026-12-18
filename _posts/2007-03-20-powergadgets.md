@@ -11,10 +11,10 @@ show_on_front: true
 last_modified_at: 2007-03-20T00:31:37.246750-07:00
 ---
 
-A couple of weeks ago I was looking at creating Windows Vista Sidebar Gadgets based upon the tutorial at [MIX university](/images/StudyAtTheUniversity.aspx). If you're interested in that and Powershell you might be interested in [Powergadgets](/images/ "Powergadgets") as well. I just found out about the site but hope to find some free time to explore the goods.
+A couple of weeks ago I was looking at creating Windows Vista Sidebar Gadgets based upon the tutorial at [MIX university](/2007/02/18/study-at-the-university.html). If you're interested in that and Powershell you might be interested in [Powergadgets](http://www.powergadgets.com/ "Powergadgets") as well. I just found out about the site but hope to find some free time to explore the goods.
 
 Grz, Kris.
 
-Technorati tags: [Vista](/images/Vista), [Gadgets](/images/Gadgets), [Powergadgets](/images/Powergadgets), [Powershell](/images/Powershell)
+Technorati tags: [Vista](http://technorati.com/tags/Vista), [Gadgets](http://technorati.com/tags/Gadgets), [Powergadgets](http://technorati.com/tags/Powergadgets), [Powershell](http://technorati.com/tags/Powershell)
 
-[![kick it on DotNetKicks.com](/images/Powergadgets.aspx)](/images/Powergadgets.aspx)
+[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/Powergadgets.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/Powergadgets.aspx)

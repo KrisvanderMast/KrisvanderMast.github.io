@@ -13,8 +13,8 @@ last_modified_at: 2012-10-16T04:21:26.577748-04:00
 
 Hi,
 
-do you like to BUILD networks and hang out together with your peers and fellow tech loving friends? If that’s the case be sure to come over on October 30th to the Microsoft building in Zaventem and watch the BUILD live stream together. Please register over at [Microsoft BUILD 2012 Live stream event](/images/EventDetail.aspx?EventID=1032523670&Culture=en-us&community=0 "Microsoft BUILD 2012 Live stream event").
+do you like to BUILD networks and hang out together with your peers and fellow tech loving friends? If that’s the case be sure to come over on October 30th to the Microsoft building in Zaventem and watch the BUILD live stream together. Please register over at [Microsoft BUILD 2012 Live stream event](https://msevents.microsoft.com/CUI/EventDetail.aspx?EventID=1032523670&Culture=en-us&community=0 "Microsoft BUILD 2012 Live stream event").
 
-[![build2012](/images/build2012_3.jpg "build2012")](/images/ "BUILD 2012")
+[![build2012](/images/build2012_3.jpg "build2012")](http://www.buildwindows.com/ "BUILD 2012")
 
 Grz, Kris.

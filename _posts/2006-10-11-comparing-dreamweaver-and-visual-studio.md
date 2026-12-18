@@ -11,8 +11,8 @@ show_on_front: true
 last_modified_at: 2006-10-11T00:01:54.874375-07:00
 ---
 
-Just noticed on the blog of [Microsoft watch](/images/0,1995,2027423,00.asp?kc=MWRSS02129TX1K0000535) that there's a a comparison made, by Microsoft, for their own Visual Studio to Dreamweaver (/images/former Macromedia, currently Adobe).
+Just noticed on the blog of [Microsoft watch](http://www.microsoft-watch.com/article2/0,1995,2027423,00.asp?kc=MWRSS02129TX1K0000535) that there's a a comparison made, by Microsoft, for their own Visual Studio to Dreamweaver (former Macromedia, currently Adobe).
 
-[The comparison page can be found here](/images/vs05_dw).
+[The comparison page can be found here](http://msdn.microsoft.com/vstudio/products/compare/vs05_dw/).
 
 Grz, Kris.

@@ -11,7 +11,7 @@ show_on_front: true
 last_modified_at: 2008-04-12T10:50:03.298875-07:00
 ---
 
-Tomorrow I'm heading for Seattle for the annual MVP summit. [I just got renewed](/images/IGotMyMVPRenewalFor2008.aspx) so I'm quite happy to be there as a full blown MVP. This is also the first time that I'll be visiting the US. I'm very excited about the whole thing because it means also for me the chance of going to Redmond itself, the "Mekka" for people that are into Microsoft technology.
+Tomorrow I'm heading for Seattle for the annual MVP summit. [I just got renewed](/2008/04/01/i-got-my-mvp-renewal-for-2008.html) so I'm quite happy to be there as a full blown MVP. This is also the first time that I'll be visiting the US. I'm very excited about the whole thing because it means also for me the chance of going to Redmond itself, the "Mekka" for people that are into Microsoft technology.
 
 We'll be arriving on Sunday after a flight of about 10 hours and on Monday stay in Seattle itself. Tuesday and Wednesday all sessions will be at Microsoft campus and Thursday again will be in Seattle. A lot of it will be under NDA but I hope to be able to blog about my adventure while I'm there.
 

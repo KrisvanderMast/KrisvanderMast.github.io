@@ -11,7 +11,7 @@ show_on_front: true
 last_modified_at: 2008-08-06T23:52:11.430625-07:00
 ---
 
-Yes, you read it correctly, SQL Server 2008 hit the RTM status. You can [download a trial here](/images/default(en-us).aspx) or the real stuff at the MSDN subscription pages.
+Yes, you read it correctly, SQL Server 2008 hit the RTM status. You can [download a trial here](http://msdn.microsoft.com/nl-be/sqlserver/default(en-us).aspx) or the real stuff at the MSDN subscription pages.
 
 Hopefully SP1 for .NET 3.5 and Visual Studio 2008 will arrive soon also?
 

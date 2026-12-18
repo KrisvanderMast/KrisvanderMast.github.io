@@ -11,8 +11,8 @@ show_on_front: true
 last_modified_at: 2007-04-02T11:15:09.243000-07:00
 ---
 
-I blogged about the nice feature of Conversation in a former post but I just found out, thanks to Joe Stagner (/images/the guy behind the learning videos at the ASP.NET site), about adding a calendar to your email. Check out this post: [Office 2007 Coolness...Part 1 of at least 10!](/images/office-2007-coolness-part-1-of-at-least-10.aspx "Office 2007 Outlook calendar")
+I blogged about the nice feature of Conversation in a former post but I just found out, thanks to Joe Stagner (the guy behind the learning videos at the ASP.NET site), about adding a calendar to your email. Check out this post: [Office 2007 Coolness...Part 1 of at least 10!](http://blogs.technet.com/chrisavis/archive/2007/04/01/office-2007-coolness-part-1-of-at-least-10.aspx "Office 2007 Outlook calendar")
 
 Grz, Kris.
 
-Technorati tags: [Outlook 2007](/images/Outlook%202007), [Calendar](/images/Calendar)
+Technorati tags: [Outlook 2007](http://technorati.com/tags/Outlook%202007), [Calendar](http://technorati.com/tags/Calendar)

@@ -11,7 +11,7 @@ show_on_front: true
 last_modified_at: 2011-12-12T07:25:00.031791-05:00
 ---
 
-Today I gave my first [Webcamps](/images/web "Webcamps") session at Microsoft Belgium. The agenda for the day was
+Today I gave my first [Webcamps](http://www.devcamps.ms/web "Webcamps") session at Microsoft Belgium. The agenda for the day was
 
 *9:00 – 10:30*
 
@@ -57,12 +57,12 @@ There were 2 hands on labs foreseen. One recycled from Microsoft Webcamps USA ab
 
 About 35 people followed the course and I already got quite some questions after the first session was sold out if there were others going to happen. Luckily I can answer that question in a positive way as the following dates are foreseen for a redelivery:
 
-* [Wednesday January 11th 2012](/images/EventDetail.aspx?EventID=1032498902&Culture=nl-BE)
-* [Monday February 6th 2012](/images/EventDetail.aspx?EventID=1032498903&Culture=nl-BE)
-* [Tuesday March 20th 2012](/images/EventDetail.aspx?EventID=1032498904&Culture=nl-BE)
+* [Wednesday January 11th 2012](https://msevents.microsoft.com/CUI/EventDetail.aspx?EventID=1032498902&Culture=nl-BE)
+* [Monday February 6th 2012](https://msevents.microsoft.com/CUI/EventDetail.aspx?EventID=1032498903&Culture=nl-BE)
+* [Tuesday March 20th 2012](https://msevents.microsoft.com/CUI/EventDetail.aspx?EventID=1032498904&Culture=nl-BE)
 
 Even though I got some great feedback in the evaluation round I also want to take the entire feedback with me into my next presentation to perform even better. Hope to see you in 2012!
 
 Grz, Kris.
 
-[![webcamps](/images/webcamps_3.jpg "webcamps")](/images/web "Microsoft Webcamps")
+[![webcamps](/images/webcamps_3.jpg "webcamps")](http://www.devcamps.ms/web "Microsoft Webcamps")

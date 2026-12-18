@@ -15,7 +15,7 @@ Today I gave another Webcamps session at Microsoft HQ in Brussels Belgium. A nic
 
 [![byebyeie6](/images/byebyeie6_thumb.jpg "byebyeie6")](/images/byebyeie6_2.jpg)
 
-In case you didn’t know it yet, Microsoft provides a dedicated site which keeps track of the usage of IE6: [http://www.ie6countdown.com/](/images/ "Internet explorer 6 countdown"). On that site you can also [find a small snippet to add to your site](/images/join-us.aspx "IE6 countdown snippet") to promote people visiting yours to simply install a better browser. Note: Internet explorer 10 will be around (/images/and hopefully soon). I have been playing with the preview bits already and I must say, it looks very good. More speed, better HTML 5 support, increased security, …
+In case you didn’t know it yet, Microsoft provides a dedicated site which keeps track of the usage of IE6: [http://www.ie6countdown.com/](http://www.ie6countdown.com/ "Internet explorer 6 countdown"). On that site you can also [find a small snippet to add to your site](http://www.ie6countdown.com/join-us.aspx "IE6 countdown snippet") to promote people visiting yours to simply install a better browser. Note: Internet explorer 10 will be around (and hopefully soon). I have been playing with the preview bits already and I must say, it looks very good. More speed, better HTML 5 support, increased security, …
 
 In case you want to know, yes the pie tasted really great.
 
