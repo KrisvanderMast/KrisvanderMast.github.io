@@ -2,9 +2,14 @@
 layout: post
 title: "Had my first foreign speaker experience in Lebanon"
 date: 2010-04-08T08:26:00-04:00
-tags: ["jQuery", "Lebanon", "Lebdev", "MVC", "Presentation", "User group"]
+tags: ["Presentation", "jQuery", "MVC", "User group", "Lebanon", "Lebdev"]
 author: "adminKris"
 guid: "8bd0bc7e-a538-424e-afaf-49b3e7337a25"
+redirect_from:
+  - /PermaLink,guid,8bd0bc7e-a538-424e-afaf-49b3e7337a25.aspx/
+  - /CommentView,guid,8bd0bc7e-a538-424e-afaf-49b3e7337a25.aspx/
+  - /HadMyFirstForeignSpeakerExperienceInLebanon.aspx/
+  - /2010/04/08/HadMyFirstForeignSpeakerExperienceInLebanon.aspx/
 published: true
 comments: true
 show_on_front: true

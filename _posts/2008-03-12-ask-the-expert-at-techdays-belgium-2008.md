@@ -2,9 +2,14 @@
 layout: post
 title: "Ask the expert at Techdays Belgium 2008"
 date: 2008-03-12T08:39:31-07:00
-tags: ["Dev Days", "MVP", "Personal"]
+tags: ["Personal", "MVP", "Dev Days"]
 author: "adminKris"
 guid: "38f94096-22a9-4220-8a9a-fea77648be8f"
+redirect_from:
+  - /PermaLink,guid,38f94096-22a9-4220-8a9a-fea77648be8f.aspx/
+  - /CommentView,guid,38f94096-22a9-4220-8a9a-fea77648be8f.aspx/
+  - /AskTheExpertAtTechdaysBelgium2008.aspx/
+  - /2008/03/12/AskTheExpertAtTechdaysBelgium2008.aspx/
 published: true
 comments: true
 show_on_front: true

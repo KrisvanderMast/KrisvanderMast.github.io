@@ -2,9 +2,14 @@
 layout: post
 title: "Compressing and obfuscating javascript and css files with YUICompressor in Visual Studio"
 date: 2009-02-04T15:19:01.773375-08:00
-tags: ["Compression", "CSS", "Javascript", "Visual Studio"]
+tags: ["Visual Studio", "Javascript", "CSS", "Compression"]
 author: "adminKris"
 guid: "a13a3adf-dfed-4b1b-ab56-732e0e38cac8"
+redirect_from:
+  - /PermaLink,guid,a13a3adf-dfed-4b1b-ab56-732e0e38cac8.aspx/
+  - /CommentView,guid,a13a3adf-dfed-4b1b-ab56-732e0e38cac8.aspx/
+  - /CompressingAndObfuscatingJavascriptAndCssFilesWithYUICompressorInVisualStudio.aspx/
+  - /2009/02/04/CompressingAndObfuscatingJavascriptAndCssFilesWithYUICompressorInVisualStudio.aspx/
 published: true
 comments: true
 show_on_front: true

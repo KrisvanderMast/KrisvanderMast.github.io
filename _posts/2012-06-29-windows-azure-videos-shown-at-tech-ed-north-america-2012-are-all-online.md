@@ -2,9 +2,14 @@
 layout: post
 title: "Windows Azure videos shown at Tech Ed North America 2012 are all online"
 date: 2012-06-29T01:28:26.941838-04:00
-tags: ["Channel 9", "Microsoft", "TechEd", "Video", "WindowsAzure"]
+tags: ["Microsoft", "Azure", "Windows Azure", "Channel 9", "Video", "TechEd"]
 author: "adminKris"
 guid: "2e44da13-9b5a-4359-b21c-2ae4b1933760"
+redirect_from:
+  - /PermaLink,guid,2e44da13-9b5a-4359-b21c-2ae4b1933760.aspx/
+  - /CommentView,guid,2e44da13-9b5a-4359-b21c-2ae4b1933760.aspx/
+  - /WindowsAzureVideosShownAtTechEdNorthAmerica2012AreAllOnline.aspx/
+  - /2012/06/29/WindowsAzureVideosShownAtTechEdNorthAmerica2012AreAllOnline.aspx/
 published: true
 comments: true
 show_on_front: true

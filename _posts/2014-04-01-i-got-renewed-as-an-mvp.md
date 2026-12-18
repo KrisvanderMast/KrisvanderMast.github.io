@@ -5,6 +5,10 @@ date: 2014-04-01T14:24:39.640999-04:00
 tags: ["MVP"]
 author: "adminKris"
 guid: "241f6b81-58dd-4c1f-abf3-eda6c12797fe"
+redirect_from:
+  - /PermaLink,guid,241f6b81-58dd-4c1f-abf3-eda6c12797fe.aspx/
+  - /CommentView,guid,241f6b81-58dd-4c1f-abf3-eda6c12797fe.aspx/
+  - /2014/04/01/IGotRenewedAsAnMVP.aspx/
 published: true
 comments: true
 show_on_front: true

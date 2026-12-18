@@ -5,6 +5,11 @@ date: 2006-08-01T12:53:23.186000-07:00
 tags: ["Technical"]
 author: "adminKris"
 guid: "4841afc1-b7ed-4306-a3ae-d5a8b7e31ddb"
+redirect_from:
+  - /PermaLink,guid,4841afc1-b7ed-4306-a3ae-d5a8b7e31ddb.aspx/
+  - /CommentView,guid,4841afc1-b7ed-4306-a3ae-d5a8b7e31ddb.aspx/
+  - /Photosynth.aspx/
+  - /2006/08/01/Photosynth.aspx/
 published: true
 comments: true
 show_on_front: true

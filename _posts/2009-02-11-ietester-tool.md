@@ -2,9 +2,14 @@
 layout: post
 title: "IETester tool"
 date: 2009-02-11T07:08:03-08:00
-tags: ["IE", "Testing", "Tools"]
+tags: ["Tools", "IE", "Testing"]
 author: "adminKris"
 guid: "f0c4eae5-360e-4f4a-9037-323dd20fac11"
+redirect_from:
+  - /PermaLink,guid,f0c4eae5-360e-4f4a-9037-323dd20fac11.aspx/
+  - /CommentView,guid,f0c4eae5-360e-4f4a-9037-323dd20fac11.aspx/
+  - /IETesterTool.aspx/
+  - /2009/02/11/IETesterTool.aspx/
 published: true
 comments: true
 show_on_front: true

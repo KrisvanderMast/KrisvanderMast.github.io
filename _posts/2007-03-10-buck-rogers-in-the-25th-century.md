@@ -5,6 +5,11 @@ date: 2007-03-10T07:58:02.965125-08:00
 tags: ["Personal"]
 author: "adminKris"
 guid: "55b08892-ab6f-4c14-b026-041fe063d73c"
+redirect_from:
+  - /PermaLink,guid,55b08892-ab6f-4c14-b026-041fe063d73c.aspx/
+  - /CommentView,guid,55b08892-ab6f-4c14-b026-041fe063d73c.aspx/
+  - /BuckRogersInThe25thCentury.aspx/
+  - /2007/03/10/BuckRogersInThe25thCentury.aspx/
 published: true
 comments: true
 show_on_front: true

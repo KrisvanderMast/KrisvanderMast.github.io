@@ -2,9 +2,14 @@
 layout: post
 title: "ASP.NET MVC Training kit"
 date: 2009-03-31T00:35:32.279750-07:00
-tags: ["ASP.NET MVC", "Downloads", "Microsoft", "Training kit"]
+tags: ["Microsoft", "ASP.NET MVC", "Training kit", "Downloads"]
 author: "adminKris"
 guid: "8076ba94-33e5-423f-bf56-5cb252b35154"
+redirect_from:
+  - /PermaLink,guid,8076ba94-33e5-423f-bf56-5cb252b35154.aspx/
+  - /CommentView,guid,8076ba94-33e5-423f-bf56-5cb252b35154.aspx/
+  - /ASPNETMVCTrainingKit.aspx/
+  - /2009/03/31/ASPNETMVCTrainingKit.aspx/
 published: true
 comments: true
 show_on_front: true

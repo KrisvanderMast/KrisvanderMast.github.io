@@ -2,9 +2,14 @@
 layout: post
 title: "Free Windows Azure poster"
 date: 2012-11-01T04:36:45.920481-04:00
-tags: ["Poster", "Windows Azure"]
+tags: ["Azure", "Windows Azure", "Poster"]
 author: "adminKris"
 guid: "0bdc43ca-768a-47c7-8389-84c6fbf0f1a1"
+redirect_from:
+  - /PermaLink,guid,0bdc43ca-768a-47c7-8389-84c6fbf0f1a1.aspx/
+  - /CommentView,guid,0bdc43ca-768a-47c7-8389-84c6fbf0f1a1.aspx/
+  - /FreeWindowsAzurePoster.aspx/
+  - /2012/11/01/FreeWindowsAzurePoster.aspx/
 published: true
 comments: true
 show_on_front: true

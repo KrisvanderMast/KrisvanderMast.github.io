@@ -2,9 +2,14 @@
 layout: post
 title: "Windows Live Writer out of beta"
 date: 2007-11-11T11:34:38.494375-08:00
-tags: ["Live", "Tools"]
+tags: ["Tools", "Live"]
 author: "adminKris"
 guid: "43dbaba3-2238-4c84-9701-fc37db29f33b"
+redirect_from:
+  - /PermaLink,guid,43dbaba3-2238-4c84-9701-fc37db29f33b.aspx/
+  - /CommentView,guid,43dbaba3-2238-4c84-9701-fc37db29f33b.aspx/
+  - /WindowsLiveWriterOutOfBeta.aspx/
+  - /2007/11/11/WindowsLiveWriterOutOfBeta.aspx/
 published: true
 comments: true
 show_on_front: true

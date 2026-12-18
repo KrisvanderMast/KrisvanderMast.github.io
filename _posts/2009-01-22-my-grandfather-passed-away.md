@@ -5,6 +5,11 @@ date: 2009-01-22T20:19:00-08:00
 tags: ["Personal"]
 author: "adminKris"
 guid: "edfd78e0-4f0b-4c93-ae26-a636f4163347"
+redirect_from:
+  - /PermaLink,guid,edfd78e0-4f0b-4c93-ae26-a636f4163347.aspx/
+  - /CommentView,guid,edfd78e0-4f0b-4c93-ae26-a636f4163347.aspx/
+  - /MyGrandfatherPassedAway.aspx/
+  - /2009/01/22/MyGrandfatherPassedAway.aspx/
 published: true
 comments: true
 show_on_front: true

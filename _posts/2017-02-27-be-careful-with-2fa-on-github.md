@@ -2,9 +2,14 @@
 layout: post
 title: "Be careful with 2FA on Github"
 date: 2017-02-27T14:48:00-05:00
-tags: ["2FA", "Github"]
+tags: ["Github", "2FA"]
 author: "adminKris"
 guid: "15b5af4a-4bd3-499c-8243-2a17a7c974fa"
+redirect_from:
+  - /PermaLink,guid,15b5af4a-4bd3-499c-8243-2a17a7c974fa.aspx/
+  - /CommentView,guid,15b5af4a-4bd3-499c-8243-2a17a7c974fa.aspx/
+  - /BeCarefulWith2FAOnGithub.aspx/
+  - /2017/02/27/BeCarefulWith2FAOnGithub.aspx/
 published: true
 comments: true
 show_on_front: true

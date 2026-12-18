@@ -5,6 +5,11 @@ date: 2006-06-03T07:47:28.758000-07:00
 tags: ["SQL Server"]
 author: "adminKris"
 guid: "983497fb-3ff0-43c2-8885-f636ea7145f4"
+redirect_from:
+  - /PermaLink,guid,983497fb-3ff0-43c2-8885-f636ea7145f4.aspx/
+  - /CommentView,guid,983497fb-3ff0-43c2-8885-f636ea7145f4.aspx/
+  - /MicrosoftSQLServer2005ExpressEditionWithAdvancedServices.aspx/
+  - /2006/06/03/MicrosoftSQLServer2005ExpressEditionWithAdvancedServices.aspx/
 published: true
 comments: true
 show_on_front: true

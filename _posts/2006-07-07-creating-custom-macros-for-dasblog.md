@@ -2,9 +2,14 @@
 layout: post
 title: "Creating custom macros for dasBlog"
 date: 2006-07-07T11:42:12.400000-07:00
-tags: ["dasBlog", "dasBlog|Macros", "Tutorial"]
+tags: ["Tutorial", "dasBlog", "dasBlog|Macros"]
 author: "adminKris"
 guid: "c004a971-c437-4234-8c9d-aeca21fdeddd"
+redirect_from:
+  - /PermaLink,guid,c004a971-c437-4234-8c9d-aeca21fdeddd.aspx/
+  - /CommentView,guid,c004a971-c437-4234-8c9d-aeca21fdeddd.aspx/
+  - /CreatingCustomMacrosForDasBlog.aspx/
+  - /2006/07/07/CreatingCustomMacrosForDasBlog.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2009-06-01T13:06:19.129134-07:00
 tags: ["Books", "Review"]
 author: "adminKris"
 guid: "bdf41143-546c-4c39-b96d-cd9d9b592052"
+redirect_from:
+  - /PermaLink,guid,bdf41143-546c-4c39-b96d-cd9d9b592052.aspx/
+  - /CommentView,guid,bdf41143-546c-4c39-b96d-cd9d9b592052.aspx/
+  - /BookReviewASPNETMVCQuickly.aspx/
+  - /2009/06/01/BookReviewASPNETMVCQuickly.aspx/
 published: true
 comments: true
 show_on_front: true

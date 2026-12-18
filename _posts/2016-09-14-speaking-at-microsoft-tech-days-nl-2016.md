@@ -2,9 +2,14 @@
 layout: post
 title: "Speaking at Microsoft Tech Days NL 2016"
 date: 2016-09-14T11:00:00-04:00
-tags: ["Netherlands", "Speaker", "Techdays"]
+tags: ["Speaker", "Techdays", "Netherlands"]
 author: "adminKris"
 guid: "d132ecd7-e7c6-460c-8430-c592769c5cc1"
+redirect_from:
+  - /PermaLink,guid,d132ecd7-e7c6-460c-8430-c592769c5cc1.aspx/
+  - /CommentView,guid,d132ecd7-e7c6-460c-8430-c592769c5cc1.aspx/
+  - /SpeakingAtMicrosoftTechDaysNL2016.aspx/
+  - /2016/09/14/SpeakingAtMicrosoftTechDaysNL2016.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "Handy Firefox plugins for web developers"
 date: 2009-02-16T13:58:26.048399-08:00
-tags: ["Firefox", "Plugins", "Tools", "Webdesign", "Webdevelopment"]
+tags: ["Tools", "Firefox", "Plugins", "Webdesign", "Webdevelopment"]
 author: "adminKris"
 guid: "12d32101-a5a5-4bfe-8bc8-ef659d780b6e"
+redirect_from:
+  - /PermaLink,guid,12d32101-a5a5-4bfe-8bc8-ef659d780b6e.aspx/
+  - /CommentView,guid,12d32101-a5a5-4bfe-8bc8-ef659d780b6e.aspx/
+  - /HandyFirefoxPluginsForWebDevelopers.aspx/
+  - /2009/02/16/HandyFirefoxPluginsForWebDevelopers.aspx/
 published: true
 comments: true
 show_on_front: true

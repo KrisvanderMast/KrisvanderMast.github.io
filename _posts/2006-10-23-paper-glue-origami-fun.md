@@ -5,6 +5,11 @@ date: 2006-10-23T07:46:20.169000-07:00
 tags: ["Personal"]
 author: "adminKris"
 guid: "fb7661b3-e91f-4fd5-8764-ea79da0dac59"
+redirect_from:
+  - /PermaLink,guid,fb7661b3-e91f-4fd5-8764-ea79da0dac59.aspx/
+  - /CommentView,guid,fb7661b3-e91f-4fd5-8764-ea79da0dac59.aspx/
+  - /PaperGlueOrigamiFun.aspx/
+  - /2006/10/23/PaperGlueOrigamiFun.aspx/
 published: true
 comments: true
 show_on_front: true

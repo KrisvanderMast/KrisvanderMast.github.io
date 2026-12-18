@@ -5,6 +5,11 @@ date: 2007-06-09T11:02:12.025000-07:00
 tags: ["ASP.NET", "Scroll position"]
 author: "adminKris"
 guid: "f87c3ea9-736c-43ce-b060-79959c06780f"
+redirect_from:
+  - /PermaLink,guid,f87c3ea9-736c-43ce-b060-79959c06780f.aspx/
+  - /CommentView,guid,f87c3ea9-736c-43ce-b060-79959c06780f.aspx/
+  - /KeepingYourASPNETWebformsPositionOnPostback.aspx/
+  - /2007/06/09/KeepingYourASPNETWebformsPositionOnPostback.aspx/
 published: true
 comments: true
 show_on_front: true

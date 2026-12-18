@@ -5,6 +5,11 @@ date: 2007-05-19T05:40:27.414875-07:00
 tags: ["Books", "Powershell"]
 author: "adminKris"
 guid: "de27ac71-2184-468c-b726-f25d593bdec5"
+redirect_from:
+  - /PermaLink,guid,de27ac71-2184-468c-b726-f25d593bdec5.aspx/
+  - /CommentView,guid,de27ac71-2184-468c-b726-f25d593bdec5.aspx/
+  - /FreeBookOnWindowsPowerShell.aspx/
+  - /2007/05/19/FreeBookOnWindowsPowerShell.aspx/
 published: true
 comments: true
 show_on_front: true

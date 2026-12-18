@@ -5,6 +5,11 @@ date: 2012-05-01T16:08:53.919828-04:00
 tags: ["Forums"]
 author: "adminKris"
 guid: "041994ac-09dd-4ece-9c53-c22294dc1747"
+redirect_from:
+  - /PermaLink,guid,041994ac-09dd-4ece-9c53-c22294dc1747.aspx/
+  - /CommentView,guid,041994ac-09dd-4ece-9c53-c22294dc1747.aspx/
+  - /IJustPassedThe175000RecognitionPointsBorderAtTheASPNETForums.aspx/
+  - /2012/05/01/IJustPassedThe175000RecognitionPointsBorderAtTheASPNETForums.aspx/
 published: true
 comments: true
 show_on_front: true

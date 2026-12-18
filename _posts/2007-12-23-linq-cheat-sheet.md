@@ -2,9 +2,14 @@
 layout: post
 title: "LINQ cheat sheet"
 date: 2007-12-23T11:21:48.158875-08:00
-tags: ["Cheat sheets", "LINQ"]
+tags: ["LINQ", "Cheat sheets"]
 author: "adminKris"
 guid: "cd6eed8f-0d89-436f-9a09-27455ab1bc30"
+redirect_from:
+  - /PermaLink,guid,cd6eed8f-0d89-436f-9a09-27455ab1bc30.aspx/
+  - /CommentView,guid,cd6eed8f-0d89-436f-9a09-27455ab1bc30.aspx/
+  - /LINQCheatSheet.aspx/
+  - /2007/12/23/LINQCheatSheet.aspx/
 published: true
 comments: true
 show_on_front: true

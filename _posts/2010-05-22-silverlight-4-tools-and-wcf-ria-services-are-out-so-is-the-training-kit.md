@@ -2,9 +2,14 @@
 layout: post
 title: "Silverlight 4 tools and WCF RIA Services are out, so is the training kit"
 date: 2010-05-22T05:11:41.568163-04:00
-tags: ["Books", "Downloads", "Silverlight", "Training kit"]
+tags: ["Silverlight", "Books", "Training kit", "Downloads"]
 author: "adminKris"
 guid: "35ee9b39-643b-4c6e-8961-8269c1308d9c"
+redirect_from:
+  - /PermaLink,guid,35ee9b39-643b-4c6e-8961-8269c1308d9c.aspx/
+  - /CommentView,guid,35ee9b39-643b-4c6e-8961-8269c1308d9c.aspx/
+  - /Silverlight4ToolsAndWCFRIAServicesAreOutSoIsTheTrainingKit.aspx/
+  - /2010/05/22/Silverlight4ToolsAndWCFRIAServicesAreOutSoIsTheTrainingKit.aspx/
 published: true
 comments: true
 show_on_front: true

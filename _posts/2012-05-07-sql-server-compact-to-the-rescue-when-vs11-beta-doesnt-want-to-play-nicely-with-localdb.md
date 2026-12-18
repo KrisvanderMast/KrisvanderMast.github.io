@@ -2,9 +2,14 @@
 layout: post
 title: "SQL Server Compact to the rescue when VS11 Beta doesn’t want to play nicely with LocalDB"
 date: 2012-05-07T15:12:44.444642-04:00
-tags: ["Entity Framework", "Nuget", "SQL Server", "SQL Server Compact"]
+tags: ["SQL Server", "SQL Server Compact", "Entity Framework", "Nuget"]
 author: "adminKris"
 guid: "0455bebe-c160-4493-b109-5b757e40582c"
+redirect_from:
+  - /PermaLink,guid,0455bebe-c160-4493-b109-5b757e40582c.aspx/
+  - /CommentView,guid,0455bebe-c160-4493-b109-5b757e40582c.aspx/
+  - /SQLServerCompactToTheRescueWhenVS11BetaDoesntWantToPlayNicelyWithLocalDB.aspx/
+  - /2012/05/07/SQLServerCompactToTheRescueWhenVS11BetaDoesntWantToPlayNicelyWithLocalDB.aspx/
 published: true
 comments: true
 show_on_front: true

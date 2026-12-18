@@ -5,6 +5,11 @@ date: 2007-04-02T11:15:09.243000-07:00
 tags: ["Office"]
 author: "adminKris"
 guid: "1c199d72-8b5b-46a1-bd27-2e3a6b34dbf1"
+redirect_from:
+  - /PermaLink,guid,1c199d72-8b5b-46a1-bd27-2e3a6b34dbf1.aspx/
+  - /CommentView,guid,1c199d72-8b5b-46a1-bd27-2e3a6b34dbf1.aspx/
+  - /AnotherCoolFeatureInOutlook2007.aspx/
+  - /2007/04/02/AnotherCoolFeatureInOutlook2007.aspx/
 published: true
 comments: true
 show_on_front: true

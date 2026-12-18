@@ -5,6 +5,11 @@ date: 2007-03-27T12:58:25.049000-07:00
 tags: ["Dev Days"]
 author: "adminKris"
 guid: "1fd90390-4919-4b85-8c30-5fd21981fc23"
+redirect_from:
+  - /PermaLink,guid,1fd90390-4919-4b85-8c30-5fd21981fc23.aspx/
+  - /CommentView,guid,1fd90390-4919-4b85-8c30-5fd21981fc23.aspx/
+  - /DevAmpITProDayPreConferenceWithJeffProsise.aspx/
+  - /2007/03/27/DevAmpITProDayPreConferenceWithJeffProsise.aspx/
 published: true
 comments: true
 show_on_front: true

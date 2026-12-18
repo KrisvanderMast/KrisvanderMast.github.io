@@ -2,9 +2,14 @@
 layout: post
 title: "Visual studio 2010 and .NET framework 4.0 Beta 1 shipped"
 date: 2009-05-18T11:29:49.340488-07:00
-tags: [".NET 4.0", "Visual Studio"]
+tags: ["Visual Studio", ".NET 4.0"]
 author: "adminKris"
 guid: "982ba14c-c553-4390-96e5-452dc71e0477"
+redirect_from:
+  - /PermaLink,guid,982ba14c-c553-4390-96e5-452dc71e0477.aspx/
+  - /CommentView,guid,982ba14c-c553-4390-96e5-452dc71e0477.aspx/
+  - /VisualStudio2010AndNETFramework40Beta1Shipped.aspx/
+  - /2009/05/18/VisualStudio2010AndNETFramework40Beta1Shipped.aspx/
 published: true
 comments: true
 show_on_front: true

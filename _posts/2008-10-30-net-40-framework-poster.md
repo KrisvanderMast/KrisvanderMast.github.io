@@ -2,9 +2,14 @@
 layout: post
 title: ".NET 4.0 framework poster"
 date: 2008-10-30T07:40:00-07:00
-tags: [".NET 4.0", "Deepzoom", "Links", "Poster"]
+tags: ["Links", "Poster", ".NET 4.0", "Deepzoom"]
 author: "adminKris"
 guid: "4efd2510-3a02-4d92-9548-34890b42a2a4"
+redirect_from:
+  - /PermaLink,guid,4efd2510-3a02-4d92-9548-34890b42a2a4.aspx/
+  - /CommentView,guid,4efd2510-3a02-4d92-9548-34890b42a2a4.aspx/
+  - /NET40FrameworkPoster.aspx/
+  - /2008/10/30/NET40FrameworkPoster.aspx/
 published: true
 comments: true
 show_on_front: true

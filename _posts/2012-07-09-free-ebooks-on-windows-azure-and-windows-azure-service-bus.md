@@ -2,9 +2,14 @@
 layout: post
 title: "Free ebooks on Windows Azure and Windows Azure Service Bus"
 date: 2012-07-09T07:11:40.732145-04:00
-tags: ["Books", "Service Bus", "Windows Azure", "Windows Azure Service Bus", "WindowsAzure"]
+tags: ["Azure", "Books", "Windows Azure", "Windows Azure Service Bus", "Service Bus"]
 author: "adminKris"
 guid: "b3659a59-8388-42f6-96e6-3b5e404e86d4"
+redirect_from:
+  - /PermaLink,guid,b3659a59-8388-42f6-96e6-3b5e404e86d4.aspx/
+  - /CommentView,guid,b3659a59-8388-42f6-96e6-3b5e404e86d4.aspx/
+  - /FreeEbooksOnWindowsAzureAndWindowsAzureServiceBus.aspx/
+  - /2012/07/09/FreeEbooksOnWindowsAzureAndWindowsAzureServiceBus.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "Microsofts MSDN Summer Courses"
 date: 2010-07-28T14:24:22.124904-04:00
-tags: ["Belgium", "Course", "MSDN", "Tutorial"]
+tags: ["MSDN", "Tutorial", "Belgium", "Course"]
 author: "adminKris"
 guid: "afed2085-f13b-4f08-8574-344941d363dc"
+redirect_from:
+  - /PermaLink,guid,afed2085-f13b-4f08-8574-344941d363dc.aspx/
+  - /CommentView,guid,afed2085-f13b-4f08-8574-344941d363dc.aspx/
+  - /MicrosoftsMSDNSummerCourses.aspx/
+  - /2010/07/28/MicrosoftsMSDNSummerCourses.aspx/
 published: true
 comments: true
 show_on_front: true

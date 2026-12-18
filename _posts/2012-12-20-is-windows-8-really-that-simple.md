@@ -2,9 +2,14 @@
 layout: post
 title: "Is Windows 8 really that simple?"
 date: 2012-12-20T05:23:15.852131-05:00
-tags: ["Advertisement", "Windows8"]
+tags: ["Windows 8", "Advertisement"]
 author: "adminKris"
 guid: "41d61839-206c-4f58-919b-792eba2ad937"
+redirect_from:
+  - /PermaLink,guid,41d61839-206c-4f58-919b-792eba2ad937.aspx/
+  - /CommentView,guid,41d61839-206c-4f58-919b-792eba2ad937.aspx/
+  - /IsWindows8ReallyThatSimple.aspx/
+  - /2012/12/20/IsWindows8ReallyThatSimple.aspx/
 published: true
 comments: true
 show_on_front: true

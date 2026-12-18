@@ -5,6 +5,11 @@ date: 2006-06-24T10:49:25.809625-07:00
 tags: ["ASP.NET"]
 author: "adminKris"
 guid: "ac112d42-b984-4692-9d74-dd7166838737"
+redirect_from:
+  - /PermaLink,guid,ac112d42-b984-4692-9d74-dd7166838737.aspx/
+  - /CommentView,guid,ac112d42-b984-4692-9d74-dd7166838737.aspx/
+  - /UsingVBNETAndCInTheSameASPNET20Project.aspx/
+  - /2006/06/24/UsingVBNETAndCInTheSameASPNET20Project.aspx/
 published: true
 comments: true
 show_on_front: true
@@ -33,3 +38,35 @@ In the web.config you put these lines in the <compilation> element:
 Another nice thing about this is that you could also use it to organise your classes somewhat better. For example you can create several subdirectories which hold business classes that belong together and make them known in the <codeSubDirectories> element.
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (2)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://www.stream.com" rel="nofollow ugc noopener">Ahmad</a></strong> &middot; <time>July 13, 2006</time></p>
+<p>Hi,<br>
+This is indeed a wonderful way to use more than one language in our web application. However, according to the configuration you have shown, your VB folder would be able to access all classes in CSharp folder. However, vice-versa wont be possible. All the directories mentioned later would be able to access classes in the ones mentioned above them.<br>
+<br>
+I am facing major issue due to this. I have DataAccessLayer mentioned below BusinessLogiLayer folder. Hence BAL is able to access DAL classes, and not vice-versa.<br>
+<br>
+Help is most wanted. Thanks in advance.<br>
+Ahmad</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.krisvandermast.com/" rel="nofollow ugc noopener">Kris van der Mast</a></strong> &middot; <time>July 16, 2006</time></p>
+<p>Hi,<br>
+<br>
+a 3-tier architecture works so that the DAL is only there to handle the database stuff while the BL can ask the DAL to peform some data access logic. The DAL isn't supposed to call methods from the BL layer.<br>
+<br>
+Grz, Kris.</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

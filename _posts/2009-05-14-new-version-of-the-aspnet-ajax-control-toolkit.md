@@ -2,9 +2,14 @@
 layout: post
 title: "New version of the ASP.NET AJAX Control toolkit"
 date: 2009-05-14T00:13:35.487375-07:00
-tags: ["AJAX Control Toolkit", "CodePlex"]
+tags: ["CodePlex", "AJAX Control Toolkit"]
 author: "adminKris"
 guid: "773f27cb-f83a-447f-8575-db9b5f7a7349"
+redirect_from:
+  - /PermaLink,guid,773f27cb-f83a-447f-8575-db9b5f7a7349.aspx/
+  - /CommentView,guid,773f27cb-f83a-447f-8575-db9b5f7a7349.aspx/
+  - /NewVersionOfTheASPNETAJAXControlToolkit.aspx/
+  - /2009/05/14/NewVersionOfTheASPNETAJAXControlToolkit.aspx/
 published: true
 comments: true
 show_on_front: true

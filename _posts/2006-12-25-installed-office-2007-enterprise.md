@@ -5,6 +5,11 @@ date: 2006-12-25T07:36:31.763625-08:00
 tags: ["Office"]
 author: "adminKris"
 guid: "1a8da821-97ef-4b64-8aa7-fc23a2018a8a"
+redirect_from:
+  - /PermaLink,guid,1a8da821-97ef-4b64-8aa7-fc23a2018a8a.aspx/
+  - /CommentView,guid,1a8da821-97ef-4b64-8aa7-fc23a2018a8a.aspx/
+  - /InstalledOffice2007Enterprise.aspx/
+  - /2006/12/25/InstalledOffice2007Enterprise.aspx/
 published: true
 comments: true
 show_on_front: true

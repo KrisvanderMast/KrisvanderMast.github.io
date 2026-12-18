@@ -2,9 +2,14 @@
 layout: post
 title: "Data Amp a new online event from Microsoft on April 19th"
 date: 2017-03-16T16:07:36.162742-04:00
-tags: ["Event", "Microsoft"]
+tags: ["Microsoft", "Event"]
 author: "adminKris"
 guid: "48000169-eecd-4793-a74f-ae4e0084adf5"
+redirect_from:
+  - /PermaLink,guid,48000169-eecd-4793-a74f-ae4e0084adf5.aspx/
+  - /CommentView,guid,48000169-eecd-4793-a74f-ae4e0084adf5.aspx/
+  - /DataAmpANewOnlineEventFromMicrosoftOnApril19th.aspx/
+  - /2017/03/16/DataAmpANewOnlineEventFromMicrosoftOnApril19th.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2010-05-18T14:52:57.919461-04:00
 tags: ["Scrum"]
 author: "adminKris"
 guid: "bba9cd59-cfb2-479d-a225-c634930619bd"
+redirect_from:
+  - /PermaLink,guid,bba9cd59-cfb2-479d-a225-c634930619bd.aspx/
+  - /CommentView,guid,bba9cd59-cfb2-479d-a225-c634930619bd.aspx/
+  - /ITookTheCertifiedScrumMasterCourse.aspx/
+  - /2010/05/18/ITookTheCertifiedScrumMasterCourse.aspx/
 published: true
 comments: true
 show_on_front: true

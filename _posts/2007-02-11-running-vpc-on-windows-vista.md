@@ -2,9 +2,14 @@
 layout: post
 title: "Running VPC on Windows Vista"
 date: 2007-02-11T07:29:36.728500-08:00
-tags: ["Virtual PC", "Vista"]
+tags: ["Vista", "Virtual PC"]
 author: "adminKris"
 guid: "ecc523ab-078e-4d7e-8a5f-2d4e8e2663fc"
+redirect_from:
+  - /PermaLink,guid,ecc523ab-078e-4d7e-8a5f-2d4e8e2663fc.aspx/
+  - /CommentView,guid,ecc523ab-078e-4d7e-8a5f-2d4e8e2663fc.aspx/
+  - /RunningVPCOnWindowsVista.aspx/
+  - /2007/02/11/RunningVPCOnWindowsVista.aspx/
 published: true
 comments: true
 show_on_front: true

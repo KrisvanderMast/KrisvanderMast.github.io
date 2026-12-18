@@ -2,9 +2,14 @@
 layout: post
 title: "New version for Live search"
 date: 2008-04-29T11:52:00.026875-07:00
-tags: ["Live", "Microsoft", "Search"]
+tags: ["Microsoft", "Live", "Search"]
 author: "adminKris"
 guid: "68dc39f3-caa8-47e3-bcb5-3cd952af995c"
+redirect_from:
+  - /PermaLink,guid,68dc39f3-caa8-47e3-bcb5-3cd952af995c.aspx/
+  - /CommentView,guid,68dc39f3-caa8-47e3-bcb5-3cd952af995c.aspx/
+  - /NewVersionForLiveSearch.aspx/
+  - /2008/04/29/NewVersionForLiveSearch.aspx/
 published: true
 comments: true
 show_on_front: true

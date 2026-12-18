@@ -5,6 +5,11 @@ date: 2013-04-02T04:36:29.057227-04:00
 tags: ["MVP"]
 author: "adminKris"
 guid: "d99d093b-77ac-42b9-a0e5-6f736c55ebbb"
+redirect_from:
+  - /PermaLink,guid,d99d093b-77ac-42b9-a0e5-6f736c55ebbb.aspx/
+  - /CommentView,guid,d99d093b-77ac-42b9-a0e5-6f736c55ebbb.aspx/
+  - /ThatTimeOfYearAgainIWasRenewedAsAnMVP.aspx/
+  - /2013/04/02/ThatTimeOfYearAgainIWasRenewedAsAnMVP.aspx/
 published: true
 comments: true
 show_on_front: true

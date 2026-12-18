@@ -2,9 +2,14 @@
 layout: post
 title: ".NET 3.5 namespaces poster"
 date: 2007-11-04T09:59:22.444000-08:00
-tags: ["PDF", "Poster", ".NET 3.5", "Namespaces"]
+tags: ["Poster", ".NET 3.5", "PDF", "Namespaces"]
 author: "adminKris"
 guid: "1526d0e1-b51b-4e86-90f9-d6f05c7dfc6f"
+redirect_from:
+  - /PermaLink,guid,1526d0e1-b51b-4e86-90f9-d6f05c7dfc6f.aspx/
+  - /CommentView,guid,1526d0e1-b51b-4e86-90f9-d6f05c7dfc6f.aspx/
+  - /NET35NamespacesPoster.aspx/
+  - /2007/11/04/NET35NamespacesPoster.aspx/
 published: true
 comments: true
 show_on_front: true

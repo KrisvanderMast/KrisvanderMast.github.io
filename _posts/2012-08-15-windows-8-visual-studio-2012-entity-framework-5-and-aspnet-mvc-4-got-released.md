@@ -5,6 +5,11 @@ date: 2012-08-15T17:40:16.420852-04:00
 tags: []
 author: "adminKris"
 guid: "9f213f0a-7042-49d2-8fd8-c243e9053b8d"
+redirect_from:
+  - /PermaLink,guid,9f213f0a-7042-49d2-8fd8-c243e9053b8d.aspx/
+  - /CommentView,guid,9f213f0a-7042-49d2-8fd8-c243e9053b8d.aspx/
+  - /Windows8VisualStudio2012EntityFramework5AndASPNETMVC4GotReleased.aspx/
+  - /2012/08/15/Windows8VisualStudio2012EntityFramework5AndASPNETMVC4GotReleased.aspx/
 published: true
 comments: true
 show_on_front: true

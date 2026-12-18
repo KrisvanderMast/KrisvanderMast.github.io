@@ -2,9 +2,14 @@
 layout: post
 title: "Celebrating my lustrum on the ASP.NET forums"
 date: 2007-07-01T05:20:41-07:00
-tags: ["Forums", "MVP", "Personal"]
+tags: ["Personal", "MVP", "Forums"]
 author: "adminKris"
 guid: "bb2332d9-6ab2-4c60-a437-7363643f277e"
+redirect_from:
+  - /PermaLink,guid,bb2332d9-6ab2-4c60-a437-7363643f277e.aspx/
+  - /CommentView,guid,bb2332d9-6ab2-4c60-a437-7363643f277e.aspx/
+  - /CelebratingMyLustrumOnTheASPNETForums.aspx/
+  - /2007/07/01/CelebratingMyLustrumOnTheASPNETForums.aspx/
 published: true
 comments: true
 show_on_front: true

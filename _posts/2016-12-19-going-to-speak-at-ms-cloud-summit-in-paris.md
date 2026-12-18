@@ -5,6 +5,11 @@ date: 2016-12-19T19:26:00-05:00
 tags: ["Speaker"]
 author: "adminKris"
 guid: "4e4e6e58-30a4-489e-b6d8-ccff0545b785"
+redirect_from:
+  - /PermaLink,guid,4e4e6e58-30a4-489e-b6d8-ccff0545b785.aspx/
+  - /CommentView,guid,4e4e6e58-30a4-489e-b6d8-ccff0545b785.aspx/
+  - /GoingToSpeakAtMSCloudSummitInParis.aspx/
+  - /2016/12/19/GoingToSpeakAtMSCloudSummitInParis.aspx/
 published: true
 comments: true
 show_on_front: true

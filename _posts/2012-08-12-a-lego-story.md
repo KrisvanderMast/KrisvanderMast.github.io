@@ -2,9 +2,14 @@
 layout: post
 title: "A LEGO story"
 date: 2012-08-12T14:13:40.371957-04:00
-tags: ["LEGO", "Personal"]
+tags: ["Personal", "LEGO"]
 author: "adminKris"
 guid: "923841c8-4c15-43d7-babe-4a53c1713675"
+redirect_from:
+  - /PermaLink,guid,923841c8-4c15-43d7-babe-4a53c1713675.aspx/
+  - /CommentView,guid,923841c8-4c15-43d7-babe-4a53c1713675.aspx/
+  - /ALEGOStory.aspx/
+  - /2012/08/12/ALEGOStory.aspx/
 published: true
 comments: true
 show_on_front: true

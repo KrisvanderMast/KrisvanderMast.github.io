@@ -2,9 +2,14 @@
 layout: post
 title: "A couple of new sites from Microsoft: TaskMarket and Expression"
 date: 2008-03-27T02:04:21.691375-07:00
-tags: ["Design", "Microsoft", "Silverlight", "Expression", "Freelancing"]
+tags: ["Microsoft", "Silverlight", "Expression", "Design", "Freelancing"]
 author: "adminKris"
 guid: "7e0c7c50-64ab-45ed-a0fe-5eccdb998817"
+redirect_from:
+  - /PermaLink,guid,7e0c7c50-64ab-45ed-a0fe-5eccdb998817.aspx/
+  - /CommentView,guid,7e0c7c50-64ab-45ed-a0fe-5eccdb998817.aspx/
+  - /ACoupleOfNewSitesFromMicrosoftTaskMarketAndExpression.aspx/
+  - /2008/03/27/ACoupleOfNewSitesFromMicrosoftTaskMarketAndExpression.aspx/
 published: true
 comments: true
 show_on_front: true

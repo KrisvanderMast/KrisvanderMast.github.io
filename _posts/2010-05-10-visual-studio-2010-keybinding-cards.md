@@ -2,9 +2,14 @@
 layout: post
 title: "Visual Studio 2010 keybinding cards"
 date: 2010-05-10T11:11:42.048602-04:00
-tags: ["Cheat sheets", "Keyboard shortcuts", "Visual Studio"]
+tags: ["Visual Studio", "Keyboard shortcuts", "Cheat sheets"]
 author: "adminKris"
 guid: "4be8b807-8851-4f6b-8813-8e4d6a2a98b0"
+redirect_from:
+  - /PermaLink,guid,4be8b807-8851-4f6b-8813-8e4d6a2a98b0.aspx/
+  - /CommentView,guid,4be8b807-8851-4f6b-8813-8e4d6a2a98b0.aspx/
+  - /VisualStudio2010KeybindingCards.aspx/
+  - /2010/05/10/VisualStudio2010KeybindingCards.aspx/
 published: true
 comments: true
 show_on_front: true

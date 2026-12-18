@@ -2,9 +2,14 @@
 layout: post
 title: "Cloud Design Patterns on Windows Azure"
 date: 2014-02-12T09:16:42.319992-05:00
-tags: ["Cloud", "Design patterns", "Patterns and Practices", "Windows Azure"]
+tags: ["Azure", "Windows Azure", "Patterns and Practices", "Cloud", "Design patterns"]
 author: "adminKris"
 guid: "8ba2e007-2749-49eb-a84d-61d1493b45c0"
+redirect_from:
+  - /PermaLink,guid,8ba2e007-2749-49eb-a84d-61d1493b45c0.aspx/
+  - /CommentView,guid,8ba2e007-2749-49eb-a84d-61d1493b45c0.aspx/
+  - /CloudDesignPatternsOnWindowsAzure.aspx/
+  - /2014/02/12/CloudDesignPatternsOnWindowsAzure.aspx/
 published: true
 comments: true
 show_on_front: true

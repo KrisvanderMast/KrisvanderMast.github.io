@@ -5,6 +5,11 @@ date: 2006-07-25T10:05:58.609375-07:00
 tags: ["Vista", ".NET 3.0"]
 author: "adminKris"
 guid: "6ec83244-6c58-4839-a63e-8d9a4c14b88c"
+redirect_from:
+  - /PermaLink,guid,6ec83244-6c58-4839-a63e-8d9a4c14b88c.aspx/
+  - /CommentView,guid,6ec83244-6c58-4839-a63e-8d9a4c14b88c.aspx/
+  - /DetermineWhichBuildOfVistaAndNET30DevelopmentToolsAreRightForYou.aspx/
+  - /2006/07/25/DetermineWhichBuildOfVistaAndNET30DevelopmentToolsAreRightForYou.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "Being a pimp without Silverlight presentation"
 date: 2010-05-04T05:21:32.068200-04:00
-tags: ["ASP.NET MVC", "jQuery", "Presentation", "Visug"]
+tags: ["Presentation", "ASP.NET MVC", "Visug", "jQuery"]
 author: "adminKris"
 guid: "63b2ddac-83e9-4e5e-a4dd-24c8c97cac04"
+redirect_from:
+  - /PermaLink,guid,63b2ddac-83e9-4e5e-a4dd-24c8c97cac04.aspx/
+  - /CommentView,guid,63b2ddac-83e9-4e5e-a4dd-24c8c97cac04.aspx/
+  - /BeingAPimpWithoutSilverlightPresentation.aspx/
+  - /2010/05/04/BeingAPimpWithoutSilverlightPresentation.aspx/
 published: true
 comments: true
 show_on_front: true

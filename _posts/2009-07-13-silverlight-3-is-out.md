@@ -2,9 +2,14 @@
 layout: post
 title: "Silverlight 3 is out"
 date: 2009-07-13T10:02:28.665466-07:00
-tags: ["Blend", "Channel 9", "Expression", "Links", "Silverlight"]
+tags: ["Links", "Silverlight", "Channel 9", "Expression", "Blend"]
 author: "adminKris"
 guid: "61709d30-fc70-47c2-beeb-7b227ab8211e"
+redirect_from:
+  - /PermaLink,guid,61709d30-fc70-47c2-beeb-7b227ab8211e.aspx/
+  - /CommentView,guid,61709d30-fc70-47c2-beeb-7b227ab8211e.aspx/
+  - /Silverlight3IsOut.aspx/
+  - /2009/07/13/Silverlight3IsOut.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2006-08-14T09:40:54.491000-07:00
 tags: ["dasBlog", "dasBlog|Macros"]
 author: "adminKris"
 guid: "ce94e1b9-39f9-4049-8a7d-71ae4012c177"
+redirect_from:
+  - /PermaLink,guid,ce94e1b9-39f9-4049-8a7d-71ae4012c177.aspx/
+  - /CommentView,guid,ce94e1b9-39f9-4049-8a7d-71ae4012c177.aspx/
+  - /MyArticleOnCreatingCustomMacrosForDasBlogIsFeaturedOnTheDasBloginfoSite.aspx/
+  - /2006/08/14/MyArticleOnCreatingCustomMacrosForDasBlogIsFeaturedOnTheDasBloginfoSite.aspx/
 published: true
 comments: true
 show_on_front: true

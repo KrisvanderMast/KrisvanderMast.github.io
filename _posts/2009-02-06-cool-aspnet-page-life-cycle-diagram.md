@@ -5,6 +5,11 @@ date: 2009-02-06T15:22:00-08:00
 tags: ["ASP.NET|Page Life Cycle"]
 author: "adminKris"
 guid: "d025db36-4e29-43d0-a6ce-1a70f2e60d84"
+redirect_from:
+  - /PermaLink,guid,d025db36-4e29-43d0-a6ce-1a70f2e60d84.aspx/
+  - /CommentView,guid,d025db36-4e29-43d0-a6ce-1a70f2e60d84.aspx/
+  - /CoolASPNETPageLifeCycleDiagram.aspx/
+  - /2009/02/06/CoolASPNETPageLifeCycleDiagram.aspx/
 published: true
 comments: true
 show_on_front: true

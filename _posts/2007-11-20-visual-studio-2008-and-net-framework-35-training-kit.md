@@ -2,9 +2,14 @@
 layout: post
 title: "Visual Studio 2008 and .NET Framework 3.5 Training Kit"
 date: 2007-11-20T05:25:39.760000-08:00
-tags: [".NET 3.5", "Hands-on labs", "Presentation"]
+tags: ["Presentation", "Hands-on labs", ".NET 3.5"]
 author: "adminKris"
 guid: "05da47cb-7e81-4f79-957a-37d2f4baf283"
+redirect_from:
+  - /PermaLink,guid,05da47cb-7e81-4f79-957a-37d2f4baf283.aspx/
+  - /CommentView,guid,05da47cb-7e81-4f79-957a-37d2f4baf283.aspx/
+  - /VisualStudio2008AndNETFramework35TrainingKit.aspx/
+  - /2007/11/20/VisualStudio2008AndNETFramework35TrainingKit.aspx/
 published: true
 comments: true
 show_on_front: true

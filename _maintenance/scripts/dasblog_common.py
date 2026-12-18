@@ -59,3 +59,29 @@ def load_current_posts():
         if g:
             result[g.lower()] = p
     return result
+
+
+ALLOWED_TAGS = {"a", "b", "strong", "i", "em", "u", "br"}
+
+
+def comment_html(content: str) -> str:
+    """Sanitise a dasBlog comment: keep only simple formatting and http(s) links (rel=nofollow), escape everything else."""
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(content.strip(), "html.parser")
+    for tag in soup.find_all(True):
+        if tag.name not in ALLOWED_TAGS:
+            tag.unwrap()
+        elif tag.name == "a":
+            href = tag.get("href", "")
+            tag.attrs = {"href": href, "rel": "nofollow ugc noopener"} if href.lower().startswith(("http://", "https://")) else {}
+            if not tag.attrs:
+                tag.unwrap()
+        else:
+            tag.attrs = {}
+    out = str(soup).replace("\r\n", "\n")
+    return "<br>\n".join(ln.strip() for ln in out.split("\n"))
+
+
+def comment_plain(content: str) -> str:
+    from bs4 import BeautifulSoup
+    return BeautifulSoup(content.strip(), "html.parser").get_text().replace("\r\n", "\n").strip()

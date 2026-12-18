@@ -5,6 +5,11 @@ date: 2006-09-13T11:40:38.453125-07:00
 tags: []
 author: "adminKris"
 guid: "b1385cd8-4d43-42cf-affd-d1dc7ec9f174"
+redirect_from:
+  - /PermaLink,guid,b1385cd8-4d43-42cf-affd-d1dc7ec9f174.aspx/
+  - /CommentView,guid,b1385cd8-4d43-42cf-affd-d1dc7ec9f174.aspx/
+  - /InternetExplorer7ReleaseCandidate.aspx/
+  - /2006/09/13/InternetExplorer7ReleaseCandidate.aspx/
 published: true
 comments: true
 show_on_front: true

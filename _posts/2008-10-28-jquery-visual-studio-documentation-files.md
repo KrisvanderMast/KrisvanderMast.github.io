@@ -2,9 +2,14 @@
 layout: post
 title: "jQuery Visual Studio documentation files"
 date: 2008-10-28T01:29:43.906000-07:00
-tags: ["Intellisense", "Javascript", "jQuery", "Visual Studio"]
+tags: ["Visual Studio", "jQuery", "Javascript", "Intellisense"]
 author: "adminKris"
 guid: "388af657-056e-4dfb-bb4d-e1e601bfc204"
+redirect_from:
+  - /PermaLink,guid,388af657-056e-4dfb-bb4d-e1e601bfc204.aspx/
+  - /CommentView,guid,388af657-056e-4dfb-bb4d-e1e601bfc204.aspx/
+  - /jQueryVisualStudioDocumentationFiles.aspx/
+  - /2008/10/28/jQueryVisualStudioDocumentationFiles.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2010-11-20T15:20:25.511162-05:00
 tags: ["ASP.NET", "CSS", "Datalist", "Sitemap"]
 author: "adminKris"
 guid: "f1fef1c4-830f-4416-a426-9757c6a9e378"
+redirect_from:
+  - /PermaLink,guid,f1fef1c4-830f-4416-a426-9757c6a9e378.aspx/
+  - /CommentView,guid,f1fef1c4-830f-4416-a426-9757c6a9e378.aspx/
+  - /CreatingAHorizontalMenuWithSomeSimpleCSSADatalistControlAndASitemapInASPNET.aspx/
+  - /2010/11/20/CreatingAHorizontalMenuWithSomeSimpleCSSADatalistControlAndASitemapInASPNET.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "Downloaded FireFox 3 for Windows and Internet Explorer 8 Beta"
 date: 2008-06-18T04:23:38.206625-07:00
-tags: ["Firefox", "IE"]
+tags: ["IE", "Firefox"]
 author: "adminKris"
 guid: "50a36216-c892-42b0-962d-e2036f575038"
+redirect_from:
+  - /PermaLink,guid,50a36216-c892-42b0-962d-e2036f575038.aspx/
+  - /CommentView,guid,50a36216-c892-42b0-962d-e2036f575038.aspx/
+  - /DownloadedFireFox3ForWindowsAndInternetExplorer8Beta.aspx/
+  - /2008/06/18/DownloadedFireFox3ForWindowsAndInternetExplorer8Beta.aspx/
 published: true
 comments: true
 show_on_front: true

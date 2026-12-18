@@ -5,6 +5,11 @@ date: 2006-06-02T07:31:52.962000-07:00
 tags: ["ASP.NET"]
 author: "adminKris"
 guid: "9e97d223-d4f3-443a-9034-51aaf77d8555"
+redirect_from:
+  - /PermaLink,guid,9e97d223-d4f3-443a-9034-51aaf77d8555.aspx/
+  - /CommentView,guid,9e97d223-d4f3-443a-9034-51aaf77d8555.aspx/
+  - /DealingWithTheMaximumUploadSizeOfASPNET.aspx/
+  - /2006/06/02/DealingWithTheMaximumUploadSizeOfASPNET.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2008-08-05T12:50:50.571000-07:00
 tags: ["Books", "Review"]
 author: "adminKris"
 guid: "43c45af1-113e-4416-a93a-2f865109c8cf"
+redirect_from:
+  - /PermaLink,guid,43c45af1-113e-4416-a93a-2f865109c8cf.aspx/
+  - /CommentView,guid,43c45af1-113e-4416-a93a-2f865109c8cf.aspx/
+  - /BookReviewASPNETDataPresentationControlsEssentials.aspx/
+  - /2008/08/05/BookReviewASPNETDataPresentationControlsEssentials.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "Presentation about Windows Azure Web Sites"
 date: 2012-10-04T15:13:25.906241-04:00
-tags: ["Presentation", "Windows Azure Web Sites"]
+tags: ["Azure", "Presentation", "Windows Azure Web Sites"]
 author: "adminKris"
 guid: "ecf01e2f-7a35-412f-91f4-b55a6ea2f214"
+redirect_from:
+  - /PermaLink,guid,ecf01e2f-7a35-412f-91f4-b55a6ea2f214.aspx/
+  - /CommentView,guid,ecf01e2f-7a35-412f-91f4-b55a6ea2f214.aspx/
+  - /PresentationAboutWindowsAzureWebSites.aspx/
+  - /2012/10/04/PresentationAboutWindowsAzureWebSites.aspx/
 published: true
 comments: true
 show_on_front: true

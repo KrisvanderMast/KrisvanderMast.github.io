@@ -2,9 +2,14 @@
 layout: post
 title: "Making mockups for your analysis"
 date: 2009-02-07T06:42:51.851500-08:00
-tags: ["Analysis", "Balsamiq", "Mockup", "Tools"]
+tags: ["Tools", "Analysis", "Balsamiq", "Mockup"]
 author: "adminKris"
 guid: "606e3f01-3a11-4942-9c5a-a848158b725a"
+redirect_from:
+  - /PermaLink,guid,606e3f01-3a11-4942-9c5a-a848158b725a.aspx/
+  - /CommentView,guid,606e3f01-3a11-4942-9c5a-a848158b725a.aspx/
+  - /MakingMockupsForYourAnalysis.aspx/
+  - /2009/02/07/MakingMockupsForYourAnalysis.aspx/
 published: true
 comments: true
 show_on_front: true

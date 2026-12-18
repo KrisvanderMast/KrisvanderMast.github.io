@@ -5,6 +5,11 @@ date: 2009-11-28T07:46:26.084500-08:00
 tags: ["Visual Studio", "Visual Studio 2010"]
 author: "adminKris"
 guid: "822596f0-78ab-4533-87ac-fc17bd3420d7"
+redirect_from:
+  - /PermaLink,guid,822596f0-78ab-4533-87ac-fc17bd3420d7.aspx/
+  - /CommentView,guid,822596f0-78ab-4533-87ac-fc17bd3420d7.aspx/
+  - /VisualStudio2010AddAnExtraContextMenuItemToTheDocumentTab.aspx/
+  - /2009/11/28/VisualStudio2010AddAnExtraContextMenuItemToTheDocumentTab.aspx/
 published: true
 comments: true
 show_on_front: true

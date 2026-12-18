@@ -5,6 +5,11 @@ date: 2006-11-09T06:24:00.147375-08:00
 tags: ["TechEd 2006"]
 author: "adminKris"
 guid: "b695de8e-fef3-4771-8cb0-e2ce2fd4b020"
+redirect_from:
+  - /PermaLink,guid,b695de8e-fef3-4771-8cb0-e2ce2fd4b020.aspx/
+  - /CommentView,guid,b695de8e-fef3-4771-8cb0-e2ce2fd4b020.aspx/
+  - /TechEd2006SecondDay.aspx/
+  - /2006/11/09/TechEd2006SecondDay.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "Learn Windows Azure event"
 date: 2011-12-14T09:25:54.522873-05:00
-tags: ["Channel 9", "ScottGu", "WindowsAzure"]
+tags: ["Azure", "Windows Azure", "Channel 9", "ScottGu"]
 author: "adminKris"
 guid: "c88fffea-ac0a-4f7f-b26a-2c7426157fda"
+redirect_from:
+  - /PermaLink,guid,c88fffea-ac0a-4f7f-b26a-2c7426157fda.aspx/
+  - /CommentView,guid,c88fffea-ac0a-4f7f-b26a-2c7426157fda.aspx/
+  - /LearnWindowsAzureEvent.aspx/
+  - /2011/12/14/LearnWindowsAzureEvent.aspx/
 published: true
 comments: true
 show_on_front: true

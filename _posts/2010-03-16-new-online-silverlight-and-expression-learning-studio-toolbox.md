@@ -2,9 +2,14 @@
 layout: post
 title: "New online Silverlight and Expression learning studio: Toolbox"
 date: 2010-03-16T09:23:55.804395-04:00
-tags: ["Expression", "Microsoft", "Silverlight", "Toolbox", "Tutorial"]
+tags: ["Microsoft", "Silverlight", "Tutorial", "Expression", "Toolbox"]
 author: "adminKris"
 guid: "6432f8a9-cf06-457c-816b-c9b4c8e313ed"
+redirect_from:
+  - /PermaLink,guid,6432f8a9-cf06-457c-816b-c9b4c8e313ed.aspx/
+  - /CommentView,guid,6432f8a9-cf06-457c-816b-c9b4c8e313ed.aspx/
+  - /NewOnlineSilverlightAndExpressionLearningStudioToolbox.aspx/
+  - /2010/03/16/NewOnlineSilverlightAndExpressionLearningStudioToolbox.aspx/
 published: true
 comments: true
 show_on_front: true

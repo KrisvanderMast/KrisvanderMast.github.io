@@ -2,9 +2,14 @@
 layout: post
 title: "Windows Azure Training Kit May 2013 is out"
 date: 2013-06-05T07:11:42.421010-04:00
-tags: ["Downloads", "Training kit", "Windows Azure"]
+tags: ["Azure", "Windows Azure", "Training kit", "Downloads"]
 author: "adminKris"
 guid: "8d250833-f0c3-418a-bce7-3bf30f0e9ff1"
+redirect_from:
+  - /PermaLink,guid,8d250833-f0c3-418a-bce7-3bf30f0e9ff1.aspx/
+  - /CommentView,guid,8d250833-f0c3-418a-bce7-3bf30f0e9ff1.aspx/
+  - /WindowsAzureTrainingKitMay2013IsOut.aspx/
+  - /2013/06/05/WindowsAzureTrainingKitMay2013IsOut.aspx/
 published: true
 comments: true
 show_on_front: true

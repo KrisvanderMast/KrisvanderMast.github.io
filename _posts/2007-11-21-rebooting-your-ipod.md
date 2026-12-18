@@ -5,6 +5,11 @@ date: 2007-11-21T02:15:21.572500-08:00
 tags: ["Apple", "Hardware", "iPod"]
 author: "adminKris"
 guid: "fc8d3476-d3b3-4209-9517-3fae2087d121"
+redirect_from:
+  - /PermaLink,guid,fc8d3476-d3b3-4209-9517-3fae2087d121.aspx/
+  - /CommentView,guid,fc8d3476-d3b3-4209-9517-3fae2087d121.aspx/
+  - /RebootingYourIPod.aspx/
+  - /2007/11/21/RebootingYourIPod.aspx/
 published: true
 comments: true
 show_on_front: true

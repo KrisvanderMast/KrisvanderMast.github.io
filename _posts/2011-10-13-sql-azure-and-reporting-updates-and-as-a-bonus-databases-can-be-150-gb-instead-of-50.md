@@ -5,6 +5,11 @@ date: 2011-10-13T16:39:32.104088-04:00
 tags: ["Reporting Services", "SQL Azure", "SQL Azure Data Sync"]
 author: "adminKris"
 guid: "f9989145-65bb-4fc8-8da7-f67a4c88e9a5"
+redirect_from:
+  - /PermaLink,guid,f9989145-65bb-4fc8-8da7-f67a4c88e9a5.aspx/
+  - /CommentView,guid,f9989145-65bb-4fc8-8da7-f67a4c88e9a5.aspx/
+  - /SQLAzureAndReportingUpdatesAndAsABonusDatabasesCanBe150GbInsteadOf50.aspx/
+  - /2011/10/13/SQLAzureAndReportingUpdatesAndAsABonusDatabasesCanBe150GbInsteadOf50.aspx/
 published: true
 comments: true
 show_on_front: true

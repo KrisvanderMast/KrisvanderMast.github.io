@@ -2,9 +2,14 @@
 layout: post
 title: "Today Visual Studio 2010 and .NET 4.0 got released"
 date: 2010-04-12T18:44:00-04:00
-tags: [".NET 4.0", "Microsoft", "Visual Studio"]
+tags: ["Microsoft", "Visual Studio", ".NET 4.0"]
 author: "adminKris"
 guid: "49960444-2058-4045-b921-884b4de5f2e4"
+redirect_from:
+  - /PermaLink,guid,49960444-2058-4045-b921-884b4de5f2e4.aspx/
+  - /CommentView,guid,49960444-2058-4045-b921-884b4de5f2e4.aspx/
+  - /TodayVisualStudio2010AndNET40GotReleased.aspx/
+  - /2010/04/12/TodayVisualStudio2010AndNET40GotReleased.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "Hello Secure World"
 date: 2008-05-22T12:35:39.831750-07:00
-tags: ["Links", "Microsoft", "Security", "Silverlight"]
+tags: ["Microsoft", "Links", "Silverlight", "Security"]
 author: "adminKris"
 guid: "7ecf209e-b7b4-48a6-9235-99d17e928e4e"
+redirect_from:
+  - /PermaLink,guid,7ecf209e-b7b4-48a6-9235-99d17e928e4e.aspx/
+  - /CommentView,guid,7ecf209e-b7b4-48a6-9235-99d17e928e4e.aspx/
+  - /HelloSecureWorld.aspx/
+  - /2008/05/22/HelloSecureWorld.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2009-11-24T01:07:02.615750-08:00
 tags: ["T-SQL"]
 author: "adminKris"
 guid: "5daae18e-6612-4623-8a02-dafb553d2d5e"
+redirect_from:
+  - /PermaLink,guid,5daae18e-6612-4623-8a02-dafb553d2d5e.aspx/
+  - /CommentView,guid,5daae18e-6612-4623-8a02-dafb553d2d5e.aspx/
+  - /GettingTheNameOfTheTableInWhichAColumnWithSpecifiedNameAppears.aspx/
+  - /2009/11/24/GettingTheNameOfTheTableInWhichAColumnWithSpecifiedNameAppears.aspx/
 published: true
 comments: true
 show_on_front: true

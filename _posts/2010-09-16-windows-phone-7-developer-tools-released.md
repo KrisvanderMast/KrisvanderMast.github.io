@@ -2,9 +2,14 @@
 layout: post
 title: "Windows Phone 7 developer tools released"
 date: 2010-09-16T15:44:43.191217-04:00
-tags: ["Developer tools", "Visual Studio 2010", "Windows Phone 7"]
+tags: ["Visual Studio 2010", "Windows Phone 7", "Developer tools"]
 author: "adminKris"
 guid: "fdeadf6d-659b-4934-93bc-16c225a2d249"
+redirect_from:
+  - /PermaLink,guid,fdeadf6d-659b-4934-93bc-16c225a2d249.aspx/
+  - /CommentView,guid,fdeadf6d-659b-4934-93bc-16c225a2d249.aspx/
+  - /WindowsPhone7DeveloperToolsReleased.aspx/
+  - /2010/09/16/WindowsPhone7DeveloperToolsReleased.aspx/
 published: true
 comments: true
 show_on_front: true

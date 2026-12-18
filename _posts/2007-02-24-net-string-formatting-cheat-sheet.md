@@ -5,6 +5,11 @@ date: 2007-02-24T09:23:01.123000-08:00
 tags: ["Cheat sheets"]
 author: "adminKris"
 guid: "1efa4d5e-2b43-447e-b2c5-addf31732f52"
+redirect_from:
+  - /PermaLink,guid,1efa4d5e-2b43-447e-b2c5-addf31732f52.aspx/
+  - /CommentView,guid,1efa4d5e-2b43-447e-b2c5-addf31732f52.aspx/
+  - /NETStringFormattingCheatSheet.aspx/
+  - /2007/02/24/NETStringFormattingCheatSheet.aspx/
 published: true
 comments: true
 show_on_front: true

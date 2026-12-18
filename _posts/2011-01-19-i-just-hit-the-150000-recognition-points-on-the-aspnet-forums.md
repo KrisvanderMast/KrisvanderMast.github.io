@@ -2,9 +2,14 @@
 layout: post
 title: "I just hit the 150000 recognition points on the ASP.NET forums"
 date: 2011-01-19T10:38:32.263815-05:00
-tags: ["Forums", "Personal"]
+tags: ["Personal", "Forums"]
 author: "adminKris"
 guid: "51e1462c-d89b-4b50-ba22-abc374ade3bf"
+redirect_from:
+  - /PermaLink,guid,51e1462c-d89b-4b50-ba22-abc374ade3bf.aspx/
+  - /CommentView,guid,51e1462c-d89b-4b50-ba22-abc374ade3bf.aspx/
+  - /IJustHitThe150000RecognitionPointsOnTheASPNETForums.aspx/
+  - /2011/01/19/IJustHitThe150000RecognitionPointsOnTheASPNETForums.aspx/
 published: true
 comments: true
 show_on_front: true

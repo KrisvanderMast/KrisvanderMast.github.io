@@ -5,6 +5,11 @@ date: 2013-12-08T06:45:55.444176-05:00
 tags: ["Ingress"]
 author: "adminKris"
 guid: "225c6f1e-ce88-412d-8d23-994743956f5d"
+redirect_from:
+  - /PermaLink,guid,225c6f1e-ce88-412d-8d23-994743956f5d.aspx/
+  - /CommentView,guid,225c6f1e-ce88-412d-8d23-994743956f5d.aspx/
+  - /OneYearOfPlayingIngress.aspx/
+  - /2013/12/08/OneYearOfPlayingIngress.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "jQuery code snippets for Visual Studio 2010"
 date: 2010-04-15T14:51:13.691299-04:00
-tags: ["Code snippets", "CodePlex", "jQuery", "Visual Studio"]
+tags: ["Visual Studio", "jQuery", "CodePlex", "Code snippets"]
 author: "adminKris"
 guid: "0a908731-482f-4110-9ecf-ee87ccdf124e"
+redirect_from:
+  - /PermaLink,guid,0a908731-482f-4110-9ecf-ee87ccdf124e.aspx/
+  - /CommentView,guid,0a908731-482f-4110-9ecf-ee87ccdf124e.aspx/
+  - /jQueryCodeSnippetsForVisualStudio2010.aspx/
+  - /2010/04/15/jQueryCodeSnippetsForVisualStudio2010.aspx/
 published: true
 comments: true
 show_on_front: true

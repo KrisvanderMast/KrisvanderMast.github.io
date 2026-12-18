@@ -5,6 +5,11 @@ date: 2013-10-14T13:36:35.829290-04:00
 tags: ["Poster", "Web API"]
 author: "adminKris"
 guid: "7bfd9388-b645-4425-803f-2d19dc45faec"
+redirect_from:
+  - /PermaLink,guid,7bfd9388-b645-4425-803f-2d19dc45faec.aspx/
+  - /CommentView,guid,7bfd9388-b645-4425-803f-2d19dc45faec.aspx/
+  - /ASPNETWebAPIPoster.aspx/
+  - /2013/10/14/ASPNETWebAPIPoster.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2015-08-01T15:07:52.018000-04:00
 tags: ["Ingress"]
 author: "adminKris"
 guid: "0f2259d7-5aa8-4408-9a6e-583b9523bfe2"
+redirect_from:
+  - /PermaLink,guid,0f2259d7-5aa8-4408-9a6e-583b9523bfe2.aspx/
+  - /CommentView,guid,0f2259d7-5aa8-4408-9a6e-583b9523bfe2.aspx/
+  - /IMadeLevel15InIngressToday.aspx/
+  - /2015/08/01/IMadeLevel15InIngressToday.aspx/
 published: true
 comments: true
 show_on_front: true

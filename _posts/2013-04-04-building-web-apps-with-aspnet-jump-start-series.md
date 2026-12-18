@@ -2,9 +2,14 @@
 layout: post
 title: "Building Web Apps with ASP.NET Jump Start Series"
 date: 2013-04-04T08:59:34.084747-04:00
-tags: ["ASP.NET", "ASP.NET MVC", "SignalR", "WindowsAzure"]
+tags: ["ASP.NET", "ASP.NET MVC", "Azure", "Windows Azure", "SignalR"]
 author: "adminKris"
 guid: "435208a2-d4bf-4ba8-a210-d1c6cd7eb42e"
+redirect_from:
+  - /PermaLink,guid,435208a2-d4bf-4ba8-a210-d1c6cd7eb42e.aspx/
+  - /CommentView,guid,435208a2-d4bf-4ba8-a210-d1c6cd7eb42e.aspx/
+  - /BuildingWebAppsWithASPNETJumpStartSeries.aspx/
+  - /2013/04/04/BuildingWebAppsWithASPNETJumpStartSeries.aspx/
 published: true
 comments: true
 show_on_front: true

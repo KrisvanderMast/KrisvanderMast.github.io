@@ -5,6 +5,11 @@ date: 2012-05-28T09:59:00-04:00
 tags: ["Azure", "Webcast"]
 author: "adminKris"
 guid: "4ceb37d5-e3a6-4028-8bb7-ecdfb0d196f7"
+redirect_from:
+  - /PermaLink,guid,4ceb37d5-e3a6-4028-8bb7-ecdfb0d196f7.aspx/
+  - /CommentView,guid,4ceb37d5-e3a6-4028-8bb7-ecdfb0d196f7.aspx/
+  - /GetReadyToMeetWindowsAzure.aspx/
+  - /2012/05/28/GetReadyToMeetWindowsAzure.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2007-11-29T10:43:08-08:00
 tags: ["Personal", "Consultancy", "Work"]
 author: "adminKris"
 guid: "49edc64f-4838-4496-9eea-0bd8d76ec7a1"
+redirect_from:
+  - /PermaLink,guid,49edc64f-4838-4496-9eea-0bd8d76ec7a1.aspx/
+  - /CommentView,guid,49edc64f-4838-4496-9eea-0bd8d76ec7a1.aspx/
+  - /DemoSucceeded.aspx/
+  - /2007/11/29/DemoSucceeded.aspx/
 published: true
 comments: true
 show_on_front: true

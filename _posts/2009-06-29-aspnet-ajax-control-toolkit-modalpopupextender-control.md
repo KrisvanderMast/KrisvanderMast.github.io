@@ -2,9 +2,14 @@
 layout: post
 title: "ASP.NET AJAX Control toolkit Modalpopupextender control"
 date: 2009-06-29T14:39:40.381298-07:00
-tags: ["AJAX Control Toolkit", "ASP.NET|ASP.NET AJAX", "jQuery", "ModalPopupExtender"]
+tags: ["ASP.NET|ASP.NET AJAX", "jQuery", "AJAX Control Toolkit", "ModalPopupExtender"]
 author: "adminKris"
 guid: "0c6d9ebc-a8ab-474a-ac2e-2877afbd1f8e"
+redirect_from:
+  - /PermaLink,guid,0c6d9ebc-a8ab-474a-ac2e-2877afbd1f8e.aspx/
+  - /CommentView,guid,0c6d9ebc-a8ab-474a-ac2e-2877afbd1f8e.aspx/
+  - /ASPNETAJAXControlToolkitModalpopupextenderControl.aspx/
+  - /2009/06/29/ASPNETAJAXControlToolkitModalpopupextenderControl.aspx/
 published: true
 comments: true
 show_on_front: true

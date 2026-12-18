@@ -5,6 +5,11 @@ date: 2009-06-30T12:18:57.412000-07:00
 tags: ["AJAX Control Toolkit"]
 author: "adminKris"
 guid: "d2588669-1dd8-4fce-b337-f9febc3226cd"
+redirect_from:
+  - /PermaLink,guid,d2588669-1dd8-4fce-b337-f9febc3226cd.aspx/
+  - /CommentView,guid,d2588669-1dd8-4fce-b337-f9febc3226cd.aspx/
+  - /WhereToDownloadTheAJAXControlToolkitThatTargetsNET20.aspx/
+  - /2009/06/30/WhereToDownloadTheAJAXControlToolkitThatTargetsNET20.aspx/
 published: true
 comments: true
 show_on_front: true

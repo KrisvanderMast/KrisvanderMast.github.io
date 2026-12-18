@@ -5,6 +5,11 @@ date: 2009-12-01T12:32:06.069750-08:00
 tags: ["Books", "Review"]
 author: "adminKris"
 guid: "d468bff2-4b6d-4431-b9f6-40171450fd32"
+redirect_from:
+  - /PermaLink,guid,d468bff2-4b6d-4431-b9f6-40171450fd32.aspx/
+  - /CommentView,guid,d468bff2-4b6d-4431-b9f6-40171450fd32.aspx/
+  - /BookReviewASPNET35ContentManagementSystemDevelopment.aspx/
+  - /2009/12/01/BookReviewASPNET35ContentManagementSystemDevelopment.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "Webmatrix"
 date: 2010-07-06T16:07:33.071520-04:00
-tags: ["IISExpress", "Razor", "Webmatrix"]
+tags: ["Webmatrix", "IISExpress", "Razor"]
 author: "adminKris"
 guid: "544d08d5-c022-4fb7-8cce-a59878ae963d"
+redirect_from:
+  - /PermaLink,guid,544d08d5-c022-4fb7-8cce-a59878ae963d.aspx/
+  - /CommentView,guid,544d08d5-c022-4fb7-8cce-a59878ae963d.aspx/
+  - /Webmatrix.aspx/
+  - /2010/07/06/Webmatrix.aspx/
 published: true
 comments: true
 show_on_front: true

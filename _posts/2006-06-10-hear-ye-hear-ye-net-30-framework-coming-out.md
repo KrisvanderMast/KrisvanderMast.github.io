@@ -2,9 +2,14 @@
 layout: post
 title: "Hear Ye! Hear Ye! .NET 3.0 framework coming out"
 date: 2006-06-10T00:14:10.933000-07:00
-tags: ["Vista", "WCF", "WCS", "WF", "WPF"]
+tags: ["Vista", "WPF", "WCF", "WF", "WCS"]
 author: "adminKris"
 guid: "22a3bab5-c404-47a9-91b8-7d9b42ad692f"
+redirect_from:
+  - /PermaLink,guid,22a3bab5-c404-47a9-91b8-7d9b42ad692f.aspx/
+  - /CommentView,guid,22a3bab5-c404-47a9-91b8-7d9b42ad692f.aspx/
+  - /HearYeHearYeNET30FrameworkComingOut.aspx/
+  - /2006/06/10/HearYeHearYeNET30FrameworkComingOut.aspx/
 published: true
 comments: true
 show_on_front: true

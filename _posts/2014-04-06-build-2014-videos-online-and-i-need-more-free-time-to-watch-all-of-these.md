@@ -2,9 +2,14 @@
 layout: post
 title: "Build 2014 videos online and I need more free time to watch all of these"
 date: 2014-04-06T17:08:05.576420-04:00
-tags: ["BUILD", "Channel 9", "Microsoft"]
+tags: ["Microsoft", "Channel 9", "BUILD"]
 author: "adminKris"
 guid: "3bddbb25-775a-43c3-9b4f-796a16115083"
+redirect_from:
+  - /PermaLink,guid,3bddbb25-775a-43c3-9b4f-796a16115083.aspx/
+  - /CommentView,guid,3bddbb25-775a-43c3-9b4f-796a16115083.aspx/
+  - /Build2014VideosOnlineAndINeedMoreFreeTimeToWatchAllOfThese.aspx/
+  - /2014/04/06/Build2014VideosOnlineAndINeedMoreFreeTimeToWatchAllOfThese.aspx/
 published: true
 comments: true
 show_on_front: true

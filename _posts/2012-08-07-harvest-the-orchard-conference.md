@@ -5,6 +5,11 @@ date: 2012-08-07T09:38:24.002809-04:00
 tags: []
 author: "adminKris"
 guid: "144221de-155c-40f5-a01a-6913578d83d9"
+redirect_from:
+  - /PermaLink,guid,144221de-155c-40f5-a01a-6913578d83d9.aspx/
+  - /CommentView,guid,144221de-155c-40f5-a01a-6913578d83d9.aspx/
+  - /HarvestTheOrchardConference.aspx/
+  - /2012/08/07/HarvestTheOrchardConference.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "SQL Server 2008 Service pack 1 available for download"
 date: 2009-04-12T11:05:17.266500-07:00
-tags: ["Microsoft", "Service pack", "SQL Server"]
+tags: ["Microsoft", "SQL Server", "Service pack"]
 author: "adminKris"
 guid: "2e322f79-ac11-4d47-8faa-bd1b2cb9aad7"
+redirect_from:
+  - /PermaLink,guid,2e322f79-ac11-4d47-8faa-bd1b2cb9aad7.aspx/
+  - /CommentView,guid,2e322f79-ac11-4d47-8faa-bd1b2cb9aad7.aspx/
+  - /SQLServer2008ServicePack1AvailableForDownload.aspx/
+  - /2009/04/12/SQLServer2008ServicePack1AvailableForDownload.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2009-02-05T02:46:00-08:00
 tags: ["Javascript", "Performance"]
 author: "adminKris"
 guid: "34368bf8-0f61-46f8-aa29-5957c965b598"
+redirect_from:
+  - /PermaLink,guid,34368bf8-0f61-46f8-aa29-5957c965b598.aspx/
+  - /CommentView,guid,34368bf8-0f61-46f8-aa29-5957c965b598.aspx/
+  - /PerformanceTipsForWebDevelopment.aspx/
+  - /2009/02/05/PerformanceTipsForWebDevelopment.aspx/
 published: true
 comments: true
 show_on_front: true

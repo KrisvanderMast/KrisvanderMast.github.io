@@ -5,6 +5,11 @@ date: 2010-07-27T14:30:21.434070-04:00
 tags: ["ASP.NET MVC", "ASP.NET MVC 3"]
 author: "adminKris"
 guid: "63ce4fea-4607-47c9-ae60-067711769a46"
+redirect_from:
+  - /PermaLink,guid,63ce4fea-4607-47c9-ae60-067711769a46.aspx/
+  - /CommentView,guid,63ce4fea-4607-47c9-ae60-067711769a46.aspx/
+  - /ASPNETMVC3Preview1Released.aspx/
+  - /2010/07/27/ASPNETMVC3Preview1Released.aspx/
 published: true
 comments: true
 show_on_front: true

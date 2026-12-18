@@ -5,6 +5,11 @@ date: 2007-05-01T00:11:54.602000-07:00
 tags: ["Silverlight", "Channel 9"]
 author: "adminKris"
 guid: "85f77644-0e8a-4e66-99b8-cb484ef7f62d"
+redirect_from:
+  - /PermaLink,guid,85f77644-0e8a-4e66-99b8-cb484ef7f62d.aspx/
+  - /CommentView,guid,85f77644-0e8a-4e66-99b8-cb484ef7f62d.aspx/
+  - /SilverlightOnChannel9.aspx/
+  - /2007/05/01/SilverlightOnChannel9.aspx/
 published: true
 comments: true
 show_on_front: true

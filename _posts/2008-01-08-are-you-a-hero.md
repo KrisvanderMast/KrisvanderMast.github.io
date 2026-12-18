@@ -5,6 +5,11 @@ date: 2008-01-08T04:31:16.297875-08:00
 tags: ["Techdays"]
 author: "adminKris"
 guid: "e2994b22-e0b7-4944-9e92-701089773287"
+redirect_from:
+  - /PermaLink,guid,e2994b22-e0b7-4944-9e92-701089773287.aspx/
+  - /CommentView,guid,e2994b22-e0b7-4944-9e92-701089773287.aspx/
+  - /AreYouAHero.aspx/
+  - /2008/01/08/AreYouAHero.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2007-05-25T10:40:02.524250-07:00
 tags: ["MSDN"]
 author: "adminKris"
 guid: "8b605f64-80fd-43f5-a27e-b9d36034f211"
+redirect_from:
+  - /PermaLink,guid,8b605f64-80fd-43f5-a27e-b9d36034f211.aspx/
+  - /CommentView,guid,8b605f64-80fd-43f5-a27e-b9d36034f211.aspx/
+  - /MSDNRevamped.aspx/
+  - /2007/05/25/MSDNRevamped.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "Scott Guthrie's presentation in Belgium"
 date: 2007-02-02T01:05:55.100000-08:00
-tags: ["Visug", "Visual Studio"]
+tags: ["Visual Studio", "Visug"]
 author: "adminKris"
 guid: "165fe5fe-00f8-4bab-820e-ad0a3e2161f7"
+redirect_from:
+  - /PermaLink,guid,165fe5fe-00f8-4bab-820e-ad0a3e2161f7.aspx/
+  - /CommentView,guid,165fe5fe-00f8-4bab-820e-ad0a3e2161f7.aspx/
+  - /ScottGuthriesPresentationInBelgium.aspx/
+  - /2007/02/02/ScottGuthriesPresentationInBelgium.aspx/
 published: true
 comments: true
 show_on_front: true

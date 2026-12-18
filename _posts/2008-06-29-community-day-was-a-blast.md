@@ -5,6 +5,11 @@ date: 2008-06-29T10:32:31.563000-07:00
 tags: ["Community", "Community Day"]
 author: "adminKris"
 guid: "72a92052-a470-494a-af28-86bac2b4661c"
+redirect_from:
+  - /PermaLink,guid,72a92052-a470-494a-af28-86bac2b4661c.aspx/
+  - /CommentView,guid,72a92052-a470-494a-af28-86bac2b4661c.aspx/
+  - /CommunityDayWasABlast.aspx/
+  - /2008/06/29/CommunityDayWasABlast.aspx/
 published: true
 comments: true
 show_on_front: true

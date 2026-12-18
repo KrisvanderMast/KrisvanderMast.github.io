@@ -5,6 +5,11 @@ date: 2009-07-31T01:21:35.816500-07:00
 tags: ["ASP.NET MVC", "Downloads"]
 author: "adminKris"
 guid: "009a1eb0-778c-4eef-b007-386c49013bcd"
+redirect_from:
+  - /PermaLink,guid,009a1eb0-778c-4eef-b007-386c49013bcd.aspx/
+  - /CommentView,guid,009a1eb0-778c-4eef-b007-386c49013bcd.aspx/
+  - /ASPNETMVC2Preview1IsOut.aspx/
+  - /2009/07/31/ASPNETMVC2Preview1IsOut.aspx/
 published: true
 comments: true
 show_on_front: true

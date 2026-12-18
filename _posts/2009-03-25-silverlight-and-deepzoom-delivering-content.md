@@ -2,9 +2,14 @@
 layout: post
 title: "Silverlight and deepzoom. Delivering content"
 date: 2009-03-25T12:31:48.763250-07:00
-tags: ["Deepzoom", "Silverlight"]
+tags: ["Silverlight", "Deepzoom"]
 author: "adminKris"
 guid: "cbaa0b38-4d15-4f28-8539-522d13f395e2"
+redirect_from:
+  - /PermaLink,guid,cbaa0b38-4d15-4f28-8539-522d13f395e2.aspx/
+  - /CommentView,guid,cbaa0b38-4d15-4f28-8539-522d13f395e2.aspx/
+  - /SilverlightAndDeepzoomDeliveringContent.aspx/
+  - /2009/03/25/SilverlightAndDeepzoomDeliveringContent.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2006-11-07T10:22:26.709875-08:00
 tags: ["dasBlog", "dasBlog|Macros"]
 author: "adminKris"
 guid: "85760c39-5639-43c0-be4e-0e874f9d4ee2"
+redirect_from:
+  - /PermaLink,guid,85760c39-5639-43c0-be4e-0e874f9d4ee2.aspx/
+  - /CommentView,guid,85760c39-5639-43c0-be4e-0e874f9d4ee2.aspx/
+  - /SettingTheCorrectFrameworkVersionWhenPlayingAroundWithCustomMacrosForDasBlog.aspx/
+  - /2006/11/07/SettingTheCorrectFrameworkVersionWhenPlayingAroundWithCustomMacrosForDasBlog.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2012-05-27T04:44:41.121432-04:00
 tags: ["hosting"]
 author: "adminKris"
 guid: "66f6aa4f-1600-407a-94d7-825ac3f6af0c"
+redirect_from:
+  - /PermaLink,guid,66f6aa4f-1600-407a-94d7-825ac3f6af0c.aspx/
+  - /CommentView,guid,66f6aa4f-1600-407a-94d7-825ac3f6af0c.aspx/
+  - /IMovedToOrcswebForMyHosting.aspx/
+  - /2012/05/27/IMovedToOrcswebForMyHosting.aspx/
 published: true
 comments: true
 show_on_front: true

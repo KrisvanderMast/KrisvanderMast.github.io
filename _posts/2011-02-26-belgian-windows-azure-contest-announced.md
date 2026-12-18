@@ -5,6 +5,11 @@ date: 2011-02-26T04:34:53.089152-05:00
 tags: ["Azure", "Contest"]
 author: "adminKris"
 guid: "acdf7d34-4995-4622-937d-89db393603ac"
+redirect_from:
+  - /PermaLink,guid,acdf7d34-4995-4622-937d-89db393603ac.aspx/
+  - /CommentView,guid,acdf7d34-4995-4622-937d-89db393603ac.aspx/
+  - /BelgianWindowsAzureContestAnnounced.aspx/
+  - /2011/02/26/BelgianWindowsAzureContestAnnounced.aspx/
 published: true
 comments: true
 show_on_front: true

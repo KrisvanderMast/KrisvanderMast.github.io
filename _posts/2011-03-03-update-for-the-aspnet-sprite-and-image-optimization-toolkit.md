@@ -2,9 +2,14 @@
 layout: post
 title: "Update for the ASP.NET Sprite and Image Optimization Toolkit"
 date: 2011-03-03T19:48:00-05:00
-tags: ["ASP.NET", "CodePlex", "Optimization", "Sprites", "Toolkit"]
+tags: ["ASP.NET", "CodePlex", "Toolkit", "Optimization", "Sprites"]
 author: "adminKris"
 guid: "b995513d-1f3f-460f-9398-cf978e1c9ff7"
+redirect_from:
+  - /PermaLink,guid,b995513d-1f3f-460f-9398-cf978e1c9ff7.aspx/
+  - /CommentView,guid,b995513d-1f3f-460f-9398-cf978e1c9ff7.aspx/
+  - /UpdateForTheASPNETSpriteAndImageOptimizationToolkit.aspx/
+  - /2011/03/03/UpdateForTheASPNETSpriteAndImageOptimizationToolkit.aspx/
 published: true
 comments: true
 show_on_front: true

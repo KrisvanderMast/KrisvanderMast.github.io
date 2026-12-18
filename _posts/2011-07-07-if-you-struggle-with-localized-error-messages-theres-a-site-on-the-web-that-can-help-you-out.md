@@ -5,6 +5,11 @@ date: 2011-07-07T05:19:55.926069-04:00
 tags: ["Errormessages", "Localization"]
 author: "adminKris"
 guid: "53194ae1-2a73-481e-9cef-bb2450925312"
+redirect_from:
+  - /PermaLink,guid,53194ae1-2a73-481e-9cef-bb2450925312.aspx/
+  - /CommentView,guid,53194ae1-2a73-481e-9cef-bb2450925312.aspx/
+  - /IfYouStruggleWithLocalizedErrorMessagesTheresASiteOnTheWebThatCanHelpYouOut.aspx/
+  - /2011/07/07/IfYouStruggleWithLocalizedErrorMessagesTheresASiteOnTheWebThatCanHelpYouOut.aspx/
 published: true
 comments: true
 show_on_front: true

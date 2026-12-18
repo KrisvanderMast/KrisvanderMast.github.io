@@ -2,9 +2,14 @@
 layout: post
 title: "Keyboard shortcuts for Visual Studio 2005"
 date: 2007-02-04T23:03:33.662000-08:00
-tags: ["Keyboard shortcuts", "Visual Studio"]
+tags: ["Visual Studio", "Keyboard shortcuts"]
 author: "adminKris"
 guid: "d62f6337-1d72-4b30-ad6b-0853124254d7"
+redirect_from:
+  - /PermaLink,guid,d62f6337-1d72-4b30-ad6b-0853124254d7.aspx/
+  - /CommentView,guid,d62f6337-1d72-4b30-ad6b-0853124254d7.aspx/
+  - /KeyboardShortcutsForVisualStudio2005.aspx/
+  - /2007/02/04/KeyboardShortcutsForVisualStudio2005.aspx/
 published: true
 comments: true
 show_on_front: true

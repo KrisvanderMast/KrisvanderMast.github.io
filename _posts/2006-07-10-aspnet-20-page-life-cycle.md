@@ -2,9 +2,14 @@
 layout: post
 title: "ASP.NET 2.0 page life cycle"
 date: 2006-07-10T10:48:47.468000-07:00
-tags: [".NET 2.0", "ASP.NET", "ASP.NET|Page Life Cycle"]
+tags: ["ASP.NET", "ASP.NET|Page Life Cycle", ".NET 2.0"]
 author: "adminKris"
 guid: "bbeb853d-16be-4db2-8917-3b2cf4cf42b8"
+redirect_from:
+  - /PermaLink,guid,bbeb853d-16be-4db2-8917-3b2cf4cf42b8.aspx/
+  - /CommentView,guid,bbeb853d-16be-4db2-8917-3b2cf4cf42b8.aspx/
+  - /ASPNET20PageLifeCycle.aspx/
+  - /2006/07/10/ASPNET20PageLifeCycle.aspx/
 published: true
 comments: true
 show_on_front: true

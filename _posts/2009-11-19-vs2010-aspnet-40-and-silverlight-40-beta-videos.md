@@ -2,9 +2,14 @@
 layout: post
 title: "VS2010, ASP.NET 4.0 and Silverlight 4.0 beta videos"
 date: 2009-11-19T09:23:00-08:00
-tags: ["ASP.NET", "Beta", "Silverlight", "Video", "Visual Studio"]
+tags: ["ASP.NET", "Visual Studio", "Silverlight", "Video", "Beta"]
 author: "adminKris"
 guid: "4f24d2fe-3be0-4278-a6a2-e1962e5faccd"
+redirect_from:
+  - /PermaLink,guid,4f24d2fe-3be0-4278-a6a2-e1962e5faccd.aspx/
+  - /CommentView,guid,4f24d2fe-3be0-4278-a6a2-e1962e5faccd.aspx/
+  - /VS2010ASPNET40AndSilverlight40BetaVideos.aspx/
+  - /2009/11/19/VS2010ASPNET40AndSilverlight40BetaVideos.aspx/
 published: true
 comments: true
 show_on_front: true

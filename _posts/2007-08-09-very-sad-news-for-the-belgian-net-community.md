@@ -2,9 +2,14 @@
 layout: post
 title: "Very sad news for the Belgian .NET community"
 date: 2007-08-09T07:06:54-07:00
-tags: ["Community", "Microsoft", "Personal"]
+tags: ["Microsoft", "Personal", "Community"]
 author: "adminKris"
 guid: "908e0c5f-d5b8-4453-9041-88f83ccbec54"
+redirect_from:
+  - /PermaLink,guid,908e0c5f-d5b8-4453-9041-88f83ccbec54.aspx/
+  - /CommentView,guid,908e0c5f-d5b8-4453-9041-88f83ccbec54.aspx/
+  - /VerySadNewsForTheBelgianNETCommunity.aspx/
+  - /2007/08/09/VerySadNewsForTheBelgianNETCommunity.aspx/
 published: true
 comments: true
 show_on_front: true

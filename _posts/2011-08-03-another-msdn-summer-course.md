@@ -2,9 +2,14 @@
 layout: post
 title: "Another MSDN summer course"
 date: 2011-08-03T08:53:29.759332-04:00
-tags: ["Belgium", "Course", "HTML5", "Microsoft", "MSDN", "Tutorial"]
+tags: ["Microsoft", "MSDN", "Tutorial", "Belgium", "Course", "HTML5"]
 author: "adminKris"
 guid: "3305e730-f052-4b32-909f-0bc6daad39c2"
+redirect_from:
+  - /PermaLink,guid,3305e730-f052-4b32-909f-0bc6daad39c2.aspx/
+  - /CommentView,guid,3305e730-f052-4b32-909f-0bc6daad39c2.aspx/
+  - /AnotherMSDNSummerCourse.aspx/
+  - /2011/08/03/AnotherMSDNSummerCourse.aspx/
 published: true
 comments: true
 show_on_front: true

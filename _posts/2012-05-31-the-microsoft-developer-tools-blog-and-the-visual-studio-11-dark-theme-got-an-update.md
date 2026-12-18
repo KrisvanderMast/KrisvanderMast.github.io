@@ -2,9 +2,14 @@
 layout: post
 title: "The Microsoft Developer Tools Blog and the Visual Studio 11 Dark Theme got an update"
 date: 2012-05-31T04:31:44.886595-04:00
-tags: ["MSDN", "Visual Studio"]
+tags: ["Visual Studio", "MSDN"]
 author: "adminKris"
 guid: "ddf53552-c68b-442a-9d01-8bb89a86fb84"
+redirect_from:
+  - /PermaLink,guid,ddf53552-c68b-442a-9d01-8bb89a86fb84.aspx/
+  - /CommentView,guid,ddf53552-c68b-442a-9d01-8bb89a86fb84.aspx/
+  - /TheMicrosoftDeveloperToolsBlogAndTheVisualStudio11DarkThemeGotAnUpdate.aspx/
+  - /2012/05/31/TheMicrosoftDeveloperToolsBlogAndTheVisualStudio11DarkThemeGotAnUpdate.aspx/
 published: true
 comments: true
 show_on_front: true

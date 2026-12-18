@@ -2,9 +2,14 @@
 layout: post
 title: "Working with Data in ASP.NET 2.0 by Scott Mitchell"
 date: 2006-06-12T13:08:05.183000-07:00
-tags: ["Links", "ASP.NET"]
+tags: ["ASP.NET", "Links"]
 author: "adminKris"
 guid: "54007521-af0c-4bad-b8c7-4fac3b49de29"
+redirect_from:
+  - /PermaLink,guid,54007521-af0c-4bad-b8c7-4fac3b49de29.aspx/
+  - /CommentView,guid,54007521-af0c-4bad-b8c7-4fac3b49de29.aspx/
+  - /WorkingWithDataInASPNET20ByScottMitchell.aspx/
+  - /2006/06/12/WorkingWithDataInASPNET20ByScottMitchell.aspx/
 published: true
 comments: true
 show_on_front: true

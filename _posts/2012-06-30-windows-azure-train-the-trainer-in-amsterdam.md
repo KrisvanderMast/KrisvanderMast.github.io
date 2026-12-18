@@ -2,9 +2,14 @@
 layout: post
 title: "Windows Azure Train The Trainer in Amsterdam"
 date: 2012-06-30T09:35:43.322690-04:00
-tags: ["TrainTheTrainer", "WindowsAzure"]
+tags: ["Azure", "Windows Azure", "TrainTheTrainer"]
 author: "adminKris"
 guid: "c89e78aa-d5cc-46b6-9153-f2a2b4617986"
+redirect_from:
+  - /PermaLink,guid,c89e78aa-d5cc-46b6-9153-f2a2b4617986.aspx/
+  - /CommentView,guid,c89e78aa-d5cc-46b6-9153-f2a2b4617986.aspx/
+  - /WindowsAzureTrainTheTrainerInAmsterdam.aspx/
+  - /2012/06/30/WindowsAzureTrainTheTrainerInAmsterdam.aspx/
 published: true
 comments: true
 show_on_front: true

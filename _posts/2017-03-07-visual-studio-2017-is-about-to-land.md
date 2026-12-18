@@ -5,6 +5,11 @@ date: 2017-03-07T08:57:24.289305-05:00
 tags: ["Visual Studio"]
 author: "adminKris"
 guid: "5643af61-b295-4c97-893b-74c1a1d910c8"
+redirect_from:
+  - /PermaLink,guid,5643af61-b295-4c97-893b-74c1a1d910c8.aspx/
+  - /CommentView,guid,5643af61-b295-4c97-893b-74c1a1d910c8.aspx/
+  - /VisualStudio2017IsAboutToLand.aspx/
+  - /2017/03/07/VisualStudio2017IsAboutToLand.aspx/
 published: true
 comments: true
 show_on_front: true

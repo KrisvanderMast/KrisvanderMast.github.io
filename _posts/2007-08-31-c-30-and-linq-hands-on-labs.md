@@ -5,6 +5,11 @@ date: 2007-08-31T10:01:16.420375-07:00
 tags: []
 author: "adminKris"
 guid: "aadf47c3-2e06-4c49-aafb-dd2b7721f783"
+redirect_from:
+  - /PermaLink,guid,aadf47c3-2e06-4c49-aafb-dd2b7721f783.aspx/
+  - /CommentView,guid,aadf47c3-2e06-4c49-aafb-dd2b7721f783.aspx/
+  - /C30AndLINQHandsOnLabs.aspx/
+  - /2007/08/31/C30AndLINQHandsOnLabs.aspx/
 published: true
 comments: true
 show_on_front: true

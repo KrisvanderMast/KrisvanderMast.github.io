@@ -5,6 +5,11 @@ date: 2007-08-21T02:57:13.067375-07:00
 tags: ["Microsoft"]
 author: "adminKris"
 guid: "6a69d0a6-480a-411a-91ac-56b52b3c6bb2"
+redirect_from:
+  - /PermaLink,guid,6a69d0a6-480a-411a-91ac-56b52b3c6bb2.aspx/
+  - /CommentView,guid,6a69d0a6-480a-411a-91ac-56b52b3c6bb2.aspx/
+  - /MicrosoftCodenames.aspx/
+  - /2007/08/21/MicrosoftCodenames.aspx/
 published: true
 comments: true
 show_on_front: true

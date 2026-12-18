@@ -2,9 +2,14 @@
 layout: post
 title: "Whitepaper about building high performance websites"
 date: 2010-01-12T23:17:25.601375-08:00
-tags: ["Ajax", "Ajax Library", "Performance", "Whitepaper"]
+tags: ["Ajax", "Ajax Library", "Whitepaper", "Performance"]
 author: "adminKris"
 guid: "b32780ef-173b-4a69-b718-85cab53d7af2"
+redirect_from:
+  - /PermaLink,guid,b32780ef-173b-4a69-b718-85cab53d7af2.aspx/
+  - /CommentView,guid,b32780ef-173b-4a69-b718-85cab53d7af2.aspx/
+  - /WhitepaperAboutBuildingHighPerformanceWebsites.aspx/
+  - /2010/01/12/WhitepaperAboutBuildingHighPerformanceWebsites.aspx/
 published: true
 comments: true
 show_on_front: true

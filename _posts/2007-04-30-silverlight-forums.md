@@ -5,6 +5,11 @@ date: 2007-04-30T10:02:18.930000-07:00
 tags: ["Silverlight", "Forums", "Whitepaper", "Quickstarts"]
 author: "adminKris"
 guid: "240f0ac5-2391-41d0-b6a1-29360173477b"
+redirect_from:
+  - /PermaLink,guid,240f0ac5-2391-41d0-b6a1-29360173477b.aspx/
+  - /CommentView,guid,240f0ac5-2391-41d0-b6a1-29360173477b.aspx/
+  - /SilverlightForums.aspx/
+  - /2007/04/30/SilverlightForums.aspx/
 published: true
 comments: true
 show_on_front: true

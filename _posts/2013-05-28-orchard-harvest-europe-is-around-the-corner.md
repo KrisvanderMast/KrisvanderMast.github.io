@@ -5,6 +5,11 @@ date: 2013-05-28T15:16:00-04:00
 tags: ["Orchard"]
 author: "adminKris"
 guid: "81853335-4c8a-4e69-a986-a433550adc3e"
+redirect_from:
+  - /PermaLink,guid,81853335-4c8a-4e69-a986-a433550adc3e.aspx/
+  - /CommentView,guid,81853335-4c8a-4e69-a986-a433550adc3e.aspx/
+  - /OrchardHarvestEuropeIsAroundTheCorner.aspx/
+  - /2013/05/28/OrchardHarvestEuropeIsAroundTheCorner.aspx/
 published: true
 comments: true
 show_on_front: true

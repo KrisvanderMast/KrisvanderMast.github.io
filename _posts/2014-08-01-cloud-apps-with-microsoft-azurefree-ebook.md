@@ -5,6 +5,11 @@ date: 2014-08-01T06:27:02.107757-04:00
 tags: []
 author: "adminKris"
 guid: "3198275d-3187-4685-88c8-a4c331ff79b6"
+redirect_from:
+  - /PermaLink,guid,3198275d-3187-4685-88c8-a4c331ff79b6.aspx/
+  - /CommentView,guid,3198275d-3187-4685-88c8-a4c331ff79b6.aspx/
+  - /CloudAppsWithMicrosoftAzurefreeEbook.aspx/
+  - /2014/08/01/CloudAppsWithMicrosoftAzurefreeEbook.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "Some interesting links for the .NET 3.0 framework"
 date: 2006-07-31T12:01:56.577375-07:00
-tags: ["Links", ".NET 3.0", "WCF", "WCS", "WF", "WPF"]
+tags: ["Links", "WPF", "WCF", ".NET 3.0", "WF", "WCS"]
 author: "adminKris"
 guid: "0e075a45-e10e-45b3-be43-a0edc602f89b"
+redirect_from:
+  - /PermaLink,guid,0e075a45-e10e-45b3-be43-a0edc602f89b.aspx/
+  - /CommentView,guid,0e075a45-e10e-45b3-be43-a0edc602f89b.aspx/
+  - /SomeInterestingLinksForTheNET30Framework.aspx/
+  - /2006/07/31/SomeInterestingLinksForTheNET30Framework.aspx/
 published: true
 comments: true
 show_on_front: true

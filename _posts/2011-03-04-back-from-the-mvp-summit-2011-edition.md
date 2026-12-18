@@ -2,9 +2,14 @@
 layout: post
 title: "Back from the MVP summit 2011 edition"
 date: 2011-03-04T21:42:00-05:00
-tags: ["Mariners", "MVP Summit"]
+tags: ["MVP Summit", "Mariners"]
 author: "adminKris"
 guid: "d6135cba-9cef-4eac-a287-a847addbd35e"
+redirect_from:
+  - /PermaLink,guid,d6135cba-9cef-4eac-a287-a847addbd35e.aspx/
+  - /CommentView,guid,d6135cba-9cef-4eac-a287-a847addbd35e.aspx/
+  - /BackFromTheMVPSummit2011Edition.aspx/
+  - /2011/03/04/BackFromTheMVPSummit2011Edition.aspx/
 published: true
 comments: true
 show_on_front: true

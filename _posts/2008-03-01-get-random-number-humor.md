@@ -5,6 +5,11 @@ date: 2008-03-01T12:30:36.716750-08:00
 tags: ["Humor"]
 author: "adminKris"
 guid: "756d4771-5773-4594-ac3f-079955448cb5"
+redirect_from:
+  - /PermaLink,guid,756d4771-5773-4594-ac3f-079955448cb5.aspx/
+  - /CommentView,guid,756d4771-5773-4594-ac3f-079955448cb5.aspx/
+  - /GetRandomNumberHumor.aspx/
+  - /2008/03/01/GetRandomNumberHumor.aspx/
 published: true
 comments: true
 show_on_front: true

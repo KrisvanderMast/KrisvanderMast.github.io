@@ -5,6 +5,11 @@ date: 2008-05-19T12:06:05.189082-07:00
 tags: ["MSDN", "Silverlight", "WPF"]
 author: "adminKris"
 guid: "6f88db37-53b7-40b8-96a4-28ef7e04355b"
+redirect_from:
+  - /PermaLink,guid,6f88db37-53b7-40b8-96a4-28ef7e04355b.aspx/
+  - /CommentView,guid,6f88db37-53b7-40b8-96a4-28ef7e04355b.aspx/
+  - /PatientJourneyDemonstrator.aspx/
+  - /2008/05/19/PatientJourneyDemonstrator.aspx/
 published: true
 comments: true
 show_on_front: true

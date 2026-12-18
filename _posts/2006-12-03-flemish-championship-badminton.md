@@ -5,6 +5,11 @@ date: 2006-12-03T00:48:44.356000-08:00
 tags: ["Personal", "Badminton"]
 author: "adminKris"
 guid: "a4ab240f-f2f7-44c5-82a3-b7b23f929de3"
+redirect_from:
+  - /PermaLink,guid,a4ab240f-f2f7-44c5-82a3-b7b23f929de3.aspx/
+  - /CommentView,guid,a4ab240f-f2f7-44c5-82a3-b7b23f929de3.aspx/
+  - /FlemishChampionshipBadminton.aspx/
+  - /2006/12/03/FlemishChampionshipBadminton.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "Oracle on Windows Azure"
 date: 2013-09-25T04:16:03.974565-04:00
-tags: ["Azure", "Microsoft", "Oracle"]
+tags: ["Microsoft", "Azure", "Oracle"]
 author: "adminKris"
 guid: "18fab35c-62d1-487f-b848-b2c56273e4ea"
+redirect_from:
+  - /PermaLink,guid,18fab35c-62d1-487f-b848-b2c56273e4ea.aspx/
+  - /CommentView,guid,18fab35c-62d1-487f-b848-b2c56273e4ea.aspx/
+  - /OracleOnWindowsAzure.aspx/
+  - /2013/09/25/OracleOnWindowsAzure.aspx/
 published: true
 comments: true
 show_on_front: true

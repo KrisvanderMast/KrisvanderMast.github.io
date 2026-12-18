@@ -5,6 +5,11 @@ date: 2007-04-07T07:09:16.633625-07:00
 tags: ["Links", "Office", "Sharepoint"]
 author: "adminKris"
 guid: "c7c62dfe-41cc-498b-b303-88a1b9895fb6"
+redirect_from:
+  - /PermaLink,guid,c7c62dfe-41cc-498b-b303-88a1b9895fb6.aspx/
+  - /CommentView,guid,c7c62dfe-41cc-498b-b303-88a1b9895fb6.aspx/
+  - /DeveloperPostersFor2007OfficeSystem.aspx/
+  - /2007/04/07/DeveloperPostersFor2007OfficeSystem.aspx/
 published: true
 comments: true
 show_on_front: true

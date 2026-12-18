@@ -5,6 +5,11 @@ date: 2008-09-02T14:16:07.556750-07:00
 tags: ["Chrome", "Google"]
 author: "adminKris"
 guid: "9299bb20-ce88-4240-a274-f51de5849531"
+redirect_from:
+  - /PermaLink,guid,9299bb20-ce88-4240-a274-f51de5849531.aspx/
+  - /CommentView,guid,9299bb20-ce88-4240-a274-f51de5849531.aspx/
+  - /GoogleChromeMarketing.aspx/
+  - /2008/09/02/GoogleChromeMarketing.aspx/
 published: true
 comments: true
 show_on_front: true

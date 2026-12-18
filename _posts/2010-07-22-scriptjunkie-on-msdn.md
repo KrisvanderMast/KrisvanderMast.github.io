@@ -2,9 +2,14 @@
 layout: post
 title: "Scriptjunkie on MSDN"
 date: 2010-07-22T13:58:58.220667-04:00
-tags: ["CSS", "HTML", "Javascript", "MSDN", "scriptjunkie"]
+tags: ["MSDN", "Javascript", "CSS", "HTML", "scriptjunkie"]
 author: "adminKris"
 guid: "5d2473cd-29f1-4ee7-8eca-8fcce809509c"
+redirect_from:
+  - /PermaLink,guid,5d2473cd-29f1-4ee7-8eca-8fcce809509c.aspx/
+  - /CommentView,guid,5d2473cd-29f1-4ee7-8eca-8fcce809509c.aspx/
+  - /ScriptjunkieOnMSDN.aspx/
+  - /2010/07/22/ScriptjunkieOnMSDN.aspx/
 published: true
 comments: true
 show_on_front: true

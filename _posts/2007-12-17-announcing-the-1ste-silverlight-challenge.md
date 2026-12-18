@@ -5,6 +5,11 @@ date: 2007-12-17T13:46:08.315573-08:00
 tags: ["Links", "Silverlight"]
 author: "adminKris"
 guid: "a482594a-9c76-4a93-8c6d-c004d5217079"
+redirect_from:
+  - /PermaLink,guid,a482594a-9c76-4a93-8c6d-c004d5217079.aspx/
+  - /CommentView,guid,a482594a-9c76-4a93-8c6d-c004d5217079.aspx/
+  - /AnnouncingThe1steSilverlightChallenge.aspx/
+  - /2007/12/17/AnnouncingThe1steSilverlightChallenge.aspx/
 published: true
 comments: true
 show_on_front: true

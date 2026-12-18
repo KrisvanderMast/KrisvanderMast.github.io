@@ -2,9 +2,14 @@
 layout: post
 title: "IIS tutorials for ASP.NET"
 date: 2009-03-17T04:44:05.972625-07:00
-tags: ["ASP.NET", "IIS", "Learn", "Tutorial"]
+tags: ["ASP.NET", "Tutorial", "IIS", "Learn"]
 author: "adminKris"
 guid: "bba6eceb-ed73-4ce0-bc95-859411b57c45"
+redirect_from:
+  - /PermaLink,guid,bba6eceb-ed73-4ce0-bc95-859411b57c45.aspx/
+  - /CommentView,guid,bba6eceb-ed73-4ce0-bc95-859411b57c45.aspx/
+  - /IISTutorialsForASPNET.aspx/
+  - /2009/03/17/IISTutorialsForASPNET.aspx/
 published: true
 comments: true
 show_on_front: true

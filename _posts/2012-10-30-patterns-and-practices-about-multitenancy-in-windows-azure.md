@@ -2,9 +2,14 @@
 layout: post
 title: "Patterns and Practices about multitenancy in Windows Azure"
 date: 2012-10-30T12:08:00-04:00
-tags: ["Multitenancy", "Patterns and Practices", "Windows Azure"]
+tags: ["Azure", "Windows Azure", "Patterns and Practices", "Multitenancy"]
 author: "adminKris"
 guid: "b08acb32-9c5e-4270-b742-d62178a46d60"
+redirect_from:
+  - /PermaLink,guid,b08acb32-9c5e-4270-b742-d62178a46d60.aspx/
+  - /CommentView,guid,b08acb32-9c5e-4270-b742-d62178a46d60.aspx/
+  - /PatternsAndPracticesAboutMultitenancyInWindowsAzure.aspx/
+  - /2012/10/30/PatternsAndPracticesAboutMultitenancyInWindowsAzure.aspx/
 published: true
 comments: true
 show_on_front: true

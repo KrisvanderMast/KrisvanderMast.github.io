@@ -5,6 +5,11 @@ date: 2007-04-01T04:32:55.336000-07:00
 tags: ["Personal", "MVP"]
 author: "adminKris"
 guid: "0b257fcd-13eb-4828-bc06-b0cc4e801b96"
+redirect_from:
+  - /PermaLink,guid,0b257fcd-13eb-4828-bc06-b0cc4e801b96.aspx/
+  - /CommentView,guid,0b257fcd-13eb-4828-bc06-b0cc4e801b96.aspx/
+  - /WoohooImAnMVP.aspx/
+  - /2007/04/01/WoohooImAnMVP.aspx/
 published: true
 comments: true
 show_on_front: true

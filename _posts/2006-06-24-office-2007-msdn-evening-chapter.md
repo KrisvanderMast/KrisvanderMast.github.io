@@ -2,9 +2,14 @@
 layout: post
 title: "Office 2007 MSDN evening chapter"
 date: 2006-06-24T10:30:22.075250-07:00
-tags: ["Office", "MSDN"]
+tags: ["MSDN", "Office"]
 author: "adminKris"
 guid: "99f2a1aa-57ce-45e0-8a13-2ebe5c3990c1"
+redirect_from:
+  - /PermaLink,guid,99f2a1aa-57ce-45e0-8a13-2ebe5c3990c1.aspx/
+  - /CommentView,guid,99f2a1aa-57ce-45e0-8a13-2ebe5c3990c1.aspx/
+  - /Office2007MSDNEveningChapter.aspx/
+  - /2006/06/24/Office2007MSDNEveningChapter.aspx/
 published: true
 comments: true
 show_on_front: true

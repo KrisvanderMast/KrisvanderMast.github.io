@@ -5,6 +5,11 @@ date: 2007-05-27T01:46:38.368000-07:00
 tags: ["ASP.NET", "SQL Server"]
 author: "adminKris"
 guid: "4839905e-e475-4204-9fb4-b5eebe30335f"
+redirect_from:
+  - /PermaLink,guid,4839905e-e475-4204-9fb4-b5eebe30335f.aspx/
+  - /CommentView,guid,4839905e-e475-4204-9fb4-b5eebe30335f.aspx/
+  - /CreateMembershipTablesInAnotherDatabaseThanTheStandardAspnetdbmdf.aspx/
+  - /2007/05/27/CreateMembershipTablesInAnotherDatabaseThanTheStandardAspnetdbmdf.aspx/
 published: true
 comments: true
 show_on_front: true

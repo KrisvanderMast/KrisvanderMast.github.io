@@ -2,9 +2,14 @@
 layout: post
 title: "Powershell analyser"
 date: 2007-07-08T01:02:30.452375-07:00
-tags: ["Powershell", "Tools"]
+tags: ["Tools", "Powershell"]
 author: "adminKris"
 guid: "0304561e-ac63-46df-98ad-9b7a8e946478"
+redirect_from:
+  - /PermaLink,guid,0304561e-ac63-46df-98ad-9b7a8e946478.aspx/
+  - /CommentView,guid,0304561e-ac63-46df-98ad-9b7a8e946478.aspx/
+  - /PowershellAnalyser.aspx/
+  - /2007/07/08/PowershellAnalyser.aspx/
 published: true
 comments: true
 show_on_front: true

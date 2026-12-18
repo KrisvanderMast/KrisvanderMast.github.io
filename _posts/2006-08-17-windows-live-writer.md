@@ -2,9 +2,14 @@
 layout: post
 title: "Windows Live Writer"
 date: 2006-08-17T10:24:39.609302-07:00
-tags: ["dasBlog", "Tools"]
+tags: ["Tools", "dasBlog"]
 author: "adminKris"
 guid: "f8347268-900f-44a6-ba33-36d3b9e9f44c"
+redirect_from:
+  - /PermaLink,guid,f8347268-900f-44a6-ba33-36d3b9e9f44c.aspx/
+  - /CommentView,guid,f8347268-900f-44a6-ba33-36d3b9e9f44c.aspx/
+  - /WindowsLiveWriter.aspx/
+  - /2006/08/17/WindowsLiveWriter.aspx/
 published: true
 comments: true
 show_on_front: true

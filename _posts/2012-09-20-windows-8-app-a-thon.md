@@ -2,9 +2,14 @@
 layout: post
 title: "Windows 8 app-a-thon"
 date: 2012-09-20T08:56:00-04:00
-tags: ["app-a-thon", "Windows8"]
+tags: ["Windows 8", "app-a-thon"]
 author: "adminKris"
 guid: "ecf21d4f-fe3d-4b94-8404-b2b4bfc3b2c2"
+redirect_from:
+  - /PermaLink,guid,ecf21d4f-fe3d-4b94-8404-b2b4bfc3b2c2.aspx/
+  - /CommentView,guid,ecf21d4f-fe3d-4b94-8404-b2b4bfc3b2c2.aspx/
+  - /Windows8Appathon.aspx/
+  - /2012/09/20/Windows8Appathon.aspx/
 published: true
 comments: true
 show_on_front: true

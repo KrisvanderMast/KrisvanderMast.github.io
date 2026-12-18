@@ -2,9 +2,14 @@
 layout: post
 title: "Getting ready for the MVP Summit 2008 edition"
 date: 2008-04-12T10:45:28.970000-07:00
-tags: ["Microsoft", "Seattle", "MVP Summit"]
+tags: ["Microsoft", "MVP Summit", "Seattle"]
 author: "adminKris"
 guid: "bd108ed6-6346-42f4-93fd-b58d04d05450"
+redirect_from:
+  - /PermaLink,guid,bd108ed6-6346-42f4-93fd-b58d04d05450.aspx/
+  - /CommentView,guid,bd108ed6-6346-42f4-93fd-b58d04d05450.aspx/
+  - /GettingReadyForTheMVPSummit2008Edition.aspx/
+  - /2008/04/12/GettingReadyForTheMVPSummit2008Edition.aspx/
 published: true
 comments: true
 show_on_front: true

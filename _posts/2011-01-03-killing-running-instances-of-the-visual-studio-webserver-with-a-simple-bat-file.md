@@ -2,9 +2,14 @@
 layout: post
 title: "Killing running instances of the Visual Studio webserver with a simple bat file"
 date: 2011-01-03T16:42:53.995217-05:00
-tags: ["Cassini", "Technet", "Tools"]
+tags: ["Tools", "Cassini", "Technet"]
 author: "adminKris"
 guid: "efe4378d-3402-46cc-9034-1ddfc1b31f30"
+redirect_from:
+  - /PermaLink,guid,efe4378d-3402-46cc-9034-1ddfc1b31f30.aspx/
+  - /CommentView,guid,efe4378d-3402-46cc-9034-1ddfc1b31f30.aspx/
+  - /KillingRunningInstancesOfTheVisualStudioWebserverWithASimpleBatFile.aspx/
+  - /2011/01/03/KillingRunningInstancesOfTheVisualStudioWebserverWithASimpleBatFile.aspx/
 published: true
 comments: true
 show_on_front: true

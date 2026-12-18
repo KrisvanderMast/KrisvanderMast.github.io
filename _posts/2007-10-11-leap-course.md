@@ -5,6 +5,11 @@ date: 2007-10-11T13:24:28.575500-07:00
 tags: ["Microsoft", "SOA", "LEAP"]
 author: "adminKris"
 guid: "0fb13183-32ea-4b5e-a44a-1a4b452ac47f"
+redirect_from:
+  - /PermaLink,guid,0fb13183-32ea-4b5e-a44a-1a4b452ac47f.aspx/
+  - /CommentView,guid,0fb13183-32ea-4b5e-a44a-1a4b452ac47f.aspx/
+  - /LEAPCourse.aspx/
+  - /2007/10/11/LEAPCourse.aspx/
 published: true
 comments: true
 show_on_front: true

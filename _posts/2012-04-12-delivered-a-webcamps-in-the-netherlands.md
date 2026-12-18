@@ -5,6 +5,11 @@ date: 2012-04-12T16:58:59.004351-04:00
 tags: ["Microsoft", "Webcamps"]
 author: "adminKris"
 guid: "b454b5e9-c1af-4b40-b8b3-a8e5c9e98fe9"
+redirect_from:
+  - /PermaLink,guid,b454b5e9-c1af-4b40-b8b3-a8e5c9e98fe9.aspx/
+  - /CommentView,guid,b454b5e9-c1af-4b40-b8b3-a8e5c9e98fe9.aspx/
+  - /DeliveredAWebCampsInTheNetherlands.aspx/
+  - /2012/04/12/DeliveredAWebCampsInTheNetherlands.aspx/
 published: true
 comments: true
 show_on_front: true

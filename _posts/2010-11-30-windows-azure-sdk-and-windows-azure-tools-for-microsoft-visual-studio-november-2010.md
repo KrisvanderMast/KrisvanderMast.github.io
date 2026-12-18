@@ -2,9 +2,14 @@
 layout: post
 title: "Windows Azure SDK and Windows Azure Tools for Microsoft Visual Studio (November 2010)"
 date: 2010-11-30T15:11:45.025209-05:00
-tags: ["Azure", "SDK", "Visual Studio 2010"]
+tags: ["Azure", "Visual Studio 2010", "SDK"]
 author: "adminKris"
 guid: "da6fea2a-95dc-4721-ae14-b81362ddece8"
+redirect_from:
+  - /PermaLink,guid,da6fea2a-95dc-4721-ae14-b81362ddece8.aspx/
+  - /CommentView,guid,da6fea2a-95dc-4721-ae14-b81362ddece8.aspx/
+  - /WindowsAzureSDKAndWindowsAzureToolsForMicrosoftVisualStudioNovember2010.aspx/
+  - /2010/11/30/WindowsAzureSDKAndWindowsAzureToolsForMicrosoftVisualStudioNovember2010.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2017-03-30T07:31:55.035772-04:00
 tags: ["Azure"]
 author: "adminKris"
 guid: "054ab966-85c3-44ed-9972-ef644b6fc5e1"
+redirect_from:
+  - /PermaLink,guid,054ab966-85c3-44ed-9972-ef644b6fc5e1.aspx/
+  - /CommentView,guid,054ab966-85c3-44ed-9972-ef644b6fc5e1.aspx/
+  - /FreeAzureTrainingCourses.aspx/
+  - /2017/03/30/FreeAzureTrainingCourses.aspx/
 published: true
 comments: true
 show_on_front: true

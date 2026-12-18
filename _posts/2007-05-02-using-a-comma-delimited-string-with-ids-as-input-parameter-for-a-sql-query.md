@@ -2,9 +2,14 @@
 layout: post
 title: "Using a comma delimited string with id's as input parameter for a SQL query"
 date: 2007-05-02T11:06:40.211000-07:00
-tags: ["ASP.NET|Grid controls", "SQL Server", "T-SQL"]
+tags: ["SQL Server", "ASP.NET|Grid controls", "T-SQL"]
 author: "adminKris"
 guid: "2a15f9d4-dd4d-4a98-b63e-10aa5241b83f"
+redirect_from:
+  - /PermaLink,guid,2a15f9d4-dd4d-4a98-b63e-10aa5241b83f.aspx/
+  - /CommentView,guid,2a15f9d4-dd4d-4a98-b63e-10aa5241b83f.aspx/
+  - /UsingACommaDelimitedStringWithIdsAsInputParameterForASQLQuery.aspx/
+  - /2007/05/02/UsingACommaDelimitedStringWithIdsAsInputParameterForASQLQuery.aspx/
 published: true
 comments: true
 show_on_front: true

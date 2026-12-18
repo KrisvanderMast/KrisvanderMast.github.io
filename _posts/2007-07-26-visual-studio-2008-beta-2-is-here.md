@@ -5,6 +5,11 @@ date: 2007-07-26T14:01:11.874250-07:00
 tags: ["Visual Studio"]
 author: "adminKris"
 guid: "dbe6d9bc-6082-460f-851c-f3b6497eaeeb"
+redirect_from:
+  - /PermaLink,guid,dbe6d9bc-6082-460f-851c-f3b6497eaeeb.aspx/
+  - /CommentView,guid,dbe6d9bc-6082-460f-851c-f3b6497eaeeb.aspx/
+  - /VisualStudio2008Beta2IsHere.aspx/
+  - /2007/07/26/VisualStudio2008Beta2IsHere.aspx/
 published: true
 comments: true
 show_on_front: true

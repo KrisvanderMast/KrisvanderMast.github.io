@@ -2,9 +2,14 @@
 layout: post
 title: "What to do on a Saturday: Global Windows Azure Bootcamp presentation and Ingress Recursion"
 date: 2014-03-30T11:42:12.094924-04:00
-tags: ["brussels", "Enlightened", "genk", "GWAB", "Ingress"]
+tags: ["Ingress", "brussels", "Enlightened", "genk", "GWAB"]
 author: "adminKris"
 guid: "be8a08c8-0be9-4bd6-a951-c7556d349de2"
+redirect_from:
+  - /PermaLink,guid,be8a08c8-0be9-4bd6-a951-c7556d349de2.aspx/
+  - /CommentView,guid,be8a08c8-0be9-4bd6-a951-c7556d349de2.aspx/
+  - /WhatToDoOnASaturdayGlobalWindowsAzureBootcampPresentationAndIngressRecursion.aspx/
+  - /2014/03/30/WhatToDoOnASaturdayGlobalWindowsAzureBootcampPresentationAndIngressRecursion.aspx/
 published: true
 comments: true
 show_on_front: true

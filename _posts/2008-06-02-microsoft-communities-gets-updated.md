@@ -2,9 +2,14 @@
 layout: post
 title: "Microsoft communities gets updated"
 date: 2008-06-02T04:32:24.047000-07:00
-tags: ["Community", "Links"]
+tags: ["Links", "Community"]
 author: "adminKris"
 guid: "dba0ac48-ad98-444e-80ea-75c3979a7d02"
+redirect_from:
+  - /PermaLink,guid,dba0ac48-ad98-444e-80ea-75c3979a7d02.aspx/
+  - /CommentView,guid,dba0ac48-ad98-444e-80ea-75c3979a7d02.aspx/
+  - /MicrosoftCommunitiesGetsUpdated.aspx/
+  - /2008/06/02/MicrosoftCommunitiesGetsUpdated.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -38,9 +38,9 @@ def md5(path: Path) -> str:
 
 
 def dasblog_slug(title: str) -> str:
-    """dasBlog permalink title: words capitalised, everything non alphanumeric removed."""
-    words = re.split(r"[^0-9A-Za-z]+", title)
-    return "".join(w[:1].upper() + w[1:] for w in words if w)
+    """dasBlog permalink title: split on whitespace, drop every non-alphanumeric character, capitalise the first letter of each word."""
+    words = [w for w in ("".join(ch for ch in w if ch.isalnum() and ch.isascii()) for w in title.split()) if w]
+    return "".join(w if i == 0 else w[:1].upper() + w[1:] for i, w in enumerate(words))
 
 
 def load_sitemap_urls():

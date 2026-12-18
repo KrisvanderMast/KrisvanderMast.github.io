@@ -5,6 +5,11 @@ date: 2006-10-22T06:22:30.075000-07:00
 tags: ["SQL Server"]
 author: "adminKris"
 guid: "5ae20a90-c308-45cb-ad7f-52dec3748976"
+redirect_from:
+  - /PermaLink,guid,5ae20a90-c308-45cb-ad7f-52dec3748976.aspx/
+  - /CommentView,guid,5ae20a90-c308-45cb-ad7f-52dec3748976.aspx/
+  - /MaximumNumberOfCharactersDisplayedInEachColumn.aspx/
+  - /2006/10/22/MaximumNumberOfCharactersDisplayedInEachColumn.aspx/
 published: true
 comments: true
 show_on_front: true

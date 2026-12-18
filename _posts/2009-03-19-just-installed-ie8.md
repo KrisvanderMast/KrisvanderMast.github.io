@@ -2,9 +2,14 @@
 layout: post
 title: "Just installed IE8"
 date: 2009-03-19T10:30:29.238250-07:00
-tags: ["Downloads", "IE", "Microsoft"]
+tags: ["Microsoft", "IE", "Downloads"]
 author: "adminKris"
 guid: "55e64e25-006d-4b34-83ac-38074aa02323"
+redirect_from:
+  - /PermaLink,guid,55e64e25-006d-4b34-83ac-38074aa02323.aspx/
+  - /CommentView,guid,55e64e25-006d-4b34-83ac-38074aa02323.aspx/
+  - /JustInstalledIE8.aspx/
+  - /2009/03/19/JustInstalledIE8.aspx/
 published: true
 comments: true
 show_on_front: true

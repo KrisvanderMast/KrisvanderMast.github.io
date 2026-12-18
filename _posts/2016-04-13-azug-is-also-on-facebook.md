@@ -2,9 +2,14 @@
 layout: post
 title: "AZUG is also on Facebook"
 date: 2016-04-13T19:37:00-04:00
-tags: ["Azug", "Community", "Facebook"]
+tags: ["Community", "Azug", "Facebook"]
 author: "adminKris"
 guid: "7b6179f5-8af1-46e7-ac2c-946486ff34f4"
+redirect_from:
+  - /PermaLink,guid,7b6179f5-8af1-46e7-ac2c-946486ff34f4.aspx/
+  - /CommentView,guid,7b6179f5-8af1-46e7-ac2c-946486ff34f4.aspx/
+  - /AZUGIsAlsoOnFacebook.aspx/
+  - /2016/04/13/AZUGIsAlsoOnFacebook.aspx/
 published: true
 comments: true
 show_on_front: true

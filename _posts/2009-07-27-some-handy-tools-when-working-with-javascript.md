@@ -2,9 +2,14 @@
 layout: post
 title: "Some handy tools when working with javascript"
 date: 2009-07-27T01:16:03.550798-07:00
-tags: ["Javascript", "Links", "Tools", "Webdesign", "Webdevelopment"]
+tags: ["Links", "Tools", "Javascript", "Webdesign", "Webdevelopment"]
 author: "adminKris"
 guid: "e7e085c6-7706-4479-87f5-4afe521072e5"
+redirect_from:
+  - /PermaLink,guid,e7e085c6-7706-4479-87f5-4afe521072e5.aspx/
+  - /CommentView,guid,e7e085c6-7706-4479-87f5-4afe521072e5.aspx/
+  - /SomeHandyToolsWhenWorkingWithJavascript.aspx/
+  - /2009/07/27/SomeHandyToolsWhenWorkingWithJavascript.aspx/
 published: true
 comments: true
 show_on_front: true

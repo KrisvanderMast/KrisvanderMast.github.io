@@ -2,9 +2,14 @@
 layout: post
 title: "Find out which version of node.js currently runs on Windows Azure Web Sites"
 date: 2012-10-02T15:08:04.192677-04:00
-tags: ["node.js", "Windows Azure Web Sites"]
+tags: ["Azure", "Windows Azure Web Sites", "node.js"]
 author: "adminKris"
 guid: "50d60d6b-8d3f-43c4-b7a0-4ca96c92c58f"
+redirect_from:
+  - /PermaLink,guid,50d60d6b-8d3f-43c4-b7a0-4ca96c92c58f.aspx/
+  - /CommentView,guid,50d60d6b-8d3f-43c4-b7a0-4ca96c92c58f.aspx/
+  - /FindOutWhichVersionOfNodejsCurrentlyRunsOnWindowsAzureWebSites.aspx/
+  - /2012/10/02/FindOutWhichVersionOfNodejsCurrentlyRunsOnWindowsAzureWebSites.aspx/
 published: true
 comments: true
 show_on_front: true

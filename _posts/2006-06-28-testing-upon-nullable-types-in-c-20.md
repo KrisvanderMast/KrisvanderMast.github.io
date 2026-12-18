@@ -5,6 +5,11 @@ date: 2006-06-28T12:59:22.437000-07:00
 tags: [".NET 2.0"]
 author: "adminKris"
 guid: "cd198e55-67a4-4e60-b8a9-91f72915197c"
+redirect_from:
+  - /PermaLink,guid,cd198e55-67a4-4e60-b8a9-91f72915197c.aspx/
+  - /CommentView,guid,cd198e55-67a4-4e60-b8a9-91f72915197c.aspx/
+  - /TestingUponNullableTypesInC20.aspx/
+  - /2006/06/28/TestingUponNullableTypesInC20.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2007-03-29T13:04:31.731671-07:00
 tags: ["Dev Days"]
 author: "adminKris"
 guid: "1a0e6590-e4e5-4832-ad7b-80957c7500bd"
+redirect_from:
+  - /PermaLink,guid,1a0e6590-e4e5-4832-ad7b-80957c7500bd.aspx/
+  - /CommentView,guid,1a0e6590-e4e5-4832-ad7b-80957c7500bd.aspx/
+  - /DevAmpITProDaysBelgium2007SecondDay.aspx/
+  - /2007/03/29/DevAmpITProDaysBelgium2007SecondDay.aspx/
 published: true
 comments: true
 show_on_front: true

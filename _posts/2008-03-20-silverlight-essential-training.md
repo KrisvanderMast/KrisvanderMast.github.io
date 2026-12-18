@@ -5,6 +5,11 @@ date: 2008-03-20T05:14:17.995625-07:00
 tags: ["Silverlight", "Webcast"]
 author: "adminKris"
 guid: "07cbf86d-af3f-4a52-9187-5b297925c89c"
+redirect_from:
+  - /PermaLink,guid,07cbf86d-af3f-4a52-9187-5b297925c89c.aspx/
+  - /CommentView,guid,07cbf86d-af3f-4a52-9187-5b297925c89c.aspx/
+  - /SilverlightEssentialTraining.aspx/
+  - /2008/03/20/SilverlightEssentialTraining.aspx/
 published: true
 comments: true
 show_on_front: true

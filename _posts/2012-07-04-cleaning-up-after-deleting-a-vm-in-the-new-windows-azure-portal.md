@@ -2,9 +2,14 @@
 layout: post
 title: "Cleaning up after deleting a VM in the new Windows Azure portal"
 date: 2012-07-04T14:28:37.735797-04:00
-tags: ["Errormessages", "Storage", "WindowsAzure"]
+tags: ["Azure", "Windows Azure", "Errormessages", "Storage"]
 author: "adminKris"
 guid: "373fddd4-fa1c-4943-b2aa-bf9dcb215d47"
+redirect_from:
+  - /PermaLink,guid,373fddd4-fa1c-4943-b2aa-bf9dcb215d47.aspx/
+  - /CommentView,guid,373fddd4-fa1c-4943-b2aa-bf9dcb215d47.aspx/
+  - /CleaningUpAfterDeletingAVMInTheNewWindowsAzurePortal.aspx/
+  - /2012/07/04/CleaningUpAfterDeletingAVMInTheNewWindowsAzurePortal.aspx/
 published: true
 comments: true
 show_on_front: true

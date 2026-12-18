@@ -2,9 +2,14 @@
 layout: post
 title: "Excel keyboard shortcuts"
 date: 2007-07-05T02:22:10.389875-07:00
-tags: ["Excel", "Keyboard shortcuts"]
+tags: ["Keyboard shortcuts", "Excel"]
 author: "adminKris"
 guid: "82536cc0-b58d-4849-80dc-264fb351869f"
+redirect_from:
+  - /PermaLink,guid,82536cc0-b58d-4849-80dc-264fb351869f.aspx/
+  - /CommentView,guid,82536cc0-b58d-4849-80dc-264fb351869f.aspx/
+  - /ExcelKeyboardShortcuts.aspx/
+  - /2007/07/05/ExcelKeyboardShortcuts.aspx/
 published: true
 comments: true
 show_on_front: true

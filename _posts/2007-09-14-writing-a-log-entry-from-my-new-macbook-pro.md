@@ -5,6 +5,11 @@ date: 2007-09-14T15:38:11.622000-07:00
 tags: []
 author: "adminKris"
 guid: "5745ddfd-a85b-438b-89ea-bff0a0a6c15b"
+redirect_from:
+  - /PermaLink,guid,5745ddfd-a85b-438b-89ea-bff0a0a6c15b.aspx/
+  - /CommentView,guid,5745ddfd-a85b-438b-89ea-bff0a0a6c15b.aspx/
+  - /WritingALogEntryFromMyNewMacBookPro.aspx/
+  - /2007/09/14/WritingALogEntryFromMyNewMacBookPro.aspx/
 published: true
 comments: true
 show_on_front: true

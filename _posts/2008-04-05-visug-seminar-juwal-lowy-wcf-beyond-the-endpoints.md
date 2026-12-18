@@ -2,9 +2,14 @@
 layout: post
 title: "Visug seminar: Juwal Lowy: WCF beyond the endpoints"
 date: 2008-04-05T05:12:25.461000-07:00
-tags: ["IDesign", "Presentation", "Visug", "WCF"]
+tags: ["Presentation", "Visug", "WCF", "IDesign"]
 author: "adminKris"
 guid: "43285d57-bcd2-4583-84cd-926331aa5440"
+redirect_from:
+  - /PermaLink,guid,43285d57-bcd2-4583-84cd-926331aa5440.aspx/
+  - /CommentView,guid,43285d57-bcd2-4583-84cd-926331aa5440.aspx/
+  - /VisugSeminarJuwalLowyWCFBeyondTheEndpoints.aspx/
+  - /2008/04/05/VisugSeminarJuwalLowyWCFBeyondTheEndpoints.aspx/
 published: true
 comments: true
 show_on_front: true

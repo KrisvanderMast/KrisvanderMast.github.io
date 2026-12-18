@@ -5,6 +5,11 @@ date: 2006-12-22T07:08:38.873000-08:00
 tags: ["Personal", "Visug"]
 author: "adminKris"
 guid: "91136578-8a25-4a73-ae5c-931daf77c1b8"
+redirect_from:
+  - /PermaLink,guid,91136578-8a25-4a73-ae5c-931daf77c1b8.aspx/
+  - /CommentView,guid,91136578-8a25-4a73-ae5c-931daf77c1b8.aspx/
+  - /VISUGGeekDinner.aspx/
+  - /2006/12/22/VISUGGeekDinner.aspx/
 published: true
 comments: true
 show_on_front: true

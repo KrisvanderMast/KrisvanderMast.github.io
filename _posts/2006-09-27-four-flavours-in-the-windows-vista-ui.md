@@ -5,6 +5,11 @@ date: 2006-09-27T02:15:26.804375-07:00
 tags: ["Vista"]
 author: "adminKris"
 guid: "c6f38760-e1cc-476b-a876-5066628804ba"
+redirect_from:
+  - /PermaLink,guid,c6f38760-e1cc-476b-a876-5066628804ba.aspx/
+  - /CommentView,guid,c6f38760-e1cc-476b-a876-5066628804ba.aspx/
+  - /FourFlavoursInTheWindowsVistaUI.aspx/
+  - /2006/09/27/FourFlavoursInTheWindowsVistaUI.aspx/
 published: true
 comments: true
 show_on_front: true

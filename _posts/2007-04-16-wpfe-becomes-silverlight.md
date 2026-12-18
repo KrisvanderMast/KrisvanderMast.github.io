@@ -5,6 +5,11 @@ date: 2007-04-16T11:07:27.727000-07:00
 tags: ["Silverlight"]
 author: "adminKris"
 guid: "5cfbe743-6d13-40f4-9b31-ac165c519797"
+redirect_from:
+  - /PermaLink,guid,5cfbe743-6d13-40f4-9b31-ac165c519797.aspx/
+  - /CommentView,guid,5cfbe743-6d13-40f4-9b31-ac165c519797.aspx/
+  - /WPFeBecomesSilverlight.aspx/
+  - /2007/04/16/WPFeBecomesSilverlight.aspx/
 published: true
 comments: true
 show_on_front: true

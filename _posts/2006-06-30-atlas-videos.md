@@ -5,6 +5,11 @@ date: 2006-06-30T12:29:27.552000-07:00
 tags: ["ASP.NET", "ASP.NET|Atlas"]
 author: "adminKris"
 guid: "6eb4160a-1aa1-4b51-9ab6-333547529e57"
+redirect_from:
+  - /PermaLink,guid,6eb4160a-1aa1-4b51-9ab6-333547529e57.aspx/
+  - /CommentView,guid,6eb4160a-1aa1-4b51-9ab6-333547529e57.aspx/
+  - /AtlasVideos.aspx/
+  - /2006/06/30/AtlasVideos.aspx/
 published: true
 comments: true
 show_on_front: true

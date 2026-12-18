@@ -2,9 +2,14 @@
 layout: post
 title: "Guidance on Differences Between WPF and Silverlight"
 date: 2009-07-14T04:00:24.131000-07:00
-tags: ["CodePlex", "Silverlight", "Whitepaper", "WPF"]
+tags: ["Silverlight", "WPF", "CodePlex", "Whitepaper"]
 author: "adminKris"
 guid: "1e6f83ce-ac63-4ddd-aaf1-b70457c0657c"
+redirect_from:
+  - /PermaLink,guid,1e6f83ce-ac63-4ddd-aaf1-b70457c0657c.aspx/
+  - /CommentView,guid,1e6f83ce-ac63-4ddd-aaf1-b70457c0657c.aspx/
+  - /GuidanceOnDifferencesBetweenWPFAndSilverlight.aspx/
+  - /2009/07/14/GuidanceOnDifferencesBetweenWPFAndSilverlight.aspx/
 published: true
 comments: true
 show_on_front: true

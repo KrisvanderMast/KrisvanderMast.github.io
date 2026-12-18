@@ -5,6 +5,11 @@ date: 2012-04-01T11:14:04.215137-04:00
 tags: ["Microsoft", "MVP"]
 author: "adminKris"
 guid: "650ff79c-4a9b-4e37-bbc3-57f429930754"
+redirect_from:
+  - /PermaLink,guid,650ff79c-4a9b-4e37-bbc3-57f429930754.aspx/
+  - /CommentView,guid,650ff79c-4a9b-4e37-bbc3-57f429930754.aspx/
+  - /IFoundMyMVPRenewalInMyMailbox.aspx/
+  - /2012/04/01/IFoundMyMVPRenewalInMyMailbox.aspx/
 published: true
 comments: true
 show_on_front: true

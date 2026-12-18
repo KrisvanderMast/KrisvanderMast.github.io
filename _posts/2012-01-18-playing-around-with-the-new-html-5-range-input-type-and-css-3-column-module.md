@@ -2,9 +2,14 @@
 layout: post
 title: "Playing around with the new HTML 5 range input type and CSS 3 column module"
 date: 2012-01-18T07:41:22.705697-05:00
-tags: ["CSS3", "HTML5", "range"]
+tags: ["HTML5", "CSS3", "range"]
 author: "adminKris"
 guid: "1c3adb39-ef82-4c62-83a6-f193179858c5"
+redirect_from:
+  - /PermaLink,guid,1c3adb39-ef82-4c62-83a6-f193179858c5.aspx/
+  - /CommentView,guid,1c3adb39-ef82-4c62-83a6-f193179858c5.aspx/
+  - /PlayingAroundWithTheNewHTML5RangeInputTypeAndCSS3ColumnModule.aspx/
+  - /2012/01/18/PlayingAroundWithTheNewHTML5RangeInputTypeAndCSS3ColumnModule.aspx/
 published: true
 comments: true
 show_on_front: true

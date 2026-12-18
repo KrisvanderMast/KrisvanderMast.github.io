@@ -5,6 +5,11 @@ date: 2006-06-19T13:07:37.880125-07:00
 tags: ["VS.NET"]
 author: "adminKris"
 guid: "d60c5f78-70c2-4725-bfba-4670990375e6"
+redirect_from:
+  - /PermaLink,guid,d60c5f78-70c2-4725-bfba-4670990375e6.aspx/
+  - /CommentView,guid,d60c5f78-70c2-4725-bfba-4670990375e6.aspx/
+  - /TrackingItemsInSolutionExplorer.aspx/
+  - /2006/06/19/TrackingItemsInSolutionExplorer.aspx/
 published: true
 comments: true
 show_on_front: true

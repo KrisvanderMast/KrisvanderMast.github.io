@@ -5,6 +5,11 @@ date: 2006-10-02T12:44:12.297000-07:00
 tags: [".NET 3.0", "WF"]
 author: "adminKris"
 guid: "91e06b8e-5d65-4489-b6e5-9477524e1f86"
+redirect_from:
+  - /PermaLink,guid,91e06b8e-5d65-4489-b6e5-9477524e1f86.aspx/
+  - /CommentView,guid,91e06b8e-5d65-4489-b6e5-9477524e1f86.aspx/
+  - /ArticleAboutStateMachineWorkflowsInMicrosoftWF.aspx/
+  - /2006/10/02/ArticleAboutStateMachineWorkflowsInMicrosoftWF.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2007-06-25T07:50:18.889875-07:00
 tags: ["Links", "Silverlight", "Tutorial", "WPF"]
 author: "adminKris"
 guid: "776f4fd6-5b49-47a0-98ef-e475e892735c"
+redirect_from:
+  - /PermaLink,guid,776f4fd6-5b49-47a0-98ef-e475e892735c.aspx/
+  - /CommentView,guid,776f4fd6-5b49-47a0-98ef-e475e892735c.aspx/
+  - /NibblesAmpNuggets.aspx/
+  - /2007/06/25/NibblesAmpNuggets.aspx/
 published: true
 comments: true
 show_on_front: true

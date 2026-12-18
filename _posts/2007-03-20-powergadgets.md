@@ -2,9 +2,14 @@
 layout: post
 title: "Powergadgets"
 date: 2007-03-20T00:17:24.684000-07:00
-tags: ["Powergadgets", "Powershell", "Sidebar gadgets", "Vista"]
+tags: ["Vista", "Sidebar gadgets", "Powershell", "Powergadgets"]
 author: "adminKris"
 guid: "906a290b-ce98-47d0-8ba7-f2ec1b848bb7"
+redirect_from:
+  - /PermaLink,guid,906a290b-ce98-47d0-8ba7-f2ec1b848bb7.aspx/
+  - /CommentView,guid,906a290b-ce98-47d0-8ba7-f2ec1b848bb7.aspx/
+  - /Powergadgets.aspx/
+  - /2007/03/20/Powergadgets.aspx/
 published: true
 comments: true
 show_on_front: true

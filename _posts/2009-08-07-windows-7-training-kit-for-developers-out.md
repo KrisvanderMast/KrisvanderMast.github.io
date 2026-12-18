@@ -5,6 +5,11 @@ date: 2009-08-07T14:55:54.171875-07:00
 tags: ["Training kit", "Windows7"]
 author: "adminKris"
 guid: "f6f10c58-76f9-46f7-bb0e-09d40949446d"
+redirect_from:
+  - /PermaLink,guid,f6f10c58-76f9-46f7-bb0e-09d40949446d.aspx/
+  - /CommentView,guid,f6f10c58-76f9-46f7-bb0e-09d40949446d.aspx/
+  - /Windows7TrainingKitForDevelopersOut.aspx/
+  - /2009/08/07/Windows7TrainingKitForDevelopersOut.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2009-10-19T12:41:41.068625-07:00
 tags: ["Visual Studio"]
 author: "adminKris"
 guid: "e58296f1-13eb-47c1-be88-adccef4703fd"
+redirect_from:
+  - /PermaLink,guid,e58296f1-13eb-47c1-be88-adccef4703fd.aspx/
+  - /CommentView,guid,e58296f1-13eb-47c1-be88-adccef4703fd.aspx/
+  - /InstallingVisualStudio2010Beta2.aspx/
+  - /2009/10/19/InstallingVisualStudio2010Beta2.aspx/
 published: true
 comments: true
 show_on_front: true

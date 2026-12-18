@@ -5,6 +5,11 @@ date: 2006-12-17T11:33:51.114875-08:00
 tags: ["Personal"]
 author: "adminKris"
 guid: "d75c4144-65fa-4db0-b107-03c289a2b003"
+redirect_from:
+  - /PermaLink,guid,d75c4144-65fa-4db0-b107-03c289a2b003.aspx/
+  - /CommentView,guid,d75c4144-65fa-4db0-b107-03c289a2b003.aspx/
+  - /ClouseauInHetDubbel.aspx/
+  - /2006/12/17/ClouseauInHetDubbel.aspx/
 published: true
 comments: true
 show_on_front: true

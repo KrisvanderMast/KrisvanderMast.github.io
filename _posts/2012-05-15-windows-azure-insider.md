@@ -2,9 +2,14 @@
 layout: post
 title: "Windows Azure Insider"
 date: 2012-05-15T18:14:00-04:00
-tags: ["Insider", "WindowsAzure"]
+tags: ["Azure", "Windows Azure", "Insider"]
 author: "adminKris"
 guid: "4cf11eed-a770-4973-a670-4d9c9125c1e6"
+redirect_from:
+  - /PermaLink,guid,4cf11eed-a770-4973-a670-4d9c9125c1e6.aspx/
+  - /CommentView,guid,4cf11eed-a770-4973-a670-4d9c9125c1e6.aspx/
+  - /WindowsAzureInsider.aspx/
+  - /2012/05/15/WindowsAzureInsider.aspx/
 published: true
 comments: true
 show_on_front: true

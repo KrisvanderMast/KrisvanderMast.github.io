@@ -5,6 +5,11 @@ date: 2006-06-04T01:57:02.727125-07:00
 tags: ["Personal"]
 author: "adminKris"
 guid: "2d82cc14-2713-4b45-aea2-c145e7fd6e55"
+redirect_from:
+  - /PermaLink,guid,2d82cc14-2713-4b45-aea2-c145e7fd6e55.aspx/
+  - /CommentView,guid,2d82cc14-2713-4b45-aea2-c145e7fd6e55.aspx/
+  - /HowPopularWasisYourNameInBelgium.aspx/
+  - /2006/06/04/HowPopularWasisYourNameInBelgium.aspx/
 published: true
 comments: true
 show_on_front: true

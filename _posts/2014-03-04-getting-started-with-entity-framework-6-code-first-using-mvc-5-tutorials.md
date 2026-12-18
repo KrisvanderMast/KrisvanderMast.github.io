@@ -2,9 +2,14 @@
 layout: post
 title: "Getting Started with Entity Framework 6 Code First using MVC 5 tutorials"
 date: 2014-03-04T07:08:00.909373-05:00
-tags: ["ASP.NET MVC", "Entity Framework", "Microsoft", "MVC", "Tutorial"]
+tags: ["Microsoft", "Tutorial", "ASP.NET MVC", "MVC", "Entity Framework"]
 author: "adminKris"
 guid: "b780be02-1c1d-4bdf-8ced-29ba1c6d2b18"
+redirect_from:
+  - /PermaLink,guid,b780be02-1c1d-4bdf-8ced-29ba1c6d2b18.aspx/
+  - /CommentView,guid,b780be02-1c1d-4bdf-8ced-29ba1c6d2b18.aspx/
+  - /GettingStartedWithEntityFramework6CodeFirstUsingMVC5Tutorials.aspx/
+  - /2014/03/04/GettingStartedWithEntityFramework6CodeFirstUsingMVC5Tutorials.aspx/
 published: true
 comments: true
 show_on_front: true

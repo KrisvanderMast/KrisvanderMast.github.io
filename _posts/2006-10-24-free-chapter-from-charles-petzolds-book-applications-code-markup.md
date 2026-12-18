@@ -5,6 +5,11 @@ date: 2006-10-24T01:01:36.216375-07:00
 tags: ["Books"]
 author: "adminKris"
 guid: "609cef16-a8ef-41e2-9d3f-7c7cd3b7bbb9"
+redirect_from:
+  - /PermaLink,guid,609cef16-a8ef-41e2-9d3f-7c7cd3b7bbb9.aspx/
+  - /CommentView,guid,609cef16-a8ef-41e2-9d3f-7c7cd3b7bbb9.aspx/
+  - /FreeChapterFromCharlesPetzoldsBookApplicationsCodeMarkup.aspx/
+  - /2006/10/24/FreeChapterFromCharlesPetzoldsBookApplicationsCodeMarkup.aspx/
 published: true
 comments: true
 show_on_front: true

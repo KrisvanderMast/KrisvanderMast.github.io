@@ -5,6 +5,11 @@ date: 2006-07-14T12:48:57.149000-07:00
 tags: ["CSS", "Design"]
 author: "adminKris"
 guid: "3220dac7-7d5a-4440-bfb1-adda02687b1d"
+redirect_from:
+  - /PermaLink,guid,3220dac7-7d5a-4440-bfb1-adda02687b1d.aspx/
+  - /CommentView,guid,3220dac7-7d5a-4440-bfb1-adda02687b1d.aspx/
+  - /SomeGreatResourcesForCSSBasedLayouts.aspx/
+  - /2006/07/14/SomeGreatResourcesForCSSBasedLayouts.aspx/
 published: true
 comments: true
 show_on_front: true

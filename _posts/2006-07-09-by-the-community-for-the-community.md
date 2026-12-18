@@ -2,9 +2,14 @@
 layout: post
 title: "By the Community, For the Community"
 date: 2006-07-09T04:14:02.601000-07:00
-tags: ["Links", "ASP.NET"]
+tags: ["ASP.NET", "Links"]
 author: "adminKris"
 guid: "3ff52cb1-66e9-4f2e-955f-1308976d86f7"
+redirect_from:
+  - /PermaLink,guid,3ff52cb1-66e9-4f2e-955f-1308976d86f7.aspx/
+  - /CommentView,guid,3ff52cb1-66e9-4f2e-955f-1308976d86f7.aspx/
+  - /ByTheCommunityForTheCommunity.aspx/
+  - /2006/07/09/ByTheCommunityForTheCommunity.aspx/
 published: true
 comments: true
 show_on_front: true

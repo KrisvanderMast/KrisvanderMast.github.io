@@ -2,9 +2,14 @@
 layout: post
 title: "dotnetconf 2014 is coming"
 date: 2014-06-12T03:27:48.974012-04:00
-tags: ["dotnetconf", "Learn", "Microsoft"]
+tags: ["Microsoft", "Learn", "dotnetconf"]
 author: "adminKris"
 guid: "13093a14-7411-4ca3-9fab-876fbdd67828"
+redirect_from:
+  - /PermaLink,guid,13093a14-7411-4ca3-9fab-876fbdd67828.aspx/
+  - /CommentView,guid,13093a14-7411-4ca3-9fab-876fbdd67828.aspx/
+  - /dotnetconf2014IsComing.aspx/
+  - /2014/06/12/dotnetconf2014IsComing.aspx/
 published: true
 comments: true
 show_on_front: true

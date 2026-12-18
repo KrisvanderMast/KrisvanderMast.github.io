@@ -2,9 +2,14 @@
 layout: post
 title: "Visual studio daily tips and tricks"
 date: 2007-12-05T11:27:56.170000-08:00
-tags: ["Keyboard shortcuts", "Visual Studio"]
+tags: ["Visual Studio", "Keyboard shortcuts"]
 author: "adminKris"
 guid: "a1bd0e28-d51d-4d78-a455-5007c35b8a8f"
+redirect_from:
+  - /PermaLink,guid,a1bd0e28-d51d-4d78-a455-5007c35b8a8f.aspx/
+  - /CommentView,guid,a1bd0e28-d51d-4d78-a455-5007c35b8a8f.aspx/
+  - /VisualStudioDailyTipsAndTricks.aspx/
+  - /2007/12/05/VisualStudioDailyTipsAndTricks.aspx/
 published: true
 comments: true
 show_on_front: true

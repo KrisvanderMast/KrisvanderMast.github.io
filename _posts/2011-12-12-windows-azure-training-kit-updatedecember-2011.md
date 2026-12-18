@@ -2,9 +2,14 @@
 layout: post
 title: "Windows Azure training kit update–December 2011"
 date: 2011-12-12T15:15:22.514361-05:00
-tags: ["Toolkit", "Training kit", "WindowsAzure"]
+tags: ["Azure", "Windows Azure", "Training kit", "Toolkit"]
 author: "adminKris"
 guid: "dbec8ecc-2de5-4d0f-a9d0-a0df20a958c0"
+redirect_from:
+  - /PermaLink,guid,dbec8ecc-2de5-4d0f-a9d0-a0df20a958c0.aspx/
+  - /CommentView,guid,dbec8ecc-2de5-4d0f-a9d0-a0df20a958c0.aspx/
+  - /WindowsAzureTrainingKitUpdateDecember2011.aspx/
+  - /2011/12/12/WindowsAzureTrainingKitUpdateDecember2011.aspx/
 published: true
 comments: true
 show_on_front: true

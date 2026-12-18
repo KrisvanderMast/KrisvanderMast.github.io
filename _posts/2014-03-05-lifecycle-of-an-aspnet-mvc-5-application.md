@@ -2,9 +2,14 @@
 layout: post
 title: "Lifecycle of an ASP.NET MVC 5 application"
 date: 2014-03-05T02:49:54.291132-05:00
-tags: ["ASP.NET MVC", "lifecycle", "Microsoft", "Poster"]
+tags: ["Microsoft", "ASP.NET MVC", "Poster", "lifecycle"]
 author: "adminKris"
 guid: "4e9af1a0-be74-43c4-9c13-1e79a74c18e6"
+redirect_from:
+  - /PermaLink,guid,4e9af1a0-be74-43c4-9c13-1e79a74c18e6.aspx/
+  - /CommentView,guid,4e9af1a0-be74-43c4-9c13-1e79a74c18e6.aspx/
+  - /LifecycleOfAnASPNETMVC5Application.aspx/
+  - /2014/03/05/LifecycleOfAnASPNETMVC5Application.aspx/
 published: true
 comments: true
 show_on_front: true

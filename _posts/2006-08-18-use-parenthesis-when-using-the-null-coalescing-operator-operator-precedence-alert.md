@@ -5,6 +5,11 @@ date: 2006-08-18T05:30:17.265125-07:00
 tags: [".NET 2.0"]
 author: "adminKris"
 guid: "34110744-e49c-40f1-a971-c92ffaadbec2"
+redirect_from:
+  - /PermaLink,guid,34110744-e49c-40f1-a971-c92ffaadbec2.aspx/
+  - /CommentView,guid,34110744-e49c-40f1-a971-c92ffaadbec2.aspx/
+  - /UseParenthesisWhenUsingTheNullCoalescingOperatorOperatorPrecedenceAlert.aspx/
+  - /2006/08/18/UseParenthesisWhenUsingTheNullCoalescingOperatorOperatorPrecedenceAlert.aspx/
 published: true
 comments: true
 show_on_front: true

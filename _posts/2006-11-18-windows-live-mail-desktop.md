@@ -5,6 +5,11 @@ date: 2006-11-18T03:33:59.008042-08:00
 tags: ["Tools", "Windows"]
 author: "adminKris"
 guid: "5cdaadc9-dd16-4dda-a9a4-6303837e9aee"
+redirect_from:
+  - /PermaLink,guid,5cdaadc9-dd16-4dda-a9a4-6303837e9aee.aspx/
+  - /CommentView,guid,5cdaadc9-dd16-4dda-a9a4-6303837e9aee.aspx/
+  - /WindowsLiveMailDesktop.aspx/
+  - /2006/11/18/WindowsLiveMailDesktop.aspx/
 published: true
 comments: true
 show_on_front: true

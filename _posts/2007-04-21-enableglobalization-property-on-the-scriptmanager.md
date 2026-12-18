@@ -5,6 +5,11 @@ date: 2007-04-21T08:29:30.774000-07:00
 tags: ["ASP.NET|ASP.NET AJAX"]
 author: "adminKris"
 guid: "d5cb0d97-2563-46f5-b976-7f2cb7f45905"
+redirect_from:
+  - /PermaLink,guid,d5cb0d97-2563-46f5-b976-7f2cb7f45905.aspx/
+  - /CommentView,guid,d5cb0d97-2563-46f5-b976-7f2cb7f45905.aspx/
+  - /EnableGlobalizationPropertyOnTheScriptManager.aspx/
+  - /2007/04/21/EnableGlobalizationPropertyOnTheScriptManager.aspx/
 published: true
 comments: true
 show_on_front: true

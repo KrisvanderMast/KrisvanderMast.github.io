@@ -5,6 +5,11 @@ date: 2007-04-09T01:45:36.258000-07:00
 tags: ["Links", "CodePlex"]
 author: "adminKris"
 guid: "62db9028-35b8-4b10-a33c-d39be1d81a55"
+redirect_from:
+  - /PermaLink,guid,62db9028-35b8-4b10-a33c-d39be1d81a55.aspx/
+  - /CommentView,guid,62db9028-35b8-4b10-a33c-d39be1d81a55.aspx/
+  - /BlogEngineNET.aspx/
+  - /2007/04/09/BlogEngineNET.aspx/
 published: true
 comments: true
 show_on_front: true

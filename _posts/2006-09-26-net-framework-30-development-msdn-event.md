@@ -2,9 +2,14 @@
 layout: post
 title: ".NET Framework 3.0 Development MSDN event"
 date: 2006-09-26T11:26:04.132500-07:00
-tags: ["MSDN", ".NET 3.0", "IE", "WCF", "WCS", "WF", "WPF"]
+tags: ["MSDN", "WPF", "IE", "WCF", ".NET 3.0", "WF", "WCS"]
 author: "adminKris"
 guid: "97f5de60-70cd-4a36-91c1-88df27917b72"
+redirect_from:
+  - /PermaLink,guid,97f5de60-70cd-4a36-91c1-88df27917b72.aspx/
+  - /CommentView,guid,97f5de60-70cd-4a36-91c1-88df27917b72.aspx/
+  - /NETFramework30DevelopmentMSDNEvent.aspx/
+  - /2006/09/26/NETFramework30DevelopmentMSDNEvent.aspx/
 published: true
 comments: true
 show_on_front: true

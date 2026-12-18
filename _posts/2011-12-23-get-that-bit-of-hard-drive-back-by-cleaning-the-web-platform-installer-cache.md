@@ -5,6 +5,11 @@ date: 2011-12-23T16:06:13.975459-05:00
 tags: ["Web Platform Installer", "WebPI"]
 author: "adminKris"
 guid: "8490024a-c28d-4018-a38f-88dd3964d6b4"
+redirect_from:
+  - /PermaLink,guid,8490024a-c28d-4018-a38f-88dd3964d6b4.aspx/
+  - /CommentView,guid,8490024a-c28d-4018-a38f-88dd3964d6b4.aspx/
+  - /GetThatBitOfHardDriveBackByCleaningTheWebPlatformInstallerCache.aspx/
+  - /2011/12/23/GetThatBitOfHardDriveBackByCleaningTheWebPlatformInstallerCache.aspx/
 published: true
 comments: true
 show_on_front: true

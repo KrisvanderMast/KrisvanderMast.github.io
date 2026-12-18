@@ -5,6 +5,11 @@ date: 2013-07-19T03:54:34.339472-04:00
 tags: ["Code beautifiers"]
 author: "adminKris"
 guid: "12e609ed-f71d-4802-907a-1e126a0ae7be"
+redirect_from:
+  - /PermaLink,guid,12e609ed-f71d-4802-907a-1e126a0ae7be.aspx/
+  - /CommentView,guid,12e609ed-f71d-4802-907a-1e126a0ae7be.aspx/
+  - /SomeCodeBeautifiers.aspx/
+  - /2013/07/19/SomeCodeBeautifiers.aspx/
 published: true
 comments: true
 show_on_front: true

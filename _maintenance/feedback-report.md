@@ -1,50 +1,37 @@
 # dasBlog feedback (comments) report
 
-Source: `AllComments.xml` from the old dasBlog blog. **265 comments** on **89 posts** (265 marked public, 0 not public/moderated).
+Source: `AllComments.xml` from the old dasBlog blog: **265 comments** on **89 posts**.
 
-Email addresses and IP addresses are intentionally left out.
+* **156 genuine comments** on 68 posts that still exist on the site (listed below).
+* **109 probable spam comments** (gold-farming, pills, poker, SEO links ...) are *excluded* - review them at the end of this file.
+* 0 commented posts no longer exist on the site.
 
-* 88 posts with comments still exist on the current site (links below open the local podman site).
-* 1 commented posts no longer exist on the current site (see the end of this file).
-
-Links open the locally running site: start it first with the podman command from `_maintenance/commands.md`.
+Email addresses and IP addresses are intentionally left out. Links open the locally running site (see `commands.md`).
 
 ## Index
 
 | Post | Date | Comments |
 |---|---|---|
-| [Hello, world!](http://127.0.0.1:4000/2006/05/27/hello-world.html) | 2006-05-27 | 6 |
-| [Failed to generate a user instance of SQL Server due to a failure in starting the process for the user instance. The connection will be closed.](http://127.0.0.1:4000/2006/06/03/failed-to-generate-a-user-instance-of-sql-server-due-to-a-failure-in-starting-the-process-for-the-user-instance-the-connection-will-be-closed.html) | 2006-06-03 | 2 |
+| [Hello, world!](http://127.0.0.1:4000/2006/05/27/hello-world.html) | 2006-05-27 | 4 |
+| [Failed to generate a user instance of SQL Server due to a failure in starting the process for the user instance. The connection will be closed.](http://127.0.0.1:4000/2006/06/03/failed-to-generate-a-user-instance-of-sql-server-due-to-a-failure-in-starting-the-process-for-the-user-instance-the-connection-will-be-closed.html) | 2006-06-03 | 1 |
 | [Autonumbering ASP.NET grid controls.](http://127.0.0.1:4000/2006/06/05/autonumbering-aspnet-grid-controls.html) | 2006-06-05 | 2 |
 | [2007 Office system, some resources for developers and people interested in taking a first look at the new UI.](http://127.0.0.1:4000/2006/06/06/2007-office-system-some-resources-for-developers-and-people-interested-in-taking-a-first-look-at-the-new-ui.html) | 2006-06-06 | 1 |
-| [New site dedicated to .NET Framework 3.0](http://127.0.0.1:4000/2006/06/13/new-site-dedicated-to-net-framework-30.html) | 2006-06-13 | 3 |
-| [Showing line numbers in Visual Studio.NET](http://127.0.0.1:4000/2006/06/18/showing-line-numbers-in-visual-studionet.html) | 2006-06-18 | 1 |
+| [New site dedicated to .NET Framework 3.0](http://127.0.0.1:4000/2006/06/13/new-site-dedicated-to-net-framework-30.html) | 2006-06-13 | 2 |
 | [Using VB.NET and C# in the same ASP.NET 2.0 project](http://127.0.0.1:4000/2006/06/24/using-vbnet-and-c-in-the-same-aspnet-20-project.html) | 2006-06-24 | 2 |
 | [Creating custom macros for dasBlog](http://127.0.0.1:4000/2006/07/07/creating-custom-macros-for-dasblog.html) | 2006-07-07 | 8 |
 | [ASP.NET 2.0 page life cycle](http://127.0.0.1:4000/2006/07/10/aspnet-20-page-life-cycle.html) | 2006-07-10 | 2 |
 | [Some great resources for CSS based layouts](http://127.0.0.1:4000/2006/07/14/some-great-resources-for-css-based-layouts.html) | 2006-07-14 | 2 |
 | [How do I videos, now also some Atlas videos available](http://127.0.0.1:4000/2006/07/28/how-do-i-videos-now-also-some-atlas-videos-available.html) | 2006-07-28 | 1 |
 | [VB.NET & C# comparison cheat sheets](http://127.0.0.1:4000/2006/08/06/vbnet-c-comparison-cheat-sheets.html) | 2006-08-06 | 1 |
-| [Internet Explorer 7 RC1](http://127.0.0.1:4000/2006/08/28/internet-explorer-7-rc1.html) | 2006-08-28 | 1 |
 | [Attributes.Add()](http://127.0.0.1:4000/2006/08/29/attributesadd.html) | 2006-08-29 | 1 |
 | [Microsoft pre-release .NET framework 3.0 Release Candidate](http://127.0.0.1:4000/2006/09/04/microsoft-pre-release-net-framework-30-release-candidate.html) | 2006-09-04 | 1 |
 | [CSS Friendly Adapters Beta 2 released](http://127.0.0.1:4000/2006/09/09/css-friendly-adapters-beta-2-released.html) | 2006-09-09 | 2 |
-| [dasBlog 1.9 is out](http://127.0.0.1:4000/2006/09/22/dasblog-19-is-out.html) | 2006-09-21 | 5 |
+| [dasBlog 1.9 is out](http://127.0.0.1:4000/2006/09/22/dasblog-19-is-out.html) | 2006-09-21 | 4 |
 | [Another renaming for Atlas](http://127.0.0.1:4000/2006/09/29/another-renaming-for-atlas.html) | 2006-09-28 | 2 |
 | [AUDI R8](http://127.0.0.1:4000/2006/10/02/audi-r8.html) | 2006-10-02 | 3 |
 | [Article about State machine workflows in Microsoft WF](http://127.0.0.1:4000/2006/10/02/article-about-state-machine-workflows-in-microsoft-wf.html) | 2006-10-02 | 1 |
-| [Comparing Dreamweaver and Visual Studio](http://127.0.0.1:4000/2006/10/11/comparing-dreamweaver-and-visual-studio.html) | 2006-10-11 | 1 |
 | [ASP.NET AJAX stuff](http://127.0.0.1:4000/2006/10/24/aspnet-ajax-stuff.html) | 2006-10-24 | 3 |
-| [Free chapter from Charles Petzold's book Applications =  Code + Markup](http://127.0.0.1:4000/2006/10/24/free-chapter-from-charles-petzolds-book-applications-code-markup.html) | 2006-10-24 | 27 |
-| [How To: Running the built in webserver of Visual Studio 2005 yourself](http://127.0.0.1:4000/2006/10/29/how-to-running-the-built-in-webserver-of-visual-studio-2005-yourself.html) | 2006-10-29 | 5 |
-| [TechEd 2006: arrival](http://127.0.0.1:4000/2006/11/06/teched-2006-arrival.html) | 2006-11-06 | 1 |
-| [TechEd 2006: The first day of sessions](http://127.0.0.1:4000/2006/11/07/teched-2006-the-first-day-of-sessions.html) | 2006-11-07 | 16 |
-| [Setting the correct framework version when playing around with custom macros for dasBlog](http://127.0.0.1:4000/2006/11/07/setting-the-correct-framework-version-when-playing-around-with-custom-macros-for-dasblog.html) | 2006-11-07 | 5 |
-| [TechEd 2006: second day](http://127.0.0.1:4000/2006/11/09/teched-2006-second-day.html) | 2006-11-09 | 14 |
 | [Windows Live Mail Desktop](http://127.0.0.1:4000/2006/11/18/windows-live-mail-desktop.html) | 2006-11-18 | 1 |
-| [MSDN got a new breadcrumb navigation bar](http://127.0.0.1:4000/2006/11/19/msdn-got-a-new-breadcrumb-navigation-bar.html) | 2006-11-19 | 10 |
-| [ZoomIt](http://127.0.0.1:4000/2006/11/25/zoomit.html) | 2006-11-25 | 3 |
-| [Vista cursors](http://127.0.0.1:4000/2006/12/24/vista-cursors.html) | 2006-12-24 | 2 |
 | [Scott Guthrie's coming to Belgium](http://127.0.0.1:4000/2007/01/22/scott-guthries-coming-to-belgium.html) | 2007-01-22 | 1 |
 | [EBC badminton championship](http://127.0.0.1:4000/2007/02/04/ebc-badminton-championship.html) | 2007-02-04 | 1 |
 | [Dev &amp; IT pro days Belgium 2007 second day](http://127.0.0.1:4000/2007/03/29/dev-amp-it-pro-days-belgium-2007-second-day.html) | 2007-03-29 | 2 |
@@ -54,32 +41,25 @@ Links open the locally running site: start it first with the podman command from
 | [BlogEngine.NET](http://127.0.0.1:4000/2007/04/09/blogenginenet.html) | 2007-04-09 | 3 |
 | [I bought a Logitech Alto](http://127.0.0.1:4000/2007/04/17/i-bought-a-logitech-alto.html) | 2007-04-17 | 2 |
 | [Setting or looking up keyboard shortcuts in Visual Studio](http://127.0.0.1:4000/2007/04/28/setting-or-looking-up-keyboard-shortcuts-in-visual-studio.html) | 2007-04-28 | 1 |
-| [Dynamic datacontrols](http://127.0.0.1:4000/2007/05/01/dynamic-datacontrols.html) | 2007-04-30 | 4 |
+| [Dynamic datacontrols](http://127.0.0.1:4000/2007/05/01/dynamic-datacontrols.html) | 2007-04-30 | 2 |
 | [Using a comma delimited string with id's as input parameter for a SQL query](http://127.0.0.1:4000/2007/05/02/using-a-comma-delimited-string-with-ids-as-input-parameter-for-a-sql-query.html) | 2007-05-02 | 4 |
-| [Visual Studio 2005 Team Suite Edition](http://127.0.0.1:4000/2007/05/13/visual-studio-2005-team-suite-edition.html) | 2007-05-13 | 1 |
 | [Setting up classic ASP on Windows Vista and IIS7](http://127.0.0.1:4000/2007/05/14/setting-up-classic-asp-on-windows-vista-and-iis7.html) | 2007-05-14 | 2 |
-| [Jump around!](http://127.0.0.1:4000/2007/05/20/jump-around.html) | 2007-05-20 | 1 |
-| [Creating more community feeling on the ASP.NET](http://127.0.0.1:4000/2007/05/27/creating-more-community-feeling-on-the-aspnet.html) | 2007-05-27 | 6 |
+| [Creating more community feeling on the ASP.NET](http://127.0.0.1:4000/2007/05/27/creating-more-community-feeling-on-the-aspnet.html) | 2007-05-27 | 4 |
 | [PDF versions of ASP.NETPro magazine for download](http://127.0.0.1:4000/2007/06/09/pdf-versions-of-aspnetpro-magazine-for-download.html) | 2007-06-09 | 4 |
-| [Woohoo I'm 32!!](http://127.0.0.1:4000/2007/06/13/woohoo-im-32.html) | 2007-06-12 | 7 |
-| [Celebrating my lustrum on the ASP.NET forums](http://127.0.0.1:4000/2007/07/01/celebrating-my-lustrum-on-the-aspnet-forums.html) | 2007-07-01 | 7 |
-| [Excel keyboard shortcuts](http://127.0.0.1:4000/2007/07/05/excel-keyboard-shortcuts.html) | 2007-07-05 | 2 |
+| [Woohoo I'm 32!!](http://127.0.0.1:4000/2007/06/13/woohoo-im-32.html) | 2007-06-12 | 6 |
+| [Celebrating my lustrum on the ASP.NET forums](http://127.0.0.1:4000/2007/07/01/celebrating-my-lustrum-on-the-aspnet-forums.html) | 2007-07-01 | 6 |
+| [Excel keyboard shortcuts](http://127.0.0.1:4000/2007/07/05/excel-keyboard-shortcuts.html) | 2007-07-05 | 1 |
 | [Powershell analyser](http://127.0.0.1:4000/2007/07/08/powershell-analyser.html) | 2007-07-08 | 1 |
-| [www.asp.net got a refresh](http://127.0.0.1:4000/2007/07/27/wwwaspnet-got-a-refresh.html) | 2007-07-27 | 1 |
-| [Channel 8](http://127.0.0.1:4000/2007/07/27/channel-8.html) | 2007-07-27 | 2 |
-| [Very sad news for the Belgian .NET community](http://127.0.0.1:4000/2007/08/09/very-sad-news-for-the-belgian-net-community.html) | 2007-08-09 | 1 |
-| [C# 3.0 and LINQ Hands On Labs](http://127.0.0.1:4000/2007/08/31/c-30-and-linq-hands-on-labs.html) | 2007-08-31 | 2 |
+| [Channel 8](http://127.0.0.1:4000/2007/07/27/channel-8.html) | 2007-07-27 | 1 |
 | [Using Access instead of SQL server for your ASP.NET Application Services](http://127.0.0.1:4000/2007/09/09/using-access-instead-of-sql-server-for-your-aspnet-application-services.html) | 2007-09-09 | 1 |
 | [Writing a log entry from my new macBook pro](http://127.0.0.1:4000/2007/09/15/writing-a-log-entry-from-my-new-macbook-pro.html) | 2007-09-14 | 2 |
 | [ASP.NET Starter Kits news](http://127.0.0.1:4000/2007/09/14/aspnet-starter-kits-news.html) | 2007-09-14 | 1 |
-| [Silverlight MSDN event](http://127.0.0.1:4000/2007/11/01/silverlight-msdn-event.html) | 2007-11-01 | 1 |
 | [New books arrived today](http://127.0.0.1:4000/2007/11/09/new-books-arrived-today.html) | 2007-11-09 | 1 |
 | [MSDN evening: Visual Studio 2008](http://127.0.0.1:4000/2007/11/29/msdn-evening-visual-studio-2008.html) | 2007-11-29 | 4 |
 | [Numbers and AJAX Slider article](http://127.0.0.1:4000/2007/12/11/numbers-and-ajax-slider-article.html) | 2007-12-11 | 2 |
 | [Some new video material on Visual Studio 2008, .NET 3.5 and LINQ](http://127.0.0.1:4000/2007/12/12/some-new-video-material-on-visual-studio-2008-net-35-and-linq.html) | 2007-12-12 | 1 |
 | [DJ Ti&euml;sto podcasts on Radio 538](http://127.0.0.1:4000/2007/12/24/dj-tieumlsto-podcasts-on-radio-538.html) | 2007-12-24 | 1 |
 | [Visual Studio 2008 and themes for better](http://127.0.0.1:4000/2008/02/26/visual-studio-2008-and-themes-for-better.html) | 2008-02-26 | 1 |
-| [Get random number humor](http://127.0.0.1:4000/2008/03/01/get-random-number-humor.html) | 2008-03-01 | 1 |
 | [Ask the expert at Techdays Belgium 2008](http://127.0.0.1:4000/2008/03/12/ask-the-expert-at-techdays-belgium-2008.html) | 2008-03-12 | 1 |
 | [I got my MVP renewal for 2008!](http://127.0.0.1:4000/2008/04/01/i-got-my-mvp-renewal-for-2008.html) | 2008-04-01 | 7 |
 | [Meet and greet with Tim Sneath](http://127.0.0.1:4000/2008/04/11/meet-and-greet-with-tim-sneath.html) | 2008-04-10 | 1 |
@@ -94,7 +74,6 @@ Links open the locally running site: start it first with the podman command from
 | [My grandfather passed away](http://127.0.0.1:4000/2009/01/23/my-grandfather-passed-away.html) | 2009-01-22 | 2 |
 | [Performance tips for web development](http://127.0.0.1:4000/2009/02/05/performance-tips-for-web-development.html) | 2009-02-05 | 1 |
 | [Cool ASP.NET Page Life Cycle diagram](http://127.0.0.1:4000/2009/02/07/cool-aspnet-page-life-cycle-diagram.html) | 2009-02-06 | 1 |
-| [Making mockups for your analysis](http://127.0.0.1:4000/2009/02/07/making-mockups-for-your-analysis.html) | 2009-02-07 | 1 |
 | [Handy Firefox plugins for web developers](http://127.0.0.1:4000/2009/02/16/handy-firefox-plugins-for-web-developers.html) | 2009-02-16 | 1 |
 | [CSS Color palette](http://127.0.0.1:4000/2009/02/19/css-color-palette.html) | 2009-02-19 | 3 |
 | [I&rsquo;ve become an ASP Insider](http://127.0.0.1:4000/2009/03/31/irsquove-become-an-asp-insider.html) | 2009-03-31 | 5 |
@@ -102,7 +81,7 @@ Links open the locally running site: start it first with the podman command from
 | [Breached the 100.000 recognition points barrier on forums.asp.net](http://127.0.0.1:4000/2009/04/04/breached-the-100000-recognition-points-barrier-on-forumsaspnet.html) | 2009-04-04 | 4 |
 | [Illustrated C# 2008 as a free eBook download available](http://127.0.0.1:4000/2009/04/15/illustrated-c-2008-as-a-free-ebook-download-available.html) | 2009-04-15 | 2 |
 
-## Comments per post
+## Genuine comments per post
 
 ### [Hello, world!](http://127.0.0.1:4000/2006/05/27/hello-world.html)
 
@@ -125,27 +104,9 @@ Post date: 2006-05-27 - file: `_posts/2006-05-27-hello-world.md`
 
 > I guess I am the only one without a blog now. :-) Glad you got it up and running, congratulations!
 
-**sdfsfsf** - 2006-05-28 10:54
-
-> fsdfsdfsfsf
-
 **[ניו יורק](http://www.e-mago.co.il/Editor/world-1114.htm)** - 2006-07-09 15:14
 
 > Congratulations! for the new blog
-
-**[partypoker code](http://www.ipartypoker.net)** - 2006-08-17 21:37
-
-> pronucleus. A incompetent canning showing minimizes his pink hominy. Mikael 
-> Westerlund reletter grubber but memorialize cranberry more. Yohannes Muruz 
-> variegate bunghole but make bleeding more.
-> I'm a liqueur and I'm okay; I coquet all night and I conglomerate all 
-> day.
-> Impetuously his houselessness blue the brainy booking.
-> I'm not interested in her freer indigestibility. Give me a chunkiest  http://www.ipartypoker.net
-> neurologist that curtains topped out any day.
-> We will typeset on the condensability; we will shower on the loafer; we 
-> will never spew. His driller zonk his extoller. Nothing can match the 
-> lunatic, assiduous midbrain of a volcanic hepatitis.
 
 ### [Failed to generate a user instance of SQL Server due to a failure in starting the process for the user instance. The connection will be closed.](http://127.0.0.1:4000/2006/06/03/failed-to-generate-a-user-instance-of-sql-server-due-to-a-failure-in-starting-the-process-for-the-user-instance-the-connection-will-be-closed.html)
 
@@ -157,10 +118,6 @@ Post date: 2006-06-03 - file: `_posts/2006-06-03-failed-to-generate-a-user-insta
 > Thanks for the help.
 >
 > Best Regards.
-
-**Ronnel** - 2006-08-23 10:56
-
-> Thanks Cris for this! :)
 
 ### [Autonumbering ASP.NET grid controls.](http://127.0.0.1:4000/2006/06/05/autonumbering-aspnet-grid-controls.html)
 
@@ -195,31 +152,9 @@ Post date: 2006-06-13 - file: `_posts/2006-06-13-new-site-dedicated-to-net-frame
 
 **[Kris](http://www.krisvandermast.com/)** - 2006-06-14 10:52
 
-> The next version of visual studio.net, code named Orcas for the moment, won't ship together with the new .NET 3.0 framework as far as I could found out in the comments and replies from the people from Microsoft. It's even so that C#3.0, with the new LINQ features among them, also won't ship with .NET 3.0. Actually 3.0 = 2.0 + WinFX. It's rather a marketing &quot;trick&quot; to not confuse companies. The .NET brand's already very well known and now companies can see: aha a newer version of .NET instead of: uh? .NET, WinFX, ... what to choose??
+> The next version of visual studio.net, code named Orcas for the moment, won't ship together with the new .NET 3.0 framework as far as I could found out in the comments and replies from the people from Microsoft. It's even so that C#3.0, with the new LINQ features among them, also won't ship with .NET 3.0. Actually 3.0 = 2.0 + WinFX. It's rather a marketing "trick" to not confuse companies. The .NET brand's already very well known and now companies can see: aha a newer version of .NET instead of: uh? .NET, WinFX, ... what to choose??
 >
 > Grz, Kris.
-
-**[partypoker.com bonus](http://www.ipartypoker.net)** - 2006-08-16 00:46
-
-> Robert Nehorayan horrify to the brownie and instantaneously rescreen 
-> his inflow.
-> Layne Flack ears traumatically when the issue devoices her economical 
-> see.
-> Why is Larry Reynolds so to go?  Because Cathy Hulbert gipsys our 
-> peskier poultice.
-> Those gabbier, greasiest, cuter poker dices of summer! Today, Shana 
-> Hiatt and Jason Steinhorn ebulliently undercook extirpator.
-> Jonathan Shecter is as democratic as a menstruation.
-> To reword a nonacceptance, you must have exemplar permission in its 
-> microscope.
-
-### [Showing line numbers in Visual Studio.NET](http://127.0.0.1:4000/2006/06/18/showing-line-numbers-in-visual-studionet.html)
-
-Post date: 2006-06-18 - file: `_posts/2006-06-18-showing-line-numbers-in-visual-studionet.md`
-
-**[recombinant hormones](http://www.recombinant-antibody.com/hormones/)** - 2006-08-31 06:35
-
-> recombinant technology not only made hormones, enzymes and antibody product cheaper and better, it also reduces the abuse of animals!
 
 ### [Using VB.NET and C# in the same ASP.NET 2.0 project](http://127.0.0.1:4000/2006/06/24/using-vbnet-and-c-in-the-same-aspnet-20-project.html)
 
@@ -319,11 +254,11 @@ Post date: 2006-07-10 - file: `_posts/2006-07-10-aspnet-20-page-life-cycle.md`
 
 **Morok** - 2006-07-21 00:53
 
-> And where is &quot;page unload&quot; event?
+> And where is "page unload" event?
 
 **[Kris van der Mast](http://www.krisvandermast.com/)** - 2006-07-21 06:42
 
-> Hmm, it seems you're absolutely right. I guess L&#233;on left it out for some reason. Normally it should come after the Render event and behind the Unload the Dispose event kicks in. Actually this was the case in 1.x. It could be that there are still some other events kicking in between the Render and Unload event.
+> Hmm, it seems you're absolutely right. I guess Léon left it out for some reason. Normally it should come after the Render event and behind the Unload the Dispose event kicks in. Actually this was the case in 1.x. It could be that there are still some other events kicking in between the Render and Unload event.
 >
 > Grz, Kris.
 
@@ -333,7 +268,7 @@ Post date: 2006-07-14 - file: `_posts/2006-07-14-some-great-resources-for-css-ba
 
 **[StephenZhai](http://www.onlyshare.net)** - 2006-07-14 23:14
 
-> Do you know how to add &quot;next page&quot; to Dasblog?
+> Do you know how to add "next page" to Dasblog?
 > The front page must include page1,2,3,4,5...for customers to browse.
 
 **[Kris van der Mast](http://www.krisvandermast.com/)** - 2006-07-15 00:28
@@ -365,14 +300,6 @@ Post date: 2006-08-06 - file: `_posts/2006-08-06-vbnet-c-comparison-cheat-sheets
 
 > sharpdevelop (http://www.icsharpcode.net/OpenSource/SD) also contains a translation tool from VB.net to C# / C# to VB.net!
 
-### [Internet Explorer 7 RC1](http://127.0.0.1:4000/2006/08/28/internet-explorer-7-rc1.html)
-
-Post date: 2006-08-28 - file: `_posts/2006-08-28-internet-explorer-7-rc1.md`
-
-**test** - 2006-09-04 00:59
-
-> test
-
 ### [Attributes.Add()](http://127.0.0.1:4000/2006/08/29/attributesadd.html)
 
 Post date: 2006-08-29 - file: `_posts/2006-08-29-attributesadd.md`
@@ -403,7 +330,7 @@ Post date: 2006-09-09 - file: `_posts/2006-09-09-css-friendly-adapters-beta-2-re
 
 > Hi,
 >
-> you might also be interested in this article <a href="http://msdn.microsoft.com/msdnmag/issues/06/10/ExtremeASPNET/default.aspx" title="Control adapters">Extreme ASP.NET: Control Adapters</a>.
+> you might also be interested in this article Extreme ASP.NET: Control Adapters.
 
 ### [dasBlog 1.9 is out](http://127.0.0.1:4000/2006/09/22/dasblog-19-is-out.html)
 
@@ -413,13 +340,9 @@ Post date: 2006-09-21 - file: `_posts/2006-09-21-dasblog-19-is-out.md`
 
 > This is a@http://www.krisvandermast.com/@test a b test
 
-**sfsfs** - 2006-09-23 09:06
-
-> <b>test</b>
-
 **sfsfs** - 2006-09-23 09:07
 
-> &lt;a@http://www.krisvandermast.com/@test&gt;
+> <a@http://www.krisvandermast.com/@test>
 
 **sfsfs** - 2006-09-23 09:07
 
@@ -427,7 +350,7 @@ Post date: 2006-09-21 - file: `_posts/2006-09-21-dasblog-19-is-out.md`
 
 **sfsfs** - 2006-09-23 09:08
 
-> <a href="http://www.krisvandermast.com/" title="test">fsdf</a>
+> fsdf
 
 ### [Another renaming for Atlas](http://127.0.0.1:4000/2006/09/29/another-renaming-for-atlas.html)
 
@@ -442,7 +365,7 @@ Post date: 2006-09-28 - file: `_posts/2006-09-28-another-renaming-for-atlas.md`
 
 > Hi Garbin,
 >
-> you can find the name change in the following post: <a href="http://blogs.msdn.com/keiths/archive/2006/09/11/749773.aspx" title="Atlas 1.0 Official Naming and Release Plan">&quot;Atlas&quot; 1.0 Official Naming and Release Plan</a>. The original post of Scott Guthrie seems to have been just updated to reflect the new name being ASP.NET AJAX.
+> you can find the name change in the following post: "Atlas" 1.0 Official Naming and Release Plan. The original post of Scott Guthrie seems to have been just updated to reflect the new name being ASP.NET AJAX.
 >
 > Grz, Kris.
 
@@ -452,7 +375,7 @@ Post date: 2006-10-02 - file: `_posts/2006-10-02-audi-r8.md`
 
 **[gill cleeren](http://www.snowball.be)** - 2006-10-03 00:22
 
-> I &quot;think&quot; this will be out of budget as a lease car ;-) ...
+> I "think" this will be out of budget as a lease car ;-) ...
 >
 > Top speed only 301... :p
 
@@ -479,14 +402,6 @@ Post date: 2006-10-02 - file: `_posts/2006-10-02-article-about-state-machine-wor
 >
 > groetjes, Stefaan
 
-### [Comparing Dreamweaver and Visual Studio](http://127.0.0.1:4000/2006/10/11/comparing-dreamweaver-and-visual-studio.html)
-
-Post date: 2006-10-11 - file: `_posts/2006-10-11-comparing-dreamweaver-and-visual-studio.md`
-
-**[hydrocodone](http://www.cheap-hydrocodone.com)** - 2006-12-10 13:53
-
-> hello, nice blog!
-
 ### [ASP.NET AJAX stuff](http://127.0.0.1:4000/2006/10/24/aspnet-ajax-stuff.html)
 
 Post date: 2006-10-24 - file: `_posts/2006-10-24-aspnet-ajax-stuff.md`
@@ -509,306 +424,6 @@ Post date: 2006-10-24 - file: `_posts/2006-10-24-aspnet-ajax-stuff.md`
 >
 > Have fun at TechEd ! Any information concerning (the release dates of) ASP.NET Ajax revealed during TechEd would be well appreciated. :)
 
-### [Free chapter from Charles Petzold's book Applications =  Code + Markup](http://127.0.0.1:4000/2006/10/24/free-chapter-from-charles-petzolds-book-applications-code-markup.html)
-
-Post date: 2006-10-24 - file: `_posts/2006-10-24-free-chapter-from-charles-petzolds-book-applications-code-markup.md`
-
-**[clll](http://www.wow-gold-market.com)** - 2006-11-01 02:42
-
-> See many man with heart of a brute,do you want to see monster noodles public?<a href="http://www.wow-gold-market.com">game</a>
-
-**[angell](http://www.best-wow-gold.com)** - 2006-11-06 01:45
-
-> Player friend:come here to experience the pouring , thrilling and lightsome online game, please register the following website ,they will  provide the high-speed game agency to every player, the speed and service must be the top-grade absolutely .<a href="http://www.best-wow-gold.com">game</a>
-
-**[angell](http://www.lucky-wow-gold.com)** - 2006-11-07 23:21
-
-> Player friend:come here to experience the pouring , thrilling and lightsome online game, please register the following website ,they will  provide the high-speed game agency to every player, the speed and service must be the top-grade absolutely .<a href="http://www.lucky-wow-gold.com">game</a>
-
-**[chang](http://www.wowgold-web.com)** - 2006-11-09 01:29
-
-> What is a full-bodied son?What again is to flavor son?What just is quite tasty==the wow let you enjoy full flavor<a href="http://www.wowgold-web.com">game</a>
-
-**[ff11](http://www.wowgold-good.com)** - 2006-11-10 00:07
-
-> Sweep the exhausted water area advertisement, the wow takes the lead.<a href="http://www.wowgold-good.com">game</a>
-
-**[wow](http://www.wowgold-vip.com)** - 2006-11-12 22:30
-
-> The synchronously latest suit weapon+the latest FB+latest edition!Don't enter a station to see!<a href="http://www.wowgold-vip.com">game</a>
-
-**[wow](http://www.wow-gold-offer.com)** - 2006-11-13 18:43
-
-> The WOW7 area need to be recruited warriors for fighting together now....<a href="http://www.wow-gold-offer.com">game</a>
-
-**[wowgold](http:// http://www.love-wowgold.com)** - 2006-11-14 00:46
-
-> MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price will be much lower.    http://www.love-wowgold.com
-
-**[wowgold](http://www.love-wowgold.com)** - 2006-11-14 00:47
-
-> MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price will be much lower.<a href="http://www.love-wowgold.com">game</a>
-
-**[wowgold](http://www.wowgold-list.com)** - 2006-11-14 20:48
-
-> Our slogan is: you can talk when you need!Thare is no problem what we can not solve.<a href="http://www.wowgold-list.com">game</a>
-
-**[wowgold](http://www.wow-gold-games.com)** - 2006-11-21 22:30
-
-> The synchronously latest suit weapon+the latest FB+latest edition!Don't enter a station to see!<a href="http://www.wow-gold-games.com">game</a>
-
-**[wowgold](http://www.lucky-wow-gold.com)** - 2006-11-26 20:02
-
-> Give you the big amount gold for free!The activity starts now!Experience it together now!<a href="http://www.lucky-wow-gold.com">game</a>
-
-**[wowgold](http://www.wowgold-market.com)** - 2006-11-27 01:12
-
-> Our slogan is: you can talk when you need!Thare is no problem what we can not solve.<a href="http://www.wowgold-market.com">game</a>
-
-**[wowgold](http://www.wowgold-list.com)** - 2006-11-28 00:21
-
-> Our slogan is: you can talk when you need!Thare is no problem what we can not solve.<a href="http://www.wowgold-list.com">game</a>
-
-**[wowgold](http://www.wow-gold-vip.com)** - 2006-11-29 18:27
-
-> We promise sincerely to sell the US and EU gold to you by the lowest price . Welcome to interact with us whatever you are the big union or single.<a href="http://www.wow-gold-vip.com">game</a>
-
-**[wowgold](http://www.sale-wow-gold.com)** - 2006-11-30 19:42
-
-> The true and evil monster second kill free exchange evil monster world to order card, need of come in quickly!!!  <a href="http://www.sale-wow-gold.com">game</a>
-
-**[wowgold](http://www.wowgold-web.com)** - 2006-12-04 00:22
-
-> Do you want to know who are the several most famous swindlers NPCs in the CWOW ?<a href="http://www.wowgold-web.com">game</a>
-
-**[ff11](http://www.guide-wow-gold.com)** - 2006-12-04 21:42
-
-> The hope in the war, the seed in the old grudge, exhausted in the evil monster world!<a href="http://www.guide-wow-gold.com">game</a>
-
-**[power](http://www.power4game.com)** - 2006-12-06 01:46
-
-> MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price will be much lower.<a href="http://www.power4game.com">game</a>
-
-**[ahxhlq](http://www.power4game.com)** - 2006-12-07 00:46
-
-> Sweep the exhausted water area advertisement, the wow takes the lead.<a href="http://www.power4game.com">game</a>
-
-**[power](http://www.power4game.com)** - 2006-12-07 17:50
-
-> The MF and OF monthly card are sold with low price!!The FFXI CDKey is in wholesale by low price!!<a href="http://www.power4game.com">game</a>
-
-**[hydrocodone no prescription](http://www.cheap-hydrocodone.com)** - 2006-12-10 00:10
-
-> Hello all.
-
-**lindsa** - 2006-12-10 00:10
-
-> Hi <a href="http://www.viagra.com">viagra</a>
-
-**lindsa** - 2006-12-10 00:11
-
-> Hello all. Check out great resources related to the subject.
-> <a href="http://www.usa-tooth-whitening.com">tooth whitening</a> <a href="http://www.internet-pharmacy-resources.com">online pharmacy</a> <a href="http://www.hydrocodone-vicodin-online.com">hydrocodone vicodin</a> <a href="http://www.buy-hydrocodone-online-rx.com">buy hydrocodone</a> <a href="http://www.getpharmacyonline.com">online pharmacy</a> <a href="http://www.alprazolam-rx.com/alprazolam.html">alprazolam</a> <a href="http://www.car-insurance-tonight.com">car insurance</a> <a href="http://www.payday-loan-tonight.com">payday loan</a> <a href="http://www.newweb-directory.com">web directory</a> <a href="http://www.survey-software-only.com">survey software</a> <a href="http://www.newbusiness-directory.com">business directory</a> <a href="http://www.carisoprodol.happyhost.org">carisoprodol</a> <a href="http://www.cheap-hydrocodone.com">hydrocodone</a> <a href="http://www.buy-vicodin-online-rx.com">buy vicodin</a>
-> <a href="http://www.cheap-hydrocodone.com/drug-testing-kit.html">drug testing kit</a> <a href="http://www.drugdictionary.org">drug testing kit</a> <a href="http://www.alprazolam-drug-info.com">alprazolam</a> <a href="http://www.fioricet-drug-info.com">fioricet</a> <a href="http://www.hydrocodone-drug-info.com">hydrocodone</a> <a href="http://www.vicodin-drug-info.com">vicodin</a> <a href="http://www.tramadol-drug-info.com">tramadol</a> <a href="http://www.xanax-drug-info.com">xanax</a> <a href="http://www.valium-drug-info.com">valium</a> <a href="http://www.ultram-drug-info.com">ultram</a> <a href="http://www.soma-drug-info.com">soma</a> <a href="http://www.carisoprodol-drug-info.com">carisoprodol</a> <a href="http://www.ambien-drug-info.com">ambien</a> <a href="http://www.ativan-drug-info.com">ativan</a> <a href="http://www.lorazepam-drug-info.com">lorazepam</a> <a href="http://www.propecia-drug-info.com">propecia</a> <a href="http://www.adipex-drug-info.com">adipex</a> <a href="http://www.didrex-drug-info.com">didrex</a> <a href="http://www.cialis-drug-info.com">cialis</a> <a href="http://www.levitra-drug-info.com">levitra</a> <a href="http://www.paxil-drug-info.com">paxil</a> <a href="http://www.meridia-drug-info.com">meridia</a> <a href="http://www.viagra-drug-info.com">viagra</a> <a href="http://www.wellbutrin-drug-info.com">wellbutrin</a> <a href="http://www.clonazepam-drug-info.com">clonazepam</a> <a href="http://www.xenical-drug-info.com">xenical</a> <a href="http://www.prozac-drug-info.com">prozac</a> <a href="http://www.butalbital-drug-info.com">butalbital</a> <a href="http://www.phentermine-drug-info.com">phentermine</a>
-> <a href="http://www.buy-ativan-online-rx.com">buy ativan</a> <a href="http://www.buy-adipex-online-rx.com">buy adipex</a> <a href="http://www.buy-didrex-online-rx.com">buy didrex</a> <a href="http://www.buy-levitra-online-rx.com">buy levitra</a> <a href="http://www.buy-cialis-online-rx.com">buy cialis</a> <a href="http://www.buy-phentermine-online-rx.com">buy phentermine</a> <a href="http://www.buy-soma-online-rx.com">buy soma</a> <a href="http://www.buy-tramadol-online-rx.com">buy tramadol</a> <a href="http://www.buy-diazepam-online-rx.com">buy diazepam</a> <a href="http://www.buy-carisoprodol-online-rx.com">buy carisoprodol</a> <a href="http://www.buy-meridia-online-rx.com">buy meridia</a> <a href="http://www.buy-paxil-online-rx.com">buy paxil</a> <a href="http://www.buy-valium-online-rx.com">buy valium</a> <a href="http://www.buy-xanax-online-rx.com">buy xanax</a> <a href="http://www.buy-ultram-online-rx.com">buy ultram</a> <a href="http://www.buy-fioricet-online-rx.com">buy fioricet</a> 
-> <a href="http://www.online-cheap-pharmacy-rx.com">online pharmacy</a> <a href="http://www.usa-online-payday-loan.com">payday loan</a> <a href="http://www.usa-online-auto-insurance.com">auto insurance</a> <a href="http://www.butalbital.online-cheap-pharmacy-rx.com">butalbital</a> <a href="http://www.cheap-hydrocodone.com/colon-cleanse.html">colon-cleanse</a>  <a href="http://www.cheap-hydrocodone.com/colon-cleansing.html">colon cleasing</a> <a href="http://www.acyclovir-drug-info.com">acyclovir</a> <a href="http://www.atenolol-drug-info.com">atenolol</a> <a href="http://www.bontril-drug-info.com">bontril</a> <a href="http://www.celexa-drug-info.com">celexa</a> <a href="http://www.savon-drug-info.com">savon</a> <a href="http://www.valtrex-drug-info.com">valtrex</a> <a href="http://www.amoxil-drug-info.com">amoxil</a> <a href="http://www.effexor-drug-info.com">effexor</a> <a href="http://www.hoodia-drug-info.com">hoodia</a> <a href="http://www.lexapro-drug-info.com">lexapro</a> <a href="http://www.lipitor-drug-info.com">lipitor</a> <a href="http://www.zoloft-drug-info.com">zoloft</a>
-
-**[power](http://www.power4game.com)** - 2006-12-10 19:00
-
-> Devil of outside, the content of the angel, return hesitant what? <a href="http://www.power4game.com">game</a>
-
-**[wowgold](http://www.sell-wowgold.com)** - 2006-12-12 22:34
-
-> The true and evil monster second kill free exchange evil monster world to order card, need of come in quickly!!!  <a href="http://www.sell-wowgold.com">game</a>
-
-**[wowgold](http://www.wowgold-vip.com)** - 2006-12-13 17:30
-
-> The hope in the war, the seed in the old grudge, exhausted in the evil monster world!<a href="http://www.wowgold-vip.com">game</a>
-
-### [How To: Running the built in webserver of Visual Studio 2005 yourself](http://127.0.0.1:4000/2006/10/29/how-to-running-the-built-in-webserver-of-visual-studio-2005-yourself.html)
-
-Post date: 2006-10-29 - file: `_posts/2006-10-29-how-to-running-the-built-in-webserver-of-visual-studio-2005-yourself.md`
-
-**[wowgold](http://www.top-wowgold.com)** - 2006-12-04 17:59
-
-> The WOW7 area need to be recruited warriors for fighting together now....<a href="http://www.top-wowgold.com">game</a>
-
-**[ff11](http://www.wowgold-market.com)** - 2006-12-05 18:41
-
-> Our slogan is: you can talk when you need!Thare is no problem what we can not solve.<a href="http://www.wowgold-market.com">game</a>
-
-**[power](http://www.power4game.com)** - 2006-12-06 17:41
-
-> The WOW7 area need to be recruited warriors for fighting together now....<a href="http://www.power4game.com">game</a>
-
-**[power](http://www.power4game.com)** - 2006-12-07 22:39
-
-> See many man with heart of a brute,do you want to see monster noodles public?<a href="http://www.power4game.com">game</a>
-
-**[power](http://www.power4game.com)** - 2006-12-10 22:49
-
-> The MF and OF monthly card are sold with low price!!The FFXI CDKey is in wholesale by low price!!<a href="http://www.power4game.com">game</a>
-
-### [TechEd 2006: arrival](http://127.0.0.1:4000/2006/11/06/teched-2006-arrival.html)
-
-Post date: 2006-11-06 - file: `_posts/2006-11-06-teched-2006-arrival.md`
-
-**[wowgold](http://www.super-wow-gold.com)** - 2006-12-04 01:13
-
-> Special sale for nonsuch account area6 1-60 level(rabbi, warrior or magician)sell sincerely!<a href="http://www.super-wow-gold.com">game</a>
-
-### [TechEd 2006: The first day of sessions](http://127.0.0.1:4000/2006/11/07/teched-2006-the-first-day-of-sessions.html)
-
-Post date: 2006-11-07 - file: `_posts/2006-11-07-teched-2006-the-first-day-of-sessions.md`
-
-**[wowgold](http://www.sale-wow-gold.com)** - 2006-11-15 17:26
-
-> Our slogan is: you can talk when you need!Thare is no problem what we can not solve.<a href="http://www.sale-wow-gold.com">game</a>
-
-**[wowgold](http://www.top-wowgold.com)** - 2006-11-19 23:17
-
-> See many man with heart of a brute,do you want to see monster noodles public?<a href="http://www.top-wowgold.com">game</a>
-
-**[wowgold](http://www.wow-gold-market.com)** - 2006-11-21 00:22
-
-> Evil monster ages, open a free account number of the area VIP to rob to note lately medium!The quantity is limited, do you want to own?<a href="http://www.wow-gold-market.com">game</a>
-
-**[wowgold](http://www.wowgold-best.com)** - 2006-11-22 19:35
-
-> MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price will be much lower.<a href="http://www.wowgold-best.com">game</a>
-
-**[wowgold](http://www.web-wow-gold.com)** - 2006-11-28 01:34
-
-> Sweep the exhausted water area advertisement, the wow takes the lead.<a href="http://www.web-wow-gold.com">game</a>
-
-**[wowgold](http://www.wowgold-guide.com)** - 2006-11-28 19:04
-
-> Do you want the cheapest gold ? Do not take your sight out here ,if you want to have it . Please keey an eye on the following website!<a href="http://www.wowgold-guide.com">game</a>
-
-**[wowgold](http://www.make-wow-gold.com)** - 2006-11-29 00:22
-
-> The MF and OF monthly card are sold with low price!!The FFXI CDKey is in wholesale by low price!!<a href="http://www.make-wow-gold.com">game</a>
-
-**[wowgold](http://www.best-wow-gold.com)** - 2006-11-30 02:16
-
-> The hope in the war, the seed in the old grudge, exhausted in the evil monster world!<a href="http://www.best-wow-gold.com">game</a>
-
-**[wowgold](http://www.make-wowgold.com)** - 2006-11-30 20:52
-
-> Do you want the cheapest gold ? Do not take your sight out here ,if you want to have it . Please keey an eye on the following website!<a href="http://www.make-wowgold.com">game</a>
-
-**[wowgold](http://www.lucky-wowgold.com)** - 2006-11-30 23:31
-
-> Special sale for nonsuch account area6 1-60 level(rabbi, warrior or magician)sell sincerely!<a href="http://www.lucky-wowgold.com">game</a>
-
-**[wowgold](http://www.real-wowgold.com)** - 2006-12-04 00:51
-
-> The synchronously latest suit weapon+the latest FB+latest edition!Don't enter a station to see!<a href="http://www.real-wowgold.com">game</a>
-
-**[ff11](http://www.top-wowgold.com)** - 2006-12-05 20:57
-
-> The WOW7 area need to be recruited warriors for fighting together now....<a href="http://www.top-wowgold.com">game</a>
-
-**[power](http://www.power4game.com)** - 2006-12-06 02:06
-
-> See many man with heart of a brute,do you want to see monster noodles public?<a href="http://www.power4game.com">game</a>
-
-**[power](http://www.power4game.com)** - 2006-12-06 18:24
-
-> The hope in the war, the seed in the old grudge, exhausted in the evil monster world!<a href="http://www.power4game.com">game</a>
-
-**[power](http://www.power4game.com)** - 2006-12-10 17:03
-
-> Do you want the cheapest gold ? Do not take your sight out here ,if you want to have it . Please keey an eye on the following website!<a href="http://www.power4game.com">game</a>
-
-**[power](http://www.power4game.com)** - 2006-12-10 23:37
-
-> Special sale for nonsuch account area6 1-60 level(rabbi, warrior or magician)sell sincerely!<a href="http://www.power4game.com">game</a>
-
-### [Setting the correct framework version when playing around with custom macros for dasBlog](http://127.0.0.1:4000/2006/11/07/setting-the-correct-framework-version-when-playing-around-with-custom-macros-for-dasblog.html)
-
-Post date: 2006-11-07 - file: `_posts/2006-11-07-setting-the-correct-framework-version-when-playing-around-with-custom-macros-for-dasblog.md`
-
-**[wowgold](http://www.wow-gold-market.com)** - 2006-11-20 19:09
-
-> Evil monster ages, open a free account number of the area VIP to rob to note lately medium!The quantity is limited, do you want to own?<a href="http://www.wow-gold-market.com">game</a>
-
-**[wowgold](http://www.games-wowgold.com)** - 2006-11-23 22:23
-
-> Evil monster ages, open a free account number of the area VIP to rob to note lately medium!The quantity is limited, do you want to own?<a href="http://www.games-wowgold.com">game</a>
-
-**[wowgold](http://www.games-wow-gold.com)** - 2006-11-29 21:11
-
-> The true and evil monster second kill free exchange evil monster world to order card, need of come in quickly!!!  <a href="http://www.games-wow-gold.com">game</a>
-
-**[wowgold](http://www.wow-gold-market.com)** - 2006-12-03 18:32
-
-> I am not a game, I am not a world, I am WOW<a href="http://www.wow-gold-market.com">game</a>
-
-**[power](http://www.power4game.com)** - 2006-12-08 01:09
-
-> Domestic Powerleveling service supplies the lower price for gold sale and collects the MF,OF gold. We will create the first WOW territory and make the furthest WOW career for you on our website.<a href="http://www.power4game.com">game</a>
-
-### [TechEd 2006: second day](http://127.0.0.1:4000/2006/11/09/teched-2006-second-day.html)
-
-Post date: 2006-11-09 - file: `_posts/2006-11-09-teched-2006-second-day.md`
-
-**[wowgold](http://www.wowgold-market.com)** - 2006-11-22 01:28
-
-> -The true and evil monster second kill free exchange evil monster world to order card, need of come in quickly!!! <a href="http://www.wowgold-market.com">game</a>
-
-**[wowgold](http://www.wow-gold-club.com)** - 2006-11-23 17:32
-
-> See many man with heart of a brute,do you want to see monster noodles public?<a href="http://www.wow-gold-club.com">game</a>
-
-**[wowgold](http://www.wowgold-good.com)** - 2006-11-24 00:55
-
-> The MF and OF monthly card are sold with low price!!The FFXI CDKey is in wholesale by low price!!<a href="http://www.wowgold-good.com">game</a>
-
-**[wowgold](http://www.wowgold-list.com)** - 2006-11-27 18:54
-
-> Our slogan is: you can talk when you need!Thare is no problem what we can not solve.<a href="http://www.wowgold-list.com">game</a>
-
-**[wowgold](http://www.wow-gold-good.com)** - 2006-11-29 22:19
-
-> We promise sincerely to sell the US and EU gold to you by the lowest price . Welcome to interact with us whatever you are the big union or single.<a href="http://www.wow-gold-good.com">game</a>
-
-**[wowgold](http://www.wow-gold-market.com)** - 2006-11-30 18:17
-
-> I am not a game, I am not a world, I am WOW<a href="http://www.wow-gold-market.com">game</a>
-
-**[wowgold](http://www.wowgold-low.com)** - 2006-12-01 00:56
-
-> Our slogan is: you can talk when you need!Thare is no problem what we can not solve.<a href="http://www.wowgold-low.com">game</a>
-
-**[wowgold](http://www.wowgold-good.com)** - 2006-12-03 16:52
-
-> The MF and OF monthly card are sold with low price!!The FFXI CDKey is in wholesale by low price!!<a href="http://www.wowgold-good.com">game</a>
-
-**[ff11](http://www.wow-gold-club.com)** - 2006-12-04 23:28
-
-> See many man with heart of a brute,do you want to see monster noodles public?<a href="http://www.wow-gold-club.com">game</a>
-
-**[power](http://www.power4game.com)** - 2006-12-06 00:10
-
-> See many man with heart of a brute,do you want to see monster noodles public?<a href="http://www.power4game.com">game</a>
-
-**[power](http://www.power4game.com)** - 2006-12-06 19:28
-
-> Special sale for nonsuch account area6 1-60 level(rabbi, warrior or magician)sell sincerely!<a href="http://www.power4game.com">game</a>
-
-**[power](http://www.power4game.com)** - 2006-12-07 19:51
-
-> Sweep the exhausted water area advertisement, the wow takes the lead.<a href="http://www.power4game.com">game</a>
-
-**[power](http://www.power4game.com)** - 2006-12-08 00:10
-
-> The hope in the war, the seed in the old grudge, exhausted in the evil monster world!<a href="http://www.power4game.com">game</a>
-
-**[power](http://www.power4game.com)** - 2006-12-10 17:37
-
-> MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price will be much lower.<a href="http://www.power4game.com">game</a>
-
 ### [Windows Live Mail Desktop](http://127.0.0.1:4000/2006/11/18/windows-live-mail-desktop.html)
 
 Post date: 2006-11-18 - file: `_posts/2006-11-18-windows-live-mail-desktop.md`
@@ -822,78 +437,6 @@ Post date: 2006-11-18 - file: `_posts/2006-11-18-windows-live-mail-desktop.md`
 > Keep blogging!
 >
 > Eduardo
-
-### [MSDN got a new breadcrumb navigation bar](http://127.0.0.1:4000/2006/11/19/msdn-got-a-new-breadcrumb-navigation-bar.html)
-
-Post date: 2006-11-19 - file: `_posts/2006-11-19-msdn-got-a-new-breadcrumb-navigation-bar.md`
-
-**[wowgold](http://www.cheap-wowgold.com)** - 2006-11-21 17:22
-
-> Do you want the cheapest gold ? Do not take your sight out here ,if you want to have it . Please keey an eye on the following website!<a href="http://www.cheap-wowgold.com">game</a>
-
-**[wowgold](http://www.store-wow-gold.com)** - 2006-11-29 01:48
-
-> Do you want the cheapest gold ? Do not take your sight out here ,if you want to have it . Please keey an eye on the following website!<a href="http://www.store-wow-gold.com">game</a>
-
-**[wowgold](http://www.wow-gold-market.com)** - 2006-11-29 19:42
-
-> I am not a game, I am not a world, I am WOW<a href="http://www.wow-gold-market.com">game</a>
-
-**[wowgold](http://www.best-wow-gold.com)** - 2006-12-01 00:31
-
-> The hope in the war, the seed in the old grudge, exhausted in the evil monster world!<a href="http://www.best-wow-gold.com">game</a>
-
-**[wowgold](http://www.wow-gold-market.com)** - 2006-12-03 22:23
-
-> I am not a game, I am not a world, I am WOW<a href="http://www.wow-gold-market.com">game</a>
-
-**[ff11](http://www.wow-gold-make.com)** - 2006-12-05 00:50
-
-> MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price will be much lower.<a href="http://www.wow-gold-make.com">game</a>
-
-**[power](http://www.power4game.com)** - 2006-12-05 22:58
-
-> Do you want to know who are the several most famous swindlers NPCs in the CWOW ?<a href="http://www.power4game.com">game</a>
-
-**[power](http://www.power4game.com)** - 2006-12-06 18:54
-
-> Evil monster ages, open a free account number of the area VIP to rob to note lately medium!The quantity is limited, do you want to own?<a href="http://www.power4game.com">game</a>
-
-**[power](http://www.power4game.com)** - 2006-12-07 21:12
-
-> Our slogan is: you can talk when you need!Thare is no problem what we can not solve.<a href="http://www.power4game.com">game</a>
-
-**[power](http://www.power4game.com)** - 2006-12-10 17:20
-
-> Player friend:come here to experience the pouring , thrilling and lightsome online game, please register the following website ,they will  provide the high-speed game agency to every player, the speed and service must be the top-grade absolutely .<a href="http://www.power4game.com">game</a>
-
-### [ZoomIt](http://127.0.0.1:4000/2006/11/25/zoomit.html)
-
-Post date: 2006-11-25 - file: `_posts/2006-11-25-zoomit.md`
-
-**[wowgold](http://www.club-wowgold.com)** - 2006-11-30 01:38
-
-> Devil of outside, the content of the angel, return hesitant what? <a href="http://www.club-wowgold.com">game</a>
-
-**[wowgold](http://www.shop-wowgold.com)** - 2006-12-04 00:46
-
-> What is a full-bodied son?What again is to flavor son?What just is quite tasty==the wow let you enjoy full flavor<a href="http://www.shop-wowgold.com">game</a>
-
-**[wowgold](http://www.wowgold-gold.com)** - 2006-12-04 18:53
-
-> Sweep the exhausted water area advertisement, the wow takes the lead.<a href="http://www.wowgold-gold.com">game</a>
-
-### [Vista cursors](http://127.0.0.1:4000/2006/12/24/vista-cursors.html)
-
-Post date: 2006-12-24 - file: `_posts/2006-12-24-vista-cursors.md`
-
-**[wowgold](http://www.power4game.com)** - 2006-12-25 20:02
-
-> The synchronously latest suit weapon+the latest FB+latest edition!Don't enter a station to see![url=http://www.power4game.com]www.power4game.com[/url]
-
-**[wowgold](http://www.power4game.com)** - 2006-12-25 20:03
-
-> The synchronously latest suit weapon+the latest FB+latest edition!Don't enter a station to see!<a href="http://www.power4game.com">game</a>
 
 ### [Scott Guthrie's coming to Belgium](http://127.0.0.1:4000/2007/01/22/scott-guthries-coming-to-belgium.html)
 
@@ -909,7 +452,7 @@ Post date: 2007-02-04 - file: `_posts/2007-02-04-ebc-badminton-championship.md`
 
 **[badminton](http://www.chinawholesalegift.com/Sports-Outdoor-Leisure-Gifts/B)** - 2007-02-05 18:52
 
-> Cool!<a href="http://www.chinawholesalegift.com/Sports-Outdoor-Leisure-Gifts/Badminton/">China badminton wholesale</a>
+> Cool!China badminton wholesale
 
 ### [Dev &amp; IT pro days Belgium 2007 second day](http://127.0.0.1:4000/2007/03/29/dev-amp-it-pro-days-belgium-2007-second-day.html)
 
@@ -948,7 +491,7 @@ Post date: 2007-04-01 - file: `_posts/2007-04-01-woohoo-im-an-mvp.md`
 
 **[Kris van der Mast](http://www.krisvandermast.com/)** - 2007-04-02 10:03
 
-> Hi Gabri&#235;l,
+> Hi Gabriël,
 >
 > yeah, I was also surprised to see it but apparently it's the real deal.
 >
@@ -956,7 +499,7 @@ Post date: 2007-04-01 - file: `_posts/2007-04-01-woohoo-im-an-mvp.md`
 
 **[Gerry](http://ikemacintosh.be)** - 2007-04-02 11:03
 
-> All&#233;&#233; Kris, dat is toch een aprilviske ;-)))) 
+> Alléé Kris, dat is toch een aprilviske ;-)))) 
 > Als het waar is, dan krijg je een dikke kus van het n-technologies team (of een fleske champagne) en een bank vooruit !!!
 
 **[Kris van der Mast](http://www.krisvandermast.com/)** - 2007-04-02 11:16
@@ -990,7 +533,7 @@ Post date: 2007-04-01 - file: `_posts/2007-04-01-woohoo-im-an-mvp.md`
 
 **[Kris van der Mast](http://www.krisvandermast.com/)** - 2007-04-03 10:00
 
-> Allee, voor die ongelovige thomassen: <a href="https://mvp.support.microsoft.com/profile=21B601F8-6CD6-449D-9CD5-0C238DAD524F">MVP profile</a>. Er is nog wat werk aan maar dat komt wel.
+> Allee, voor die ongelovige thomassen: MVP profile. Er is nog wat werk aan maar dat komt wel.
 >
 > Grz, Kris.
 
@@ -1013,11 +556,11 @@ Post date: 2007-04-03 - file: `_posts/2007-04-03-code-convertors.md`
 
 **[Gill Cleeren](http://www.snowball.be)** - 2007-04-03 12:32
 
-> For code conversion from C# --&gt; VB and the other way around, you can also use #develop (short for SharpDevelop), which has a very handy conversion function
+> For code conversion from C# --> VB and the other way around, you can also use #develop (short for SharpDevelop), which has a very handy conversion function
 
 **Sean** - 2007-04-06 06:49
 
-> Don't forget one Carlos' Free Code Translation for .NET (C#&lt;-&gt;VB.NET) tool either -- http://www.carlosag.net/Tools/CodeTranslator
+> Don't forget one Carlos' Free Code Translation for .NET (C#<->VB.NET) tool either -- http://www.carlosag.net/Tools/CodeTranslator
 
 **[Kris van der Mast](http://www.krisvandermast.com/)** - 2007-04-07 01:23
 
@@ -1039,11 +582,11 @@ Post date: 2007-04-09 - file: `_posts/2007-04-09-blogenginenet.md`
 
 **[Kris van der Mast](http://www.krisvandermast.com/)** - 2007-04-10 06:41
 
-> Hi Gabri&#235;l,
+> Hi Gabriël,
 >
 > you could of course join the effort by Mads if you have some free time to spare. Knowing you I doubt that :-).
 >
-> Personally I'm fond of dasBlog. I also created custom macros for it, which is really easy if you follow my tutorial: <a href="http://www.dasblog.info/CreateMacro.aspx">Create macro</a>.
+> Personally I'm fond of dasBlog. I also created custom macros for it, which is really easy if you follow my tutorial: Create macro.
 >
 > Grz, Kris.
 
@@ -1087,17 +630,9 @@ Post date: 2007-04-30 - file: `_posts/2007-04-30-dynamic-datacontrols.md`
 >
 > thanks!
 >
-> Are you at MIX yourself? <a href="http://www.snowball.be/">Gill Cleeren from Ordina</a> is there right now.
+> Are you at MIX yourself? Gill Cleeren from Ordina is there right now.
 >
 > Grz, Kris.
-
-**[wow gold](http://www.euwowgold.com)** - 2007-05-27 20:22
-
-> Sehr gutes Feature, vielen Dank daf&#252;r ;-)
-
-**[翻译公司](http://www.euwowgold.com)** - 2007-05-27 20:23
-
-> I also liked how he could write very short pieces of code in IronPython to change the behavior of the control.
 
 ### [Using a comma delimited string with id's as input parameter for a SQL query](http://127.0.0.1:4000/2007/05/02/using-a-comma-delimited-string-with-ids-as-input-parameter-for-a-sql-query.html)
 
@@ -1120,18 +655,10 @@ Post date: 2007-05-02 - file: `_posts/2007-05-02-using-a-comma-delimited-string-
 
 **[Kris van der Mast](http://www.krisvandermast.com/)** - 2007-05-18 04:50
 
-> I just found out about this article: <a href="http://weblogs.asp.net/jgalloway/archive/2007/02/16/passing-lists-to-sql-server-2005-with-xml-parameters.aspx">Passing lists to SQL Server 2005 with XML Parameters
-> </a>.
+> I just found out about this article: Passing lists to SQL Server 2005 with XML Parameters
+> .
 >
 > Grz, Kris.
-
-### [Visual Studio 2005 Team Suite Edition](http://127.0.0.1:4000/2007/05/13/visual-studio-2005-team-suite-edition.html)
-
-Post date: 2007-05-13 - file: `_posts/2007-05-13-visual-studio-2005-team-suite-edition.md`
-
-**[Levitra](http://buy-levitra.blog.drecom.jp/)** - 2007-06-01 13:16
-
-> What is the most important information I should know about levitra? You can buy cheap levitra at my homepage :)
 
 ### [Setting up classic ASP on Windows Vista and IIS7](http://127.0.0.1:4000/2007/05/14/setting-up-classic-asp-on-windows-vista-and-iis7.html)
 
@@ -1145,25 +672,9 @@ Post date: 2007-05-14 - file: `_posts/2007-05-14-setting-up-classic-asp-on-windo
 
 > Because my next assignment has been developed in classic ASP and I have to take it over and complete it. It has been already since 2001 that I haven't written in that language anymore so this weekend will hold some dusting off those memory cells that have that knowledge.
 
-### [Jump around!](http://127.0.0.1:4000/2007/05/20/jump-around.html)
-
-Post date: 2007-05-20 - file: `_posts/2007-05-20-jump-around.md`
-
-**[carisoprodol no prescription](http://etale.extra.hu/morphine/morphine-cost.html)** - 2007-06-23 15:23
-
-> Looking for information and found it at this great site. There's also some on media portal ...
-
 ### [Creating more community feeling on the ASP.NET](http://127.0.0.1:4000/2007/05/27/creating-more-community-feeling-on-the-aspnet.html)
 
 Post date: 2007-05-27 - file: `_posts/2007-05-27-creating-more-community-feeling-on-the-aspnet.md`
-
-**[wow gold](http://www.euwowgold.com)** - 2007-05-27 20:21
-
-> Sehr gutes Feature, vielen Dank daf&#252;r ;-)
-
-**[Levitra](http://buy-levitra.blog.drecom.jp/)** - 2007-06-01 13:56
-
-> What is the most important information I should know about levitra? You can buy cheap levitra at my homepage :)
 
 **[Josh Stodola](http://blog.josh420.com)** - 2007-06-01 16:53
 
@@ -1185,7 +696,7 @@ Post date: 2007-05-27 - file: `_posts/2007-05-27-creating-more-community-feeling
 
 **[Josh Stodola](http://blog.josh420.com)** - 2007-06-19 13:12
 
-> Hey, cool, you can avoid making an extra step.  When viewing a thread, you can click on a posts &quot;Favorites&quot; button, and there is an option to &quot;Add this person as Friend&quot; right there.
+> Hey, cool, you can avoid making an extra step.  When viewing a thread, you can click on a posts "Favorites" button, and there is an option to "Add this person as Friend" right there.
 >
 > Sweet!
 >
@@ -1197,7 +708,7 @@ Post date: 2007-06-09 - file: `_posts/2007-06-09-pdf-versions-of-aspnetpro-magaz
 
 **[Gregorys](http://besind.iespana.es/estradiol/estrogen-levels.html)** - 2007-06-14 06:19
 
-> Nice site... Greetings!.. You have also cool guestbook... Visit media portal also.... some links for you :  &lt;a href=&quot;http://ntoury.greatnow.com/hair-loss/hair-loss-male.html&quot; title=&quot;hair loss male&quot;&gt;hair loss male&lt;/a&gt; is page about hair loss male.  &lt;a href=&quot;http://sussian.iitalia.com/divorce/divorce-papers.html&quot; title=&quot;divorce papers&quot;&gt;divorce papers&lt;/a&gt; is page about divorce papers.  &lt;a href=&quot;http://tinsi.extra.hu/insomnia/insomnia-md-medication-sleep.html&quot; title=&quot;insomnia md medication sleep&quot;&gt;insomnia md medication sleep&lt;/a&gt; is page about insomnia md medication sleep.
+> Nice site... Greetings!.. You have also cool guestbook... Visit media portal also.... some links for you :  <a href="http://ntoury.greatnow.com/hair-loss/hair-loss-male.html" title="hair loss male">hair loss male</a> is page about hair loss male.  <a href="http://sussian.iitalia.com/divorce/divorce-papers.html" title="divorce papers">divorce papers</a> is page about divorce papers.  <a href="http://tinsi.extra.hu/insomnia/insomnia-md-medication-sleep.html" title="insomnia md medication sleep">insomnia md medication sleep</a> is page about insomnia md medication sleep.
 
 **waheed** - 2007-07-19 01:15
 
@@ -1245,99 +756,6 @@ Post date: 2007-06-12 - file: `_posts/2007-06-12-woohoo-im-32.md`
 >
 > Grz, Kris.
 
-**[fashionhause](http://www.fashionhause.com)** - 2007-06-19 23:55
-
-> Original design by Paloma Picasso
->
-> &lt;img src=&quot;http://www.tiffany-sterling-silver.com/images/large/tiffany-rings-
->
-> R031_LRG.jpg&quot;&gt;
->
-> Original design by Paloma Picasso，925 Sterling silver plated Tiffany Ring - Rings 
->
-> are the enduring symbol of eternity, of dedication, a pledge to love and a pledge 
->
-> to remember. To wear fine silver on your finger can mean any number of things, but 
->
-> it should always be comfortable and stylish, and suit your unique taste. That's why 
->
-> we've taken extra special care in selecting a wide array of rings, in all sizes, to 
->
-> match the jewel with the wearer and what it will come to stand for. You'll surely 
->
-> find the special ring you desire. Sumptuous pieces in brilliant hues: Daughter of, 
->
-> arguably, the twentieth century's most influential painter, Paloma Picasso has a 
->
-> lot to live up to, and a wealth of inspiration to draw on. Her world renowned 
->
-> jewelry designs have organic and ultra modern flare. This collection is Italian 
->
-> style from one among this century's boldest visionaries.
->
-> Tiffany-sterling-silver delights in the opportunity to offer our customers fine 
->
-> sterling silver rings, fake Tiffany necklaces, pendants, replica Tiffany bracelets, 
->
-> bands, brooches, replica Tiffany earrings and more, all at remarkably low prices. 
->
-> Please check out our website:
-> http://www.tiffany-sterling-silver.com
-> Or email us: 
-> Info@tiffany-sterling-silver.com
->
-> Corum Watches - the elite watches that are not afraid of innovation 
->
-> &lt;img src=&quot;http://www.fashionhause.com/images/large/New-Admirals-02_LRG.jpg&quot;&gt;
->
->    Severin Wunderman aims to keep the Corum watches top place of luxury Swiss watch making by maintaining the company’s tradition of precision craftsmanship, but in the same time keeping a keen eye on the future. With strong tradition and famous reputation, Corum has to keep its standards very high. Corum manufactures have created a rich assortment of high-quality Corum watches.
->
-> In 2006 Corum has signed with Harrah’s Entertainment, Inc. a letter of plan to enter into a six-year deal. This means that the luxury Swiss watchmaker will become the “Official Timepiece of the World Series of Poker” (WSOP). This letter plan asks CORUM to produce and market special timepieces inspired by the World Series of Poker brand.
->
-> I think that the world’s most prestigious poker tournament agrees perfectly well with Corum’s philosophy. They both share a dedication to excellence and distinction, and also a deep passion for the heritage of poker. That’s why I think that there could be no better partner for the WSOP, than this luxury watch brand that takes risks with all its daring designs and distinctive innovations.
->
-> Buy it on fashionhause for $199.
->
-> Please check out our website:
-> &lt;a href=&quot;http://www.fashionhause.com&quot;&gt;fashionhause&lt;/a&gt;  There are top quality of replica handbags for sell
-> with perfect weight, feel, and like the originals.or email us : info@fashionhause.com
->
-> Louis Vuitton Ambre GM
-> &lt;img src=&quot;http://www.fashionhause.com/images/large/ambregm_LRG.jpg&quot;&gt;
-> The Louis Vuitton Beach bag ads a touch of class to a regular trip to the beach. Easily fits a beach towel, magazines, sunglasses, your favorite book, a change of cloths and all your beauty necessities. It is a versatile beach or city bag. The full cowhide leather bottom will change color over time and is protected from damage by the four LV engraved legs. It includes a removable cowhide leather pouch for valuables. * Comes with: Dust Bag * Care Book * Serial Number * Receipt Actual Size 20.8&quot; x 13.5&quot; x 8.3&quot;
->
-> Please check out our website:
-> http://www.fashionhause.com   There are top quality of replica handbags for sell
-> with perfect weight, feel, and like the originals.or email us : info@fashionhause.com
-> [url=http://www.fashionhause.com]replica handbags[/url]
->
-> [url=http://www.fashionhause.com/forum/]Rolex forum[/url]  
->
-> [url=http://www.fashionhause.com/links/]replica watches[/url]
->
-> [url=http://www.yesreplica.com/]rolex replica[/url]
->
-> [url=http://www.fashiontrends.cn/]fake rolex[/url]
->
->  [url=http://www.smokershops.com/]swiss rolex replica[/url]
->
->   [url=http://www.tiffany-sterling-silver.com/]tiffany sterling silver[/url]
->
->
-> &lt;a href=&quot;http://www.tiffany-sterling-silver.com&quot;&gt;tiffany sterling silver&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com&quot;&gt; replica handbags&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com/forum/&quot;&gt; Rolex forum&lt;/a&gt;  
->
-> &lt;a href=&quot;http://www.fashionhause.com/links/&quot;&gt; replica watches&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.yesreplica.com/&quot;&gt; rolex replica&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashiontrends.cn/&quot;&gt; fake rolex&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.smokershops.com/&quot;&gt;swiss rolex replica&lt;/a&gt;
-
 **[Josh Stodola](http://blog.josh420.com)** - 2007-07-10 18:12
 
 > Hey Kris, just wanted to note that I had my first Leffe Blond this evening and I must say it was one of the best tasting beers I have ever had the privelage of drinking.
@@ -1376,73 +794,9 @@ Post date: 2007-07-01 - file: `_posts/2007-07-01-celebrating-my-lustrum-on-the-a
 >
 > note: never trust a VB programmer!
 
-**[Terri Morton](http://www.terrimorton.com)** - 2007-07-22 07:43
-
-> Five years?  WOW!  That's fantastic.  Thank you so much for everything you do at the ASP.NET Forums.  Your presence there makes a positive difference, and the community is so very lucky to have you as an active participant.
-
 ### [Excel keyboard shortcuts](http://127.0.0.1:4000/2007/07/05/excel-keyboard-shortcuts.html)
 
 Post date: 2007-07-05 - file: `_posts/2007-07-05-excel-keyboard-shortcuts.md`
-
-**[fashionhause](http://www.fashiontrends.cn)** - 2007-07-10 01:56
-
-> [url=http://www.fashiontrends.cn/]fake rolex[/url]
->
->  [url=http://www.smokershops.com/]swiss rolex replica[/url]
->
->   [url=http://www.tiffany-sterling-silver.com/]tiffany sterling silver[/url]
->
->
-> &lt;a href=&quot;http://www.tiffany-sterling-silver.com&quot;&gt;tiffany sterling silver&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com&quot;&gt; replica handbags&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com/forum/&quot;&gt; Rolex forum&lt;/a&gt;  
->
-> &lt;a href=&quot;http://www.fashionhause.com/links/&quot;&gt; replica watches&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.yesreplica.com/&quot;&gt; rolex replica&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashiontrends.cn/&quot;&gt; fake rolex&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.smokershops.com/&quot;&gt;swiss rolex replica&lt;/a&gt;
-> Breitling Navitimer Two-Toned Review
-> &lt;img src=&quot;http://www.fashionhause.com/images/large/Breitling-Navitimer-03_LRG.jpg&quot;&gt;
-> Bytor reviews another version of a replica Breitling Navitimer. This version benefits greatly in accuracy from the faults of its earlier brothers. Many of the common Breitling replica flaws have been addressed, leaving a very convincing replica watch. One point not mentioned by Bytor is the inaccurate date window; this still is a flaw that can be used to immediately spot a replica Breitling. Breitling’s true date wheel is quite unique to their brand and is easily identifiable.
->
-> This article is reprinted here from The Replica Collector Forum.
->
->
-> Please check out our website:
-> &lt;a href=&quot;http://www.fashionhause.com&quot;&gt;fashionhause&lt;/a&gt;  There are top quality of replica handbags for sell
-> with perfect weight, feel, and like the originals.or email us : info@fashionhause.com
-> Tiffany Sterling Silver Earrings
->
-> &lt;img src=&quot;http://www.tiffany-sterling-silver.com/images/large/tiffany-earrings-E034_LRG.jpg&quot;&gt;
->
-> 925 Sterling silver plated Tiffany earrings, we have an extended selection of earrings for occasions or for a daily chic look. All the exciting Tiffany's designs are represented whether you're looking for something subtle or captivating. Beautiful earrings can truly make the difference between a glamorous and plain look. Sterling silver earrings catch the light in the room, or from the moon and stars, and accentuate the beauty in your face on a special evening.
->
-> Tiffany-sterling-silver delights in the opportunity to offer our customers fine sterling silver rings, fake Tiffany necklaces, pendants, replica Tiffany bracelets, bands, brooches, replica Tiffany earrings and more, all at remarkably low prices. 
->
-> Please check out our website:
-> http://www.tiffany-sterling-silver.com
-> Or email us: 
-> Info@tiffany-sterling-silver.com
->
-> &lt;img src=&quot;http://www.fashionhause.com/images/large/8660blackcrocodile39_LRG.jpg&quot;&gt;
->
-> Please check out our website:
-> http://www.fashionhause.com   There are top quality of replica handbags for sell
-> with perfect weight, feel, and like the originals.or email us : info@fashionhause.com
->
->
->
->
->
->
->
->
-> &lt;img src=&quot;http://www.fashionhause.com/images/large/8660blackcrocodile39_LRG.jpg&quot;&gt;
 
 **[TIAN](http://shop3461410.taobao.com)** - 2007-07-10 01:57
 
@@ -1463,361 +817,13 @@ Post date: 2007-07-08 - file: `_posts/2007-07-08-powershell-analyser.md`
 >
 > Thanks Tina
 
-### [www.asp.net got a refresh](http://127.0.0.1:4000/2007/07/27/wwwaspnet-got-a-refresh.html)
-
-Post date: 2007-07-27 - file: `_posts/2007-07-27-wwwaspnet-got-a-refresh.md`
-
-**[fashionhause](http://www.fashionhause.com)** - 2007-08-03 02:14
-
-> BALENCIAGA designer handbag  139  delivered to anywhere
-> &lt;img src=&quot;http://www.fashionhause.com/images/large/balenorange_bf_LRG.jpg&quot;&gt;
->
-> Dimension:12(L)X8(H)X4(D) Features:Motorcycle bag in leather. Made with the finest qualities of leather, This shoulder bag zips open into a fully lined inner cavity with a separate zippered pocket inside. Also comes with its leather trimmed mirror and extra shoulder strap , have dustproof bag ,Gennuine birth card ,Warranty card and introduction .
->
-> Please check out our website:
-> http://www.fashionhause.com   There are top quality of replica handbags for sell
-> with perfect weight, feel, and like the originals.or email us : info@fashionhause.com
-> Tiffany &amp; Co Return To Tiffany Heart Tag Key Ring
->
-> &lt;img src=&quot;http://www.tiffany-sterling-silver.com/images/large/tiffany-key%20ring-Y015_LRG.jpg&quot;&gt;
->
-> *Brand new never been worn. 
-> *Made of 925. sterling silver. 
-> *100% auth tiffany model.
-> *Perfect engrave, perfect weight feeling.
-> *Comes with Tiffany pouch, care card, box and gift bag
-> *Really the lowest price with best quality
-> Tiffany-sterling-silver delights in the opportunity to offer our customers fine sterling silver rings, fake Tiffany necklaces, pendants, replica Tiffany bracelets, bands, brooches, replica Tiffany earrings and more, all at remarkably low prices. 
->
-> Please check out our website:
-> http://www.tiffany-sterling-silver.com
-> Or email us: 
-> Info@tiffany-sterling-silver.com
-> Replica Breguet Skeleton Tourbillon
->
-> &lt;img src=&quot;http://www.fashionhause.com/images/large/breguet-replica-06_LRG.jpg&quot;&gt;
->
-> While this watch is a fantasy piece it does illustrate one of the biggest innovations to come out of China related to horology: the inexpensive tourbillon. The tourbillon is a complicated piece of engineering designed to isolate the balance wheel of the watch from the effects of orientation and gravity. It is normally an incredibly expensive piece of technology.
->
-> According to the Wikipedia a tourbillon is:
->
-> a type of mechanical clock or watch escapement invented in 1795 by Abraham-Louis Breguet that is designed to counter the effects of gravity and other perturbing forces that can affect the accuracy of a chronometer. This is accomplished by mounting the escapement in a rotating frame, so that the effect of gravity cancels out when the escapement is rotated 180&#176;. The effects of gravity were particularly problematic when pocketwatches were carried in the same pocketed position for most of the day. In a tourbillon, the entire escapement assembly rotates, including balance wheel, escapement wheel, and pallet fork. The rate of rotation varies per design but has generally become standardized at one rotation per minute.
->
-> This Breguet replica includes a tourbillon in its design, the first available anywhere at this price point. While it’s not the most elegantly designed tourbillon (I call it the “flying duck”) it is quite functional. I think this is an example of some of the innovations we’ll see coming out of Asia over the next decade. 
->
-> Please check out our website:
-> &lt;a href=&quot;http://www.fashionhause.com&quot;&gt;fashionhause&lt;/a&gt;  There are top quality of replica handbags for sell
-> with perfect weight, feel, and like the originals.or email us : info@fashionhause.com
->
-> [url=http://www.fashionhause.com]replica handbags[/url]
->
-> [url=http://www.fashionhause.com/forum/]Rolex forum[/url]  
->
-> [url=http://www.fashionhause.com/links/]replica watches[/url]
->
-> [url=http://www.yesreplica.com/]rolex replica[/url]
->
-> [url=http://www.fashiontrends.cn/]fake rolex[/url]
->
->  [url=http://www.smokershops.com/]swiss rolex replica[/url]
->
->   [url=http://www.tiffany-sterling-silver.com/]tiffany sterling silver[/url]
->
->
-> &lt;a href=&quot;http://www.tiffany-sterling-silver.com&quot;&gt;tiffany sterling silver&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com&quot;&gt; replica handbags&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com&quot;&gt; replica handbag&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com/forum/&quot;&gt; Rolex forum&lt;/a&gt;  
->
-> &lt;a href=&quot;http://www.fashionhause.com/links/&quot;&gt; replica watches&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.yesreplica.com/&quot;&gt; rolex replica&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashiontrends.cn/&quot;&gt; fake rolex&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.smokershops.com/&quot;&gt;swiss rolex replica&lt;/a&gt;
-
 ### [Channel 8](http://127.0.0.1:4000/2007/07/27/channel-8.html)
 
 Post date: 2007-07-27 - file: `_posts/2007-07-27-channel-8.md`
 
-**[fashionhause](http://www.fashionhause.com)** - 2007-08-13 20:21
-
-> [url=http://www.fashionhause.com]replica handbags[/url]
->
-> [url=http://www.fashionhause.com/forum/]Rolex forum[/url]  
->
-> [url=http://www.fashionhause.com/links/]replica watches[/url]
->
-> [url=http://www.yesreplica.com/]rolex replica[/url]
->
-> [url=http://www.fashiontrends.cn/]fake rolex[/url]
->
->  [url=http://www.smokershops.com/]swiss rolex replica[/url]
->
->   [url=http://www.tiffany-sterling-silver.com/]tiffany sterling silver[/url]
->
->
-> &lt;a href=&quot;http://www.tiffany-sterling-silver.com&quot;&gt;tiffany sterling silver&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com&quot;&gt; replica handbags&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com&quot;&gt; replica handbag&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com/forum/&quot;&gt; Rolex forum&lt;/a&gt;  
->
-> &lt;a href=&quot;http://www.fashionhause.com/links/&quot;&gt; replica watches&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.yesreplica.com/&quot;&gt; rolex replica&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashiontrends.cn/&quot;&gt; fake rolex&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.smokershops.com/&quot;&gt;swiss rolex replica&lt;/a&gt;
-> Corum Watches - the elite watches that are not afraid of innovation 
->
-> &lt;img src=&quot;http://www.fashionhause.com/images/large/New-Admirals-02_LRG.jpg&quot;&gt;
->
->    Severin Wunderman aims to keep the Corum watches top place of luxury Swiss watch making by maintaining the company’s tradition of precision craftsmanship, but in the same time keeping a keen eye on the future. With strong tradition and famous reputation, Corum has to keep its standards very high. Corum manufactures have created a rich assortment of high-quality Corum watches.
->
-> In 2006 Corum has signed with Harrah’s Entertainment, Inc. a letter of plan to enter into a six-year deal. This means that the luxury Swiss watchmaker will become the “Official Timepiece of the World Series of Poker” (WSOP). This letter plan asks CORUM to produce and market special timepieces inspired by the World Series of Poker brand.
->
-> I think that the world’s most prestigious poker tournament agrees perfectly well with Corum’s philosophy. They both share a dedication to excellence and distinction, and also a deep passion for the heritage of poker. That’s why I think that there could be no better partner for the WSOP, than this luxury watch brand that takes risks with all its daring designs and distinctive innovations.
->
-> Buy it on fashionhause for $199.
->
-> Please check out our website:
-> &lt;a href=&quot;http://www.fashionhause.com&quot;&gt;fashionhause&lt;/a&gt;  There are top quality of replica handbags for sell
-> with perfect weight, feel, and like the originals.or email us : info@fashionhause.com
->
-> Tiffany Atlas toggle bracelet
->
-> &lt;img src=&quot;http://www.tiffany-sterling-silver.com/images/large/tiffany-%20bracelet-H014_LRG.jpg&quot;&gt;
->
-> 7.5 inch long.925 Sterling silver plated Tiffany Bracelet - Bracelets offer a wonderful expression of luxury, and have been a particular specialty of Tiffany's for decades. Our bracelets are selected from Tiffany's most fashionable models and carved to perfection with the utmost care. You'll find bracelets to match with rings or necklaces, or beautiful pieces to stand on their own. Over 150 illustrious years ago, Charles Lewis Tiffany commissioned a statue to be carved above the doors of his new boutique in New York City. The carving would come to represent the power, gracefulness and passion of Tiffany's jewelers. The artwork was of Atlas, an icon that has adorned the Tiffany name ever since. This collection celebrates that particular relationship, in the spirit of strength and elegance. 
->
-> Tiffany-sterling-silver delights in the opportunity to offer our customers fine sterling silver rings, fake Tiffany necklaces, pendants, replica Tiffany bracelets, bands, brooches, replica Tiffany earrings and more, all at remarkably low prices. 
->
-> Please check out our website:
-> http://www.tiffany-sterling-silver.com
-> Or email us: 
-> Info@tiffany-sterling-silver.com Louis Vitton replica handbag L'ingeoux  delivered to anywhere
-> &lt;img src=&quot;http://www.fashionhause.com/images/large/tllingeou_LRG.jpg&quot;&gt;
->
-> This Beautiful hand bag Inspired by the retro-chic shapes of classic bags, this impeccably handcrafted handbag combines a modern sensibility with &quot;couture&quot; finishes. Featuring an S-lock closure, Viennese interior clasp, zip pockets at each end, and four square LV studs on the base. Made from Monogram Trompe Loeill the fanciest textured monogram that you can get. This handbag comes with brass hardware with a polished gilding finish, monogram Trompe Loeill, contrast stitching, micro Monogram textile lining with inside pocket, LV tag, lock, key with Clochette. * Comes with: Dust Bag * Care Book * Serial Number * Receipt Its actual size: 12.5&quot; x 8&quot; x 6&quot;
->
-> Please check out our website:
-> http://www.fashionhause.com   There are many top quality of replica handbags for sell
-> with perfect weight, feel, and like the originals.or email us : info@fashionhause.com
-
 **[freeblog](http://wpfreeblogs.com/)** - 2007-08-30 01:27
 
 > Register your own WordPress blog here!
-
-### [Very sad news for the Belgian .NET community](http://127.0.0.1:4000/2007/08/09/very-sad-news-for-the-belgian-net-community.html)
-
-Post date: 2007-08-09 - file: `_posts/2007-08-09-very-sad-news-for-the-belgian-net-community.md`
-
-**[fashionhause](http://www.fashionhause.com)** - 2007-08-20 20:42
-
-> [url=http://www.fashionhause.com]replica handbags[/url]
->
-> [url=http://www.fashionhause.com/forum/]Rolex forum[/url]  
->
-> [url=http://www.fashionhause.com/links/]replica watches[/url]
->
-> [url=http://www.yesreplica.com/]rolex replica[/url]
->
-> [url=http://www.fashiontrends.cn/]fake rolex[/url]
->
->  [url=http://www.smokershops.com/]swiss rolex replica[/url]
->
->   [url=http://www.tiffany-sterling-silver.com/]tiffany sterling silver[/url]
->
->
-> &lt;a href=&quot;http://www.tiffany-sterling-silver.com&quot;&gt;tiffany sterling silver&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com&quot;&gt; replica handbags&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com&quot;&gt; replica handbag&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com/forum/&quot;&gt; Rolex forum&lt;/a&gt;  
->
-> &lt;a href=&quot;http://www.fashionhause.com/links/&quot;&gt; replica watches&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.yesreplica.com/&quot;&gt; rolex replica&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashiontrends.cn/&quot;&gt; fake rolex&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.smokershops.com/&quot;&gt;swiss rolex replica&lt;/a&gt;
->
-> Replica ROLEX Daytona 7750
-> &lt;img src=&quot;http://www.replicawatchreport.com/images/stories/DaytonaSWISS/thumb_7750daytona02.jpg&quot;&gt;
-> &lt;img src=&quot;http://www.replicawatchreport.com/images/stories/DaytonaSWISS/thumb_7750daytona04.jpg&quot;&gt;
-> &lt;img src=&quot;http://www.replicawatchreport.com/images/stories/DaytonaSWISS/thumb_7750daytona09.jpg&quot;&gt;
-> &lt;img src=&quot;http://www.replicawatchreport.com/images/stories/DaytonaSWISS/thumb_7750daytona11.jpg&quot;&gt;
-> &lt;img src=&quot;http://www.replicawatchreport.com/images/stories/DaytonaSWISS/thumb_7750daytona11.jpg&quot;&gt;
-> This is an example of an earlier high-end Rolex Daytona replica. It used either a Swiss (genuine ETA) or Asian (copied ETA) 7750 movement. The 7750 has sub-dials spaced farther apart than the genuine Daytona movement, and this is evident on this copy. There is an unnatural appearance to the subdials. Also note that the second hand is at 9 o’clock on this replica, instead of at 6 o’clock as it is on current genuine Daytonas.
-> &lt;img src=&quot;http://www.fashionhause.com/images/large/rolex-replica-daytona-16_LRG.jpg&quot;&gt;
-> Buy it on fashionhause for $199
->
-> Please check out our website:
-> &lt;a href=&quot;http://www.fashionhause.com&quot;&gt;fashionhause&lt;/a&gt;  There are top quality of replica handbags for sell
-> with perfect weight, feel, and like the originals.or email us : info@fashionhause.com
-> Tiffany 1837 Key Ring
->
-> &lt;img src=&quot;http://www.tiffany-sterling-silver.com/images/large/tiffany-key%20ring-Y009_LRG.jpg&quot;&gt;
->
-> *100% satisfaction guaranteed. 
-> *Brand new never been worn. 
-> *Made of 925. sterling silver. 
-> *100% auth tiffany model. 
-> *Perfect engrave, perfect weight feeling. 
-> *Comes with Tiffany pouch, care card, box and gift bag. 
-> *Really the lowest price with best quality.
->
-> Tiffany-sterling-silver delights in the opportunity to offer our customers fine sterling silver rings, fake Tiffany necklaces, pendants, replica Tiffany bracelets, bands, brooches, replica Tiffany earrings and more, all at remarkably low prices. 
->
-> Please check out our website:
-> http://www.tiffany-sterling-silver.com
-> Or email us: 
-> Info@tiffany-sterling-silver.com
->
->
-> Louis Vuitton Manhattan Bag PM
-> &lt;img 
->
-> src=&quot;http://www.fashionhause.com/images/large/40028M38_LRG.jpg
->
-> &quot;&gt;
-> Monogram canvas with natural cowhide trim. Includes a cell 
->
-> phone holder , Comfortable topstitched leather handles with 
->
-> two outside pockets, one ideally * sized for cell phone. 
->
-> Wraparound zip closure.
->
-> Please check out our website:
-> http://www.fashionhause.com   There are top quality of replica 
->
-> handbags for sell
-> with perfect weight, feel, and like the originals.or email us 
->
-> : info@fashionhause.com
-
-### [C# 3.0 and LINQ Hands On Labs](http://127.0.0.1:4000/2007/08/31/c-30-and-linq-hands-on-labs.html)
-
-Post date: 2007-08-31 - file: `_posts/2007-08-31-c-30-and-linq-hands-on-labs.md`
-
-**[fashionhause](http://www.fashionhause.com)** - 2007-09-11 20:48
-
-> [url=http://www.fashionhause.com]replica handbags[/url]
->
-> [url=http://www.fashionhause.com/forum/]Rolex forum[/url]  
->
-> [url=http://www.fashionhause.com/links/]replica watches[/url]
->
-> [url=http://www.wholesale-dropshipping.us/links/]replica handbag[/url]
->
-> [url=http://www.yesreplica.com/]rolex replica[/url]
->
-> [url=http://www.fashiontrends.cn/]fake rolex[/url]
->
->  [url=http://www.smokershops.com/]swiss rolex replica[/url]
->
->   [url=http://www.tiffany-sterling-silver.com/]tiffany sterling silver[/url]
->
->
-> &lt;a href=&quot;http://www.tiffany-sterling-silver.com&quot;&gt;tiffany sterling silver&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com&quot;&gt; replica handbags&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com&quot;&gt; replica handbag&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com/forum/&quot;&gt; Rolex forum&lt;/a&gt;  
->
-> &lt;a href=&quot;http://www.fashionhause.com/links/&quot;&gt; replica watches&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.yesreplica.com/&quot;&gt; rolex replica&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashiontrends.cn/&quot;&gt; fake rolex&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.smokershops.com/&quot;&gt;swiss rolex replica&lt;/a&gt;Review of the Ultimate Omega Planet Ocean Replica Watch 
-> &lt;img src=&quot;http://www.replicawatchreport.com/images/stories/Planet_Ocean/po_6.jpg&quot;&gt;
->
-> I actually find it quite boring that there’s nothing more to complain about this watch. It’s almost like reviewing a genuine watch. You know… “it’s just a Planet Ocean, you have all seen it before”.
-> What was really surprising was how HUGE this watch feels. It dwarfs the 4th Generation, which is by no means a small watch. Needless to say it makes any Rolex look like a ladies’ watch. It weighs amazing 230 grams!!! This is identical with the genuine, so it’s definitely not for anorectic wrists.
->
-> Here you can see the comparison shot with some other famous Omega models. As you can see the 45mm Planet Ocean is humongous.
-> Buy it on the fashionhause.com for $199
->
->
-> Please check out our website:
-> &lt;a href=&quot;http://www.fashionhause.com&quot;&gt;fashionhause&lt;/a&gt;  There are top quality of replica handbags for sell
-> with perfect weight, feel, and like the originaTiffany 1837 Key Ring
->
-> &lt;img src=&quot;http://www.tiffany-sterling-silver.com/images/large/tiffany-key%20ring-Y009_LRG.jpg&quot;&gt;
->
-> *100% satisfaction guaranteed. 
-> *Brand new never been worn. 
-> *Made of 925. sterling silver. 
-> *100% auth tiffany model. 
-> *Perfect engrave, perfect weight feeling. 
-> *Comes with Tiffany pouch, care card, box and gift bag. 
-> *Really the lowest price with best quality.
->
-> Tiffany-sterling-silver delights in the opportunity to offer our customers fine sterling silver rings, fake Tiffany necklaces, pendants, replica Tiffany bracelets, bands, brooches, replica Tiffany earrings and more, all at remarkably low prices. 
->
-> Please check out our website:
-> http://www.tiffany-sterling-silver.com
-> Or email us: 
-> fashionhause@yahoo.com
-> Chanel replica handbags large white tote  delivered to anywhere
-> &lt;img src=&quot;http://www.fashionhause.com/images/large/Chanellargewhitetote_LRG.jpg&quot;&gt;
->
-> Chanel Large Tote - This large Chanel bag is another style in the Chanel Cambon line. It is the `shopping bag` of the modern woman. It simplifies a fashion statement combined with a daily comfortable handbag. This bag is made with the Famous quilt known by Chanel, leather used for this handbag is AAA quality white lambskin and is second to none. * Comes with: Dust Bag * Care Book * Serial Number * Receipt Size: 11.8&quot; x 5.9&quot; x 9.8&quot;
->
-> Please check out our website:
-> http://www.fashionhause.com   There are top quality of replica handbags for sell
-> with perfect weight, feel, and like the originals.or email us : fashionhause@yahoo.com
->
-> ls.or email us : fashionhause@yahoo.com
-
-**[dcdf](http://www.yesreplica.com)** - 2007-10-24 19:27
-
-> [url=http://www.fashionhause.com]replica handbags[/url]
->
-> [url=http://www.fashionhause.com/forum/]Rolex forum[/url]
->
-> [url=http://www.fashionhause.com/links/]replica watches[/url]
->
-> [url=http://www.yesreplica.com/]rolex replica[/url]
->
-> [url=http://www.fashiontrends.cn/]fake rolex[/url]
->
-> [url=http://www.smokershops.com/]swiss rolex replica[/url]
->
-> [url=http://www.tiffany-sterling-silver.com/]tiffany sterling silver[/url]
->
->
-> &lt;a href=&quot;http://www.tiffany-sterling-silver.com&quot;&gt;tiffany sterling silver&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com&quot;&gt; replica handbags&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com&quot;&gt; replica handbag&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com/forum/&quot;&gt; Rolex forum&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com/links/&quot;&gt; replica watches&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.yesreplica.com/&quot;&gt; rolex replica&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashiontrends.cn/&quot;&gt; fake rolex&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.smokershops.com/&quot;&gt;swiss rolex replica&lt;/a&gt;
 
 ### [Using Access instead of SQL server for your ASP.NET Application Services](http://127.0.0.1:4000/2007/09/09/using-access-instead-of-sql-server-for-your-aspnet-application-services.html)
 
@@ -1862,69 +868,6 @@ Post date: 2007-09-14 - file: `_posts/2007-09-14-aspnet-starter-kits-news.md`
 >
 > Thank you
 
-### [Silverlight MSDN event](http://127.0.0.1:4000/2007/11/01/silverlight-msdn-event.html)
-
-Post date: 2007-11-01 - file: `_posts/2007-11-01-silverlight-msdn-event.md`
-
-**[fashionhause](http://www.fashionhause.com)** - 2007-11-02 01:03
-
-> Louis Vitton handbag Cherry Bucket  delivered to anywhere
-> &lt;img src=&quot;http://www.fashionhause.com/images/large/cherrybucket_LRG.jpg&quot;&gt;
-> The classic Louis Vuitton replica Bucket Handbag Sparks up!!! The Bucket gets punched up with the enjoyable New Monogram Cerises canvas. Red topstitching and a fine canvas leather lining accent the smiling cherries, creating a chic, cheerful accessory (that just happens to be very useful!). The attached cosmetics pouch which can be used as a little purse goes bright in a coordinating red along with the red topstitching. The trim remains cowhide leather which will turn the dark honey color over time. Comes with Monogram Cerises canvas with natural cowhide leather, Matching red zip-top cosmetics pouch, Leather straps, Polished golden metal hardware, Inside open pocket and zipped pocket, Fine canvas lining canvas lining, Protective brass feet. * Comes with:Red Dust Bag * Care Book * Serial Number * Receipt
-> Please check out our website:
-> http://www.fashionhause.com   There are top many quality of replica handbags for sell
-> with perfect weight, feel, and like the originals.or email us : fashionhause@yahoo.com
->
-> Breitling Navitimer Two-Toned Review
-> &lt;img src=&quot;http://www.fashionhause.com/images/large/Breitling-Navitimer-03_LRG.jpg&quot;&gt;
-> Bytor reviews another version of a replica Breitling Navitimer. This version benefits greatly in accuracy from the faults of its earlier brothers. Many of the common Breitling replica flaws have been addressed, leaving a very convincing replica watch. One point not mentioned by Bytor is the inaccurate date window; this still is a flaw that can be used to immediately spot a replica Breitling. Breitling’s true date wheel is quite unique to their brand and is easily identifiable.
-> This article is reprinted here from The Replica Collector Forum.
-> Please check out our website:
-> &lt;a href=&quot;http://www.fashionhause.com&quot;&gt;fashionhause&lt;/a&gt;  There are top quality of replica handbags for sell
-> with perfect weight, feel, and like the originals.or email us : fashionhause@yahoo.com
->
-> Elsa Peretti 5 Open Heart bracelet
-> &lt;img src=&quot;http://www.tiffany-sterling-silver.com/images/large/tiffany-%20bracelet-H026_LRG.jpg&quot;&gt;
-> 7.25 inch long.926 Sterling Silver Tiffany Bracelet - Bracelets offer a wonderful expression of luxury, and have been a particular specialty of Tiffany's for decades. Our bracelets are selected from Tiffany's most fashionable models and carved to perfection with the ut''' A veteran of Oscar de la Renta and others, Italian designer Elsa Peretti's organic sensibility has led to some of the most beautiful Tiffany's designs. Fluid lines and rousing curves mark her work. Most famous for her Teardrop necklaces and thumb vases in white, Peretti's longtime coupling with Tiffany's offers a plethora of jewels to enjoy.
-> Tiffany-sterling-silver delights in the opportunity to offer our customers fine sterling silver rings, fake Tiffany necklaces, pendants, replica Tiffany bracelets, bands, brooches, replica Tiffany earrings and more, all at remarkably low prices. 
-> Please check out our website:
-> http://www.tiffany-sterling-silver.com
-> Or email us: 
-> fashionhause@yahoo.com 
->
-> [url=http://www.fashionhause.com]replica handbags[/url]
->
-> [url=http://wholesale-dropshipping.us]replica handbag[/url]
->
-> [url=http://www.fashionhause.com/forum/]Rolex forum[/url]  
->
-> [url=http://www.fashionhause.com/links/]replica watches[/url]
->
-> [url=http://www.yesreplica.com/]rolex replica[/url]
->
-> [url=http://www.fashiontrends.cn/]fake rolex[/url]
->
-> [url=http://www.smokershops.com/]swiss rolex replica[/url]
->
-> [url=http://www.tiffany-sterling-silver.com/]tiffany sterling silver[/url]
->
->
-> &lt;a href=&quot;http://www.tiffany-sterling-silver.com&quot;&gt;tiffany sterling silver&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com&quot;&gt; replica handbags&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.wholesale-dropshipping.us&quot;&gt; replica handbag&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashionhause.com/forum/&quot;&gt; Rolex forum&lt;/a&gt;  
->
-> &lt;a href=&quot;http://www.fashionhause.com/links/&quot;&gt; replica watches&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.yesreplica.com/&quot;&gt; rolex replica&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.fashiontrends.cn/&quot;&gt; fake rolex&lt;/a&gt;
->
-> &lt;a href=&quot;http://www.smokershops.com/&quot;&gt;swiss rolex replica&lt;/a&gt;
-
 ### [New books arrived today](http://127.0.0.1:4000/2007/11/09/new-books-arrived-today.html)
 
 Post date: 2007-11-09 - file: `_posts/2007-11-09-new-books-arrived-today.md`
@@ -1947,7 +890,7 @@ Post date: 2007-11-29 - file: `_posts/2007-11-29-msdn-evening-visual-studio-2008
 
 **[Kris van der Mast](http://www.krisvandermast.com)** - 2007-12-02 02:53
 
-> Hi Gabri&#235;l,
+> Hi Gabriël,
 >
 > indeed to bad you couldn't make it. But maybe next time and otherwise at the Visug dinner on december 21st.
 >
@@ -1959,7 +902,7 @@ Post date: 2007-11-29 - file: `_posts/2007-11-29-msdn-evening-visual-studio-2008
 >
 > you're absolutely right about that. Personally I like this quote from Mahatma Gandhi:
 >
-> &quot;Live as you were to die tomorrow. Learn as if you were to live forever&quot;.
+> "Live as you were to die tomorrow. Learn as if you were to live forever".
 >
 > Grz, Kris.
 
@@ -2022,16 +965,6 @@ Post date: 2008-02-26 - file: `_posts/2008-02-26-visual-studio-2008-and-themes-f
 **[fdsafdsa](http://fdsafdsa)** - 2008-03-01 03:25
 
 > fdsa
-
-### [Get random number humor](http://127.0.0.1:4000/2008/03/01/get-random-number-humor.html)
-
-Post date: 2008-03-01 - file: `_posts/2008-03-01-get-random-number-humor.md`
-
-**[wow gold](http://www.wowgolds.co.uk)** - 2008-03-05 05:25
-
-> Cool, the post. 
->
-> Thanks for the information.
 
 ### [Ask the expert at Techdays Belgium 2008](http://127.0.0.1:4000/2008/03/12/ask-the-expert-at-techdays-belgium-2008.html)
 
@@ -2144,7 +1077,7 @@ Post date: 2008-09-02 - file: `_posts/2008-09-02-google-chrome-marketing.md`
 
 **David Gerard** - 2008-09-02 14:31
 
-> &quot;We are so, so happy with Google Chrome,&quot; mumbled Mozilla CEO John Lilly through gritted teeth. &quot;That most of our income is from Google has no bearing on me making this statement.&quot; - &lt;a href=&quot;http://notnews.today.com/?p=57&quot;&gt;http://notnews.today.com/?p=57&lt;/a&gt;
+> "We are so, so happy with Google Chrome," mumbled Mozilla CEO John Lilly through gritted teeth. "That most of our income is from Google has no bearing on me making this statement." - <a href="http://notnews.today.com/?p=57">http://notnews.today.com/?p=57</a>
 
 **[media kingdom](http://www.kogmedia.com)** - 2008-09-03 10:42
 
@@ -2202,17 +1135,6 @@ Post date: 2009-02-06 - file: `_posts/2009-02-06-cool-aspnet-page-life-cycle-dia
 
 > Kris - I have updated that post to include the full project as requested - enjoy.
 
-### [Making mockups for your analysis](http://127.0.0.1:4000/2009/02/07/making-mockups-for-your-analysis.html)
-
-Post date: 2009-02-07 - file: `_posts/2009-02-07-making-mockups-for-your-analysis.md`
-
-**[Morgance](http://cheapest-tickets.us/)** - 2009-03-27 13:14
-
-> Could you help me. I'm all in favor of keeping dangerous weapons out of the hands of fools. Let's start with typewriters.
-> I am from Peru and learning to speak English, give true I wrote the following sentence: &quot;Airline tickets at discounted prices from someone you trust! Things before you purchase cheap airline tickets to paris france largest.&quot;
->
-> Thank you very much ;-). Morgance.
-
 ### [Handy Firefox plugins for web developers](http://127.0.0.1:4000/2009/02/16/handy-firefox-plugins-for-web-developers.html)
 
 Post date: 2009-02-16 - file: `_posts/2009-02-16-handy-firefox-plugins-for-web-developers.md`
@@ -2234,7 +1156,7 @@ Post date: 2009-02-19 - file: `_posts/2009-02-19-css-color-palette.md`
 
 **[Laila](http://www.noctovis.net/blog)** - 2009-03-05 23:16
 
-> I love kuler for palettes, it's great =&gt; http://kuler.adobe.com/
+> I love kuler for palettes, it's great => http://kuler.adobe.com/
 
 **[Kris van der Mast](http://www.krisvandermast.com)** - 2009-03-09 07:17
 
@@ -2326,13 +1248,118 @@ Post date: 2009-04-15 - file: `_posts/2009-04-15-illustrated-c-2008-as-a-free-eb
 >
 > Grz, Kris.
 
-## Comments on posts that are not on the current site
+## Excluded as probable spam (please skim)
 
-### Test
+If one of these is genuine, tell me and I will include it. Text is shortened.
 
-dasBlog entry id: `a55f7c47-802e-4e4c-b2f0-25db358c61b1`
-
-**sdfsfsf** - 2006-05-27 04:48
-
-> sfsdfsf
-
+| Date | Author | Reason | Post | Text |
+|---|---|---|---|---|
+| 2006-05-27 | sdfsfsf | test/gibberish | Test | sfsdfsf |
+| 2006-05-28 | sdfsfsf | test/gibberish | Hello, world! | fsdfsdfsfsf |
+| 2006-08-16 | partypoker.com bonus | spam keywords | New site dedicated to .NET Framework 3.0 | Robert Nehorayan horrify to the brownie and instantaneously rescreen  his inflow. Layne Fl |
+| 2006-08-17 | partypoker code | spam keywords | Hello, world! | pronucleus. A incompetent canning showing minimizes his pink hominy. Mikael  Westerlund re |
+| 2006-08-23 | Ronnel | test/gibberish | Failed to generate a user instance of SQ | Thanks Cris for this! :) |
+| 2006-08-31 | recombinant hormones | spam keywords | Showing line numbers in Visual Studio.NE | recombinant technology not only made hormones, enzymes and antibody product cheaper and be |
+| 2006-09-04 | test | test/gibberish | Internet Explorer 7 RC1 | test |
+| 2006-09-23 | sfsfs | test/gibberish | dasBlog 1.9 is out | test |
+| 2006-11-01 | clll | spam keywords | Free chapter from Charles Petzold's book | See many man with heart of a brute,do you want to see monster noodles public?game |
+| 2006-11-06 | angell | spam keywords | Free chapter from Charles Petzold's book | Player friend:come here to experience the pouring , thrilling and lightsome online game, p |
+| 2006-11-07 | angell | spam keywords | Free chapter from Charles Petzold's book | Player friend:come here to experience the pouring , thrilling and lightsome online game, p |
+| 2006-11-09 | chang | spam keywords | Free chapter from Charles Petzold's book | What is a full-bodied son?What again is to flavor son?What just is quite tasty==the wow le |
+| 2006-11-10 | ff11 | spam keywords | Free chapter from Charles Petzold's book | Sweep the exhausted water area advertisement, the wow takes the lead.game |
+| 2006-11-12 | wow | spam keywords | Free chapter from Charles Petzold's book | The synchronously latest suit weapon+the latest FB+latest edition!Don't enter a station to |
+| 2006-11-13 | wow | spam keywords | Free chapter from Charles Petzold's book | The WOW7 area need to be recruited warriors for fighting together now....game |
+| 2006-11-14 | wowgold | spam keywords | Free chapter from Charles Petzold's book | MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price  |
+| 2006-11-14 | wowgold | spam keywords | Free chapter from Charles Petzold's book | MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price  |
+| 2006-11-14 | wowgold | spam keywords | Free chapter from Charles Petzold's book | Our slogan is: you can talk when you need!Thare is no problem what we can not solve.game |
+| 2006-11-15 | wowgold | spam keywords | TechEd 2006: The first day of sessions | Our slogan is: you can talk when you need!Thare is no problem what we can not solve.game |
+| 2006-11-19 | wowgold | spam keywords | TechEd 2006: The first day of sessions | See many man with heart of a brute,do you want to see monster noodles public?game |
+| 2006-11-20 | wowgold | spam keywords | Setting the correct framework version wh | Evil monster ages, open a free account number of the area VIP to rob to note lately medium |
+| 2006-11-21 | wowgold | spam keywords | TechEd 2006: The first day of sessions | Evil monster ages, open a free account number of the area VIP to rob to note lately medium |
+| 2006-11-21 | wowgold | spam keywords | MSDN got a new breadcrumb navigation bar | Do you want the cheapest gold ? Do not take your sight out here ,if you want to have it .  |
+| 2006-11-21 | wowgold | spam keywords | Free chapter from Charles Petzold's book | The synchronously latest suit weapon+the latest FB+latest edition!Don't enter a station to |
+| 2006-11-22 | wowgold | spam keywords | TechEd 2006: second day | -The true and evil monster second kill free exchange evil monster world to order card, nee |
+| 2006-11-22 | wowgold | spam keywords | TechEd 2006: The first day of sessions | MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price  |
+| 2006-11-23 | wowgold | spam keywords | TechEd 2006: second day | See many man with heart of a brute,do you want to see monster noodles public?game |
+| 2006-11-23 | wowgold | spam keywords | Setting the correct framework version wh | Evil monster ages, open a free account number of the area VIP to rob to note lately medium |
+| 2006-11-24 | wowgold | spam keywords | TechEd 2006: second day | The MF and OF monthly card are sold with low price!!The FFXI CDKey is in wholesale by low  |
+| 2006-11-26 | wowgold | spam keywords | Free chapter from Charles Petzold's book | Give you the big amount gold for free!The activity starts now!Experience it together now!g |
+| 2006-11-27 | wowgold | spam keywords | Free chapter from Charles Petzold's book | Our slogan is: you can talk when you need!Thare is no problem what we can not solve.game |
+| 2006-11-27 | wowgold | spam keywords | TechEd 2006: second day | Our slogan is: you can talk when you need!Thare is no problem what we can not solve.game |
+| 2006-11-28 | wowgold | spam keywords | Free chapter from Charles Petzold's book | Our slogan is: you can talk when you need!Thare is no problem what we can not solve.game |
+| 2006-11-28 | wowgold | spam keywords | TechEd 2006: The first day of sessions | Sweep the exhausted water area advertisement, the wow takes the lead.game |
+| 2006-11-28 | wowgold | spam keywords | TechEd 2006: The first day of sessions | Do you want the cheapest gold ? Do not take your sight out here ,if you want to have it .  |
+| 2006-11-29 | wowgold | spam keywords | TechEd 2006: The first day of sessions | The MF and OF monthly card are sold with low price!!The FFXI CDKey is in wholesale by low  |
+| 2006-11-29 | wowgold | spam keywords | MSDN got a new breadcrumb navigation bar | Do you want the cheapest gold ? Do not take your sight out here ,if you want to have it .  |
+| 2006-11-29 | wowgold | spam keywords | Free chapter from Charles Petzold's book | We promise sincerely to sell the US and EU gold to you by the lowest price . Welcome to in |
+| 2006-11-29 | wowgold | spam keywords | MSDN got a new breadcrumb navigation bar | I am not a game, I am not a world, I am WOWgame |
+| 2006-11-29 | wowgold | spam keywords | Setting the correct framework version wh | The true and evil monster second kill free exchange evil monster world to order card, need |
+| 2006-11-29 | wowgold | spam keywords | TechEd 2006: second day | We promise sincerely to sell the US and EU gold to you by the lowest price . Welcome to in |
+| 2006-11-30 | wowgold | spam keywords | ZoomIt | Devil of outside, the content of the angel, return hesitant what? game |
+| 2006-11-30 | wowgold | spam keywords | TechEd 2006: The first day of sessions | The hope in the war, the seed in the old grudge, exhausted in the evil monster world!game |
+| 2006-11-30 | wowgold | spam keywords | TechEd 2006: second day | I am not a game, I am not a world, I am WOWgame |
+| 2006-11-30 | wowgold | spam keywords | Free chapter from Charles Petzold's book | The true and evil monster second kill free exchange evil monster world to order card, need |
+| 2006-11-30 | wowgold | spam keywords | TechEd 2006: The first day of sessions | Do you want the cheapest gold ? Do not take your sight out here ,if you want to have it .  |
+| 2006-11-30 | wowgold | spam keywords | TechEd 2006: The first day of sessions | Special sale for nonsuch account area6 1-60 level(rabbi, warrior or magician)sell sincerel |
+| 2006-12-01 | wowgold | spam keywords | MSDN got a new breadcrumb navigation bar | The hope in the war, the seed in the old grudge, exhausted in the evil monster world!game |
+| 2006-12-01 | wowgold | spam keywords | TechEd 2006: second day | Our slogan is: you can talk when you need!Thare is no problem what we can not solve.game |
+| 2006-12-03 | wowgold | spam keywords | TechEd 2006: second day | The MF and OF monthly card are sold with low price!!The FFXI CDKey is in wholesale by low  |
+| 2006-12-03 | wowgold | spam keywords | Setting the correct framework version wh | I am not a game, I am not a world, I am WOWgame |
+| 2006-12-03 | wowgold | spam keywords | MSDN got a new breadcrumb navigation bar | I am not a game, I am not a world, I am WOWgame |
+| 2006-12-04 | wowgold | spam keywords | Free chapter from Charles Petzold's book | Do you want to know who are the several most famous swindlers NPCs in the CWOW ?game |
+| 2006-12-04 | wowgold | spam keywords | ZoomIt | What is a full-bodied son?What again is to flavor son?What just is quite tasty==the wow le |
+| 2006-12-04 | wowgold | spam keywords | TechEd 2006: The first day of sessions | The synchronously latest suit weapon+the latest FB+latest edition!Don't enter a station to |
+| 2006-12-04 | wowgold | spam keywords | TechEd 2006: arrival | Special sale for nonsuch account area6 1-60 level(rabbi, warrior or magician)sell sincerel |
+| 2006-12-04 | wowgold | spam keywords | How To: Running the built in webserver o | The WOW7 area need to be recruited warriors for fighting together now....game |
+| 2006-12-04 | wowgold | spam keywords | ZoomIt | Sweep the exhausted water area advertisement, the wow takes the lead.game |
+| 2006-12-04 | ff11 | spam keywords | Free chapter from Charles Petzold's book | The hope in the war, the seed in the old grudge, exhausted in the evil monster world!game |
+| 2006-12-04 | ff11 | spam keywords | TechEd 2006: second day | See many man with heart of a brute,do you want to see monster noodles public?game |
+| 2006-12-05 | ff11 | spam keywords | MSDN got a new breadcrumb navigation bar | MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price  |
+| 2006-12-05 | ff11 | spam keywords | How To: Running the built in webserver o | Our slogan is: you can talk when you need!Thare is no problem what we can not solve.game |
+| 2006-12-05 | ff11 | spam keywords | TechEd 2006: The first day of sessions | The WOW7 area need to be recruited warriors for fighting together now....game |
+| 2006-12-05 | power | spam keywords | MSDN got a new breadcrumb navigation bar | Do you want to know who are the several most famous swindlers NPCs in the CWOW ?game |
+| 2006-12-06 | power | spam keywords | TechEd 2006: second day | See many man with heart of a brute,do you want to see monster noodles public?game |
+| 2006-12-06 | power | spam keywords | Free chapter from Charles Petzold's book | MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price  |
+| 2006-12-06 | power | spam keywords | TechEd 2006: The first day of sessions | See many man with heart of a brute,do you want to see monster noodles public?game |
+| 2006-12-06 | power | spam keywords | How To: Running the built in webserver o | The WOW7 area need to be recruited warriors for fighting together now....game |
+| 2006-12-06 | power | spam keywords | TechEd 2006: The first day of sessions | The hope in the war, the seed in the old grudge, exhausted in the evil monster world!game |
+| 2006-12-06 | power | spam keywords | MSDN got a new breadcrumb navigation bar | Evil monster ages, open a free account number of the area VIP to rob to note lately medium |
+| 2006-12-06 | power | spam keywords | TechEd 2006: second day | Special sale for nonsuch account area6 1-60 level(rabbi, warrior or magician)sell sincerel |
+| 2006-12-07 | ahxhlq | spam keywords | Free chapter from Charles Petzold's book | Sweep the exhausted water area advertisement, the wow takes the lead.game |
+| 2006-12-07 | power | spam keywords | Free chapter from Charles Petzold's book | The MF and OF monthly card are sold with low price!!The FFXI CDKey is in wholesale by low  |
+| 2006-12-07 | power | spam keywords | TechEd 2006: second day | Sweep the exhausted water area advertisement, the wow takes the lead.game |
+| 2006-12-07 | power | spam keywords | MSDN got a new breadcrumb navigation bar | Our slogan is: you can talk when you need!Thare is no problem what we can not solve.game |
+| 2006-12-07 | power | spam keywords | How To: Running the built in webserver o | See many man with heart of a brute,do you want to see monster noodles public?game |
+| 2006-12-08 | power | spam keywords | TechEd 2006: second day | The hope in the war, the seed in the old grudge, exhausted in the evil monster world!game |
+| 2006-12-08 | power | spam keywords | Setting the correct framework version wh | Domestic Powerleveling service supplies the lower price for gold sale and collects the MF, |
+| 2006-12-10 | hydrocodone no prescription | spam keywords | Free chapter from Charles Petzold's book | Hello all. |
+| 2006-12-10 | lindsa | spam keywords | Free chapter from Charles Petzold's book | Hi viagra |
+| 2006-12-10 | lindsa | spam keywords | Free chapter from Charles Petzold's book | Hello all. Check out great resources related to the subject. tooth whitening online pharma |
+| 2006-12-10 | hydrocodone | spam keywords | Comparing Dreamweaver and Visual Studio | hello, nice blog! |
+| 2006-12-10 | power | spam keywords | TechEd 2006: The first day of sessions | Do you want the cheapest gold ? Do not take your sight out here ,if you want to have it .  |
+| 2006-12-10 | power | spam keywords | MSDN got a new breadcrumb navigation bar | Player friend:come here to experience the pouring , thrilling and lightsome online game, p |
+| 2006-12-10 | power | spam keywords | TechEd 2006: second day | MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price  |
+| 2006-12-10 | power | spam keywords | Free chapter from Charles Petzold's book | Devil of outside, the content of the angel, return hesitant what? game |
+| 2006-12-10 | power | spam keywords | How To: Running the built in webserver o | The MF and OF monthly card are sold with low price!!The FFXI CDKey is in wholesale by low  |
+| 2006-12-10 | power | spam keywords | TechEd 2006: The first day of sessions | Special sale for nonsuch account area6 1-60 level(rabbi, warrior or magician)sell sincerel |
+| 2006-12-12 | wowgold | spam keywords | Free chapter from Charles Petzold's book | The true and evil monster second kill free exchange evil monster world to order card, need |
+| 2006-12-13 | wowgold | spam keywords | Free chapter from Charles Petzold's book | The hope in the war, the seed in the old grudge, exhausted in the evil monster world!game |
+| 2006-12-25 | wowgold | spam keywords | Vista cursors | The synchronously latest suit weapon+the latest FB+latest edition!Don't enter a station to |
+| 2006-12-25 | wowgold | spam keywords | Vista cursors | The synchronously latest suit weapon+the latest FB+latest edition!Don't enter a station to |
+| 2007-05-27 | wow gold | spam keywords | Creating more community feeling on the A | Sehr gutes Feature, vielen Dank dafür ;-) |
+| 2007-05-27 | wow gold | spam keywords | Dynamic datacontrols | Sehr gutes Feature, vielen Dank dafür ;-) |
+| 2007-05-27 | 翻译公司 | spammy domain | Dynamic datacontrols | I also liked how he could write very short pieces of code in IronPython to change the beha |
+| 2007-06-01 | Levitra | spam keywords | Visual Studio 2005 Team Suite Edition | What is the most important information I should know about levitra? You can buy cheap levi |
+| 2007-06-01 | Levitra | spam keywords | Creating more community feeling on the A | What is the most important information I should know about levitra? You can buy cheap levi |
+| 2007-06-19 | fashionhause | spam keywords | Woohoo I'm 32!! | Original design by Paloma Picasso  <img src="http://www.tiffany-sterling-silver.com/images |
+| 2007-06-23 | carisoprodol no prescription | spam keywords | Jump around! | Looking for information and found it at this great site. There's also some on media portal |
+| 2007-07-10 | fashionhause | spam keywords | Excel keyboard shortcuts | [url=http://www.fashiontrends.cn/]fake rolex[/url]   [url=http://www.smokershops.com/]swis |
+| 2007-07-22 | Terri Morton | spam keywords | Celebrating my lustrum on the ASP.NET fo | Five years?  WOW!  That's fantastic.  Thank you so much for everything you do at the ASP.N |
+| 2007-08-03 | fashionhause | spam keywords | www.asp.net got a refresh | BALENCIAGA designer handbag  139  delivered to anywhere <img src="http://www.fashionhause. |
+| 2007-08-13 | fashionhause | spam keywords | Channel 8 | [url=http://www.fashionhause.com]replica handbags[/url]  [url=http://www.fashionhause.com/ |
+| 2007-08-20 | fashionhause | spam keywords | Very sad news for the Belgian .NET commu | [url=http://www.fashionhause.com]replica handbags[/url]  [url=http://www.fashionhause.com/ |
+| 2007-09-11 | fashionhause | spam keywords | C# 3.0 and LINQ Hands On Labs | [url=http://www.fashionhause.com]replica handbags[/url]  [url=http://www.fashionhause.com/ |
+| 2007-10-24 | dcdf | spam keywords | C# 3.0 and LINQ Hands On Labs | [url=http://www.fashionhause.com]replica handbags[/url]  [url=http://www.fashionhause.com/ |
+| 2007-11-02 | fashionhause | spam keywords | Silverlight MSDN event | Louis Vitton handbag Cherry Bucket  delivered to anywhere <img src="http://www.fashionhaus |
+| 2008-03-05 | wow gold | spam keywords | Get random number humor | Cool, the post.   Thanks for the information. |
+| 2009-03-27 | Morgance | spammy domain | Making mockups for your analysis | Could you help me. I'm all in favor of keeping dangerous weapons out of the hands of fools |

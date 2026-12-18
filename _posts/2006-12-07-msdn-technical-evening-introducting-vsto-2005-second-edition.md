@@ -5,6 +5,11 @@ date: 2006-12-07T11:06:39.809000-08:00
 tags: ["MSDN", "Office"]
 author: "adminKris"
 guid: "6030fbdc-abf6-43cc-8e59-631762c6046b"
+redirect_from:
+  - /PermaLink,guid,6030fbdc-abf6-43cc-8e59-631762c6046b.aspx/
+  - /CommentView,guid,6030fbdc-abf6-43cc-8e59-631762c6046b.aspx/
+  - /MSDNTechnicalEveningIntroductingVSTO2005SecondEdition.aspx/
+  - /2006/12/07/MSDNTechnicalEveningIntroductingVSTO2005SecondEdition.aspx/
 published: true
 comments: true
 show_on_front: true

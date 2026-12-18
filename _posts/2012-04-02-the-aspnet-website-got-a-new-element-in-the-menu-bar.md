@@ -5,6 +5,11 @@ date: 2012-04-02T14:44:51.294779-04:00
 tags: ["ASP.NET", "Forums"]
 author: "adminKris"
 guid: "019354d2-de27-4c3f-9d11-35cfa0a864de"
+redirect_from:
+  - /PermaLink,guid,019354d2-de27-4c3f-9d11-35cfa0a864de.aspx/
+  - /CommentView,guid,019354d2-de27-4c3f-9d11-35cfa0a864de.aspx/
+  - /TheASPNETWebsiteGotANewElementInTheMenuBar.aspx/
+  - /2012/04/02/TheASPNETWebsiteGotANewElementInTheMenuBar.aspx/
 published: true
 comments: true
 show_on_front: true

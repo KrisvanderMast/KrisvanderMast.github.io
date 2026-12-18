@@ -2,9 +2,14 @@
 layout: post
 title: "Training kit for Visual Studio 2008 SP1 and .NET 3.5 SP1"
 date: 2008-08-12T11:25:01.508625-07:00
-tags: ["MSDN", "Training kit", "Visual Studio"]
+tags: ["Visual Studio", "MSDN", "Training kit"]
 author: "adminKris"
 guid: "523fc4d3-d93c-43c3-acea-a2f68432b969"
+redirect_from:
+  - /PermaLink,guid,523fc4d3-d93c-43c3-acea-a2f68432b969.aspx/
+  - /CommentView,guid,523fc4d3-d93c-43c3-acea-a2f68432b969.aspx/
+  - /TrainingKitForVisualStudio2008SP1AndNET35SP1.aspx/
+  - /2008/08/12/TrainingKitForVisualStudio2008SP1AndNET35SP1.aspx/
 published: true
 comments: true
 show_on_front: true

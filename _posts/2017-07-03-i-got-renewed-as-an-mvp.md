@@ -5,6 +5,10 @@ date: 2017-07-03T15:26:45.161022-04:00
 tags: ["MVP"]
 author: "adminKris"
 guid: "3ced5ceb-ed61-4155-899b-18589ef15966"
+redirect_from:
+  - /PermaLink,guid,3ced5ceb-ed61-4155-899b-18589ef15966.aspx/
+  - /CommentView,guid,3ced5ceb-ed61-4155-899b-18589ef15966.aspx/
+  - /2017/07/03/IGotRenewedAsAnMVP.aspx/
 published: true
 comments: true
 show_on_front: true

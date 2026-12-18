@@ -2,9 +2,14 @@
 layout: post
 title: "Internet Explorer 9 Beta got released"
 date: 2010-09-15T23:56:39.347269-04:00
-tags: ["IE9", "Microsoft"]
+tags: ["Microsoft", "IE9"]
 author: "adminKris"
 guid: "2593a952-2ff5-41c4-ae5f-41d2b6a2a3b2"
+redirect_from:
+  - /PermaLink,guid,2593a952-2ff5-41c4-ae5f-41d2b6a2a3b2.aspx/
+  - /CommentView,guid,2593a952-2ff5-41c4-ae5f-41d2b6a2a3b2.aspx/
+  - /InternetExplorer9BetaGotReleased.aspx/
+  - /2010/09/15/InternetExplorer9BetaGotReleased.aspx/
 published: true
 comments: true
 show_on_front: true

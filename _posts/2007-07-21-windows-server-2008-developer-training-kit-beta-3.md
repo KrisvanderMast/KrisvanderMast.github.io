@@ -2,9 +2,14 @@
 layout: post
 title: "Windows Server 2008 Developer Training Kit (Beta 3)"
 date: 2007-07-21T03:44:15.796000-07:00
-tags: ["IIS", "Tutorial", "Windows Server 2008", "Hands-on labs"]
+tags: ["Tutorial", "Hands-on labs", "IIS", "Windows Server 2008"]
 author: "adminKris"
 guid: "4622e525-292c-4630-99f8-652d6fa8f5b5"
+redirect_from:
+  - /PermaLink,guid,4622e525-292c-4630-99f8-652d6fa8f5b5.aspx/
+  - /CommentView,guid,4622e525-292c-4630-99f8-652d6fa8f5b5.aspx/
+  - /WindowsServer2008DeveloperTrainingKitBeta3.aspx/
+  - /2007/07/21/WindowsServer2008DeveloperTrainingKitBeta3.aspx/
 published: true
 comments: true
 show_on_front: true

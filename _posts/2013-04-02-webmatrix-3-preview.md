@@ -2,9 +2,14 @@
 layout: post
 title: "WebMatrix 3 preview"
 date: 2013-04-02T05:23:47.456437-04:00
-tags: ["Channel 9", "Webcamps", "Webmatrix"]
+tags: ["Channel 9", "Webmatrix", "Webcamps"]
 author: "adminKris"
 guid: "6a959b98-ad07-493a-b9c4-49f99a161589"
+redirect_from:
+  - /PermaLink,guid,6a959b98-ad07-493a-b9c4-49f99a161589.aspx/
+  - /CommentView,guid,6a959b98-ad07-493a-b9c4-49f99a161589.aspx/
+  - /WebMatrix3Preview.aspx/
+  - /2013/04/02/WebMatrix3Preview.aspx/
 published: true
 comments: true
 show_on_front: true

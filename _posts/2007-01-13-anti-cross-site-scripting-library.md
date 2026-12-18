@@ -5,6 +5,11 @@ date: 2007-01-13T03:08:37.487000-08:00
 tags: ["ASP.NET", "Security"]
 author: "adminKris"
 guid: "0f0b4747-fc07-4f52-87e8-c2020483cda3"
+redirect_from:
+  - /PermaLink,guid,0f0b4747-fc07-4f52-87e8-c2020483cda3.aspx/
+  - /CommentView,guid,0f0b4747-fc07-4f52-87e8-c2020483cda3.aspx/
+  - /AntiCrossSiteScriptingLibrary.aspx/
+  - /2007/01/13/AntiCrossSiteScriptingLibrary.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "Community day 2008 in Belgium on June 26th"
 date: 2008-05-20T02:26:44.222375-07:00
-tags: ["Community", "Community Day", "User group", "Visug"]
+tags: ["Community", "Community Day", "Visug", "User group"]
 author: "adminKris"
 guid: "4fc797ee-dbdb-4680-9561-3f67d2d146eb"
+redirect_from:
+  - /PermaLink,guid,4fc797ee-dbdb-4680-9561-3f67d2d146eb.aspx/
+  - /CommentView,guid,4fc797ee-dbdb-4680-9561-3f67d2d146eb.aspx/
+  - /CommunityDay2008InBelgiumOnJune26th.aspx/
+  - /2008/05/20/CommunityDay2008InBelgiumOnJune26th.aspx/
 published: true
 comments: true
 show_on_front: true

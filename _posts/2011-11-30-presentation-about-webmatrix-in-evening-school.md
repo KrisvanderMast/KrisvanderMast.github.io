@@ -2,9 +2,14 @@
 layout: post
 title: "Presentation about WebMatrix in evening school"
 date: 2011-11-30T10:12:00-05:00
-tags: ["Evening school", "Presentation", "Webmatrix"]
+tags: ["Presentation", "Webmatrix", "Evening school"]
 author: "adminKris"
 guid: "ba879121-9d7b-4cdd-9d4b-98606278153c"
+redirect_from:
+  - /PermaLink,guid,ba879121-9d7b-4cdd-9d4b-98606278153c.aspx/
+  - /CommentView,guid,ba879121-9d7b-4cdd-9d4b-98606278153c.aspx/
+  - /PresentationAboutWebMatrixInEveningSchool.aspx/
+  - /2011/11/30/PresentationAboutWebMatrixInEveningSchool.aspx/
 published: true
 comments: true
 show_on_front: true

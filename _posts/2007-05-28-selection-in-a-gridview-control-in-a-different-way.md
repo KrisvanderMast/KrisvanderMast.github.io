@@ -5,6 +5,11 @@ date: 2007-05-28T07:46:12.336750-07:00
 tags: ["ASP.NET", "ASP.NET|Grid controls"]
 author: "adminKris"
 guid: "7966b492-01d7-47eb-90e2-3f784b134601"
+redirect_from:
+  - /PermaLink,guid,7966b492-01d7-47eb-90e2-3f784b134601.aspx/
+  - /CommentView,guid,7966b492-01d7-47eb-90e2-3f784b134601.aspx/
+  - /SelectionInAGridViewControlInADifferentWay.aspx/
+  - /2007/05/28/SelectionInAGridViewControlInADifferentWay.aspx/
 published: true
 comments: true
 show_on_front: true

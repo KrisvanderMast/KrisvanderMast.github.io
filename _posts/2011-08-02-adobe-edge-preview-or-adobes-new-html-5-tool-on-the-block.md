@@ -2,9 +2,14 @@
 layout: post
 title: "Adobe Edge preview or Adobes new HTML 5 tool on the block"
 date: 2011-08-02T14:38:00-04:00
-tags: ["Adobe", "HTML5"]
+tags: ["HTML5", "Adobe"]
 author: "adminKris"
 guid: "5759ac52-f85e-4ad4-90b0-de8e05cd3685"
+redirect_from:
+  - /PermaLink,guid,5759ac52-f85e-4ad4-90b0-de8e05cd3685.aspx/
+  - /CommentView,guid,5759ac52-f85e-4ad4-90b0-de8e05cd3685.aspx/
+  - /AdobeEdgePreviewOrAdobesNewHTML5ToolOnTheBlock.aspx/
+  - /2011/08/02/AdobeEdgePreviewOrAdobesNewHTML5ToolOnTheBlock.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2011-12-27T17:01:21.603905-05:00
 tags: ["Personal", "Website"]
 author: "adminKris"
 guid: "6d302807-1aa1-4dc7-a934-2c42da1fc5a7"
+redirect_from:
+  - /PermaLink,guid,6d302807-1aa1-4dc7-a934-2c42da1fc5a7.aspx/
+  - /CommentView,guid,6d302807-1aa1-4dc7-a934-2c42da1fc5a7.aspx/
+  - /FirstStepsToANewerSite.aspx/
+  - /2011/12/27/FirstStepsToANewerSite.aspx/
 published: true
 comments: true
 show_on_front: true

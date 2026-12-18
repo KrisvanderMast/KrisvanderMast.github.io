@@ -2,9 +2,14 @@
 layout: post
 title: "ASP.NET MVC Sample projects"
 date: 2009-03-24T14:53:39.575750-07:00
-tags: ["ASP.NET MVC", "Links", "Tutorial"]
+tags: ["Links", "Tutorial", "ASP.NET MVC"]
 author: "adminKris"
 guid: "c5458e9f-5461-46b2-b748-01b1d34c69b4"
+redirect_from:
+  - /PermaLink,guid,c5458e9f-5461-46b2-b748-01b1d34c69b4.aspx/
+  - /CommentView,guid,c5458e9f-5461-46b2-b748-01b1d34c69b4.aspx/
+  - /ASPNETMVCSampleProjects.aspx/
+  - /2009/03/24/ASPNETMVCSampleProjects.aspx/
 published: true
 comments: true
 show_on_front: true

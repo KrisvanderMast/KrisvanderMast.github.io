@@ -5,6 +5,11 @@ date: 2008-04-10T18:52:02-07:00
 tags: ["Microsoft", "Silverlight"]
 author: "adminKris"
 guid: "0d2b04cc-7be4-414b-8a21-09ad5343bf90"
+redirect_from:
+  - /PermaLink,guid,0d2b04cc-7be4-414b-8a21-09ad5343bf90.aspx/
+  - /CommentView,guid,0d2b04cc-7be4-414b-8a21-09ad5343bf90.aspx/
+  - /MeetAndGreetWithTimSneath.aspx/
+  - /2008/04/10/MeetAndGreetWithTimSneath.aspx/
 published: true
 comments: true
 show_on_front: true

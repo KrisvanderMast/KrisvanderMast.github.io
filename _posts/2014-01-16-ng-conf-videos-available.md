@@ -5,6 +5,11 @@ date: 2014-01-16T15:11:37.790692-05:00
 tags: ["Angularjs", "Conference"]
 author: "adminKris"
 guid: "fab30053-2686-4ffc-b8ea-b320c21d88e0"
+redirect_from:
+  - /PermaLink,guid,fab30053-2686-4ffc-b8ea-b320c21d88e0.aspx/
+  - /CommentView,guid,fab30053-2686-4ffc-b8ea-b320c21d88e0.aspx/
+  - /ngconfVideosAvailable.aspx/
+  - /2014/01/16/ngconfVideosAvailable.aspx/
 published: true
 comments: true
 show_on_front: true

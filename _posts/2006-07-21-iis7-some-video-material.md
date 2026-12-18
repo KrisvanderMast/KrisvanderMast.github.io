@@ -2,9 +2,14 @@
 layout: post
 title: "IIS7: some video material"
 date: 2006-07-21T01:13:00.840720-07:00
-tags: [".NET 2.0", "ASP.NET", "Windows", "IIS"]
+tags: ["ASP.NET", "Windows", ".NET 2.0", "IIS"]
 author: "adminKris"
 guid: "d964534e-0fab-47bd-9a4a-c8552c890e36"
+redirect_from:
+  - /PermaLink,guid,d964534e-0fab-47bd-9a4a-c8552c890e36.aspx/
+  - /CommentView,guid,d964534e-0fab-47bd-9a4a-c8552c890e36.aspx/
+  - /IIS7SomeVideoMaterial.aspx/
+  - /2006/07/21/IIS7SomeVideoMaterial.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2006-06-20T12:24:26.442625-07:00
 tags: ["Live"]
 author: "adminKris"
 guid: "cb77dcdf-f55b-4eac-accf-79efac0ff005"
+redirect_from:
+  - /PermaLink,guid,cb77dcdf-f55b-4eac-accf-79efac0ff005.aspx/
+  - /CommentView,guid,cb77dcdf-f55b-4eac-accf-79efac0ff005.aspx/
+  - /WindowsLiveMessenger.aspx/
+  - /2006/06/20/WindowsLiveMessenger.aspx/
 published: true
 comments: true
 show_on_front: true

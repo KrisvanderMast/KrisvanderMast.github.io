@@ -5,6 +5,11 @@ date: 2006-08-06T06:55:20.932000-07:00
 tags: ["VB.NET"]
 author: "adminKris"
 guid: "5d1193e8-1fea-4e41-8037-a4e313149e53"
+redirect_from:
+  - /PermaLink,guid,5d1193e8-1fea-4e41-8037-a4e313149e53.aspx/
+  - /CommentView,guid,5d1193e8-1fea-4e41-8037-a4e313149e53.aspx/
+  - /VBNETCComparisonCheatSheets.aspx/
+  - /2006/08/06/VBNETCComparisonCheatSheets.aspx/
 published: true
 comments: true
 show_on_front: true

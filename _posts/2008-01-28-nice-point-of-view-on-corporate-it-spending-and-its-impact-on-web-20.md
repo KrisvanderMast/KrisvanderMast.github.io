@@ -5,6 +5,11 @@ date: 2008-01-28T06:40:03.207249-08:00
 tags: ["Web 2.0"]
 author: "adminKris"
 guid: "4ef26936-c773-4774-8e2e-4ddd64b45b1a"
+redirect_from:
+  - /PermaLink,guid,4ef26936-c773-4774-8e2e-4ddd64b45b1a.aspx/
+  - /CommentView,guid,4ef26936-c773-4774-8e2e-4ddd64b45b1a.aspx/
+  - /NicePointOfViewOnCorporateITSpendingAndItsImpactOnWeb20.aspx/
+  - /2008/01/28/NicePointOfViewOnCorporateITSpendingAndItsImpactOnWeb20.aspx/
 published: true
 comments: true
 show_on_front: true

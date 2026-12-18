@@ -5,6 +5,11 @@ date: 2010-03-16T10:01:41.138898-04:00
 tags: ["Books", "Free", "Windows Phone 7"]
 author: "adminKris"
 guid: "a0cda1cf-f4b3-4799-90de-cda63314ca9e"
+redirect_from:
+  - /PermaLink,guid,a0cda1cf-f4b3-4799-90de-cda63314ca9e.aspx/
+  - /CommentView,guid,a0cda1cf-f4b3-4799-90de-cda63314ca9e.aspx/
+  - /WindowsPhone7Book.aspx/
+  - /2010/03/16/WindowsPhone7Book.aspx/
 published: true
 comments: true
 show_on_front: true

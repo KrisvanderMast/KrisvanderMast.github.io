@@ -2,9 +2,14 @@
 layout: post
 title: "Glimmer got out"
 date: 2009-04-28T12:15:34.437500-07:00
-tags: ["Glimmer", "jQuery", "MIX", "Tools"]
+tags: ["Tools", "jQuery", "MIX", "Glimmer"]
 author: "adminKris"
 guid: "ce6a5ce1-4146-4e2c-9f44-02e94016c471"
+redirect_from:
+  - /PermaLink,guid,ce6a5ce1-4146-4e2c-9f44-02e94016c471.aspx/
+  - /CommentView,guid,ce6a5ce1-4146-4e2c-9f44-02e94016c471.aspx/
+  - /GlimmerGotOut.aspx/
+  - /2009/04/28/GlimmerGotOut.aspx/
 published: true
 comments: true
 show_on_front: true

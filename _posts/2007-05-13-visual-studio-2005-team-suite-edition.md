@@ -5,6 +5,11 @@ date: 2007-05-13T05:57:42.008625-07:00
 tags: ["Visual Studio"]
 author: "adminKris"
 guid: "38550be4-1e63-4490-972e-a3b2844d76a6"
+redirect_from:
+  - /PermaLink,guid,38550be4-1e63-4490-972e-a3b2844d76a6.aspx/
+  - /CommentView,guid,38550be4-1e63-4490-972e-a3b2844d76a6.aspx/
+  - /VisualStudio2005TeamSuiteEdition.aspx/
+  - /2007/05/13/VisualStudio2005TeamSuiteEdition.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2008-02-26T01:56:22.998000-08:00
 tags: ["Visual Studio", "Themes"]
 author: "adminKris"
 guid: "aa321277-cce3-4604-ba8d-ac1a7664c76a"
+redirect_from:
+  - /PermaLink,guid,aa321277-cce3-4604-ba8d-ac1a7664c76a.aspx/
+  - /CommentView,guid,aa321277-cce3-4604-ba8d-ac1a7664c76a.aspx/
+  - /VisualStudio2008AndThemesForBetter.aspx/
+  - /2008/02/26/VisualStudio2008AndThemesForBetter.aspx/
 published: true
 comments: true
 show_on_front: true

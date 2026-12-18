@@ -2,9 +2,14 @@
 layout: post
 title: "Visual Studio 2017 launch poster"
 date: 2017-03-29T16:31:47.334873-04:00
-tags: ["Poster", "Visual Studio", "Visual Studio 2017"]
+tags: ["Visual Studio", "Visual Studio 2017", "Poster"]
 author: "adminKris"
 guid: "22f2fb6c-0af2-4da4-b9fd-d352ff522cf0"
+redirect_from:
+  - /PermaLink,guid,22f2fb6c-0af2-4da4-b9fd-d352ff522cf0.aspx/
+  - /CommentView,guid,22f2fb6c-0af2-4da4-b9fd-d352ff522cf0.aspx/
+  - /VisualStudio2017LaunchPoster.aspx/
+  - /2017/03/29/VisualStudio2017LaunchPoster.aspx/
 published: true
 comments: true
 show_on_front: true

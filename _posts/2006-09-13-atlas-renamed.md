@@ -5,6 +5,11 @@ date: 2006-09-13T09:42:43.359000-07:00
 tags: ["ASP.NET|ASP.NET AJAX"]
 author: "adminKris"
 guid: "a8062dc7-4920-4c91-968c-0e2076660b93"
+redirect_from:
+  - /PermaLink,guid,a8062dc7-4920-4c91-968c-0e2076660b93.aspx/
+  - /CommentView,guid,a8062dc7-4920-4c91-968c-0e2076660b93.aspx/
+  - /AtlasRenamed.aspx/
+  - /2006/09/13/AtlasRenamed.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2013-04-05T15:22:13.881387-04:00
 tags: ["Visual Studio 2012"]
 author: "adminKris"
 guid: "6939fb48-7bd0-427c-8532-1835c18ccd98"
+redirect_from:
+  - /PermaLink,guid,6939fb48-7bd0-427c-8532-1835c18ccd98.aspx/
+  - /CommentView,guid,6939fb48-7bd0-427c-8532-1835c18ccd98.aspx/
+  - /VisualStudio2012Update2GotReleased.aspx/
+  - /2013/04/05/VisualStudio2012Update2GotReleased.aspx/
 published: true
 comments: true
 show_on_front: true

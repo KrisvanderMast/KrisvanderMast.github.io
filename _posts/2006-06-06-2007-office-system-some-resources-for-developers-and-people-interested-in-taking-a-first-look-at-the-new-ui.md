@@ -5,6 +5,11 @@ date: 2006-06-06T12:02:40.109000-07:00
 tags: ["Links", "Office"]
 author: "adminKris"
 guid: "0ce34d5b-b232-41e0-b85a-1af4ddfa06f0"
+redirect_from:
+  - /PermaLink,guid,0ce34d5b-b232-41e0-b85a-1af4ddfa06f0.aspx/
+  - /CommentView,guid,0ce34d5b-b232-41e0-b85a-1af4ddfa06f0.aspx/
+  - /2007OfficeSystemSomeResourcesForDevelopersAndPeopleInterestedInTakingAFirstLookAtTheNewUI.aspx/
+  - /2006/06/06/2007OfficeSystemSomeResourcesForDevelopersAndPeopleInterestedInTakingAFirstLookAtTheNewUI.aspx/
 published: true
 comments: true
 show_on_front: true

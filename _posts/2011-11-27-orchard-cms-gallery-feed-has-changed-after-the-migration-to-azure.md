@@ -5,6 +5,11 @@ date: 2011-11-27T13:17:07.126266-05:00
 tags: ["Azure", "Orchard"]
 author: "adminKris"
 guid: "a1ef9c73-615e-4b9e-8dfd-130792dc35c7"
+redirect_from:
+  - /PermaLink,guid,a1ef9c73-615e-4b9e-8dfd-130792dc35c7.aspx/
+  - /CommentView,guid,a1ef9c73-615e-4b9e-8dfd-130792dc35c7.aspx/
+  - /OrchardCMSGalleryFeedHasChangedAfterTheMigrationToAzure.aspx/
+  - /2011/11/27/OrchardCMSGalleryFeedHasChangedAfterTheMigrationToAzure.aspx/
 published: true
 comments: true
 show_on_front: true

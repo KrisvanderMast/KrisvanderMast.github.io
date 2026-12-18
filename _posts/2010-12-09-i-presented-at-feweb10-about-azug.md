@@ -2,9 +2,14 @@
 layout: post
 title: "I presented at Feweb10 about Azug"
 date: 2010-12-09T21:56:00-05:00
-tags: ["Azug", "Feweb", "Presentation"]
+tags: ["Presentation", "Azug", "Feweb"]
 author: "adminKris"
 guid: "7151d7b2-336b-410d-a7d6-2ecc10dc9f4a"
+redirect_from:
+  - /PermaLink,guid,7151d7b2-336b-410d-a7d6-2ecc10dc9f4a.aspx/
+  - /CommentView,guid,7151d7b2-336b-410d-a7d6-2ecc10dc9f4a.aspx/
+  - /IPresentedAtFeweb10AboutAzug.aspx/
+  - /2010/12/09/IPresentedAtFeweb10AboutAzug.aspx/
 published: true
 comments: true
 show_on_front: true

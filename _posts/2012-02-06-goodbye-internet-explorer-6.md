@@ -2,9 +2,14 @@
 layout: post
 title: "Goodbye Internet Explorer 6"
 date: 2012-02-06T19:22:00-05:00
-tags: ["Internet explorer", "Webcamps"]
+tags: ["Webcamps", "Internet explorer"]
 author: "adminKris"
 guid: "d00c45f9-dee5-47c7-81d6-540cc9c299e4"
+redirect_from:
+  - /PermaLink,guid,d00c45f9-dee5-47c7-81d6-540cc9c299e4.aspx/
+  - /CommentView,guid,d00c45f9-dee5-47c7-81d6-540cc9c299e4.aspx/
+  - /GoodbyeInternetExplorer6.aspx/
+  - /2012/02/06/GoodbyeInternetExplorer6.aspx/
 published: true
 comments: true
 show_on_front: true

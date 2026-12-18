@@ -5,6 +5,11 @@ date: 2007-12-10T12:01:22.596828-08:00
 tags: ["Microsoft", "MSDN", "MVC"]
 author: "adminKris"
 guid: "52a76ec0-cc83-4136-bb4e-9222a657f697"
+redirect_from:
+  - /PermaLink,guid,52a76ec0-cc83-4136-bb4e-9222a657f697.aspx/
+  - /CommentView,guid,52a76ec0-cc83-4136-bb4e-9222a657f697.aspx/
+  - /CanYouStillFollowUpWithMicrosoft.aspx/
+  - /2007/12/10/CanYouStillFollowUpWithMicrosoft.aspx/
 published: true
 comments: true
 show_on_front: true

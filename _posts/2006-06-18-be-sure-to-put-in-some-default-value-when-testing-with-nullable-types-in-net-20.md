@@ -5,6 +5,11 @@ date: 2006-06-18T05:01:24.817000-07:00
 tags: [".NET 2.0"]
 author: "adminKris"
 guid: "4bb89885-d3bb-4a00-94c6-be3b1a343078"
+redirect_from:
+  - /PermaLink,guid,4bb89885-d3bb-4a00-94c6-be3b1a343078.aspx/
+  - /CommentView,guid,4bb89885-d3bb-4a00-94c6-be3b1a343078.aspx/
+  - /BeSureToPutInSomeDefaultValueWhenTestingWithNullableTypesInNET20.aspx/
+  - /2006/06/18/BeSureToPutInSomeDefaultValueWhenTestingWithNullableTypesInNET20.aspx/
 published: true
 comments: true
 show_on_front: true

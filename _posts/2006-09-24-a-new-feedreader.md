@@ -5,6 +5,11 @@ date: 2006-09-24T01:10:44.210625-07:00
 tags: ["Tools"]
 author: "adminKris"
 guid: "a8a6656a-45ab-473e-a671-8b777ed03306"
+redirect_from:
+  - /PermaLink,guid,a8a6656a-45ab-473e-a671-8b777ed03306.aspx/
+  - /CommentView,guid,a8a6656a-45ab-473e-a671-8b777ed03306.aspx/
+  - /ANewFeedreader.aspx/
+  - /2006/09/24/ANewFeedreader.aspx/
 published: true
 comments: true
 show_on_front: true

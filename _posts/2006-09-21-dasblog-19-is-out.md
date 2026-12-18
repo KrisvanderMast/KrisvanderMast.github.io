@@ -5,6 +5,11 @@ date: 2006-09-21T22:40:50.163750-07:00
 tags: ["dasBlog"]
 author: "adminKris"
 guid: "5f764ed7-7d23-450f-bd1b-830798187841"
+redirect_from:
+  - /PermaLink,guid,5f764ed7-7d23-450f-bd1b-830798187841.aspx/
+  - /CommentView,guid,5f764ed7-7d23-450f-bd1b-830798187841.aspx/
+  - /dasBlog19IsOut.aspx/
+  - /2006/09/21/dasBlog19IsOut.aspx/
 published: true
 comments: true
 show_on_front: true

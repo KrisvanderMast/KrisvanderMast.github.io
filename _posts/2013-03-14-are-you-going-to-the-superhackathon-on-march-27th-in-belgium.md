@@ -2,9 +2,14 @@
 layout: post
 title: "Are you going to the SuperHackathon on March 27th in Belgium?"
 date: 2013-03-14T11:09:04.917963-04:00
-tags: ["Hackathon", "Microsoft"]
+tags: ["Microsoft", "Hackathon"]
 author: "adminKris"
 guid: "23ac084f-eef1-44d3-b4d4-90e3afb724c9"
+redirect_from:
+  - /PermaLink,guid,23ac084f-eef1-44d3-b4d4-90e3afb724c9.aspx/
+  - /CommentView,guid,23ac084f-eef1-44d3-b4d4-90e3afb724c9.aspx/
+  - /AreYouGoingToTheSuperHackathonOnMarch27thInBelgium.aspx/
+  - /2013/03/14/AreYouGoingToTheSuperHackathonOnMarch27thInBelgium.aspx/
 published: true
 comments: true
 show_on_front: true

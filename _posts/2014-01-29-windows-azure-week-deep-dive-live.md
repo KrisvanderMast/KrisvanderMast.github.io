@@ -2,9 +2,14 @@
 layout: post
 title: "Windows Azure Week Deep Dive Live"
 date: 2014-01-29T02:14:04.413947-05:00
-tags: ["Screencasts", "Windows Azure"]
+tags: ["Azure", "Windows Azure", "Screencasts"]
 author: "adminKris"
 guid: "dcf84259-9545-496f-9c5f-0afb977286c4"
+redirect_from:
+  - /PermaLink,guid,dcf84259-9545-496f-9c5f-0afb977286c4.aspx/
+  - /CommentView,guid,dcf84259-9545-496f-9c5f-0afb977286c4.aspx/
+  - /WindowsAzureWeekDeepDiveLive.aspx/
+  - /2014/01/29/WindowsAzureWeekDeepDiveLive.aspx/
 published: true
 comments: true
 show_on_front: true

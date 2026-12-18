@@ -2,9 +2,14 @@
 layout: post
 title: "10000 posts on the forums. I must be doing something right"
 date: 2008-09-24T04:43:22.343000-07:00
-tags: ["ASP.NET", "Forums", "MVP"]
+tags: ["ASP.NET", "MVP", "Forums"]
 author: "adminKris"
 guid: "744eda33-e71b-4449-8451-1b31e5a089ae"
+redirect_from:
+  - /PermaLink,guid,744eda33-e71b-4449-8451-1b31e5a089ae.aspx/
+  - /CommentView,guid,744eda33-e71b-4449-8451-1b31e5a089ae.aspx/
+  - /10000PostsOnTheForumsIMustBeDoingSomethingRight.aspx/
+  - /2008/09/24/10000PostsOnTheForumsIMustBeDoingSomethingRight.aspx/
 published: true
 comments: true
 show_on_front: true

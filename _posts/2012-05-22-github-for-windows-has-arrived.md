@@ -5,6 +5,11 @@ date: 2012-05-22T07:56:00-04:00
 tags: ["Github"]
 author: "adminKris"
 guid: "e1e17721-5bc2-4763-a2c6-5b7acf8abbd0"
+redirect_from:
+  - /PermaLink,guid,e1e17721-5bc2-4763-a2c6-5b7acf8abbd0.aspx/
+  - /CommentView,guid,e1e17721-5bc2-4763-a2c6-5b7acf8abbd0.aspx/
+  - /GitHubForWindowsHasArrived.aspx/
+  - /2012/05/22/GitHubForWindowsHasArrived.aspx/
 published: true
 comments: true
 show_on_front: true

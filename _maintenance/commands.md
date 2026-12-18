@@ -89,8 +89,14 @@ Order in which they were used:
 | `crawl_local_site.py` | Crawls the running local site: broken internal links/images + list of external links. |
 | `check_external_links.py` | Checks every external link (ok / not-found / dns / blocked / ...). |
 | `wayback_lookup.py` | Looks up Wayback Machine snapshots for dead links. |
-| `build_feedback_report.py` | Builds `feedback-report.md` from `AllComments.xml` (no emails/IPs). |
+| `build_feedback_report.py` | Builds `feedback-report.md` + `feedback.json` from `AllComments.xml` (no emails/IPs, probable spam separated). |
+| `append_old_comments.py` | Appends the genuine old comments as a static section to the posts (`--only name1,name2` to preview, `--all`, `--remove`). Re-run after `reconvert_posts.py`. |
 | `build_site_report.py` | Builds `site-report.md` from all the JSON data above. |
+| `add_redirects.py` | Adds `redirect_from:` (old dasBlog URLs -> new posts) to the old posts. `--dry-run`, `--only`, `--all`, `--remove`. |
+| `verify_permalink_rule.py` | Checks the dasBlog title-to-URL rule against the real links found in the old posts. |
+| `analyze_tags.py` | Writes `tags-report.md` (variants, typos, families, pipe tags). |
+| `normalize_tags.py` | Merges tag spelling variants and adds `Azure` before `Windows Azure...` tags. |
+| `order_tags.py` | Orders tags broad -> specific in every post. |
 
 ```powershell
 $env:PYTHONDONTWRITEBYTECODE = 1

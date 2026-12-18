@@ -2,9 +2,14 @@
 layout: post
 title: "Taking a walk in Orchard CMS land: my presentation at WebNetConf in Milan Italy"
 date: 2012-10-20T19:02:00-04:00
-tags: ["Orchard", "Presentation", "Windows Azure Web Sites"]
+tags: ["Azure", "Presentation", "Orchard", "Windows Azure Web Sites"]
 author: "adminKris"
 guid: "1c0bc0ca-c100-402d-b719-346eb13ecb55"
+redirect_from:
+  - /PermaLink,guid,1c0bc0ca-c100-402d-b719-346eb13ecb55.aspx/
+  - /CommentView,guid,1c0bc0ca-c100-402d-b719-346eb13ecb55.aspx/
+  - /TakingAWalkInOrchardCMSLandMyPresentationAtWebNetConfInMilanItaly.aspx/
+  - /2012/10/20/TakingAWalkInOrchardCMSLandMyPresentationAtWebNetConfInMilanItaly.aspx/
 published: true
 comments: true
 show_on_front: true

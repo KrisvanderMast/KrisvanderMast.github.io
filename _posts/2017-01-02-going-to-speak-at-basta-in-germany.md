@@ -5,6 +5,11 @@ date: 2017-01-02T19:34:00-05:00
 tags: ["Speaker"]
 author: "adminKris"
 guid: "4e8a3595-f10f-44b8-9a58-4c51b393334a"
+redirect_from:
+  - /PermaLink,guid,4e8a3595-f10f-44b8-9a58-4c51b393334a.aspx/
+  - /CommentView,guid,4e8a3595-f10f-44b8-9a58-4c51b393334a.aspx/
+  - /GoingToSpeakAtBastaInGermany.aspx/
+  - /2017/01/02/GoingToSpeakAtBastaInGermany.aspx/
 published: true
 comments: true
 show_on_front: true

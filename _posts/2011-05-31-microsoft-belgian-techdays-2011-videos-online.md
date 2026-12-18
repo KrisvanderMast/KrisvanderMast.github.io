@@ -2,9 +2,14 @@
 layout: post
 title: "Microsoft Belgian Techdays 2011 videos online"
 date: 2011-05-31T15:28:43.943615-04:00
-tags: ["Channel 9", "Microsoft", "Techdays", "Video"]
+tags: ["Microsoft", "Channel 9", "Techdays", "Video"]
 author: "adminKris"
 guid: "4f1723ff-45d1-4068-be5d-30bd8de23111"
+redirect_from:
+  - /PermaLink,guid,4f1723ff-45d1-4068-be5d-30bd8de23111.aspx/
+  - /CommentView,guid,4f1723ff-45d1-4068-be5d-30bd8de23111.aspx/
+  - /MicrosoftBelgianTechdays2011VideosOnline.aspx/
+  - /2011/05/31/MicrosoftBelgianTechdays2011VideosOnline.aspx/
 published: true
 comments: true
 show_on_front: true

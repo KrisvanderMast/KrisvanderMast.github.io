@@ -5,6 +5,11 @@ date: 2011-02-18T08:21:00-05:00
 tags: ["msWebCafe"]
 author: "adminKris"
 guid: "2db1275f-3d5a-4688-bc0b-24066f92670e"
+redirect_from:
+  - /PermaLink,guid,2db1275f-3d5a-4688-bc0b-24066f92670e.aspx/
+  - /CommentView,guid,2db1275f-3d5a-4688-bc0b-24066f92670e.aspx/
+  - /MicrosoftWebcafe2WasFun.aspx/
+  - /2011/02/18/MicrosoftWebcafe2WasFun.aspx/
 published: true
 comments: true
 show_on_front: true

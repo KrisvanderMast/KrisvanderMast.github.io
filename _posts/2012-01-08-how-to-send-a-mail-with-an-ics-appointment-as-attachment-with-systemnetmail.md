@@ -2,9 +2,14 @@
 layout: post
 title: "How to send a mail with an ics appointment as attachment with System.Net.Mail"
 date: 2012-01-08T09:51:10.281062-05:00
-tags: [".NET", "ASP.NET", "ASP.NET MVC", "ASP.NET MVC 3", "Mail", "Outlook", "System.Net.Mail"]
+tags: ["ASP.NET", "ASP.NET MVC", "ASP.NET MVC 3", ".NET", "Mail", "Outlook", "System.Net.Mail"]
 author: "adminKris"
 guid: "79f32b20-f340-49ca-89b0-bc6a039de0f2"
+redirect_from:
+  - /PermaLink,guid,79f32b20-f340-49ca-89b0-bc6a039de0f2.aspx/
+  - /CommentView,guid,79f32b20-f340-49ca-89b0-bc6a039de0f2.aspx/
+  - /HowToSendAMailWithAnIcsAppointmentAsAttachmentWithSystemNetMail.aspx/
+  - /2012/01/08/HowToSendAMailWithAnIcsAppointmentAsAttachmentWithSystemNetMail.aspx/
 published: true
 comments: true
 show_on_front: true

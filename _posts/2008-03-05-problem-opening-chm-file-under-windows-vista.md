@@ -5,6 +5,11 @@ date: 2008-03-05T13:54:25.442125-08:00
 tags: ["Windows|Vista"]
 author: "adminKris"
 guid: "984180c0-a51d-46d7-872e-f5b7bf8aceed"
+redirect_from:
+  - /PermaLink,guid,984180c0-a51d-46d7-872e-f5b7bf8aceed.aspx/
+  - /CommentView,guid,984180c0-a51d-46d7-872e-f5b7bf8aceed.aspx/
+  - /ProblemOpeningChmFileUnderWindowsVista.aspx/
+  - /2008/03/05/ProblemOpeningChmFileUnderWindowsVista.aspx/
 published: true
 comments: true
 show_on_front: true

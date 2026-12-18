@@ -5,6 +5,11 @@ date: 2015-02-04T22:37:00-05:00
 tags: ["Mac OSX", "MacBook Pro", "Zooming"]
 author: "adminKris"
 guid: "105ef767-dbda-44ce-94e2-7fe61b72e910"
+redirect_from:
+  - /PermaLink,guid,105ef767-dbda-44ce-94e2-7fe61b72e910.aspx/
+  - /CommentView,guid,105ef767-dbda-44ce-94e2-7fe61b72e910.aspx/
+  - /ZoomingInAndOutOnAMac.aspx/
+  - /2015/02/04/ZoomingInAndOutOnAMac.aspx/
 published: true
 comments: true
 show_on_front: true

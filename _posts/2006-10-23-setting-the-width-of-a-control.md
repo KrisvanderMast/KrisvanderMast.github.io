@@ -5,6 +5,11 @@ date: 2006-10-23T03:05:53.560000-07:00
 tags: ["ASP.NET", "ASP.NET|Controls", "Tutorial"]
 author: "adminKris"
 guid: "835b0dfe-7ea2-4228-a4ce-baeeb9cc45c3"
+redirect_from:
+  - /PermaLink,guid,835b0dfe-7ea2-4228-a4ce-baeeb9cc45c3.aspx/
+  - /CommentView,guid,835b0dfe-7ea2-4228-a4ce-baeeb9cc45c3.aspx/
+  - /SettingTheWidthOfAControl.aspx/
+  - /2006/10/23/SettingTheWidthOfAControl.aspx/
 published: true
 comments: true
 show_on_front: true

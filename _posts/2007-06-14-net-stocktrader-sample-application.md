@@ -2,9 +2,14 @@
 layout: post
 title: ".NET StockTrader Sample Application"
 date: 2007-06-14T23:22:59.093625-07:00
-tags: [".NET 3.0", "ASP.NET", "WCF", "SOA", "Benchmark", "Sample application"]
+tags: ["ASP.NET", "WCF", ".NET 3.0", "Sample application", "SOA", "Benchmark"]
 author: "adminKris"
 guid: "442a6e2f-97ca-495d-a7be-b02d1bbca53f"
+redirect_from:
+  - /PermaLink,guid,442a6e2f-97ca-495d-a7be-b02d1bbca53f.aspx/
+  - /CommentView,guid,442a6e2f-97ca-495d-a7be-b02d1bbca53f.aspx/
+  - /NETStockTraderSampleApplication.aspx/
+  - /2007/06/14/NETStockTraderSampleApplication.aspx/
 published: true
 comments: true
 show_on_front: true

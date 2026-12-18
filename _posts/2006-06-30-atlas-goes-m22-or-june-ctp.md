@@ -5,6 +5,11 @@ date: 2006-06-30T11:57:28.787000-07:00
 tags: ["ASP.NET", "ASP.NET|Atlas"]
 author: "adminKris"
 guid: "1d4dae9c-99d3-450a-874c-a805b10b4769"
+redirect_from:
+  - /PermaLink,guid,1d4dae9c-99d3-450a-874c-a805b10b4769.aspx/
+  - /CommentView,guid,1d4dae9c-99d3-450a-874c-a805b10b4769.aspx/
+  - /AtlasGoesM22OrJuneCTP.aspx/
+  - /2006/06/30/AtlasGoesM22OrJuneCTP.aspx/
 published: true
 comments: true
 show_on_front: true

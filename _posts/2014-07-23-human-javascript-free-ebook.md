@@ -5,6 +5,11 @@ date: 2014-07-23T03:14:38.292466-04:00
 tags: ["Books", "Javascript"]
 author: "adminKris"
 guid: "639556e4-6f01-4405-9787-69fc9085877b"
+redirect_from:
+  - /PermaLink,guid,639556e4-6f01-4405-9787-69fc9085877b.aspx/
+  - /CommentView,guid,639556e4-6f01-4405-9787-69fc9085877b.aspx/
+  - /HumanJavascriptFreeEBook.aspx/
+  - /2014/07/23/HumanJavascriptFreeEBook.aspx/
 published: true
 comments: true
 show_on_front: true

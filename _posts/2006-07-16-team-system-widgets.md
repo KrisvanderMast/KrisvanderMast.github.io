@@ -5,6 +5,11 @@ date: 2006-07-16T23:09:40.242000-07:00
 tags: ["Tools", "VS.NET"]
 author: "adminKris"
 guid: "7adb3758-7535-42a3-aa88-5638f8ba3770"
+redirect_from:
+  - /PermaLink,guid,7adb3758-7535-42a3-aa88-5638f8ba3770.aspx/
+  - /CommentView,guid,7adb3758-7535-42a3-aa88-5638f8ba3770.aspx/
+  - /TeamSystemWidgets.aspx/
+  - /2006/07/16/TeamSystemWidgets.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "I got my MVP renewal for 2009!!"
 date: 2009-04-01T08:45:20.811000-07:00
-tags: ["Microsoft", "MVP", "Personal"]
+tags: ["Microsoft", "Personal", "MVP"]
 author: "adminKris"
 guid: "831866c3-ced2-4654-b9b1-12c38c107334"
+redirect_from:
+  - /PermaLink,guid,831866c3-ced2-4654-b9b1-12c38c107334.aspx/
+  - /CommentView,guid,831866c3-ced2-4654-b9b1-12c38c107334.aspx/
+  - /IGotMyMVPRenewalFor2009.aspx/
+  - /2009/04/01/IGotMyMVPRenewalFor2009.aspx/
 published: true
 comments: true
 show_on_front: true

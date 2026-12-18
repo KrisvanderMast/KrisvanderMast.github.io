@@ -2,9 +2,14 @@
 layout: post
 title: "Windows 8 Summer App-a-thons in Belgium"
 date: 2012-06-29T14:22:56.497716-04:00
-tags: ["MEET", "Windows8"]
+tags: ["Windows 8", "MEET"]
 author: "adminKris"
 guid: "4360c3d7-3732-4659-89df-175470160107"
+redirect_from:
+  - /PermaLink,guid,4360c3d7-3732-4659-89df-175470160107.aspx/
+  - /CommentView,guid,4360c3d7-3732-4659-89df-175470160107.aspx/
+  - /Windows8SummerAppathonsInBelgium.aspx/
+  - /2012/06/29/Windows8SummerAppathonsInBelgium.aspx/
 published: true
 comments: true
 show_on_front: true

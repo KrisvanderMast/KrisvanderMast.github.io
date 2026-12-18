@@ -2,9 +2,14 @@
 layout: post
 title: "Creating High Performance Silverlight Applications for Windows Phone"
 date: 2010-08-21T04:53:13.235449-04:00
-tags: ["Phone7", "Silverlight", "Training kit"]
+tags: ["Silverlight", "Training kit", "Phone7"]
 author: "adminKris"
 guid: "b12748a3-2142-4768-a9b4-ec3477183124"
+redirect_from:
+  - /PermaLink,guid,b12748a3-2142-4768-a9b4-ec3477183124.aspx/
+  - /CommentView,guid,b12748a3-2142-4768-a9b4-ec3477183124.aspx/
+  - /CreatingHighPerformanceSilverlightApplicationsForWindowsPhone.aspx/
+  - /2010/08/21/CreatingHighPerformanceSilverlightApplicationsForWindowsPhone.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2006-05-31T12:51:53.843000-07:00
 tags: ["Links"]
 author: "adminKris"
 guid: "178a9654-c273-4188-8de7-62e0bb6857a8"
+redirect_from:
+  - /PermaLink,guid,178a9654-c273-4188-8de7-62e0bb6857a8.aspx/
+  - /CommentView,guid,178a9654-c273-4188-8de7-62e0bb6857a8.aspx/
+  - /MicrosoftHasLaunchedSeveralNewSites.aspx/
+  - /2006/05/31/MicrosoftHasLaunchedSeveralNewSites.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "SonicFileFinder"
 date: 2007-02-24T10:49:41.368326-08:00
-tags: ["Tools", "Visual Studio"]
+tags: ["Visual Studio", "Tools"]
 author: "adminKris"
 guid: "9168bbe6-dcc7-43ae-86a6-c74595f00b20"
+redirect_from:
+  - /PermaLink,guid,9168bbe6-dcc7-43ae-86a6-c74595f00b20.aspx/
+  - /CommentView,guid,9168bbe6-dcc7-43ae-86a6-c74595f00b20.aspx/
+  - /SonicFileFinder.aspx/
+  - /2007/02/24/SonicFileFinder.aspx/
 published: true
 comments: true
 show_on_front: true

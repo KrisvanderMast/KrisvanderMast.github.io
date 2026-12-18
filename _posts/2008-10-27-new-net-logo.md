@@ -2,9 +2,14 @@
 layout: post
 title: "New .NET logo"
 date: 2008-10-27T14:49:00-07:00
-tags: ["Marketing", "Microsoft"]
+tags: ["Microsoft", "Marketing"]
 author: "adminKris"
 guid: "38b86d79-aff5-48df-b782-fb4ae4d8406c"
+redirect_from:
+  - /PermaLink,guid,38b86d79-aff5-48df-b782-fb4ae4d8406c.aspx/
+  - /CommentView,guid,38b86d79-aff5-48df-b782-fb4ae4d8406c.aspx/
+  - /NewNETLogo.aspx/
+  - /2008/10/27/NewNETLogo.aspx/
 published: true
 comments: true
 show_on_front: true

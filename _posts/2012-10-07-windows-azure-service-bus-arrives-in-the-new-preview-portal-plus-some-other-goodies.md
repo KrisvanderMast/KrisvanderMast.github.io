@@ -2,9 +2,14 @@
 layout: post
 title: "Windows Azure Service Bus arrives in the new preview portal plus some other goodies"
 date: 2012-10-07T08:07:50.906760-04:00
-tags: ["Windows Azure BLOB storage", "Windows Azure Portal", "Windows Azure Service Bus"]
+tags: ["Azure", "Windows Azure Service Bus", "Windows Azure BLOB storage", "Windows Azure Portal"]
 author: "adminKris"
 guid: "0a41d2be-b5a5-4772-8171-3c63eaf565af"
+redirect_from:
+  - /PermaLink,guid,0a41d2be-b5a5-4772-8171-3c63eaf565af.aspx/
+  - /CommentView,guid,0a41d2be-b5a5-4772-8171-3c63eaf565af.aspx/
+  - /WindowsAzureServiceBusArrivesInTheNewPreviewPortalPlusSomeOtherGoodies.aspx/
+  - /2012/10/07/WindowsAzureServiceBusArrivesInTheNewPreviewPortalPlusSomeOtherGoodies.aspx/
 published: true
 comments: true
 show_on_front: true

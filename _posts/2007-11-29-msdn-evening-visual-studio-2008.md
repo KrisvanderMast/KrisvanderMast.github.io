@@ -2,9 +2,14 @@
 layout: post
 title: "MSDN evening: Visual Studio 2008"
 date: 2007-11-29T02:25:17-08:00
-tags: ["Community", "Microsoft", "MSDN", "Visual Studio"]
+tags: ["Microsoft", "Visual Studio", "MSDN", "Community"]
 author: "adminKris"
 guid: "15117bbd-04a0-4d97-ad0c-1cbe6fdf8539"
+redirect_from:
+  - /PermaLink,guid,15117bbd-04a0-4d97-ad0c-1cbe6fdf8539.aspx/
+  - /CommentView,guid,15117bbd-04a0-4d97-ad0c-1cbe6fdf8539.aspx/
+  - /MSDNEveningVisualStudio2008.aspx/
+  - /2007/11/29/MSDNEveningVisualStudio2008.aspx/
 published: true
 comments: true
 show_on_front: true

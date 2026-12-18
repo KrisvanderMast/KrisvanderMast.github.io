@@ -169,7 +169,10 @@ def main():
     a("* **34 posts have tags with a pipe** (e.g. `ASP.NET|Grid controls`) - the dasBlog category hierarchy. They show up as one odd tag on the tags page. Proposal: split on `|`.")
     a("* **Social/bookmark buttons inside old posts** (technorati, dotnetkicks, del.icio.us, digg) - services that no longer exist. Proposal: remove them from the posts.")
     a("* **Old dasBlog URLs** (`/PermaLink,guid,...aspx`, `/SomeTitle.aspx`, `/2006/06/03/Title.aspx`) return 404 on this site. Any outside link to them is broken. "
-      "`jekyll-redirect-from` is already enabled, so each post can get a `redirect_from:` entry. Proposal: generate them from the dasBlog data.")
+      "`jekyll-redirect-from` is already enabled, so each post can get a `redirect_from:` entry (`_maintenance/scripts/add_redirects.py`, tested on 3 posts). "
+      "The old blog lived on **blog.krisvandermast.com**: that host is a CNAME to GitHub, but GitHub Pages only serves the one custom domain of this repo (www.krisvandermast.com), "
+      "so every request to blog.* gets a 404 before any redirect can run. Fix outside the repo: forward `blog.krisvandermast.com` to `www.krisvandermast.com` **keeping the path** "
+      "(301) at your DNS provider/registrar, or with a free Cloudflare redirect rule. After that the redirects in the posts take over.")
     a("* **Unreferenced images in `images/`** - for example the 20+ `Kris van der Mast Webcamps 2012 Utrecht ..._2.jpg` files with spaces. Safe-to-delete candidates, not touched.")
     a("* **`_config.yml`**: `gems:` is the old name for `plugins:`, `exclude` contains a stray `[vendor]` entry, `gh_repo` is empty.")
     a("")

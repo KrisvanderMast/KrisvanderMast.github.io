@@ -2,9 +2,14 @@
 layout: post
 title: "New events overview site for Microsoft Belgium"
 date: 2011-12-22T17:24:58.533601-05:00
-tags: ["Belgium", "Microsoft", "MSDN"]
+tags: ["Microsoft", "MSDN", "Belgium"]
 author: "adminKris"
 guid: "629667dc-4872-4068-bbee-e5cd86e0a060"
+redirect_from:
+  - /PermaLink,guid,629667dc-4872-4068-bbee-e5cd86e0a060.aspx/
+  - /CommentView,guid,629667dc-4872-4068-bbee-e5cd86e0a060.aspx/
+  - /NewEventsOverviewSiteForMicrosoftBelgium.aspx/
+  - /2011/12/22/NewEventsOverviewSiteForMicrosoftBelgium.aspx/
 published: true
 comments: true
 show_on_front: true

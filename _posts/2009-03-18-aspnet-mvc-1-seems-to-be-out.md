@@ -2,9 +2,14 @@
 layout: post
 title: "ASP.NET MVC 1 seems to be out"
 date: 2009-03-18T05:02:18.363250-07:00
-tags: ["ASP.NET MVC", "Books", "Downloads", "Microsoft", "MVC"]
+tags: ["Microsoft", "Books", "ASP.NET MVC", "MVC", "Downloads"]
 author: "adminKris"
 guid: "c555332b-a7cb-4d88-af27-f5263b2a75c6"
+redirect_from:
+  - /PermaLink,guid,c555332b-a7cb-4d88-af27-f5263b2a75c6.aspx/
+  - /CommentView,guid,c555332b-a7cb-4d88-af27-f5263b2a75c6.aspx/
+  - /ASPNETMVC1SeemsToBeOut.aspx/
+  - /2009/03/18/ASPNETMVC1SeemsToBeOut.aspx/
 published: true
 comments: true
 show_on_front: true

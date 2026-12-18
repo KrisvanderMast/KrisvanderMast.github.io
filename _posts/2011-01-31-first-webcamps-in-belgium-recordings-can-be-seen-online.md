@@ -5,6 +5,11 @@ date: 2011-01-31T20:13:00-05:00
 tags: ["Belgium", "Webcamps"]
 author: "adminKris"
 guid: "25f88b7e-e036-48ad-9488-a9fc7a5d1929"
+redirect_from:
+  - /PermaLink,guid,25f88b7e-e036-48ad-9488-a9fc7a5d1929.aspx/
+  - /CommentView,guid,25f88b7e-e036-48ad-9488-a9fc7a5d1929.aspx/
+  - /FirstWebcampsInBelgiumRecordingsCanBeSeenOnline.aspx/
+  - /2011/01/31/FirstWebcampsInBelgiumRecordingsCanBeSeenOnline.aspx/
 published: true
 comments: true
 show_on_front: true

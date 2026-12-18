@@ -2,9 +2,14 @@
 layout: post
 title: "All Techdays Belgium 2012 sessions are online for watching"
 date: 2012-03-09T18:09:00-05:00
-tags: ["Belgium", "Microsoft", "Techdays"]
+tags: ["Microsoft", "Belgium", "Techdays"]
 author: "adminKris"
 guid: "0087caff-25af-47ab-b2e0-005f800e9c05"
+redirect_from:
+  - /PermaLink,guid,0087caff-25af-47ab-b2e0-005f800e9c05.aspx/
+  - /CommentView,guid,0087caff-25af-47ab-b2e0-005f800e9c05.aspx/
+  - /AllTechdaysBelgium2012SessionsAreOnlineForWatching.aspx/
+  - /2012/03/09/AllTechdaysBelgium2012SessionsAreOnlineForWatching.aspx/
 published: true
 comments: true
 show_on_front: true

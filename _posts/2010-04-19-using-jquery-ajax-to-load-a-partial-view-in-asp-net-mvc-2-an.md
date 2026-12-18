@@ -2,9 +2,14 @@
 layout: post
 title: "Using jQuery ajax to load a partial view in ASP.NET MVC 2 and then retrieve the input on the server again"
 date: 2010-04-19T15:24:15.481924-04:00
-tags: ["Ajax", "jQuery", "MVC", "PartialView"]
+tags: ["jQuery", "MVC", "Ajax", "PartialView"]
 author: "adminKris"
 guid: "b1a264ac-c48f-463e-9f55-db24e2a9b635"
+redirect_from:
+  - /PermaLink,guid,b1a264ac-c48f-463e-9f55-db24e2a9b635.aspx/
+  - /CommentView,guid,b1a264ac-c48f-463e-9f55-db24e2a9b635.aspx/
+  - /UsingJQueryAjaxToLoadAPartialViewInASPNETMVC2AndThenRetrieveTheInputOnTheServerAgain.aspx/
+  - /2010/04/19/UsingJQueryAjaxToLoadAPartialViewInASPNETMVC2AndThenRetrieveTheInputOnTheServerAgain.aspx/
 published: true
 comments: true
 show_on_front: true

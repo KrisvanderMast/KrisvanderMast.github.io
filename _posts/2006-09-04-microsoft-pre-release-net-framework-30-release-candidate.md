@@ -5,6 +5,11 @@ date: 2006-09-04T00:26:49.419000-07:00
 tags: [".NET 3.0"]
 author: "adminKris"
 guid: "eff539a4-a48c-4844-92e9-030d03bd98b0"
+redirect_from:
+  - /PermaLink,guid,eff539a4-a48c-4844-92e9-030d03bd98b0.aspx/
+  - /CommentView,guid,eff539a4-a48c-4844-92e9-030d03bd98b0.aspx/
+  - /MicrosoftPrereleaseNETFramework30ReleaseCandidate.aspx/
+  - /2006/09/04/MicrosoftPrereleaseNETFramework30ReleaseCandidate.aspx/
 published: true
 comments: true
 show_on_front: true

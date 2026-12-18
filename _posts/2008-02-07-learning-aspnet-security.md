@@ -5,6 +5,11 @@ date: 2008-02-07T01:47:35.918750-08:00
 tags: ["ASP.NET", "Security"]
 author: "adminKris"
 guid: "42e13310-cf32-4dd2-9037-912112178949"
+redirect_from:
+  - /PermaLink,guid,42e13310-cf32-4dd2-9037-912112178949.aspx/
+  - /CommentView,guid,42e13310-cf32-4dd2-9037-912112178949.aspx/
+  - /LearningASPNETSecurity.aspx/
+  - /2008/02/07/LearningASPNETSecurity.aspx/
 published: true
 comments: true
 show_on_front: true

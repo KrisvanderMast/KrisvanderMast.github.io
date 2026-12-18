@@ -5,6 +5,11 @@ date: 2006-08-28T10:19:08.905125-07:00
 tags: ["IE"]
 author: "adminKris"
 guid: "bef600a7-ec65-4fc9-af58-4f1d4c437980"
+redirect_from:
+  - /PermaLink,guid,bef600a7-ec65-4fc9-af58-4f1d4c437980.aspx/
+  - /CommentView,guid,bef600a7-ec65-4fc9-af58-4f1d4c437980.aspx/
+  - /InternetExplorer7RC1.aspx/
+  - /2006/08/28/InternetExplorer7RC1.aspx/
 published: true
 comments: true
 show_on_front: true

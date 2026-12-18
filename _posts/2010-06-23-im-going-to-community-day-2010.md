@@ -5,6 +5,11 @@ date: 2010-06-23T15:49:11.421972-04:00
 tags: ["Community Day"]
 author: "adminKris"
 guid: "135f7102-66c4-40a5-be33-846981b7cfda"
+redirect_from:
+  - /PermaLink,guid,135f7102-66c4-40a5-be33-846981b7cfda.aspx/
+  - /CommentView,guid,135f7102-66c4-40a5-be33-846981b7cfda.aspx/
+  - /ImGoingToCommunityDay2010.aspx/
+  - /2010/06/23/ImGoingToCommunityDay2010.aspx/
 published: true
 comments: true
 show_on_front: true

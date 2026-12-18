@@ -2,9 +2,14 @@
 layout: post
 title: "Problems with aspnet_regsql (ASP.NET SQL Server Setup Wizard)"
 date: 2007-12-02T06:39:06.153250-08:00
-tags: ["Installation", "SQL Server"]
+tags: ["SQL Server", "Installation"]
 author: "adminKris"
 guid: "fc1dfca4-690a-4de7-9e0d-ef68a72112a8"
+redirect_from:
+  - /PermaLink,guid,fc1dfca4-690a-4de7-9e0d-ef68a72112a8.aspx/
+  - /CommentView,guid,fc1dfca4-690a-4de7-9e0d-ef68a72112a8.aspx/
+  - /ProblemsWithAspnetregsqlASPNETSQLServerSetupWizard.aspx/
+  - /2007/12/02/ProblemsWithAspnetregsqlASPNETSQLServerSetupWizard.aspx/
 published: true
 comments: true
 show_on_front: true

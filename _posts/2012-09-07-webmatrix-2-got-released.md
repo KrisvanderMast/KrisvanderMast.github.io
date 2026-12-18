@@ -5,6 +5,11 @@ date: 2012-09-07T08:44:45.400404-04:00
 tags: ["Webmatrix"]
 author: "adminKris"
 guid: "41207954-9485-4dcd-9b0c-4bd16e1948f4"
+redirect_from:
+  - /PermaLink,guid,41207954-9485-4dcd-9b0c-4bd16e1948f4.aspx/
+  - /CommentView,guid,41207954-9485-4dcd-9b0c-4bd16e1948f4.aspx/
+  - /WebMatrix2GotReleased.aspx/
+  - /2012/09/07/WebMatrix2GotReleased.aspx/
 published: true
 comments: true
 show_on_front: true

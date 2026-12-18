@@ -5,6 +5,11 @@ date: 2008-01-03T08:39:04.692125-08:00
 tags: ["MVP"]
 author: "adminKris"
 guid: "becf43a8-87e5-494c-925a-110e8c81d753"
+redirect_from:
+  - /PermaLink,guid,becf43a8-87e5-494c-925a-110e8c81d753.aspx/
+  - /CommentView,guid,becf43a8-87e5-494c-925a-110e8c81d753.aspx/
+  - /SeveralOfMyFriendsBecameMVP.aspx/
+  - /2008/01/03/SeveralOfMyFriendsBecameMVP.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "8 years on the ASP.NET forums"
 date: 2010-07-01T09:48:00-04:00
-tags: ["Community", "Forums", "Personal"]
+tags: ["Personal", "Community", "Forums"]
 author: "adminKris"
 guid: "96d57a19-77de-407b-b2fb-c3404d5f7f84"
+redirect_from:
+  - /PermaLink,guid,96d57a19-77de-407b-b2fb-c3404d5f7f84.aspx/
+  - /CommentView,guid,96d57a19-77de-407b-b2fb-c3404d5f7f84.aspx/
+  - /8YearsOnTheASPNETForums.aspx/
+  - /2010/07/01/8YearsOnTheASPNETForums.aspx/
 published: true
 comments: true
 show_on_front: true

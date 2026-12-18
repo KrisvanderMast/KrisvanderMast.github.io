@@ -5,6 +5,11 @@ date: 2006-07-07T06:50:51.471000-07:00
 tags: ["dasBlog"]
 author: "adminKris"
 guid: "accde13e-2e1d-4beb-b2a7-743d967612ed"
+redirect_from:
+  - /PermaLink,guid,accde13e-2e1d-4beb-b2a7-743d967612ed.aspx/
+  - /CommentView,guid,accde13e-2e1d-4beb-b2a7-743d967612ed.aspx/
+  - /LatestCodeOfDasBlogInstalled1861273.aspx/
+  - /2006/07/07/LatestCodeOfDasBlogInstalled1861273.aspx/
 published: true
 comments: true
 show_on_front: true

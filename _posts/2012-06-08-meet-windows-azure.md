@@ -2,9 +2,14 @@
 layout: post
 title: "Meet Windows Azure"
 date: 2012-06-08T14:52:00-04:00
-tags: ["WindowsAzure"]
+tags: ["Azure", "Windows Azure"]
 author: "adminKris"
 guid: "5193e8a7-9425-44a8-b0ee-5916e90833dd"
+redirect_from:
+  - /PermaLink,guid,5193e8a7-9425-44a8-b0ee-5916e90833dd.aspx/
+  - /CommentView,guid,5193e8a7-9425-44a8-b0ee-5916e90833dd.aspx/
+  - /MeetWindowsAzure.aspx/
+  - /2012/06/08/MeetWindowsAzure.aspx/
 published: true
 comments: true
 show_on_front: true

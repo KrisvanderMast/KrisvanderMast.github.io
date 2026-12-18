@@ -2,9 +2,14 @@
 layout: post
 title: "First iTunes store experience"
 date: 2007-12-01T05:16:25.465000-08:00
-tags: ["Music", "Personal"]
+tags: ["Personal", "Music"]
 author: "adminKris"
 guid: "5634325f-13ff-44d1-8de6-db32246743ff"
+redirect_from:
+  - /PermaLink,guid,5634325f-13ff-44d1-8de6-db32246743ff.aspx/
+  - /CommentView,guid,5634325f-13ff-44d1-8de6-db32246743ff.aspx/
+  - /FirstITunesStoreExperience.aspx/
+  - /2007/12/01/FirstITunesStoreExperience.aspx/
 published: true
 comments: true
 show_on_front: true

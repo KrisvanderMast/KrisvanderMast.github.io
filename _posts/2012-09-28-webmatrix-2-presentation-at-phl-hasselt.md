@@ -2,9 +2,14 @@
 layout: post
 title: "WebMatrix 2 presentation at PHL Hasselt"
 date: 2012-09-28T09:58:00-04:00
-tags: ["Presentation", "Webmatrix", "Windows Azure Web Sites"]
+tags: ["Azure", "Presentation", "Webmatrix", "Windows Azure Web Sites"]
 author: "adminKris"
 guid: "e2ffacbd-9389-46c6-9593-dd9dd2caa4a7"
+redirect_from:
+  - /PermaLink,guid,e2ffacbd-9389-46c6-9593-dd9dd2caa4a7.aspx/
+  - /CommentView,guid,e2ffacbd-9389-46c6-9593-dd9dd2caa4a7.aspx/
+  - /WebMatrix2PresentationAtPHLHasselt.aspx/
+  - /2012/09/28/WebMatrix2PresentationAtPHLHasselt.aspx/
 published: true
 comments: true
 show_on_front: true

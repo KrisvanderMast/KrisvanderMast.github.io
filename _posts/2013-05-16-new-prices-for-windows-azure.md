@@ -2,9 +2,14 @@
 layout: post
 title: "New prices for Windows Azure"
 date: 2013-05-16T07:35:10.706336-04:00
-tags: ["Windows Azure"]
+tags: ["Azure", "Windows Azure"]
 author: "adminKris"
 guid: "e16e038b-f977-4d57-8ec5-98467dda8585"
+redirect_from:
+  - /PermaLink,guid,e16e038b-f977-4d57-8ec5-98467dda8585.aspx/
+  - /CommentView,guid,e16e038b-f977-4d57-8ec5-98467dda8585.aspx/
+  - /NewPricesForWindowsAzure.aspx/
+  - /2013/05/16/NewPricesForWindowsAzure.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "In what order does HttpRequest go through the collections?"
 date: 2009-11-17T21:02:00-08:00
-tags: [".NET Reflector", "ASP.NET", "HttpRequest", "Indexers"]
+tags: ["ASP.NET", ".NET Reflector", "HttpRequest", "Indexers"]
 author: "adminKris"
 guid: "f0efeb51-f21c-4679-9828-41c3a15e7936"
+redirect_from:
+  - /PermaLink,guid,f0efeb51-f21c-4679-9828-41c3a15e7936.aspx/
+  - /CommentView,guid,f0efeb51-f21c-4679-9828-41c3a15e7936.aspx/
+  - /InWhatOrderDoesHttpRequestGoThroughTheCollections.aspx/
+  - /2009/11/17/InWhatOrderDoesHttpRequestGoThroughTheCollections.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "Silverlight 4 training course at Channel9"
 date: 2010-03-17T05:06:39.619937-04:00
-tags: ["Channel 9", "MEF", "Microsoft", "Silverlight", "Webcast"]
+tags: ["Microsoft", "Silverlight", "Channel 9", "Webcast", "MEF"]
 author: "adminKris"
 guid: "a2bbe961-9b39-4e49-afc6-88322037f01b"
+redirect_from:
+  - /PermaLink,guid,a2bbe961-9b39-4e49-afc6-88322037f01b.aspx/
+  - /CommentView,guid,a2bbe961-9b39-4e49-afc6-88322037f01b.aspx/
+  - /Silverlight4TrainingCourseAtChannel9.aspx/
+  - /2010/03/17/Silverlight4TrainingCourseAtChannel9.aspx/
 published: true
 comments: true
 show_on_front: true

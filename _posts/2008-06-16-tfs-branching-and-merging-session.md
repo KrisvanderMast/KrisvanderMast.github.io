@@ -2,9 +2,14 @@
 layout: post
 title: "TFS branching and merging session"
 date: 2008-06-16T11:47:24.698388-07:00
-tags: ["MSDN", "Presentation", "Webcast", "TFS", "Chopsticks"]
+tags: ["MSDN", "Presentation", "Webcast", "Chopsticks", "TFS"]
 author: "adminKris"
 guid: "2db3ac35-f824-40ce-b610-3aa21ac1324f"
+redirect_from:
+  - /PermaLink,guid,2db3ac35-f824-40ce-b610-3aa21ac1324f.aspx/
+  - /CommentView,guid,2db3ac35-f824-40ce-b610-3aa21ac1324f.aspx/
+  - /TFSBranchingAndMergingSession.aspx/
+  - /2008/06/16/TFSBranchingAndMergingSession.aspx/
 published: true
 comments: true
 show_on_front: true

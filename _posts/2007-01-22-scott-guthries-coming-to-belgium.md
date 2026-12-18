@@ -5,6 +5,11 @@ date: 2007-01-22T00:33:36.328750-08:00
 tags: ["Visug"]
 author: "adminKris"
 guid: "20fdc75b-a366-4913-bae7-fdedd972ad6d"
+redirect_from:
+  - /PermaLink,guid,20fdc75b-a366-4913-bae7-fdedd972ad6d.aspx/
+  - /CommentView,guid,20fdc75b-a366-4913-bae7-fdedd972ad6d.aspx/
+  - /ScottGuthriesComingToBelgium.aspx/
+  - /2007/01/22/ScottGuthriesComingToBelgium.aspx/
 published: true
 comments: true
 show_on_front: true

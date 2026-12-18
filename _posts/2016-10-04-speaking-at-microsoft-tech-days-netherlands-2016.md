@@ -5,6 +5,11 @@ date: 2016-10-04T14:30:00-04:00
 tags: ["Azure", "Speaker"]
 author: "adminKris"
 guid: "cfd7fdc2-2caf-4dca-9e23-db5309d1c247"
+redirect_from:
+  - /PermaLink,guid,cfd7fdc2-2caf-4dca-9e23-db5309d1c247.aspx/
+  - /CommentView,guid,cfd7fdc2-2caf-4dca-9e23-db5309d1c247.aspx/
+  - /SpeakingAtMicrosoftTechDaysNetherlands2016.aspx/
+  - /2016/10/04/SpeakingAtMicrosoftTechDaysNetherlands2016.aspx/
 published: true
 comments: true
 show_on_front: true

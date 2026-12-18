@@ -2,9 +2,14 @@
 layout: post
 title: "Free ebooks from Microsoft press"
 date: 2014-02-15T13:33:51.007070-05:00
-tags: ["Azure", "Books", "Free", "Windows"]
+tags: ["Azure", "Books", "Windows", "Free"]
 author: "adminKris"
 guid: "20a0ffab-b2bc-495c-8b17-088ce06f135b"
+redirect_from:
+  - /PermaLink,guid,20a0ffab-b2bc-495c-8b17-088ce06f135b.aspx/
+  - /CommentView,guid,20a0ffab-b2bc-495c-8b17-088ce06f135b.aspx/
+  - /FreeEbooksFromMicrosoftPress.aspx/
+  - /2014/02/15/FreeEbooksFromMicrosoftPress.aspx/
 published: true
 comments: true
 show_on_front: true

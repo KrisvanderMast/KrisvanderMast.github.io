@@ -5,6 +5,11 @@ date: 2006-06-07T10:11:02.203000-07:00
 tags: ["ASP.NET", "Books"]
 author: "adminKris"
 guid: "33d7046a-f17e-4135-b003-89941e038b61"
+redirect_from:
+  - /PermaLink,guid,33d7046a-f17e-4135-b003-89941e038b61.aspx/
+  - /CommentView,guid,33d7046a-f17e-4135-b003-89941e038b61.aspx/
+  - /BoughtSomeNewBooksFromMicrosoftPress.aspx/
+  - /2006/06/07/BoughtSomeNewBooksFromMicrosoftPress.aspx/
 published: true
 comments: true
 show_on_front: true

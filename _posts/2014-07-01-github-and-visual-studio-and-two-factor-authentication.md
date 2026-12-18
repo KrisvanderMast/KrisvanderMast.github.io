@@ -2,9 +2,14 @@
 layout: post
 title: "Github and Visual Studio and two factor authentication"
 date: 2014-07-01T18:57:29.812421-04:00
-tags: ["Git", "Github", "Visual Studio", "Visual Studio 2013"]
+tags: ["Visual Studio", "Visual Studio 2013", "Github", "Git"]
 author: "adminKris"
 guid: "8492f009-fa74-4001-ba0f-00e3e9030d99"
+redirect_from:
+  - /PermaLink,guid,8492f009-fa74-4001-ba0f-00e3e9030d99.aspx/
+  - /CommentView,guid,8492f009-fa74-4001-ba0f-00e3e9030d99.aspx/
+  - /GithubAndVisualStudioAndTwoFactorAuthentication.aspx/
+  - /2014/07/01/GithubAndVisualStudioAndTwoFactorAuthentication.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2007-04-26T23:22:26.102000-07:00
 tags: ["Live", "Sidebar gadgets"]
 author: "adminKris"
 guid: "7bd12e48-1333-4cb1-97d6-86a8e7895516"
+redirect_from:
+  - /PermaLink,guid,7bd12e48-1333-4cb1-97d6-86a8e7895516.aspx/
+  - /CommentView,guid,7bd12e48-1333-4cb1-97d6-86a8e7895516.aspx/
+  - /WindowsLiveGalleryUpdate.aspx/
+  - /2007/04/26/WindowsLiveGalleryUpdate.aspx/
 published: true
 comments: true
 show_on_front: true

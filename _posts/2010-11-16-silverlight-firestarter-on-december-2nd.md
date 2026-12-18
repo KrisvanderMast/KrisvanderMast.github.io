@@ -5,6 +5,11 @@ date: 2010-11-16T14:13:48.360997-05:00
 tags: ["Microsoft", "Silverlight"]
 author: "adminKris"
 guid: "5b0b3de6-78db-4bda-b9e0-7eb7ed324351"
+redirect_from:
+  - /PermaLink,guid,5b0b3de6-78db-4bda-b9e0-7eb7ed324351.aspx/
+  - /CommentView,guid,5b0b3de6-78db-4bda-b9e0-7eb7ed324351.aspx/
+  - /SilverlightFirestarterOnDecember2nd.aspx/
+  - /2010/11/16/SilverlightFirestarterOnDecember2nd.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "Microsoft Visual Studio Express Editions Beginner Developer Learning Center"
 date: 2007-03-03T01:50:15.551910-08:00
-tags: ["Links", "ASP.NET", "SQL Server", "Visual Studio", "Tutorial"]
+tags: ["ASP.NET", "Visual Studio", "Links", "Tutorial", "SQL Server"]
 author: "adminKris"
 guid: "32dec817-575b-4a0b-b07e-d1fe5132ac17"
+redirect_from:
+  - /PermaLink,guid,32dec817-575b-4a0b-b07e-d1fe5132ac17.aspx/
+  - /CommentView,guid,32dec817-575b-4a0b-b07e-d1fe5132ac17.aspx/
+  - /MicrosoftVisualStudioExpressEditionsBeginnerDeveloperLearningCenter.aspx/
+  - /2007/03/03/MicrosoftVisualStudioExpressEditionsBeginnerDeveloperLearningCenter.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2009-12-04T20:12:00-08:00
 tags: ["Microsoft", "Visug"]
 author: "adminKris"
 guid: "b070771f-10e6-45d0-ada5-4018e0fec5bc"
+redirect_from:
+  - /PermaLink,guid,b070771f-10e6-45d0-ada5-4018e0fec5bc.aspx/
+  - /CommentView,guid,b070771f-10e6-45d0-ada5-4018e0fec5bc.aspx/
+  - /ScottGuthrieInBelgium.aspx/
+  - /2009/12/04/ScottGuthrieInBelgium.aspx/
 published: true
 comments: true
 show_on_front: true

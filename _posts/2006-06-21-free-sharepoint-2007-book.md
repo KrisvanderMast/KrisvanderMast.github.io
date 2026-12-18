@@ -5,6 +5,11 @@ date: 2006-06-21T07:51:36.328125-07:00
 tags: ["Books", "Office", "Sharepoint"]
 author: "adminKris"
 guid: "8f665559-60a9-4fc1-8b94-eebe706f4394"
+redirect_from:
+  - /PermaLink,guid,8f665559-60a9-4fc1-8b94-eebe706f4394.aspx/
+  - /CommentView,guid,8f665559-60a9-4fc1-8b94-eebe706f4394.aspx/
+  - /FreeSharepoint2007Book.aspx/
+  - /2006/06/21/FreeSharepoint2007Book.aspx/
 published: true
 comments: true
 show_on_front: true

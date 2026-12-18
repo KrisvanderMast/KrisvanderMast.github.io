@@ -2,9 +2,14 @@
 layout: post
 title: "Visual Studio 2010 and .NET Framework 4 Training Kit - February Release"
 date: 2010-02-14T04:45:39.425125-08:00
-tags: [".NET 4.0", "Downloads", "Training kit", "Visual Studio 2010"]
+tags: ["Training kit", "Downloads", "Visual Studio 2010", ".NET 4.0"]
 author: "adminKris"
 guid: "6ba80554-8822-4448-a26b-ec18c150be0b"
+redirect_from:
+  - /PermaLink,guid,6ba80554-8822-4448-a26b-ec18c150be0b.aspx/
+  - /CommentView,guid,6ba80554-8822-4448-a26b-ec18c150be0b.aspx/
+  - /VisualStudio2010AndNETFramework4TrainingKitFebruaryRelease.aspx/
+  - /2010/02/14/VisualStudio2010AndNETFramework4TrainingKitFebruaryRelease.aspx/
 published: true
 comments: true
 show_on_front: true

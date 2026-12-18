@@ -2,9 +2,14 @@
 layout: post
 title: "New summer, new MSDN summer courses"
 date: 2011-07-22T15:03:15.036683-04:00
-tags: ["Belgium", "Course", "Microsoft", "MSDN", "Tutorial"]
+tags: ["Microsoft", "MSDN", "Tutorial", "Belgium", "Course"]
 author: "adminKris"
 guid: "2b0d50d3-82b9-4a9c-98ce-49e7b5451367"
+redirect_from:
+  - /PermaLink,guid,2b0d50d3-82b9-4a9c-98ce-49e7b5451367.aspx/
+  - /CommentView,guid,2b0d50d3-82b9-4a9c-98ce-49e7b5451367.aspx/
+  - /NewSummerNewMSDNSummerCourses.aspx/
+  - /2011/07/22/NewSummerNewMSDNSummerCourses.aspx/
 published: true
 comments: true
 show_on_front: true

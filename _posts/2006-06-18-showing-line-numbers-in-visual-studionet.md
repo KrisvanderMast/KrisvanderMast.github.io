@@ -5,6 +5,11 @@ date: 2006-06-18T10:23:51.505000-07:00
 tags: ["VS.NET"]
 author: "adminKris"
 guid: "481cec0e-7edd-4ef7-bea8-9387fd28d248"
+redirect_from:
+  - /PermaLink,guid,481cec0e-7edd-4ef7-bea8-9387fd28d248.aspx/
+  - /CommentView,guid,481cec0e-7edd-4ef7-bea8-9387fd28d248.aspx/
+  - /ShowingLineNumbersInVisualStudioNET.aspx/
+  - /2006/06/18/ShowingLineNumbersInVisualStudioNET.aspx/
 published: true
 comments: true
 show_on_front: true

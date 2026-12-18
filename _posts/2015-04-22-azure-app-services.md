@@ -2,9 +2,14 @@
 layout: post
 title: "Azure App Services"
 date: 2015-04-22T15:10:33.152092-04:00
-tags: ["Azure", "Microsoft"]
+tags: ["Microsoft", "Azure"]
 author: "adminKris"
 guid: "41fafe09-3359-428c-ad9d-647af78ed793"
+redirect_from:
+  - /PermaLink,guid,41fafe09-3359-428c-ad9d-647af78ed793.aspx/
+  - /CommentView,guid,41fafe09-3359-428c-ad9d-647af78ed793.aspx/
+  - /AzureAppServices.aspx/
+  - /2015/04/22/AzureAppServices.aspx/
 published: true
 comments: true
 show_on_front: true

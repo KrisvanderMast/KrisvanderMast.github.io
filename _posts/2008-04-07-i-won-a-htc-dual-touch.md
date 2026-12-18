@@ -5,6 +5,11 @@ date: 2008-04-07T20:46:42-07:00
 tags: []
 author: "adminKris"
 guid: "2c592224-a801-49fd-acaf-e000075d7d83"
+redirect_from:
+  - /PermaLink,guid,2c592224-a801-49fd-acaf-e000075d7d83.aspx/
+  - /CommentView,guid,2c592224-a801-49fd-acaf-e000075d7d83.aspx/
+  - /IWonAHTCDualTouch.aspx/
+  - /2008/04/07/IWonAHTCDualTouch.aspx/
 published: true
 comments: true
 show_on_front: true

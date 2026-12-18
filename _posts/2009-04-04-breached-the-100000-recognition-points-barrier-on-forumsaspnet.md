@@ -5,6 +5,11 @@ date: 2009-04-04T07:02:37.842250-07:00
 tags: ["Forums"]
 author: "adminKris"
 guid: "d4caed58-2b38-4737-8efc-88f9c2ff0d2c"
+redirect_from:
+  - /PermaLink,guid,d4caed58-2b38-4737-8efc-88f9c2ff0d2c.aspx/
+  - /CommentView,guid,d4caed58-2b38-4737-8efc-88f9c2ff0d2c.aspx/
+  - /BreachedThe100000RecognitionPointsBarrierOnForumsaspnet.aspx/
+  - /2009/04/04/BreachedThe100000RecognitionPointsBarrierOnForumsaspnet.aspx/
 published: true
 comments: true
 show_on_front: true

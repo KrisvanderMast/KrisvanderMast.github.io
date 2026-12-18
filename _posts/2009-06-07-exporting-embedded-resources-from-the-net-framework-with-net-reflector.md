@@ -5,6 +5,11 @@ date: 2009-06-07T14:55:00-07:00
 tags: [".NET Reflector"]
 author: "adminKris"
 guid: "83ecb901-afe2-43d6-b2a7-6f260fc4ff46"
+redirect_from:
+  - /PermaLink,guid,83ecb901-afe2-43d6-b2a7-6f260fc4ff46.aspx/
+  - /CommentView,guid,83ecb901-afe2-43d6-b2a7-6f260fc4ff46.aspx/
+  - /ExportingEmbeddedResourcesFromTheNETFrameworkWithNETReflector.aspx/
+  - /2009/06/07/ExportingEmbeddedResourcesFromTheNETFrameworkWithNETReflector.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2013-01-21T16:20:37.610242-05:00
 tags: ["SignalR"]
 author: "adminKris"
 guid: "5cf58903-3ca2-4bb3-832e-c294d8883410"
+redirect_from:
+  - /PermaLink,guid,5cf58903-3ca2-4bb3-832e-c294d8883410.aspx/
+  - /CommentView,guid,5cf58903-3ca2-4bb3-832e-c294d8883410.aspx/
+  - /SettingUpAChatWithPersistentConnectionInSignalR10Rc2.aspx/
+  - /2013/01/21/SettingUpAChatWithPersistentConnectionInSignalR10Rc2.aspx/
 published: true
 comments: true
 show_on_front: true

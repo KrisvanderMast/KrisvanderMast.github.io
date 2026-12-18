@@ -5,6 +5,11 @@ date: 2006-06-03T11:23:25.211000-07:00
 tags: ["ASP.NET", "SQL Server"]
 author: "adminKris"
 guid: "f92c2275-8e10-4b00-9f9b-83552d87a450"
+redirect_from:
+  - /PermaLink,guid,f92c2275-8e10-4b00-9f9b-83552d87a450.aspx/
+  - /CommentView,guid,f92c2275-8e10-4b00-9f9b-83552d87a450.aspx/
+  - /FailedToGenerateAUserInstanceOfSQLServerDueToAFailureInStartingTheProcessForTheUserInstanceTheConnectionWillBeClosed.aspx/
+  - /2006/06/03/FailedToGenerateAUserInstanceOfSQLServerDueToAFailureInStartingTheProcessForTheUserInstanceTheConnectionWillBeClosed.aspx/
 published: true
 comments: true
 show_on_front: true
@@ -40,3 +45,23 @@ The second part of the solution's to delete the following folder on your hard dr
 Grz, Kris.
 
 (1): <http://forums.microsoft.com/msdn/showpost.aspx?postid=98346&siteid=1>
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong>Joaquin</strong> &middot; <time>August 02, 2006</time></p>
+<p>Excellent article, I was searching on the web and your solution for the problem is the best!.<br>
+Thanks for the help.<br>
+<br>
+Best Regards.</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

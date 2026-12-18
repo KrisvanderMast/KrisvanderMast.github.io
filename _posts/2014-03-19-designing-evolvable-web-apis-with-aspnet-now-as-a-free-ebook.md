@@ -2,9 +2,14 @@
 layout: post
 title: "Designing Evolvable Web APIs with ASP.NET now as a free ebook"
 date: 2014-03-19T04:17:43.456266-04:00
-tags: ["Books", "Free", "Microsoft", "Oreilly"]
+tags: ["Microsoft", "Books", "Free", "Oreilly"]
 author: "adminKris"
 guid: "494be3d7-cf43-47ca-9388-7a7b7f46fb03"
+redirect_from:
+  - /PermaLink,guid,494be3d7-cf43-47ca-9388-7a7b7f46fb03.aspx/
+  - /CommentView,guid,494be3d7-cf43-47ca-9388-7a7b7f46fb03.aspx/
+  - /DesigningEvolvableWebAPIsWithASPNETNowAsAFreeEbook.aspx/
+  - /2014/03/19/DesigningEvolvableWebAPIsWithASPNETNowAsAFreeEbook.aspx/
 published: true
 comments: true
 show_on_front: true

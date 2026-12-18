@@ -2,9 +2,14 @@
 layout: post
 title: "Microsoft Mathematics 4.0"
 date: 2011-08-29T09:12:26.875567-04:00
-tags: ["Mathematics", "Microsoft"]
+tags: ["Microsoft", "Mathematics"]
 author: "adminKris"
 guid: "51274cbd-daff-4c7b-9701-7c0bd2c2d475"
+redirect_from:
+  - /PermaLink,guid,51274cbd-daff-4c7b-9701-7c0bd2c2d475.aspx/
+  - /CommentView,guid,51274cbd-daff-4c7b-9701-7c0bd2c2d475.aspx/
+  - /MicrosoftMathematics40.aspx/
+  - /2011/08/29/MicrosoftMathematics40.aspx/
 published: true
 comments: true
 show_on_front: true

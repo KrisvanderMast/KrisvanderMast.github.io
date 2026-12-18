@@ -2,9 +2,14 @@
 layout: post
 title: "Silverlight on MAC OSX"
 date: 2007-10-20T10:31:03.899000-07:00
-tags: ["Mac OSX", "Silverlight"]
+tags: ["Silverlight", "Mac OSX"]
 author: "adminKris"
 guid: "4d01f09c-18b9-4e1d-9ca2-601577bbeb4f"
+redirect_from:
+  - /PermaLink,guid,4d01f09c-18b9-4e1d-9ca2-601577bbeb4f.aspx/
+  - /CommentView,guid,4d01f09c-18b9-4e1d-9ca2-601577bbeb4f.aspx/
+  - /SilverlightOnMACOSX.aspx/
+  - /2007/10/20/SilverlightOnMACOSX.aspx/
 published: true
 comments: true
 show_on_front: true

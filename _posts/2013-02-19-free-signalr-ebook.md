@@ -5,6 +5,11 @@ date: 2013-02-19T12:11:48.223562-05:00
 tags: ["Books", "SignalR"]
 author: "adminKris"
 guid: "c9e40517-1109-4fec-a12a-aa32f5851f63"
+redirect_from:
+  - /PermaLink,guid,c9e40517-1109-4fec-a12a-aa32f5851f63.aspx/
+  - /CommentView,guid,c9e40517-1109-4fec-a12a-aa32f5851f63.aspx/
+  - /FreeSignalREbook.aspx/
+  - /2013/02/19/FreeSignalREbook.aspx/
 published: true
 comments: true
 show_on_front: true

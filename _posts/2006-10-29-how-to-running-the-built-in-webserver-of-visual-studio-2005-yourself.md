@@ -5,6 +5,11 @@ date: 2006-10-29T06:05:19.664000-07:00
 tags: ["ASP.NET", "Tools", "Cassini", "Webserver"]
 author: "adminKris"
 guid: "e931a45c-30ab-4d5e-b435-6902f017fc76"
+redirect_from:
+  - /PermaLink,guid,e931a45c-30ab-4d5e-b435-6902f017fc76.aspx/
+  - /CommentView,guid,e931a45c-30ab-4d5e-b435-6902f017fc76.aspx/
+  - /HowToRunningTheBuiltInWebserverOfVisualStudio2005Yourself.aspx/
+  - /2006/10/29/HowToRunningTheBuiltInWebserverOfVisualStudio2005Yourself.aspx/
 published: true
 comments: true
 show_on_front: true

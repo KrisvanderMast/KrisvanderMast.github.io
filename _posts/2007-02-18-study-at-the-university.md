@@ -5,6 +5,11 @@ date: 2007-02-18T01:59:10.649000-08:00
 tags: ["ASP.NET|ASP.NET AJAX", "Vista", "WPF", "Sidebar gadgets"]
 author: "adminKris"
 guid: "0d636c18-be03-4611-9976-94d79bf00e44"
+redirect_from:
+  - /PermaLink,guid,0d636c18-be03-4611-9976-94d79bf00e44.aspx/
+  - /CommentView,guid,0d636c18-be03-4611-9976-94d79bf00e44.aspx/
+  - /StudyAtTheUniversity.aspx/
+  - /2007/02/18/StudyAtTheUniversity.aspx/
 published: true
 comments: true
 show_on_front: true

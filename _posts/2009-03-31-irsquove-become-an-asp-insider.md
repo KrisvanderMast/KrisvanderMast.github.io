@@ -2,9 +2,14 @@
 layout: post
 title: "I&rsquo;ve become an ASP Insider"
 date: 2009-03-31T04:06:57.436000-07:00
-tags: ["ASPInsiders", "Microsoft", "ScottGu"]
+tags: ["Microsoft", "ScottGu", "ASPInsiders"]
 author: "adminKris"
 guid: "9d6d75e4-040c-45cc-9615-b0b9ab267cbc"
+redirect_from:
+  - /PermaLink,guid,9d6d75e4-040c-45cc-9615-b0b9ab267cbc.aspx/
+  - /CommentView,guid,9d6d75e4-040c-45cc-9615-b0b9ab267cbc.aspx/
+  - /IrsquoveBecomeAnASPInsider.aspx/
+  - /2009/03/31/IrsquoveBecomeAnASPInsider.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2007-04-01T00:50:40.227375-07:00
 tags: ["ASP.NET", "WCF"]
 author: "adminKris"
 guid: "f6bdecb8-be17-40ec-9a1b-1777bffbc36a"
+redirect_from:
+  - /PermaLink,guid,f6bdecb8-be17-40ec-9a1b-1777bffbc36a.aspx/
+  - /CommentView,guid,f6bdecb8-be17-40ec-9a1b-1777bffbc36a.aspx/
+  - /VideoMaterialOnASPNET.aspx/
+  - /2007/04/01/VideoMaterialOnASPNET.aspx/
 published: true
 comments: true
 show_on_front: true

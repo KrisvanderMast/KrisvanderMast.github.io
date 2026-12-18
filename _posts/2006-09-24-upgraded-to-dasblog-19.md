@@ -2,9 +2,14 @@
 layout: post
 title: "Upgraded to dasBlog 1.9"
 date: 2006-09-24T00:17:12.210625-07:00
-tags: ["CSS", "dasBlog"]
+tags: ["dasBlog", "CSS"]
 author: "adminKris"
 guid: "411d1177-3024-40ec-ad20-256a15ea4ab3"
+redirect_from:
+  - /PermaLink,guid,411d1177-3024-40ec-ad20-256a15ea4ab3.aspx/
+  - /CommentView,guid,411d1177-3024-40ec-ad20-256a15ea4ab3.aspx/
+  - /UpgradedToDasBlog19.aspx/
+  - /2006/09/24/UpgradedToDasBlog19.aspx/
 published: true
 comments: true
 show_on_front: true

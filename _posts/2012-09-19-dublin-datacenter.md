@@ -2,9 +2,14 @@
 layout: post
 title: "Dublin datacenter"
 date: 2012-09-19T15:23:09.964155-04:00
-tags: ["Azug", "Dublin", "Windows Azure"]
+tags: ["Azure", "Windows Azure", "Azug", "Dublin"]
 author: "adminKris"
 guid: "5f24ced6-ef9d-454e-9b0f-1edb404e074e"
+redirect_from:
+  - /PermaLink,guid,5f24ced6-ef9d-454e-9b0f-1edb404e074e.aspx/
+  - /CommentView,guid,5f24ced6-ef9d-454e-9b0f-1edb404e074e.aspx/
+  - /DublinDatacenter.aspx/
+  - /2012/09/19/DublinDatacenter.aspx/
 published: true
 comments: true
 show_on_front: true

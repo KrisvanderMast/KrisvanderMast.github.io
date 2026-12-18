@@ -2,9 +2,14 @@
 layout: post
 title: "Visual Studio 2015 and Gulp"
 date: 2015-01-14T04:41:56.735631-05:00
-tags: ["Bower", "Gulp", "Less", "Visual Studio", "Visual Studio 2015"]
+tags: ["Visual Studio", "Visual Studio 2015", "Gulp", "Bower", "Less"]
 author: "adminKris"
 guid: "206224f2-6aa6-4cc8-8020-1ed702fe1b2f"
+redirect_from:
+  - /PermaLink,guid,206224f2-6aa6-4cc8-8020-1ed702fe1b2f.aspx/
+  - /CommentView,guid,206224f2-6aa6-4cc8-8020-1ed702fe1b2f.aspx/
+  - /VisualStudio2015AndGulp.aspx/
+  - /2015/01/14/VisualStudio2015AndGulp.aspx/
 published: true
 comments: true
 show_on_front: true

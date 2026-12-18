@@ -2,9 +2,14 @@
 layout: post
 title: "Blu &ndash; a cool WPF application"
 date: 2009-02-17T12:04:19.642125-08:00
-tags: ["Twitter", "WPF"]
+tags: ["WPF", "Twitter"]
 author: "adminKris"
 guid: "c156b77e-0d78-4450-bae3-5806e6df1d33"
+redirect_from:
+  - /PermaLink,guid,c156b77e-0d78-4450-bae3-5806e6df1d33.aspx/
+  - /CommentView,guid,c156b77e-0d78-4450-bae3-5806e6df1d33.aspx/
+  - /BluNdashACoolWPFApplication.aspx/
+  - /2009/02/17/BluNdashACoolWPFApplication.aspx/
 published: true
 comments: true
 show_on_front: true

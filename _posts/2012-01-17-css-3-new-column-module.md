@@ -5,6 +5,11 @@ date: 2012-01-17T11:35:24.277706-05:00
 tags: ["CSS3"]
 author: "adminKris"
 guid: "39eb1bd6-33ec-469d-9237-0ed6ca5e1642"
+redirect_from:
+  - /PermaLink,guid,39eb1bd6-33ec-469d-9237-0ed6ca5e1642.aspx/
+  - /CommentView,guid,39eb1bd6-33ec-469d-9237-0ed6ca5e1642.aspx/
+  - /CSS3NewColumnModule.aspx/
+  - /2012/01/17/CSS3NewColumnModule.aspx/
 published: true
 comments: true
 show_on_front: true

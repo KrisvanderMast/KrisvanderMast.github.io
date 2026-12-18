@@ -2,9 +2,14 @@
 layout: post
 title: "Creating more community feeling on the ASP.NET"
 date: 2007-05-27T03:22:24.086000-07:00
-tags: ["Forums", "Community", "Friends"]
+tags: ["Community", "Forums", "Friends"]
 author: "adminKris"
 guid: "89ee36fc-693e-4b13-96bf-d98e8df412d3"
+redirect_from:
+  - /PermaLink,guid,89ee36fc-693e-4b13-96bf-d98e8df412d3.aspx/
+  - /CommentView,guid,89ee36fc-693e-4b13-96bf-d98e8df412d3.aspx/
+  - /CreatingMoreCommunityFeelingOnTheASPNET.aspx/
+  - /2007/05/27/CreatingMoreCommunityFeelingOnTheASPNET.aspx/
 published: true
 comments: true
 show_on_front: true

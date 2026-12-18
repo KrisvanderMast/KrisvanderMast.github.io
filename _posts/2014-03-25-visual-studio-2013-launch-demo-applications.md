@@ -2,9 +2,14 @@
 layout: post
 title: "Visual Studio 2013 launch demo applications"
 date: 2014-03-25T16:30:47.088582-04:00
-tags: ["Demo", "SignalR", "SPA", "Visual Studio 2013", "WindowsAzure"]
+tags: ["Azure", "Windows Azure", "SignalR", "Visual Studio 2013", "Demo", "SPA"]
 author: "adminKris"
 guid: "329acbed-e149-4b7e-8d80-b1824938804e"
+redirect_from:
+  - /PermaLink,guid,329acbed-e149-4b7e-8d80-b1824938804e.aspx/
+  - /CommentView,guid,329acbed-e149-4b7e-8d80-b1824938804e.aspx/
+  - /VisualStudio2013LaunchDemoApplications.aspx/
+  - /2014/03/25/VisualStudio2013LaunchDemoApplications.aspx/
 published: true
 comments: true
 show_on_front: true

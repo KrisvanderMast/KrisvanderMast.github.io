@@ -5,6 +5,11 @@ date: 2012-01-13T07:53:35.854034-05:00
 tags: ["Books", "CoffeeScript"]
 author: "adminKris"
 guid: "3b4a4a4b-20f0-4201-a284-dcd78341cc9f"
+redirect_from:
+  - /PermaLink,guid,3b4a4a4b-20f0-4201-a284-dcd78341cc9f.aspx/
+  - /CommentView,guid,3b4a4a4b-20f0-4201-a284-dcd78341cc9f.aspx/
+  - /CoffeescriptIntroductionFreeOnlineBook.aspx/
+  - /2012/01/13/CoffeescriptIntroductionFreeOnlineBook.aspx/
 published: true
 comments: true
 show_on_front: true

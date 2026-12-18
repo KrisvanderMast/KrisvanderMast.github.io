@@ -2,9 +2,14 @@
 layout: post
 title: "Installed MAC OS X Leopard"
 date: 2007-10-27T18:15:24-07:00
-tags: ["Leopard", "Mac OSX", "Apple", "Software"]
+tags: ["Mac OSX", "Apple", "Leopard", "Software"]
 author: "adminKris"
 guid: "3179baf7-ca38-479b-a0ee-6b290bd6802a"
+redirect_from:
+  - /PermaLink,guid,3179baf7-ca38-479b-a0ee-6b290bd6802a.aspx/
+  - /CommentView,guid,3179baf7-ca38-479b-a0ee-6b290bd6802a.aspx/
+  - /InstalledMACOSXLeopard.aspx/
+  - /2007/10/27/InstalledMACOSXLeopard.aspx/
 published: true
 comments: true
 show_on_front: true

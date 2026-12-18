@@ -5,6 +5,11 @@ date: 2006-10-22T07:05:16.732000-07:00
 tags: ["VS.NET"]
 author: "adminKris"
 guid: "b9b9c9a5-99a8-4be2-a61b-e373fa30cab6"
+redirect_from:
+  - /PermaLink,guid,b9b9c9a5-99a8-4be2-a61b-e373fa30cab6.aspx/
+  - /CommentView,guid,b9b9c9a5-99a8-4be2-a61b-e373fa30cab6.aspx/
+  - /ExportingAndImportingVisualStudio2005Settings.aspx/
+  - /2006/10/22/ExportingAndImportingVisualStudio2005Settings.aspx/
 published: true
 comments: true
 show_on_front: true

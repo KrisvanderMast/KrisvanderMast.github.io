@@ -5,6 +5,11 @@ date: 2010-12-15T09:48:00-05:00
 tags: ["Azure", "Training kit"]
 author: "adminKris"
 guid: "92c6035b-4687-4c1d-bba7-b335e170ea27"
+redirect_from:
+  - /PermaLink,guid,92c6035b-4687-4c1d-bba7-b335e170ea27.aspx/
+  - /CommentView,guid,92c6035b-4687-4c1d-bba7-b335e170ea27.aspx/
+  - /WindowsAzureTrainingsKitDecember2010VersionIsReleasedForSDK13.aspx/
+  - /2010/12/15/WindowsAzureTrainingsKitDecember2010VersionIsReleasedForSDK13.aspx/
 published: true
 comments: true
 show_on_front: true

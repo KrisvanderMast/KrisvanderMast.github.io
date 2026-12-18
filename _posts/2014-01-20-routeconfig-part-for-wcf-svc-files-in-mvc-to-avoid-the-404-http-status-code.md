@@ -5,6 +5,11 @@ date: 2014-01-20T13:52:16.753778-05:00
 tags: ["ASP.NET MVC", "MVC", "WCF"]
 author: "adminKris"
 guid: "4fd9162a-1d4e-4ea4-b05c-1fb0f4f24227"
+redirect_from:
+  - /PermaLink,guid,4fd9162a-1d4e-4ea4-b05c-1fb0f4f24227.aspx/
+  - /CommentView,guid,4fd9162a-1d4e-4ea4-b05c-1fb0f4f24227.aspx/
+  - /RouteConfigPartForWCFSvcFilesInMVCToAvoidThe404HttpStatusCode.aspx/
+  - /2014/01/20/RouteConfigPartForWCFSvcFilesInMVCToAvoidThe404HttpStatusCode.aspx/
 published: true
 comments: true
 show_on_front: true

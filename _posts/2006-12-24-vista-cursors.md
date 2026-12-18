@@ -5,6 +5,11 @@ date: 2006-12-24T07:14:23.294875-08:00
 tags: ["Vista"]
 author: "adminKris"
 guid: "9ef13f8e-645b-4d59-ba94-00751b83a304"
+redirect_from:
+  - /PermaLink,guid,9ef13f8e-645b-4d59-ba94-00751b83a304.aspx/
+  - /CommentView,guid,9ef13f8e-645b-4d59-ba94-00751b83a304.aspx/
+  - /VistaCursors.aspx/
+  - /2006/12/24/VistaCursors.aspx/
 published: true
 comments: true
 show_on_front: true

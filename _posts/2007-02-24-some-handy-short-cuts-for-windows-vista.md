@@ -5,6 +5,11 @@ date: 2007-02-24T08:12:50.843000-08:00
 tags: ["Sidebar gadgets", "Windows|Vista"]
 author: "adminKris"
 guid: "c2646055-a754-4060-bfc5-99112d4e9b51"
+redirect_from:
+  - /PermaLink,guid,c2646055-a754-4060-bfc5-99112d4e9b51.aspx/
+  - /CommentView,guid,c2646055-a754-4060-bfc5-99112d4e9b51.aspx/
+  - /SomeHandyShortCutsForWindowsVista.aspx/
+  - /2007/02/24/SomeHandyShortCutsForWindowsVista.aspx/
 published: true
 comments: true
 show_on_front: true

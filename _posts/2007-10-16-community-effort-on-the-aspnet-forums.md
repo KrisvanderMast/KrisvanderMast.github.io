@@ -5,6 +5,11 @@ date: 2007-10-16T12:25:45.210875-07:00
 tags: ["Community", "Forums"]
 author: "adminKris"
 guid: "42756485-7e55-4d88-aa95-799b5c853f53"
+redirect_from:
+  - /PermaLink,guid,42756485-7e55-4d88-aa95-799b5c853f53.aspx/
+  - /CommentView,guid,42756485-7e55-4d88-aa95-799b5c853f53.aspx/
+  - /CommunityEffortOnTheASPNETForums.aspx/
+  - /2007/10/16/CommunityEffortOnTheASPNETForums.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2012-04-04T13:13:33.797921-04:00
 tags: ["Community", "User group"]
 author: "adminKris"
 guid: "e816b3c4-e2e7-42ec-bcad-c1711e903c26"
+redirect_from:
+  - /PermaLink,guid,e816b3c4-e2e7-42ec-bcad-c1711e903c26.aspx/
+  - /CommentView,guid,e816b3c4-e2e7-42ec-bcad-c1711e903c26.aspx/
+  - /IAttendedTheFirstBeCPPUserGroupMeeting.aspx/
+  - /2012/04/04/IAttendedTheFirstBeCPPUserGroupMeeting.aspx/
 published: true
 comments: true
 show_on_front: true

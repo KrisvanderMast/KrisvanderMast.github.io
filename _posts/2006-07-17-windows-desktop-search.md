@@ -2,9 +2,14 @@
 layout: post
 title: "Windows Desktop Search"
 date: 2006-07-17T09:50:14.945625-07:00
-tags: ["VS.NET", "Windows", "Search"]
+tags: ["Windows", "VS.NET", "Search"]
 author: "adminKris"
 guid: "7e0833b9-5b5c-46d2-b77e-17d443179bcd"
+redirect_from:
+  - /PermaLink,guid,7e0833b9-5b5c-46d2-b77e-17d443179bcd.aspx/
+  - /CommentView,guid,7e0833b9-5b5c-46d2-b77e-17d443179bcd.aspx/
+  - /WindowsDesktopSearch.aspx/
+  - /2006/07/17/WindowsDesktopSearch.aspx/
 published: true
 comments: true
 show_on_front: true

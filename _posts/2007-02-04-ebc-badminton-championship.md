@@ -2,9 +2,14 @@
 layout: post
 title: "EBC badminton championship"
 date: 2007-02-04T01:40:35.271875-08:00
-tags: ["Badminton", "Personal"]
+tags: ["Personal", "Badminton"]
 author: "adminKris"
 guid: "70d2029e-89e8-45d6-83d9-ef17c7b45ac0"
+redirect_from:
+  - /PermaLink,guid,70d2029e-89e8-45d6-83d9-ef17c7b45ac0.aspx/
+  - /CommentView,guid,70d2029e-89e8-45d6-83d9-ef17c7b45ac0.aspx/
+  - /EBCBadmintonChampionship.aspx/
+  - /2007/02/04/EBCBadmintonChampionship.aspx/
 published: true
 comments: true
 show_on_front: true

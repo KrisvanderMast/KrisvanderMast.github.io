@@ -5,6 +5,11 @@ date: 2012-03-05T16:01:53.625984-05:00
 tags: ["Webmatrix"]
 author: "adminKris"
 guid: "4efd9d55-2da4-45b0-a860-d45e04ad8f32"
+redirect_from:
+  - /PermaLink,guid,4efd9d55-2da4-45b0-a860-d45e04ad8f32.aspx/
+  - /CommentView,guid,4efd9d55-2da4-45b0-a860-d45e04ad8f32.aspx/
+  - /JustInstalledTheUpdateOfWebmatrix2Beta.aspx/
+  - /2012/03/05/JustInstalledTheUpdateOfWebmatrix2Beta.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "Discovering Internet Explorer Developer Tools"
 date: 2009-03-24T10:05:19.044500-07:00
-tags: ["IE", "Tools"]
+tags: ["Tools", "IE"]
 author: "adminKris"
 guid: "8dddfeba-7a41-492d-9bb3-92e347f5a55b"
+redirect_from:
+  - /PermaLink,guid,8dddfeba-7a41-492d-9bb3-92e347f5a55b.aspx/
+  - /CommentView,guid,8dddfeba-7a41-492d-9bb3-92e347f5a55b.aspx/
+  - /DiscoveringInternetExplorerDeveloperTools.aspx/
+  - /2009/03/24/DiscoveringInternetExplorerDeveloperTools.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2013-04-17T04:18:17.900249-04:00
 tags: []
 author: "adminKris"
 guid: "a57c5123-ff8b-4dc4-8b3e-4cdc89ef63d4"
+redirect_from:
+  - /PermaLink,guid,a57c5123-ff8b-4dc4-8b3e-4cdc89ef63d4.aspx/
+  - /CommentView,guid,a57c5123-ff8b-4dc4-8b3e-4cdc89ef63d4.aspx/
+  - /GettingTheOfflineInstallerForVisualStudio2012Update2.aspx/
+  - /2013/04/17/GettingTheOfflineInstallerForVisualStudio2012Update2.aspx/
 published: true
 comments: true
 show_on_front: true

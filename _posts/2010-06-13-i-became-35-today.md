@@ -5,6 +5,11 @@ date: 2010-06-13T07:01:00-04:00
 tags: ["Personal"]
 author: "adminKris"
 guid: "7a70e692-63ab-485d-bda0-4efe0dca1d58"
+redirect_from:
+  - /PermaLink,guid,7a70e692-63ab-485d-bda0-4efe0dca1d58.aspx/
+  - /CommentView,guid,7a70e692-63ab-485d-bda0-4efe0dca1d58.aspx/
+  - /IBecame35Today.aspx/
+  - /2010/06/13/IBecame35Today.aspx/
 published: true
 comments: true
 show_on_front: true

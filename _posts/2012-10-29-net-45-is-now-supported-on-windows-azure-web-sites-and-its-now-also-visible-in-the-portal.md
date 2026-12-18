@@ -2,9 +2,14 @@
 layout: post
 title: ".NET 4.5 is now supported on Windows Azure Web Sites and it’s now also visible in the portal"
 date: 2012-10-29T08:13:17.921357-04:00
-tags: ["Portal", "Windows Azure", "Windows Azure Web Sites"]
+tags: ["Azure", "Windows Azure", "Windows Azure Web Sites", "Portal"]
 author: "adminKris"
 guid: "4861fd63-397a-41e4-92dc-3f20e1372539"
+redirect_from:
+  - /PermaLink,guid,4861fd63-397a-41e4-92dc-3f20e1372539.aspx/
+  - /CommentView,guid,4861fd63-397a-41e4-92dc-3f20e1372539.aspx/
+  - /NET45IsNowSupportedOnWindowsAzureWebSitesAndItsNowAlsoVisibleInThePortal.aspx/
+  - /2012/10/29/NET45IsNowSupportedOnWindowsAzureWebSitesAndItsNowAlsoVisibleInThePortal.aspx/
 published: true
 comments: true
 show_on_front: true

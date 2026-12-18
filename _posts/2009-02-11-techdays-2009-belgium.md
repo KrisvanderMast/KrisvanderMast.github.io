@@ -5,6 +5,11 @@ date: 2009-02-11T22:49:18.843750-08:00
 tags: ["Microsoft", "Techdays"]
 author: "adminKris"
 guid: "284c028b-b4fe-4002-ad13-4d720065433c"
+redirect_from:
+  - /PermaLink,guid,284c028b-b4fe-4002-ad13-4d720065433c.aspx/
+  - /CommentView,guid,284c028b-b4fe-4002-ad13-4d720065433c.aspx/
+  - /Techdays2009Belgium.aspx/
+  - /2009/02/11/Techdays2009Belgium.aspx/
 published: true
 comments: true
 show_on_front: true

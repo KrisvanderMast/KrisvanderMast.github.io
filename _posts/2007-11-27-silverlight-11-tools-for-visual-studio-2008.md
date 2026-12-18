@@ -2,9 +2,14 @@
 layout: post
 title: "Silverlight 1.1 tools for Visual Studio 2008"
 date: 2007-11-27T01:07:29.825125-08:00
-tags: ["Silverlight", "Visual Studio", "Source safe"]
+tags: ["Visual Studio", "Silverlight", "Source safe"]
 author: "adminKris"
 guid: "d78baab0-4b70-494a-8fab-3db3c630150f"
+redirect_from:
+  - /PermaLink,guid,d78baab0-4b70-494a-8fab-3db3c630150f.aspx/
+  - /CommentView,guid,d78baab0-4b70-494a-8fab-3db3c630150f.aspx/
+  - /Silverlight11ToolsForVisualStudio2008.aspx/
+  - /2007/11/27/Silverlight11ToolsForVisualStudio2008.aspx/
 published: true
 comments: true
 show_on_front: true

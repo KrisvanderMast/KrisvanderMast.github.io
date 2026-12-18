@@ -5,6 +5,11 @@ date: 2007-02-01T01:48:33.640000-08:00
 tags: ["Personal", "ASP.NET|ASP.NET AJAX", "Presentation"]
 author: "adminKris"
 guid: "3f9e9286-80a6-4bbc-bf08-1e11f85ae104"
+redirect_from:
+  - /PermaLink,guid,3f9e9286-80a6-4bbc-bf08-1e11f85ae104.aspx/
+  - /CommentView,guid,3f9e9286-80a6-4bbc-bf08-1e11f85ae104.aspx/
+  - /ASPNETAJAXPresentation.aspx/
+  - /2007/02/01/ASPNETAJAXPresentation.aspx/
 published: true
 comments: true
 show_on_front: true

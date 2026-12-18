@@ -5,6 +5,11 @@ date: 2013-02-23T08:26:00-05:00
 tags: ["Microsoft", "MVP", "MVP Summit"]
 author: "adminKris"
 guid: "f13e7764-2c84-4399-a1b6-089c0972baa2"
+redirect_from:
+  - /PermaLink,guid,f13e7764-2c84-4399-a1b6-089c0972baa2.aspx/
+  - /CommentView,guid,f13e7764-2c84-4399-a1b6-089c0972baa2.aspx/
+  - /MVPSummit2013WasABlast.aspx/
+  - /2013/02/23/MVPSummit2013WasABlast.aspx/
 published: true
 comments: true
 show_on_front: true

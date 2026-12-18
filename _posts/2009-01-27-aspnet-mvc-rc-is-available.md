@@ -5,6 +5,11 @@ date: 2009-01-27T15:45:44.281125-08:00
 tags: ["ASP.NET MVC", "jQuery"]
 author: "adminKris"
 guid: "a3bb4f8a-3405-406c-aaa9-a58d7406d1c5"
+redirect_from:
+  - /PermaLink,guid,a3bb4f8a-3405-406c-aaa9-a58d7406d1c5.aspx/
+  - /CommentView,guid,a3bb4f8a-3405-406c-aaa9-a58d7406d1c5.aspx/
+  - /ASPNETMVCRCIsAvailable.aspx/
+  - /2009/01/27/ASPNETMVCRCIsAvailable.aspx/
 published: true
 comments: true
 show_on_front: true

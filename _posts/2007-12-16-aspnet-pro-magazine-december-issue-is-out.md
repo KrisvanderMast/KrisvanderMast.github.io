@@ -5,6 +5,11 @@ date: 2007-12-16T06:13:32.906250-08:00
 tags: ["Magazine"]
 author: "adminKris"
 guid: "903b2180-2acc-4774-a393-29364983fa81"
+redirect_from:
+  - /PermaLink,guid,903b2180-2acc-4774-a393-29364983fa81.aspx/
+  - /CommentView,guid,903b2180-2acc-4774-a393-29364983fa81.aspx/
+  - /ASPNETProMagazineDecemberIssueIsOut.aspx/
+  - /2007/12/16/ASPNETProMagazineDecemberIssueIsOut.aspx/
 published: true
 comments: true
 show_on_front: true

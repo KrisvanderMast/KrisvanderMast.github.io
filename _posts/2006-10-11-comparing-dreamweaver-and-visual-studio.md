@@ -5,6 +5,11 @@ date: 2006-10-11T00:01:31.749375-07:00
 tags: ["Tools"]
 author: "adminKris"
 guid: "9eba26f4-af2e-46f5-90ad-178afa5bfc89"
+redirect_from:
+  - /PermaLink,guid,9eba26f4-af2e-46f5-90ad-178afa5bfc89.aspx/
+  - /CommentView,guid,9eba26f4-af2e-46f5-90ad-178afa5bfc89.aspx/
+  - /ComparingDreamweaverAndVisualStudio.aspx/
+  - /2006/10/11/ComparingDreamweaverAndVisualStudio.aspx/
 published: true
 comments: true
 show_on_front: true

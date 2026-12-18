@@ -2,9 +2,14 @@
 layout: post
 title: "I am a MEET member"
 date: 2011-11-23T20:11:00-05:00
-tags: ["Award", "MEET", "Microsoft"]
+tags: ["Microsoft", "Award", "MEET"]
 author: "adminKris"
 guid: "0d897360-2fe1-42b3-b95e-5a15e9617b0b"
+redirect_from:
+  - /PermaLink,guid,0d897360-2fe1-42b3-b95e-5a15e9617b0b.aspx/
+  - /CommentView,guid,0d897360-2fe1-42b3-b95e-5a15e9617b0b.aspx/
+  - /IAmAMEETMember.aspx/
+  - /2011/11/23/IAmAMEETMember.aspx/
 published: true
 comments: true
 show_on_front: true

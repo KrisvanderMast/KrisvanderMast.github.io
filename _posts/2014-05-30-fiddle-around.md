@@ -5,6 +5,11 @@ date: 2014-05-30T02:19:44.566737-04:00
 tags: ["fiddle"]
 author: "adminKris"
 guid: "8352fafa-3a7d-484e-9e3c-06621a37cb4f"
+redirect_from:
+  - /PermaLink,guid,8352fafa-3a7d-484e-9e3c-06621a37cb4f.aspx/
+  - /CommentView,guid,8352fafa-3a7d-484e-9e3c-06621a37cb4f.aspx/
+  - /FiddleAround.aspx/
+  - /2014/05/30/FiddleAround.aspx/
 published: true
 comments: true
 show_on_front: true

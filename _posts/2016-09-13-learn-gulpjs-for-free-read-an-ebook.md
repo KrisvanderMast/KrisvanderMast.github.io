@@ -5,6 +5,11 @@ date: 2016-09-13T11:21:00-04:00
 tags: ["Books", "Free", "Gulp", "Syncfusion"]
 author: "adminKris"
 guid: "94d688e9-49ee-4e83-b2d8-92eb27da2ccf"
+redirect_from:
+  - /PermaLink,guid,94d688e9-49ee-4e83-b2d8-92eb27da2ccf.aspx/
+  - /CommentView,guid,94d688e9-49ee-4e83-b2d8-92eb27da2ccf.aspx/
+  - /LearnGulpjsForFreeReadAnEbook.aspx/
+  - /2016/09/13/LearnGulpjsForFreeReadAnEbook.aspx/
 published: true
 comments: true
 show_on_front: true

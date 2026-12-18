@@ -5,6 +5,11 @@ date: 2006-07-21T11:39:14.865000-07:00
 tags: ["ASP.NET", "ASP.NET|User Controls", "Tutorial"]
 author: "adminKris"
 guid: "783e984c-f19b-45f1-975a-6230dfce1458"
+redirect_from:
+  - /PermaLink,guid,783e984c-f19b-45f1-975a-6230dfce1458.aspx/
+  - /CommentView,guid,783e984c-f19b-45f1-975a-6230dfce1458.aspx/
+  - /SettingPropertiesOnAUserControlDeclaratively.aspx/
+  - /2006/07/21/SettingPropertiesOnAUserControlDeclaratively.aspx/
 published: true
 comments: true
 show_on_front: true

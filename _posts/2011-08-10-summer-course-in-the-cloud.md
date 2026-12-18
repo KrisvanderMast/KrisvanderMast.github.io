@@ -2,9 +2,14 @@
 layout: post
 title: "Summer course in the cloud"
 date: 2011-08-10T05:48:38.021679-04:00
-tags: ["Azure", "Belgium", "Course", "Microsoft", "MSDN", "Tutorial"]
+tags: ["Microsoft", "Azure", "MSDN", "Tutorial", "Belgium", "Course"]
 author: "adminKris"
 guid: "4063a999-dc31-42cf-a6f8-49e50677e573"
+redirect_from:
+  - /PermaLink,guid,4063a999-dc31-42cf-a6f8-49e50677e573.aspx/
+  - /CommentView,guid,4063a999-dc31-42cf-a6f8-49e50677e573.aspx/
+  - /SummerCourseInTheCloud.aspx/
+  - /2011/08/10/SummerCourseInTheCloud.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "Using Access instead of SQL server for your ASP.NET Application Services"
 date: 2007-09-09T13:25:12.528000-07:00
-tags: ["ASP.NET", "Provider", "Tutorial"]
+tags: ["ASP.NET", "Tutorial", "Provider"]
 author: "adminKris"
 guid: "2afd591c-7c04-44a9-b86c-86a624ef9ebb"
+redirect_from:
+  - /PermaLink,guid,2afd591c-7c04-44a9-b86c-86a624ef9ebb.aspx/
+  - /CommentView,guid,2afd591c-7c04-44a9-b86c-86a624ef9ebb.aspx/
+  - /UsingAccessInsteadOfSQLServerForYourASPNETApplicationServices.aspx/
+  - /2007/09/09/UsingAccessInsteadOfSQLServerForYourASPNETApplicationServices.aspx/
 published: true
 comments: true
 show_on_front: true

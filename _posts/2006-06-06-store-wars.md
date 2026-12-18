@@ -5,6 +5,11 @@ date: 2006-06-06T11:12:23.171000-07:00
 tags: ["Personal"]
 author: "adminKris"
 guid: "aa72128a-60dc-49f9-bf77-1394fba6b1e6"
+redirect_from:
+  - /PermaLink,guid,aa72128a-60dc-49f9-bf77-1394fba6b1e6.aspx/
+  - /CommentView,guid,aa72128a-60dc-49f9-bf77-1394fba6b1e6.aspx/
+  - /StoreWars.aspx/
+  - /2006/06/06/StoreWars.aspx/
 published: true
 comments: true
 show_on_front: true

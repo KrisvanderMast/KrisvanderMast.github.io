@@ -5,6 +5,11 @@ date: 2007-04-30T15:10:24.914875-07:00
 tags: ["ASP.NET"]
 author: "adminKris"
 guid: "07a1e59a-5bb8-4778-9a59-aab126513c08"
+redirect_from:
+  - /PermaLink,guid,07a1e59a-5bb8-4778-9a59-aab126513c08.aspx/
+  - /CommentView,guid,07a1e59a-5bb8-4778-9a59-aab126513c08.aspx/
+  - /DynamicDatacontrols.aspx/
+  - /2007/04/30/DynamicDatacontrols.aspx/
 published: true
 comments: true
 show_on_front: true

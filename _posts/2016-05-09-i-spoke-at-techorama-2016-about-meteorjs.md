@@ -2,9 +2,14 @@
 layout: post
 title: "I spoke at Techorama 2016 about Meteor.js"
 date: 2016-05-09T05:38:04.120000-04:00
-tags: ["Speaker", "Presenting", "Techorama", "Meteor.js", "Meteor"]
+tags: ["Speaker", "Meteor", "Meteor.js", "Presenting", "Techorama"]
 author: "adminKris"
 guid: "338b6ced-19ca-4856-af8e-314680837797"
+redirect_from:
+  - /PermaLink,guid,338b6ced-19ca-4856-af8e-314680837797.aspx/
+  - /CommentView,guid,338b6ced-19ca-4856-af8e-314680837797.aspx/
+  - /ISpokeAtTechorama2016AboutMeteorjs.aspx/
+  - /2016/05/09/ISpokeAtTechorama2016AboutMeteorjs.aspx/
 published: true
 comments: true
 show_on_front: true

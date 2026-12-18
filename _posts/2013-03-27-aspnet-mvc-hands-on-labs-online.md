@@ -5,6 +5,11 @@ date: 2013-03-27T06:13:22.618767-04:00
 tags: ["ASP.NET", "Hands-on labs"]
 author: "adminKris"
 guid: "267ca9b7-d138-4619-938c-94c68c6f7f8a"
+redirect_from:
+  - /PermaLink,guid,267ca9b7-d138-4619-938c-94c68c6f7f8a.aspx/
+  - /CommentView,guid,267ca9b7-d138-4619-938c-94c68c6f7f8a.aspx/
+  - /ASPNETMVCHandsOnLabsOnline.aspx/
+  - /2013/03/27/ASPNETMVCHandsOnLabsOnline.aspx/
 published: true
 comments: true
 show_on_front: true

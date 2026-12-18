@@ -2,9 +2,14 @@
 layout: post
 title: "ASP.NET MVC Preview 2 and Silverlight 2.0"
 date: 2008-03-05T12:31:17.660875-08:00
-tags: ["ASP.NET", "Links", "MVC", "Silverlight"]
+tags: ["ASP.NET", "Links", "Silverlight", "MVC"]
 author: "adminKris"
 guid: "dce72b8b-53e3-4f65-be8d-318dc05eb1c7"
+redirect_from:
+  - /PermaLink,guid,dce72b8b-53e3-4f65-be8d-318dc05eb1c7.aspx/
+  - /CommentView,guid,dce72b8b-53e3-4f65-be8d-318dc05eb1c7.aspx/
+  - /ASPNETMVCPreview2AndSilverlight20.aspx/
+  - /2008/03/05/ASPNETMVCPreview2AndSilverlight20.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2007-04-28T04:44:52.352375-07:00
 tags: ["Visual Studio", "Tutorial"]
 author: "adminKris"
 guid: "bc7f705d-b894-4438-a7a4-7ca53ebffa3f"
+redirect_from:
+  - /PermaLink,guid,bc7f705d-b894-4438-a7a4-7ca53ebffa3f.aspx/
+  - /CommentView,guid,bc7f705d-b894-4438-a7a4-7ca53ebffa3f.aspx/
+  - /SettingOrLookingUpKeyboardShortcutsInVisualStudio.aspx/
+  - /2007/04/28/SettingOrLookingUpKeyboardShortcutsInVisualStudio.aspx/
 published: true
 comments: true
 show_on_front: true

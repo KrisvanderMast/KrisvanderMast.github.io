@@ -2,9 +2,14 @@
 layout: post
 title: "ASP.NET AJAX stuff"
 date: 2006-10-24T05:56:18.653875-07:00
-tags: ["Blogosphere", "ASP.NET|ASP.NET AJAX", "Books"]
+tags: ["Books", "ASP.NET|ASP.NET AJAX", "Blogosphere"]
 author: "adminKris"
 guid: "14016c31-81e2-4280-80a5-1733d48b16d7"
+redirect_from:
+  - /PermaLink,guid,14016c31-81e2-4280-80a5-1733d48b16d7.aspx/
+  - /CommentView,guid,14016c31-81e2-4280-80a5-1733d48b16d7.aspx/
+  - /ASPNETAJAXStuff.aspx/
+  - /2006/10/24/ASPNETAJAXStuff.aspx/
 published: true
 comments: true
 show_on_front: true

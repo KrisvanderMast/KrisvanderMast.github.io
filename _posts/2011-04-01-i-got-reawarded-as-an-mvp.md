@@ -5,6 +5,11 @@ date: 2011-04-01T10:38:12.821292-04:00
 tags: ["MVP"]
 author: "adminKris"
 guid: "1471bc33-b904-4100-bc00-2ea18da400da"
+redirect_from:
+  - /PermaLink,guid,1471bc33-b904-4100-bc00-2ea18da400da.aspx/
+  - /CommentView,guid,1471bc33-b904-4100-bc00-2ea18da400da.aspx/
+  - /IGotReawardedAsAnMVP.aspx/
+  - /2011/04/01/IGotReawardedAsAnMVP.aspx/
 published: true
 comments: true
 show_on_front: true

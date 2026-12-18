@@ -2,9 +2,14 @@
 layout: post
 title: "What is new in ASP.NET 5 – See it at Microsoft Virtual Acadamy"
 date: 2015-01-21T12:12:00-05:00
-tags: ["ASP.NET", "ASP.NET 5", "Microsoft", "MicrosoftVirtualAcadamy", "MVA", "Screencasts"]
+tags: ["Microsoft", "Microsoft Virtual Academy", "ASP.NET", "ASP.NET 5", "Screencasts", "MVA"]
 author: "adminKris"
 guid: "4fa2020f-45d0-49b8-9e49-e13ae7c6ded6"
+redirect_from:
+  - /PermaLink,guid,4fa2020f-45d0-49b8-9e49-e13ae7c6ded6.aspx/
+  - /CommentView,guid,4fa2020f-45d0-49b8-9e49-e13ae7c6ded6.aspx/
+  - /WhatIsNewInASPNET5SeeItAtMicrosoftVirtualAcadamy.aspx/
+  - /2015/01/21/WhatIsNewInASPNET5SeeItAtMicrosoftVirtualAcadamy.aspx/
 published: true
 comments: true
 show_on_front: true

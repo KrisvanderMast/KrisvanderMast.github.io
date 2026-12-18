@@ -2,9 +2,14 @@
 layout: post
 title: "The Belgian Community day 2011 was a blast"
 date: 2011-06-25T14:04:23.542026-04:00
-tags: ["Azug", "Azure", "Belgium", "Community Day", "Presentation"]
+tags: ["Azure", "Presentation", "Belgium", "Community Day", "Azug"]
 author: "adminKris"
 guid: "b2ede297-9632-4f44-9050-64b948aea6a5"
+redirect_from:
+  - /PermaLink,guid,b2ede297-9632-4f44-9050-64b948aea6a5.aspx/
+  - /CommentView,guid,b2ede297-9632-4f44-9050-64b948aea6a5.aspx/
+  - /TheBelgianCommunityDay2011WasABlast.aspx/
+  - /2011/06/25/TheBelgianCommunityDay2011WasABlast.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2006-06-25T06:13:21.575250-07:00
 tags: ["ASP.NET", "VB.NET"]
 author: "adminKris"
 guid: "3a2c3a5f-933a-4d03-8ed6-44ca25f3afa5"
+redirect_from:
+  - /PermaLink,guid,3a2c3a5f-933a-4d03-8ed6-44ca25f3afa5.aspx/
+  - /CommentView,guid,3a2c3a5f-933a-4d03-8ed6-44ca25f3afa5.aspx/
+  - /AddingADynamicControlToAPlaceholderControlAndWireUpTheEvent.aspx/
+  - /2006/06/25/AddingADynamicControlToAPlaceholderControlAndWireUpTheEvent.aspx/
 published: true
 comments: true
 show_on_front: true

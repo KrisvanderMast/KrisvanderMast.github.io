@@ -2,9 +2,14 @@
 layout: post
 title: "Attributes.Add()"
 date: 2006-08-29T11:21:02.936000-07:00
-tags: ["ASP.NET", "Javascript", "Tutorial"]
+tags: ["ASP.NET", "Tutorial", "Javascript"]
 author: "adminKris"
 guid: "eb46715d-a7a9-467e-8189-85d71ad06ddb"
+redirect_from:
+  - /PermaLink,guid,eb46715d-a7a9-467e-8189-85d71ad06ddb.aspx/
+  - /CommentView,guid,eb46715d-a7a9-467e-8189-85d71ad06ddb.aspx/
+  - /AttributesAdd.aspx/
+  - /2006/08/29/AttributesAdd.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2009-04-17T01:55:48.567625-07:00
 tags: ["Belgium", "Community Day"]
 author: "adminKris"
 guid: "1a981db1-0c09-4cac-94c8-994e7ba61075"
+redirect_from:
+  - /PermaLink,guid,1a981db1-0c09-4cac-94c8-994e7ba61075.aspx/
+  - /CommentView,guid,1a981db1-0c09-4cac-94c8-994e7ba61075.aspx/
+  - /NewBelgianCommunityDayComingUp.aspx/
+  - /2009/04/17/NewBelgianCommunityDayComingUp.aspx/
 published: true
 comments: true
 show_on_front: true

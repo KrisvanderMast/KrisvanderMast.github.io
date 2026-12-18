@@ -2,9 +2,14 @@
 layout: post
 title: "MSDN All in One Code Sample Browser is now also available as a Windows 8 app"
 date: 2013-03-18T11:27:51.790199-04:00
-tags: ["App", "Microsoft", "Windows 8"]
+tags: ["Microsoft", "Windows 8", "App"]
 author: "adminKris"
 guid: "7fe99ac7-1441-4b29-9bc2-38dcd189940f"
+redirect_from:
+  - /PermaLink,guid,7fe99ac7-1441-4b29-9bc2-38dcd189940f.aspx/
+  - /CommentView,guid,7fe99ac7-1441-4b29-9bc2-38dcd189940f.aspx/
+  - /MSDNAllInOneCodeSampleBrowserIsNowAlsoAvailableAsAWindows8App.aspx/
+  - /2013/03/18/MSDNAllInOneCodeSampleBrowserIsNowAlsoAvailableAsAWindows8App.aspx/
 published: true
 comments: true
 show_on_front: true

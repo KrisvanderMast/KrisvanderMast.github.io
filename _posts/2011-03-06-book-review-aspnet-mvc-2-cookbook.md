@@ -5,6 +5,11 @@ date: 2011-03-06T09:27:55.654247-05:00
 tags: ["Books", "MVC", "Review"]
 author: "adminKris"
 guid: "10c1f319-8086-44ce-9176-7cfb0466d89f"
+redirect_from:
+  - /PermaLink,guid,10c1f319-8086-44ce-9176-7cfb0466d89f.aspx/
+  - /CommentView,guid,10c1f319-8086-44ce-9176-7cfb0466d89f.aspx/
+  - /BookReviewASPNETMVC2Cookbook.aspx/
+  - /2011/03/06/BookReviewASPNETMVC2Cookbook.aspx/
 published: true
 comments: true
 show_on_front: true

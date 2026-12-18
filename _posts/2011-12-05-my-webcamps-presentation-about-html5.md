@@ -2,9 +2,14 @@
 layout: post
 title: "My Webcamps presentation about HTML5"
 date: 2011-12-05T17:39:00-05:00
-tags: ["Microsoft", "Webcamps", "Webmatrix"]
+tags: ["Microsoft", "Webmatrix", "Webcamps"]
 author: "adminKris"
 guid: "e5b10584-3882-40f2-978b-7c8754e0b883"
+redirect_from:
+  - /PermaLink,guid,e5b10584-3882-40f2-978b-7c8754e0b883.aspx/
+  - /CommentView,guid,e5b10584-3882-40f2-978b-7c8754e0b883.aspx/
+  - /MyWebcampsPresentationAboutHTML5.aspx/
+  - /2011/12/05/MyWebcampsPresentationAboutHTML5.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2007-10-10T00:48:25.372375-07:00
 tags: ["Books"]
 author: "adminKris"
 guid: "4c383642-6e8d-47db-878c-f419eca29f2a"
+redirect_from:
+  - /PermaLink,guid,4c383642-6e8d-47db-878c-f419eca29f2a.aspx/
+  - /CommentView,guid,4c383642-6e8d-47db-878c-f419eca29f2a.aspx/
+  - /MicrosoftOfficeLiveEBookOnBuildAWebSiteThatSells10.aspx/
+  - /2007/10/10/MicrosoftOfficeLiveEBookOnBuildAWebSiteThatSells10.aspx/
 published: true
 comments: true
 show_on_front: true

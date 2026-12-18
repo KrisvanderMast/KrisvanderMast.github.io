@@ -5,6 +5,11 @@ date: 2008-04-13T22:04:59.236375-07:00
 tags: ["MVP Summit", "Seattle"]
 author: "adminKris"
 guid: "016b4638-5f4f-4bfc-8ff6-02c8c2dba379"
+redirect_from:
+  - /PermaLink,guid,016b4638-5f4f-4bfc-8ff6-02c8c2dba379.aspx/
+  - /CommentView,guid,016b4638-5f4f-4bfc-8ff6-02c8c2dba379.aspx/
+  - /WeArrivedInSeattleForTheMVPSummit.aspx/
+  - /2008/04/13/WeArrivedInSeattleForTheMVPSummit.aspx/
 published: true
 comments: true
 show_on_front: true

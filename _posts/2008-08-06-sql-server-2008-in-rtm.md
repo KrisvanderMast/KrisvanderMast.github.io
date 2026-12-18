@@ -5,6 +5,11 @@ date: 2008-08-06T23:52:11.430625-07:00
 tags: ["MSDN", "SQL Server"]
 author: "adminKris"
 guid: "d0512d9f-7df2-499b-8bcf-7fe0ba0a3be0"
+redirect_from:
+  - /PermaLink,guid,d0512d9f-7df2-499b-8bcf-7fe0ba0a3be0.aspx/
+  - /CommentView,guid,d0512d9f-7df2-499b-8bcf-7fe0ba0a3be0.aspx/
+  - /SQLServer2008InRTM.aspx/
+  - /2008/08/06/SQLServer2008InRTM.aspx/
 published: true
 comments: true
 show_on_front: true

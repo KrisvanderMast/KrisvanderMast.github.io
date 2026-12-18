@@ -5,6 +5,11 @@ date: 2007-01-06T10:35:12.281000-08:00
 tags: ["ASP.NET|ASP.NET AJAX"]
 author: "adminKris"
 guid: "e0635c26-60c5-4d24-8684-09c50e09a082"
+redirect_from:
+  - /PermaLink,guid,e0635c26-60c5-4d24-8684-09c50e09a082.aspx/
+  - /CommentView,guid,e0635c26-60c5-4d24-8684-09c50e09a082.aspx/
+  - /FirstExperimentsWithASPNETAJAX.aspx/
+  - /2007/01/06/FirstExperimentsWithASPNETAJAX.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "Hooked on LINQ wiki"
 date: 2007-12-19T01:01:35.221375-08:00
-tags: ["LINQ", "Tutorial", "Wiki", "Articles"]
+tags: ["Tutorial", "LINQ", "Articles", "Wiki"]
 author: "adminKris"
 guid: "eb8c1b3c-6785-4038-bb5a-481c5233539f"
+redirect_from:
+  - /PermaLink,guid,eb8c1b3c-6785-4038-bb5a-481c5233539f.aspx/
+  - /CommentView,guid,eb8c1b3c-6785-4038-bb5a-481c5233539f.aspx/
+  - /HookedOnLINQWiki.aspx/
+  - /2007/12/19/HookedOnLINQWiki.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2009-04-15T05:36:28.520750-07:00
 tags: ["Books", "Downloads", "Free"]
 author: "adminKris"
 guid: "9a702c94-3af2-449d-b44f-3b9b178ad1db"
+redirect_from:
+  - /PermaLink,guid,9a702c94-3af2-449d-b44f-3b9b178ad1db.aspx/
+  - /CommentView,guid,9a702c94-3af2-449d-b44f-3b9b178ad1db.aspx/
+  - /IllustratedC2008AsAFreeEBookDownloadAvailable.aspx/
+  - /2009/04/15/IllustratedC2008AsAFreeEBookDownloadAvailable.aspx/
 published: true
 comments: true
 show_on_front: true

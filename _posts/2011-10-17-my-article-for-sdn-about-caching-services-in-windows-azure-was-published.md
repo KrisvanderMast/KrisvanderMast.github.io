@@ -2,9 +2,14 @@
 layout: post
 title: "My article for SDN about Caching services in Windows Azure was published"
 date: 2011-10-17T15:43:05.464596-04:00
-tags: ["AppFabric", "Articles", "Azure", "Caching", "SDN"]
+tags: ["Azure", "Articles", "AppFabric", "Caching", "SDN"]
 author: "adminKris"
 guid: "55e71422-221c-4b00-899c-1313b5042e30"
+redirect_from:
+  - /PermaLink,guid,55e71422-221c-4b00-899c-1313b5042e30.aspx/
+  - /CommentView,guid,55e71422-221c-4b00-899c-1313b5042e30.aspx/
+  - /MyArticleForSDNAboutCachingServicesInWindowsAzureWasPublished.aspx/
+  - /2011/10/17/MyArticleForSDNAboutCachingServicesInWindowsAzureWasPublished.aspx/
 published: true
 comments: true
 show_on_front: true

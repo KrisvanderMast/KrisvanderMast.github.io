@@ -2,9 +2,14 @@
 layout: post
 title: "Node.js Web Application using the Windows Azure Table Service working example"
 date: 2012-10-17T13:21:20.415857-04:00
-tags: ["node.js", "Sample application", "Windows Azure", "Windows Azure Table Storage"]
+tags: ["Azure", "Windows Azure", "Windows Azure Table Storage", "node.js", "Sample application"]
 author: "adminKris"
 guid: "fdb8aac6-28f7-4c26-88c7-f131e4bba44d"
+redirect_from:
+  - /PermaLink,guid,fdb8aac6-28f7-4c26-88c7-f131e4bba44d.aspx/
+  - /CommentView,guid,fdb8aac6-28f7-4c26-88c7-f131e4bba44d.aspx/
+  - /NodejsWebApplicationUsingTheWindowsAzureTableServiceWorkingExample.aspx/
+  - /2012/10/17/NodejsWebApplicationUsingTheWindowsAzureTableServiceWorkingExample.aspx/
 published: true
 comments: true
 show_on_front: true

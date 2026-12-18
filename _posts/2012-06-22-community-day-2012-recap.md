@@ -5,6 +5,11 @@ date: 2012-06-22T16:05:44.741530-04:00
 tags: ["Community Day"]
 author: "adminKris"
 guid: "ce2c2de6-d745-4c59-8dbb-60405d1e3b50"
+redirect_from:
+  - /PermaLink,guid,ce2c2de6-d745-4c59-8dbb-60405d1e3b50.aspx/
+  - /CommentView,guid,ce2c2de6-d745-4c59-8dbb-60405d1e3b50.aspx/
+  - /CommunityDay2012Recap.aspx/
+  - /2012/06/22/CommunityDay2012Recap.aspx/
 published: true
 comments: true
 show_on_front: true

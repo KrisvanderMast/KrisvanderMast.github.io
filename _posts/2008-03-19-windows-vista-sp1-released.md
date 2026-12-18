@@ -5,6 +5,11 @@ date: 2008-03-19T02:43:29.573750-07:00
 tags: ["Vista", "Windows", "Service pack"]
 author: "adminKris"
 guid: "353e3476-a5cc-452e-b026-d2cbf5da6555"
+redirect_from:
+  - /PermaLink,guid,353e3476-a5cc-452e-b026-d2cbf5da6555.aspx/
+  - /CommentView,guid,353e3476-a5cc-452e-b026-d2cbf5da6555.aspx/
+  - /WindowsVistaSP1Released.aspx/
+  - /2008/03/19/WindowsVistaSP1Released.aspx/
 published: true
 comments: true
 show_on_front: true

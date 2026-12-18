@@ -2,9 +2,14 @@
 layout: post
 title: "Some new video material on Visual Studio 2008, .NET 3.5 and LINQ"
 date: 2007-12-12T01:01:48.875000-08:00
-tags: ["Links", "LINQ", "Visual Studio", "Webcast"]
+tags: ["Visual Studio", "Links", "Webcast", "LINQ"]
 author: "adminKris"
 guid: "12b5b66b-f524-4fd2-9dd0-f80704359509"
+redirect_from:
+  - /PermaLink,guid,12b5b66b-f524-4fd2-9dd0-f80704359509.aspx/
+  - /CommentView,guid,12b5b66b-f524-4fd2-9dd0-f80704359509.aspx/
+  - /SomeNewVideoMaterialOnVisualStudio2008NET35AndLINQ.aspx/
+  - /2007/12/12/SomeNewVideoMaterialOnVisualStudio2008NET35AndLINQ.aspx/
 published: true
 comments: true
 show_on_front: true

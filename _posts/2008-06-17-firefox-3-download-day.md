@@ -5,6 +5,11 @@ date: 2008-06-17T11:50:25.487875-07:00
 tags: ["Links", "Firefox"]
 author: "adminKris"
 guid: "e4f264d0-76c9-4cb9-9783-e02fe0c5dc57"
+redirect_from:
+  - /PermaLink,guid,e4f264d0-76c9-4cb9-9783-e02fe0c5dc57.aspx/
+  - /CommentView,guid,e4f264d0-76c9-4cb9-9783-e02fe0c5dc57.aspx/
+  - /Firefox3DownloadDay.aspx/
+  - /2008/06/17/Firefox3DownloadDay.aspx/
 published: true
 comments: true
 show_on_front: true

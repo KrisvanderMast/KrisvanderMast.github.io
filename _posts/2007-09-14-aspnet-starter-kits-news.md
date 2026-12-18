@@ -5,6 +5,11 @@ date: 2007-09-14T01:26:30.403625-07:00
 tags: []
 author: "adminKris"
 guid: "329e4c4d-af12-43c9-b721-f6beede764dd"
+redirect_from:
+  - /PermaLink,guid,329e4c4d-af12-43c9-b721-f6beede764dd.aspx/
+  - /CommentView,guid,329e4c4d-af12-43c9-b721-f6beede764dd.aspx/
+  - /ASPNETStarterKitsNews.aspx/
+  - /2007/09/14/ASPNETStarterKitsNews.aspx/
 published: true
 comments: true
 show_on_front: true

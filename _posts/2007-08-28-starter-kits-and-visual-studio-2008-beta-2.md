@@ -5,6 +5,11 @@ date: 2007-08-28T13:52:48.498000-07:00
 tags: ["Visual Studio", "Starter kit"]
 author: "adminKris"
 guid: "e3548da8-daba-43c0-b405-fd7fccdd277f"
+redirect_from:
+  - /PermaLink,guid,e3548da8-daba-43c0-b405-fd7fccdd277f.aspx/
+  - /CommentView,guid,e3548da8-daba-43c0-b405-fd7fccdd277f.aspx/
+  - /StarterKitsAndVisualStudio2008Beta2.aspx/
+  - /2007/08/28/StarterKitsAndVisualStudio2008Beta2.aspx/
 published: true
 comments: true
 show_on_front: true

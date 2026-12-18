@@ -5,6 +5,11 @@ date: 2008-02-08T13:54:21.325000-08:00
 tags: ["ASP.NET", "Wiki"]
 author: "adminKris"
 guid: "ed188669-ecda-4515-a5a7-7dd2eed767c9"
+redirect_from:
+  - /PermaLink,guid,ed188669-ecda-4515-a5a7-7dd2eed767c9.aspx/
+  - /CommentView,guid,ed188669-ecda-4515-a5a7-7dd2eed767c9.aspx/
+  - /ASPNETWiki.aspx/
+  - /2008/02/08/ASPNETWiki.aspx/
 published: true
 comments: true
 show_on_front: true

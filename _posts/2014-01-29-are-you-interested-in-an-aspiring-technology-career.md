@@ -2,9 +2,14 @@
 layout: post
 title: "Are you interested in an aspiring technology career?"
 date: 2014-01-29T02:07:56.391988-05:00
-tags: ["Career", "Microsoft", "Technology"]
+tags: ["Microsoft", "Career", "Technology"]
 author: "adminKris"
 guid: "25ea78a5-65bf-4d02-8208-756c0ed82266"
+redirect_from:
+  - /PermaLink,guid,25ea78a5-65bf-4d02-8208-756c0ed82266.aspx/
+  - /CommentView,guid,25ea78a5-65bf-4d02-8208-756c0ed82266.aspx/
+  - /AreYouInterestedInAnAspiringTechnologyCareer.aspx/
+  - /2014/01/29/AreYouInterestedInAnAspiringTechnologyCareer.aspx/
 published: true
 comments: true
 show_on_front: true

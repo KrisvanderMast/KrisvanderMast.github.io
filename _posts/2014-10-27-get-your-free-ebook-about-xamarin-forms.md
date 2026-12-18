@@ -2,9 +2,14 @@
 layout: post
 title: "Get your free eBook about Xamarin Forms"
 date: 2014-10-27T12:14:00-04:00
-tags: ["Free", "Microsoft", "xamarin"]
+tags: ["Microsoft", "Free", "xamarin"]
 author: "adminKris"
 guid: "c97d7f6a-0d3e-4bc3-b06b-54b290421891"
+redirect_from:
+  - /PermaLink,guid,c97d7f6a-0d3e-4bc3-b06b-54b290421891.aspx/
+  - /CommentView,guid,c97d7f6a-0d3e-4bc3-b06b-54b290421891.aspx/
+  - /GetYourFreeEBookAboutXamarinForms.aspx/
+  - /2014/10/27/GetYourFreeEBookAboutXamarinForms.aspx/
 published: true
 comments: true
 show_on_front: true

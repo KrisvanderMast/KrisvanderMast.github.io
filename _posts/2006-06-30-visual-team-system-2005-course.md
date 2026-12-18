@@ -5,6 +5,11 @@ date: 2006-06-30T13:23:17.646000-07:00
 tags: ["Books", "Tools", "VS.NET"]
 author: "adminKris"
 guid: "52591bfc-7e53-4c2d-8965-d719ff1df384"
+redirect_from:
+  - /PermaLink,guid,52591bfc-7e53-4c2d-8965-d719ff1df384.aspx/
+  - /CommentView,guid,52591bfc-7e53-4c2d-8965-d719ff1df384.aspx/
+  - /VisualTeamSystem2005Course.aspx/
+  - /2006/06/30/VisualTeamSystem2005Course.aspx/
 published: true
 comments: true
 show_on_front: true

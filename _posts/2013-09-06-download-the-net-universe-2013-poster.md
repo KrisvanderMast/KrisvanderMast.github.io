@@ -5,6 +5,11 @@ date: 2013-09-06T09:59:13.868538-04:00
 tags: ["MSDN", "Poster"]
 author: "adminKris"
 guid: "881d4694-be87-45ad-bd3e-84e78e9ae4f4"
+redirect_from:
+  - /PermaLink,guid,881d4694-be87-45ad-bd3e-84e78e9ae4f4.aspx/
+  - /CommentView,guid,881d4694-be87-45ad-bd3e-84e78e9ae4f4.aspx/
+  - /DownloadTheNETUniverse2013Poster.aspx/
+  - /2013/09/06/DownloadTheNETUniverse2013Poster.aspx/
 published: true
 comments: true
 show_on_front: true

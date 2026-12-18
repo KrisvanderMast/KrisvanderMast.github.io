@@ -5,6 +5,11 @@ date: 2012-01-04T16:13:49.112973-05:00
 tags: ["Microsoft", "Training kit", "Visual Studio 2010"]
 author: "adminKris"
 guid: "dd8c43f2-1b34-486a-b507-57f53842c6d6"
+redirect_from:
+  - /PermaLink,guid,dd8c43f2-1b34-486a-b507-57f53842c6d6.aspx/
+  - /CommentView,guid,dd8c43f2-1b34-486a-b507-57f53842c6d6.aspx/
+  - /VisualStudio2010AndNETFramework4TrainingKitDecember2011UpdateAnd30FreeBooks.aspx/
+  - /2012/01/04/VisualStudio2010AndNETFramework4TrainingKitDecember2011UpdateAnd30FreeBooks.aspx/
 published: true
 comments: true
 show_on_front: true

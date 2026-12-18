@@ -2,9 +2,14 @@
 layout: post
 title: "BUILD 2012 is near and it’s always more fun to watch it together via live stream"
 date: 2012-10-16T04:21:26.577748-04:00
-tags: ["BUILD", "Community", "Microsoft"]
+tags: ["Microsoft", "Community", "BUILD"]
 author: "adminKris"
 guid: "51b3bb76-34d5-453b-bbdf-7725fc5e39e3"
+redirect_from:
+  - /PermaLink,guid,51b3bb76-34d5-453b-bbdf-7725fc5e39e3.aspx/
+  - /CommentView,guid,51b3bb76-34d5-453b-bbdf-7725fc5e39e3.aspx/
+  - /BUILD2012IsNearAndItsAlwaysMoreFunToWatchItTogetherViaLiveStream.aspx/
+  - /2012/10/16/BUILD2012IsNearAndItsAlwaysMoreFunToWatchItTogetherViaLiveStream.aspx/
 published: true
 comments: true
 show_on_front: true

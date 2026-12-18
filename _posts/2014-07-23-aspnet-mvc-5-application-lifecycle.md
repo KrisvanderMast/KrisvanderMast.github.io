@@ -2,9 +2,14 @@
 layout: post
 title: "ASP.NET MVC 5 application lifecycle"
 date: 2014-07-23T09:46:37.950771-04:00
-tags: ["lifecycle", "MVC"]
+tags: ["MVC", "lifecycle"]
 author: "adminKris"
 guid: "0dac6ed3-4326-471d-a001-79837b87bffa"
+redirect_from:
+  - /PermaLink,guid,0dac6ed3-4326-471d-a001-79837b87bffa.aspx/
+  - /CommentView,guid,0dac6ed3-4326-471d-a001-79837b87bffa.aspx/
+  - /ASPNETMVC5ApplicationLifecycle.aspx/
+  - /2014/07/23/ASPNETMVC5ApplicationLifecycle.aspx/
 published: true
 comments: true
 show_on_front: true

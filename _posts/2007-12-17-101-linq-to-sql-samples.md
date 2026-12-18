@@ -5,6 +5,11 @@ date: 2007-12-17T02:31:11.661042-08:00
 tags: ["LINQ"]
 author: "adminKris"
 guid: "62871a1d-5f9e-4d14-a1db-5c8b1f2170a3"
+redirect_from:
+  - /PermaLink,guid,62871a1d-5f9e-4d14-a1db-5c8b1f2170a3.aspx/
+  - /CommentView,guid,62871a1d-5f9e-4d14-a1db-5c8b1f2170a3.aspx/
+  - /101LINQToSQLSamples.aspx/
+  - /2007/12/17/101LINQToSQLSamples.aspx/
 published: true
 comments: true
 show_on_front: true

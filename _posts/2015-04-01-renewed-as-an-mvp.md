@@ -5,6 +5,11 @@ date: 2015-04-01T18:47:00-04:00
 tags: ["Microsoft", "MVP"]
 author: "adminKris"
 guid: "27df52f0-26b4-41d4-905f-f415e8400e1c"
+redirect_from:
+  - /PermaLink,guid,27df52f0-26b4-41d4-905f-f415e8400e1c.aspx/
+  - /CommentView,guid,27df52f0-26b4-41d4-905f-f415e8400e1c.aspx/
+  - /RenewedAsAnMVP.aspx/
+  - /2015/04/01/RenewedAsAnMVP.aspx/
 published: true
 comments: true
 show_on_front: true

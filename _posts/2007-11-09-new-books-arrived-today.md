@@ -5,6 +5,11 @@ date: 2007-11-09T08:11:30.663250-08:00
 tags: ["Books"]
 author: "adminKris"
 guid: "0fb56fa2-103a-48bf-974e-dcdcc028b81c"
+redirect_from:
+  - /PermaLink,guid,0fb56fa2-103a-48bf-974e-dcdcc028b81c.aspx/
+  - /CommentView,guid,0fb56fa2-103a-48bf-974e-dcdcc028b81c.aspx/
+  - /NewBooksArrivedToday.aspx/
+  - /2007/11/09/NewBooksArrivedToday.aspx/
 published: true
 comments: true
 show_on_front: true

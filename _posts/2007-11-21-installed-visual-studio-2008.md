@@ -2,9 +2,14 @@
 layout: post
 title: "Installed Visual Studio 2008"
 date: 2007-11-21T12:32:17.760000-08:00
-tags: [".NET 3.5", "Visual Studio"]
+tags: ["Visual Studio", ".NET 3.5"]
 author: "adminKris"
 guid: "7ffa249b-c368-4b21-bd6e-a8320187f21b"
+redirect_from:
+  - /PermaLink,guid,7ffa249b-c368-4b21-bd6e-a8320187f21b.aspx/
+  - /CommentView,guid,7ffa249b-c368-4b21-bd6e-a8320187f21b.aspx/
+  - /InstalledVisualStudio2008.aspx/
+  - /2007/11/21/InstalledVisualStudio2008.aspx/
 published: true
 comments: true
 show_on_front: true

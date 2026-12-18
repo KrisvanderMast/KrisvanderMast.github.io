@@ -2,9 +2,14 @@
 layout: post
 title: "Cool HTML5 slide deck about Coffeescript"
 date: 2011-09-09T16:58:55.196947-04:00
-tags: ["CoffeeScript", "HTML5", "Visual Studio 2010"]
+tags: ["Visual Studio 2010", "HTML5", "CoffeeScript"]
 author: "adminKris"
 guid: "5057ca1e-2dce-4068-b6e8-666bef92b573"
+redirect_from:
+  - /PermaLink,guid,5057ca1e-2dce-4068-b6e8-666bef92b573.aspx/
+  - /CommentView,guid,5057ca1e-2dce-4068-b6e8-666bef92b573.aspx/
+  - /CoolHTML5SlideDeckAboutCoffeescript.aspx/
+  - /2011/09/09/CoolHTML5SlideDeckAboutCoffeescript.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2010-09-28T18:45:00-04:00
 tags: ["Remix"]
 author: "adminKris"
 guid: "9b022a20-a560-4f1e-b084-84345e988162"
+redirect_from:
+  - /PermaLink,guid,9b022a20-a560-4f1e-b084-84345e988162.aspx/
+  - /CommentView,guid,9b022a20-a560-4f1e-b084-84345e988162.aspx/
+  - /Remix10AtBelgium.aspx/
+  - /2010/09/28/Remix10AtBelgium.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "Jump around!"
 date: 2007-05-20T05:44:25.243000-07:00
-tags: ["Jumpstyle", "Personal", "Music"]
+tags: ["Personal", "Music", "Jumpstyle"]
 author: "adminKris"
 guid: "0e746dca-556f-49c1-ad32-56fe5dbbbfc9"
+redirect_from:
+  - /PermaLink,guid,0e746dca-556f-49c1-ad32-56fe5dbbbfc9.aspx/
+  - /CommentView,guid,0e746dca-556f-49c1-ad32-56fe5dbbbfc9.aspx/
+  - /JumpAround.aspx/
+  - /2007/05/20/JumpAround.aspx/
 published: true
 comments: true
 show_on_front: true

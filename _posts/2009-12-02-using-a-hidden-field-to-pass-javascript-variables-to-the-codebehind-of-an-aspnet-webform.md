@@ -2,9 +2,14 @@
 layout: post
 title: "Using a hidden field to pass javascript variables to the codebehind of an ASP.NET webform"
 date: 2009-12-02T12:46:59.335375-08:00
-tags: ["ASP.NET", "CDN", "jQuery"]
+tags: ["ASP.NET", "jQuery", "CDN"]
 author: "adminKris"
 guid: "8e372fa8-2fcd-4fd1-999d-137a02e40cbc"
+redirect_from:
+  - /PermaLink,guid,8e372fa8-2fcd-4fd1-999d-137a02e40cbc.aspx/
+  - /CommentView,guid,8e372fa8-2fcd-4fd1-999d-137a02e40cbc.aspx/
+  - /UsingAHiddenFieldToPassJavascriptVariablesToTheCodebehindOfAnASPNETWebform.aspx/
+  - /2009/12/02/UsingAHiddenFieldToPassJavascriptVariablesToTheCodebehindOfAnASPNETWebform.aspx/
 published: true
 comments: true
 show_on_front: true

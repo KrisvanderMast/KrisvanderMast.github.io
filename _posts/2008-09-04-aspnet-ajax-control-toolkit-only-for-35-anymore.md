@@ -2,9 +2,14 @@
 layout: post
 title: "ASP.NET AJAX Control Toolkit only for 3.5 anymore?"
 date: 2008-09-04T05:51:08.166125-07:00
-tags: [".NET 2.0", "AJAX Control Toolkit", "CodePlex"]
+tags: [".NET 2.0", "CodePlex", "AJAX Control Toolkit"]
 author: "adminKris"
 guid: "e42843c3-855d-4f04-8ca6-df29914859cb"
+redirect_from:
+  - /PermaLink,guid,e42843c3-855d-4f04-8ca6-df29914859cb.aspx/
+  - /CommentView,guid,e42843c3-855d-4f04-8ca6-df29914859cb.aspx/
+  - /ASPNETAJAXControlToolkitOnlyFor35Anymore.aspx/
+  - /2008/09/04/ASPNETAJAXControlToolkitOnlyFor35Anymore.aspx/
 published: true
 comments: true
 show_on_front: true

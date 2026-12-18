@@ -5,6 +5,11 @@ date: 2012-11-02T14:09:01.972737-04:00
 tags: ["Orchard"]
 author: "adminKris"
 guid: "9fe55440-5f4b-48f3-858c-44024c62ff55"
+redirect_from:
+  - /PermaLink,guid,9fe55440-5f4b-48f3-858c-44024c62ff55.aspx/
+  - /CommentView,guid,9fe55440-5f4b-48f3-858c-44024c62ff55.aspx/
+  - /OrchardCMSVideosOfOrchardHarvestAreOnline.aspx/
+  - /2012/11/02/OrchardCMSVideosOfOrchardHarvestAreOnline.aspx/
 published: true
 comments: true
 show_on_front: true

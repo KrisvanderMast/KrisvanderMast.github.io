@@ -2,9 +2,14 @@
 layout: post
 title: "How to setup Orchard CMS on Windows Azure Web Sites with a Windows Azure SQL Database"
 date: 2012-07-05T07:35:15.320292-04:00
-tags: ["Orchard", "WindowsAzure", "WindowsAzureSQLDatabase", "WindowsAzureWebSites"]
+tags: ["Azure", "Windows Azure", "Windows Azure Web Sites", "Orchard", "WindowsAzureSQLDatabase"]
 author: "adminKris"
 guid: "aaee7d20-cf9e-48cb-967a-7326c198f247"
+redirect_from:
+  - /PermaLink,guid,aaee7d20-cf9e-48cb-967a-7326c198f247.aspx/
+  - /CommentView,guid,aaee7d20-cf9e-48cb-967a-7326c198f247.aspx/
+  - /HowToSetupOrchardCMSOnWindowsAzureWebSitesWithAWindowsAzureSQLDatabase.aspx/
+  - /2012/07/05/HowToSetupOrchardCMSOnWindowsAzureWebSitesWithAWindowsAzureSQLDatabase.aspx/
 published: true
 comments: true
 show_on_front: true

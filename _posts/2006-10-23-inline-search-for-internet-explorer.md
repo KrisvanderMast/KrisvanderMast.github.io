@@ -2,9 +2,14 @@
 layout: post
 title: "Inline Search for Internet Explorer"
 date: 2006-10-23T01:40:02.669500-07:00
-tags: ["IE", "Tools"]
+tags: ["Tools", "IE"]
 author: "adminKris"
 guid: "5e5ba1a1-4780-4888-ae68-229964fd3165"
+redirect_from:
+  - /PermaLink,guid,5e5ba1a1-4780-4888-ae68-229964fd3165.aspx/
+  - /CommentView,guid,5e5ba1a1-4780-4888-ae68-229964fd3165.aspx/
+  - /InlineSearchForInternetExplorer.aspx/
+  - /2006/10/23/InlineSearchForInternetExplorer.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2016-04-01T15:38:59.178104-04:00
 tags: ["MVP"]
 author: "adminKris"
 guid: "b1391cd3-89db-4742-bb53-057d7311c6bc"
+redirect_from:
+  - /PermaLink,guid,b1391cd3-89db-4742-bb53-057d7311c6bc.aspx/
+  - /CommentView,guid,b1391cd3-89db-4742-bb53-057d7311c6bc.aspx/
+  - /IGotRenewedAsAnMVP2016.aspx/
+  - /2016/04/01/IGotRenewedAsAnMVP2016.aspx/
 published: true
 comments: true
 show_on_front: true

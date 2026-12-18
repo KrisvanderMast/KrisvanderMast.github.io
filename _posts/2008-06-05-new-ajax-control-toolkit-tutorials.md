@@ -5,6 +5,11 @@ date: 2008-06-05T00:48:59.312500-07:00
 tags: ["Tutorial", "AJAX Control Toolkit"]
 author: "adminKris"
 guid: "4bbdc199-fd35-43a3-89db-1f4f073addbc"
+redirect_from:
+  - /PermaLink,guid,4bbdc199-fd35-43a3-89db-1f4f073addbc.aspx/
+  - /CommentView,guid,4bbdc199-fd35-43a3-89db-1f4f073addbc.aspx/
+  - /NewAJAXControlToolkitTutorials.aspx/
+  - /2008/06/05/NewAJAXControlToolkitTutorials.aspx/
 published: true
 comments: true
 show_on_front: true

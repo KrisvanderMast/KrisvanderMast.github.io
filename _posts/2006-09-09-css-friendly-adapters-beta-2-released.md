@@ -2,9 +2,14 @@
 layout: post
 title: "CSS Friendly Adapters Beta 2 released"
 date: 2006-09-09T08:10:00.031000-07:00
-tags: ["Links", "ASP.NET", "ASP.NET|CSSAdapters"]
+tags: ["ASP.NET", "ASP.NET|CSSAdapters", "Links"]
 author: "adminKris"
 guid: "f6ed8406-65cd-42bd-aa38-8830c40a324e"
+redirect_from:
+  - /PermaLink,guid,f6ed8406-65cd-42bd-aa38-8830c40a324e.aspx/
+  - /CommentView,guid,f6ed8406-65cd-42bd-aa38-8830c40a324e.aspx/
+  - /CSSFriendlyAdaptersBeta2Released.aspx/
+  - /2006/09/09/CSSFriendlyAdaptersBeta2Released.aspx/
 published: true
 comments: true
 show_on_front: true

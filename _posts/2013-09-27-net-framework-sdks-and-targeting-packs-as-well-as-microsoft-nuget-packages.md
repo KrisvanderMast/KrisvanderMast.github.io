@@ -5,6 +5,11 @@ date: 2013-09-27T08:11:23.287173-04:00
 tags: ["MSDN", "Nuget", "SDK"]
 author: "adminKris"
 guid: "571036b1-6536-463c-b541-b9c971211e6e"
+redirect_from:
+  - /PermaLink,guid,571036b1-6536-463c-b541-b9c971211e6e.aspx/
+  - /CommentView,guid,571036b1-6536-463c-b541-b9c971211e6e.aspx/
+  - /NETFrameworkSDKsAndTargetingPacksAsWellAsMicrosoftNugetPackages.aspx/
+  - /2013/09/27/NETFrameworkSDKsAndTargetingPacksAsWellAsMicrosoftNugetPackages.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2007-08-31T08:30:29.967250-07:00
 tags: []
 author: "adminKris"
 guid: "4ef6833e-4413-4758-bee9-f2f8addcbe13"
+redirect_from:
+  - /PermaLink,guid,4ef6833e-4413-4758-bee9-f2f8addcbe13.aspx/
+  - /CommentView,guid,4ef6833e-4413-4758-bee9-f2f8addcbe13.aspx/
+  - /SilverlightPresentationOnSeptember20th.aspx/
+  - /2007/08/31/SilverlightPresentationOnSeptember20th.aspx/
 published: true
 comments: true
 show_on_front: true

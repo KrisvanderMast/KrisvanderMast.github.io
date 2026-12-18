@@ -2,9 +2,14 @@
 layout: post
 title: "Free online ASP.NET MVC 4 training by Microsoft Virtual Academy"
 date: 2013-09-16T03:13:55.113730-04:00
-tags: ["ASP.NET MVC", "Microsoft", "Microsoft Virtual Academy"]
+tags: ["Microsoft", "Microsoft Virtual Academy", "ASP.NET MVC"]
 author: "adminKris"
 guid: "a977575d-1fa2-49d3-a4cd-97c3691fce7d"
+redirect_from:
+  - /PermaLink,guid,a977575d-1fa2-49d3-a4cd-97c3691fce7d.aspx/
+  - /CommentView,guid,a977575d-1fa2-49d3-a4cd-97c3691fce7d.aspx/
+  - /FreeOnlineASPNETMVC4TrainingByMicrosoftVirtualAcademy.aspx/
+  - /2013/09/16/FreeOnlineASPNETMVC4TrainingByMicrosoftVirtualAcademy.aspx/
 published: true
 comments: true
 show_on_front: true

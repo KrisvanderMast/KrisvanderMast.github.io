@@ -5,6 +5,11 @@ date: 2007-04-17T11:12:48.508000-07:00
 tags: ["Hardware"]
 author: "adminKris"
 guid: "27943f58-a426-45de-95f5-4d76bda4316d"
+redirect_from:
+  - /PermaLink,guid,27943f58-a426-45de-95f5-4d76bda4316d.aspx/
+  - /CommentView,guid,27943f58-a426-45de-95f5-4d76bda4316d.aspx/
+  - /IBoughtALogitechAlto.aspx/
+  - /2007/04/17/IBoughtALogitechAlto.aspx/
 published: true
 comments: true
 show_on_front: true

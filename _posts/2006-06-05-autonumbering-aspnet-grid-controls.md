@@ -5,6 +5,11 @@ date: 2006-06-05T07:27:28.180000-07:00
 tags: ["ASP.NET", "ASP.NET|Grid controls", "Tutorial"]
 author: "adminKris"
 guid: "62b400cf-78f7-40f0-8399-83e21e2a5b23"
+redirect_from:
+  - /PermaLink,guid,62b400cf-78f7-40f0-8399-83e21e2a5b23.aspx/
+  - /CommentView,guid,62b400cf-78f7-40f0-8399-83e21e2a5b23.aspx/
+  - /AutonumberingASPNETGridControls.aspx/
+  - /2006/06/05/AutonumberingASPNETGridControls.aspx/
 published: true
 comments: true
 show_on_front: true
@@ -105,3 +110,28 @@ Grz, Kris.
 (1): I tested it upon the GridView, DataGrid, DataList and Repeater controls.
 
 [![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/AutonumberingASPNETGridControls.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/AutonumberingASPNETGridControls.aspx)
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (2)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://www.soetamrizky.net" rel="nofollow ugc noopener">Soetam Rizky</a></strong> &middot; <time>June 29, 2006</time></p>
+<p>Great, simple but ( once again ) great example for a newbie like me.<br>
+thx.</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.krisvandermast.com/" rel="nofollow ugc noopener">Kris van der Mast</a></strong> &middot; <time>June 30, 2006</time></p>
+<p>Yep, that's what I'm doing it for. Glad you liked the article.<br>
+<br>
+Grz, Kris.</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

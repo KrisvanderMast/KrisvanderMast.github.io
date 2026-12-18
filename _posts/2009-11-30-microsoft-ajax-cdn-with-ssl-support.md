@@ -2,9 +2,14 @@
 layout: post
 title: "Microsoft Ajax CDN with SSL support"
 date: 2009-11-30T01:01:06.912831-08:00
-tags: ["Ajax", "CDN", "Library", "Links", "Microsoft Ajax", "SSL"]
+tags: ["Links", "Ajax", "CDN", "Library", "Microsoft Ajax", "SSL"]
 author: "adminKris"
 guid: "71b7a34c-10ef-49ef-8226-4636203c8f4b"
+redirect_from:
+  - /PermaLink,guid,71b7a34c-10ef-49ef-8226-4636203c8f4b.aspx/
+  - /CommentView,guid,71b7a34c-10ef-49ef-8226-4636203c8f4b.aspx/
+  - /MicrosoftAjaxCDNWithSSLSupport.aspx/
+  - /2009/11/30/MicrosoftAjaxCDNWithSSLSupport.aspx/
 published: true
 comments: true
 show_on_front: true

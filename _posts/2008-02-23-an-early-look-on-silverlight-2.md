@@ -5,6 +5,11 @@ date: 2008-02-23T01:04:59.729000-08:00
 tags: ["Links", "Silverlight"]
 author: "adminKris"
 guid: "595eccd9-d6af-42e4-b74b-3149b0bd87ee"
+redirect_from:
+  - /PermaLink,guid,595eccd9-d6af-42e4-b74b-3149b0bd87ee.aspx/
+  - /CommentView,guid,595eccd9-d6af-42e4-b74b-3149b0bd87ee.aspx/
+  - /AnEarlyLookOnSilverlight2.aspx/
+  - /2008/02/23/AnEarlyLookOnSilverlight2.aspx/
 published: true
 comments: true
 show_on_front: true

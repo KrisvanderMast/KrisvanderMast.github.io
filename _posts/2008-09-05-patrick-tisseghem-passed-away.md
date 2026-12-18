@@ -5,6 +5,11 @@ date: 2008-09-05T05:02:13.416125-07:00
 tags: ["Friends"]
 author: "adminKris"
 guid: "3d098dd2-5ffd-47c8-bfa6-d9a1f9d9f311"
+redirect_from:
+  - /PermaLink,guid,3d098dd2-5ffd-47c8-bfa6-d9a1f9d9f311.aspx/
+  - /CommentView,guid,3d098dd2-5ffd-47c8-bfa6-d9a1f9d9f311.aspx/
+  - /PatrickTisseghemPassedAway.aspx/
+  - /2008/09/05/PatrickTisseghemPassedAway.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -2,9 +2,14 @@
 layout: post
 title: "Moving to Visual Studio 2010 eBook"
 date: 2010-04-13T04:52:12.317835-04:00
-tags: ["Books", "Free", "Visual Studio"]
+tags: ["Visual Studio", "Books", "Free"]
 author: "adminKris"
 guid: "9e36e215-e443-442d-8427-6140ba274408"
+redirect_from:
+  - /PermaLink,guid,9e36e215-e443-442d-8427-6140ba274408.aspx/
+  - /CommentView,guid,9e36e215-e443-442d-8427-6140ba274408.aspx/
+  - /MovingToVisualStudio2010EBook.aspx/
+  - /2010/04/13/MovingToVisualStudio2010EBook.aspx/
 published: true
 comments: true
 show_on_front: true

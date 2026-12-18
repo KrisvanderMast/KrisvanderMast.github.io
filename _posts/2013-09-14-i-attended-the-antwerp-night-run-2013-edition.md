@@ -5,6 +5,11 @@ date: 2013-09-14T16:13:22.465296-04:00
 tags: ["Personal", "Running"]
 author: "adminKris"
 guid: "94bf380a-6200-484e-abc9-42282edbfa3a"
+redirect_from:
+  - /PermaLink,guid,94bf380a-6200-484e-abc9-42282edbfa3a.aspx/
+  - /CommentView,guid,94bf380a-6200-484e-abc9-42282edbfa3a.aspx/
+  - /IAttendedTheAntwerpNightRun2013Edition.aspx/
+  - /2013/09/14/IAttendedTheAntwerpNightRun2013Edition.aspx/
 published: true
 comments: true
 show_on_front: true

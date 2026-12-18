@@ -5,6 +5,11 @@ date: 2007-05-26T02:19:59.039875-07:00
 tags: ["PopFly"]
 author: "adminKris"
 guid: "8ee5943f-a438-4b6e-afa7-2ecfe0452104"
+redirect_from:
+  - /PermaLink,guid,8ee5943f-a438-4b6e-afa7-2ecfe0452104.aspx/
+  - /CommentView,guid,8ee5943f-a438-4b6e-afa7-2ecfe0452104.aspx/
+  - /PopFlyInvitation.aspx/
+  - /2007/05/26/PopFlyInvitation.aspx/
 published: true
 comments: true
 show_on_front: true

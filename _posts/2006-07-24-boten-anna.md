@@ -5,6 +5,11 @@ date: 2006-07-24T09:59:58.390625-07:00
 tags: ["Personal"]
 author: "adminKris"
 guid: "624bfeb4-df2c-47ea-9744-a487fedf0a86"
+redirect_from:
+  - /PermaLink,guid,624bfeb4-df2c-47ea-9744-a487fedf0a86.aspx/
+  - /CommentView,guid,624bfeb4-df2c-47ea-9744-a487fedf0a86.aspx/
+  - /BotenAnna.aspx/
+  - /2006/07/24/BotenAnna.aspx/
 published: true
 comments: true
 show_on_front: true

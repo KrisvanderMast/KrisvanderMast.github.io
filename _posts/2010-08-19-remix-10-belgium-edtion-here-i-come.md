@@ -2,9 +2,14 @@
 layout: post
 title: "Remix 10 Belgium edtion here I come"
 date: 2010-08-19T14:00:06.186630-04:00
-tags: ["Belgium", "Microsoft", "Remix"]
+tags: ["Microsoft", "Belgium", "Remix"]
 author: "adminKris"
 guid: "71813dfe-2f02-4c41-91e6-de9d7deb20ca"
+redirect_from:
+  - /PermaLink,guid,71813dfe-2f02-4c41-91e6-de9d7deb20ca.aspx/
+  - /CommentView,guid,71813dfe-2f02-4c41-91e6-de9d7deb20ca.aspx/
+  - /Remix10BelgiumEdtionHereICome.aspx/
+  - /2010/08/19/Remix10BelgiumEdtionHereICome.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2011-11-29T12:40:00-05:00
 tags: ["Books", "Entity Framework"]
 author: "adminKris"
 guid: "1cf30112-b774-4061-9fc5-9981019849fa"
+redirect_from:
+  - /PermaLink,guid,1cf30112-b774-4061-9fc5-9981019849fa.aspx/
+  - /CommentView,guid,1cf30112-b774-4061-9fc5-9981019849fa.aspx/
+  - /MyBookAboutEntityFrameworkCodeFirstHasArrived.aspx/
+  - /2011/11/29/MyBookAboutEntityFrameworkCodeFirstHasArrived.aspx/
 published: true
 comments: true
 show_on_front: true

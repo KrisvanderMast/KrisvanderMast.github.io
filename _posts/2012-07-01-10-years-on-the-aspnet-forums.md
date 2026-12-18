@@ -5,6 +5,11 @@ date: 2012-07-01T14:50:05.944811-04:00
 tags: ["ASP.NET", "Community", "Forums"]
 author: "adminKris"
 guid: "ddf48584-09ce-461e-81c8-bc51f9c23c40"
+redirect_from:
+  - /PermaLink,guid,ddf48584-09ce-461e-81c8-bc51f9c23c40.aspx/
+  - /CommentView,guid,ddf48584-09ce-461e-81c8-bc51f9c23c40.aspx/
+  - /10YearsOnTheASPNETForums.aspx/
+  - /2012/07/01/10YearsOnTheASPNETForums.aspx/
 published: true
 comments: true
 show_on_front: true

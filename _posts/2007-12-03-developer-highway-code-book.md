@@ -2,9 +2,14 @@
 layout: post
 title: "Developer Highway Code book"
 date: 2007-12-03T04:03:54.775596-08:00
-tags: ["MSDN", "PnP", "Security"]
+tags: ["MSDN", "Security", "PnP"]
 author: "adminKris"
 guid: "930311c8-7017-480e-98e7-3d57d1239a6f"
+redirect_from:
+  - /PermaLink,guid,930311c8-7017-480e-98e7-3d57d1239a6f.aspx/
+  - /CommentView,guid,930311c8-7017-480e-98e7-3d57d1239a6f.aspx/
+  - /DeveloperHighwayCodeBook.aspx/
+  - /2007/12/03/DeveloperHighwayCodeBook.aspx/
 published: true
 comments: true
 show_on_front: true

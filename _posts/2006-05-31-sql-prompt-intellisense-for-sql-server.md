@@ -5,6 +5,11 @@ date: 2006-05-31T12:04:51.453000-07:00
 tags: ["Tools"]
 author: "adminKris"
 guid: "2ee67a96-12ee-4f2d-b467-0d1f815c456f"
+redirect_from:
+  - /PermaLink,guid,2ee67a96-12ee-4f2d-b467-0d1f815c456f.aspx/
+  - /CommentView,guid,2ee67a96-12ee-4f2d-b467-0d1f815c456f.aspx/
+  - /SQLPromptIntellisenseForSQLServer.aspx/
+  - /2006/05/31/SQLPromptIntellisenseForSQLServer.aspx/
 published: true
 comments: true
 show_on_front: true

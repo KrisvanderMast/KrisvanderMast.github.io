@@ -5,6 +5,11 @@ date: 2015-09-20T01:32:04.154457-04:00
 tags: ["Presentation", "Speaker"]
 author: "adminKris"
 guid: "427af447-ff27-4bbf-9b6f-8cf3dd57776c"
+redirect_from:
+  - /PermaLink,guid,427af447-ff27-4bbf-9b6f-8cf3dd57776c.aspx/
+  - /CommentView,guid,427af447-ff27-4bbf-9b6f-8cf3dd57776c.aspx/
+  - /IWillBeTalkingAboutGulpAtWebNextConf2015NextWeekInMilanItaly.aspx/
+  - /2015/09/20/IWillBeTalkingAboutGulpAtWebNextConf2015NextWeekInMilanItaly.aspx/
 published: true
 comments: true
 show_on_front: true

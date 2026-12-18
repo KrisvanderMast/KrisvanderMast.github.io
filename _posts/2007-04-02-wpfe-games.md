@@ -5,6 +5,11 @@ date: 2007-04-02T10:39:43.539000-07:00
 tags: ["WPF/e"]
 author: "adminKris"
 guid: "cc8d4245-3b37-454e-9765-f8c881b70de7"
+redirect_from:
+  - /PermaLink,guid,cc8d4245-3b37-454e-9765-f8c881b70de7.aspx/
+  - /CommentView,guid,cc8d4245-3b37-454e-9765-f8c881b70de7.aspx/
+  - /WPFeGames.aspx/
+  - /2007/04/02/WPFeGames.aspx/
 published: true
 comments: true
 show_on_front: true

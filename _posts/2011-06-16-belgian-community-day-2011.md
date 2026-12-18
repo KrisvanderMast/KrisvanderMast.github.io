@@ -5,6 +5,11 @@ date: 2011-06-16T05:01:05.863943-04:00
 tags: ["Community", "Community Day", "Speaker"]
 author: "adminKris"
 guid: "56ef4436-9c63-4bb1-9bcd-43bdcd12eac1"
+redirect_from:
+  - /PermaLink,guid,56ef4436-9c63-4bb1-9bcd-43bdcd12eac1.aspx/
+  - /CommentView,guid,56ef4436-9c63-4bb1-9bcd-43bdcd12eac1.aspx/
+  - /BelgianCommunityDay2011.aspx/
+  - /2011/06/16/BelgianCommunityDay2011.aspx/
 published: true
 comments: true
 show_on_front: true

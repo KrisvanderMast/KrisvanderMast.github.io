@@ -5,6 +5,11 @@ date: 2006-05-29T12:25:24.515000-07:00
 tags: ["SQL Server"]
 author: "adminKris"
 guid: "34778781-d68e-49fe-8b64-52e2ae2f94ac"
+redirect_from:
+  - /PermaLink,guid,34778781-d68e-49fe-8b64-52e2ae2f94ac.aspx/
+  - /CommentView,guid,34778781-d68e-49fe-8b64-52e2ae2f94ac.aspx/
+  - /AttachingAMdfFileWhenYouDontHaveTheLdfFileAvailable.aspx/
+  - /2006/05/29/AttachingAMdfFileWhenYouDontHaveTheLdfFileAvailable.aspx/
 published: true
 comments: true
 show_on_front: true

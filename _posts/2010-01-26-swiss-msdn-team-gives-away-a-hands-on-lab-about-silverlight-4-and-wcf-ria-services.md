@@ -2,9 +2,14 @@
 layout: post
 title: "Swiss MSDN team gives away a hands-on lab about Silverlight 4 and WCF RIA Services"
 date: 2010-01-26T23:33:33.697500-08:00
-tags: ["Entity Framework", "Hands-on labs", "MSDN", "Silverlight", "Visual Studio", "WCF RIA Services"]
+tags: ["Visual Studio", "MSDN", "Silverlight", "Hands-on labs", "Entity Framework", "WCF RIA Services"]
 author: "adminKris"
 guid: "e0614b27-d854-499b-892a-1b9935fb5db3"
+redirect_from:
+  - /PermaLink,guid,e0614b27-d854-499b-892a-1b9935fb5db3.aspx/
+  - /CommentView,guid,e0614b27-d854-499b-892a-1b9935fb5db3.aspx/
+  - /SwissMSDNTeamGivesAwayAHandsonLabAboutSilverlight4AndWCFRIAServices.aspx/
+  - /2010/01/26/SwissMSDNTeamGivesAwayAHandsonLabAboutSilverlight4AndWCFRIAServices.aspx/
 published: true
 comments: true
 show_on_front: true

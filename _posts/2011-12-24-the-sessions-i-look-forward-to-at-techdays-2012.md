@@ -5,6 +5,11 @@ date: 2011-12-24T17:01:05.255470-05:00
 tags: ["Microsoft", "Techdays"]
 author: "adminKris"
 guid: "00d69b40-c41e-4152-b9db-9fcffe6d3ab8"
+redirect_from:
+  - /PermaLink,guid,00d69b40-c41e-4152-b9db-9fcffe6d3ab8.aspx/
+  - /CommentView,guid,00d69b40-c41e-4152-b9db-9fcffe6d3ab8.aspx/
+  - /TheSessionsILookForwardToAtTechdays2012.aspx/
+  - /2011/12/24/TheSessionsILookForwardToAtTechdays2012.aspx/
 published: true
 comments: true
 show_on_front: true

@@ -5,6 +5,11 @@ date: 2007-11-01T11:41:35.701375-07:00
 tags: ["MSDN", "Silverlight"]
 author: "adminKris"
 guid: "45a1d369-3722-4e16-bfaf-3d4451f9fb65"
+redirect_from:
+  - /PermaLink,guid,45a1d369-3722-4e16-bfaf-3d4451f9fb65.aspx/
+  - /CommentView,guid,45a1d369-3722-4e16-bfaf-3d4451f9fb65.aspx/
+  - /SilverlightMSDNEvent.aspx/
+  - /2007/11/01/SilverlightMSDNEvent.aspx/
 published: true
 comments: true
 show_on_front: true
