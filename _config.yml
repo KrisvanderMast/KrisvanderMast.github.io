@@ -18,7 +18,12 @@ teaser                   : # filename of teaser fallback teaser image placed in 
 # breadcrumbs            : false # true, false (default)
 words_per_minute         : 200
 comments:
-  provider               : false # Disqus (shortname krisvandermast) removed after its comments were archived into the posts; giscus is the suggested replacement (see _maintenance/site-report.md)
+  provider               : false # Set to "giscus" once the giscus values below are filled in (see _maintenance/todo.md). Disqus was removed after its comments were archived into the posts.
+  giscus:
+    repo                 : "KrisvanderMast/KrisvanderMast.github.io"
+    repo_id              : # from https://giscus.app (after enabling Discussions + installing the giscus app)
+    category             : "Announcements"
+    category_id          : # from https://giscus.app
   disqus:
     shortname            : "krisvandermast"
   discourse:
@@ -105,7 +110,7 @@ include:
   - favicon.ico
 exclude:
   - vendor
-  - [vendor]
+  - _maintenance
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -163,7 +168,7 @@ timezone: Europe/Brussels # http://en.wikipedia.org/wiki/List_of_tz_database_tim
 
 
 # Plugins
-gems:
+plugins:
   - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist

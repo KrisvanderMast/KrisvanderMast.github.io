@@ -58,6 +58,12 @@
   "final": "https://angularjs.org/",
   "ssl_verify_failed": true
  },
+ "http://any-expression.com/": {
+  "status": "ok",
+  "code": 200,
+  "final": "https://any-expression.com/",
+  "ssl_verify_failed": true
+ },
  "http://apps.microsoft.com/windows/en-US/app/sample-browser/6fd83c79-a2fc-4887-9284-535681eb3993": {
   "status": "ok",
   "code": 200,
@@ -93,6 +99,11 @@
   "code": 200,
   "final": "https://dotnet.microsoft.com/en-us/apps/aspnet?tabid=63&id=100",
   "ssl_verify_failed": true
+ },
+ "http://aspadvice.com/blogs/garbin": {
+  "status": "ok",
+  "code": 200,
+  "final": null
  },
  "http://aspadvice.com/blogs/garbin/archive/2007/12/10/sliderextender-layout-and-custom-appearance.aspx": {
   "status": "ok",
@@ -172,10 +183,37 @@
   "code": 200,
   "final": null
  },
+ "http://besind.iespana.es/estradiol/estrogen-levels.html": {
+  "status": "dns",
+  "code": null,
+  "final": null
+ },
+ "http://bhaidar.net": {
+  "status": "ok",
+  "code": 200,
+  "final": "https://bhaidar.net/",
+  "ssl_verify_failed": true
+ },
  "http://blog.coolz0r.com/2006/10/01/kick-ass-mini-site-for-audi-r8/": {
   "status": "dns",
   "code": null,
   "final": null
+ },
+ "http://blog.joggee.com": {
+  "status": "ok",
+  "code": 200,
+  "final": "http://blog.joggee.com/"
+ },
+ "http://blog.josh420.com": {
+  "status": "dns",
+  "code": null,
+  "final": null
+ },
+ "http://blog.maartenballiauw.be": {
+  "status": "ok",
+  "code": 200,
+  "final": "https://blog.maartenballiauw.be/",
+  "ssl_verify_failed": true
  },
  "http://blog.maartenballiauw.be/": {
   "status": "ok",
@@ -185,6 +223,16 @@
  },
  "http://blog.ntotten.com/2012/09/06/hacking-node-js-on-webmatrix-2/": {
   "status": "timeout",
+  "code": null,
+  "final": null
+ },
+ "http://blogs.bartdesmet.net/bart": {
+  "status": "not-found",
+  "code": 404,
+  "final": null
+ },
+ "http://blogs.innerworkings.com/brian-finnerty": {
+  "status": "dns",
   "code": null,
   "final": null
  },
@@ -314,6 +362,12 @@
   "final": "https://learn.microsoft.com/en-us/archive/blogs/katriend/",
   "ssl_verify_failed": true
  },
+ "http://blogs.msdn.com/keiths/archive/2006/09/11/749773.aspx": {
+  "status": "not-found",
+  "code": 404,
+  "final": "https://learn.microsoft.com/en-us/archive/blogs/keiths/",
+  "ssl_verify_failed": true
+ },
  "http://blogs.msdn.com/petel/archive/2006/07/07/659382.aspx": {
   "status": "ok",
   "code": 200,
@@ -414,8 +468,8 @@
   "ssl_verify_failed": true
  },
  "http://bradwilson.typepad.com/": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 403,
   "final": "https://www.networksolutions.com/typepad?siteID=100&channelID=P99C100S653N0B5A1D0E0000V111",
   "ssl_verify_failed": true
  },
@@ -666,14 +720,14 @@
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/Build/2014/3-632": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows/",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/Build/2014/3-633": {
-  "status": "blocked",
-  "code": 429,
+  "status": "ok",
+  "code": 200,
   "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
@@ -684,39 +738,39 @@
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/Build/2014/3-641": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows/",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/Build/2014/3-644": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows/",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/Build/2014/4-556": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/en-us/events/build/2014/4-556",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/Build/2014/9-008": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows/",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/Build/2014/9-012": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows/",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/Build/2014/9-016": {
   "status": "blocked",
   "code": 429,
-  "final": "https://learn.microsoft.com/shows/",
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/Build/2014/9-019": {
@@ -728,7 +782,7 @@
  "http://channel9.msdn.com/Events/Build/2014/9-020": {
   "status": "blocked",
   "code": 429,
-  "final": "https://learn.microsoft.com/shows/",
+  "final": "https://learn.microsoft.com/en-us/events/build/2014/9-020",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/Build/2014/9-023": {
@@ -750,8 +804,8 @@
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechDays/TechDays-2011-Belgium/KEY01": {
-  "status": "blocked",
-  "code": 429,
+  "status": "ok",
+  "code": 200,
   "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
@@ -762,69 +816,69 @@
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechDays/TechDays-2011-Belgium/TD017": {
-  "status": "blocked",
-  "code": 429,
+  "status": "ok",
+  "code": 200,
   "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechDays/TechDays-2011-Belgium/TD024": {
-  "status": "blocked",
-  "code": 429,
+  "status": "ok",
+  "code": 200,
   "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechDays/TechDays-2011-Belgium/TD038": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/en-us/events/techdays/techdays-2011-belgium/td038",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR201": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/en-us/events/teched/northamerica/2012/azr201",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR202": {
   "status": "blocked",
   "code": 429,
-  "final": "https://learn.microsoft.com/en-us/events/teched/northamerica/2012/azr202",
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR203": {
-  "status": "blocked",
-  "code": 429,
+  "status": "ok",
+  "code": 200,
   "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR204": {
   "status": "blocked",
   "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr204",
+  "final": "https://learn.microsoft.com/en-us/events/teched/northamerica/2012/azr204",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR205": {
   "status": "blocked",
   "code": 429,
-  "final": "https://learn.microsoft.com/en-us/events/teched/northamerica/2012/azr205",
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR206": {
   "status": "blocked",
   "code": 429,
-  "final": "https://learn.microsoft.com/en-us/events/teched/northamerica/2012/azr206",
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR207": {
   "status": "blocked",
   "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr207",
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR208": {
   "status": "blocked",
   "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr208",
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR209": {
@@ -836,7 +890,7 @@
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR210": {
   "status": "blocked",
   "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr210",
+  "final": "https://learn.microsoft.com/en-us/events/teched/northamerica/2012/azr210",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR211": {
@@ -876,9 +930,9 @@
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR306": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr306",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR307": {
@@ -888,333 +942,333 @@
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR308": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr308",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR309": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr309",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR310": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr310",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR312": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr312",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR313": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr313",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR314": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr314",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR315": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr315",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR316": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr316",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR317": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr317",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR318": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr318",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR319": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr319",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR320": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr320",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR321": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr321",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR322": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr322",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR323": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr323",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR325": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr325",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR326": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr326",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/AZR327": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/azr327",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012/FDN05": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012/fdn05",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012?sort=status&direction=asc&t%5B0%5D=windows%2Bazure": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/teched/northamerica/2012?sort=status&direction=asc&t%5b0%5d=windows%2bazure",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Series/Building-Web-Apps-with-ASP-NET-Jump-Start/Building-Web-Apps-with-ASPNET-Jump-Start-01-Whats-New-in-ASPNET-45": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows/building-web-apps-with-asp-net-jump-start/building-web-apps-with-aspnet-jump-start-01-whats-new-in-aspnet-45",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Series/Building-Web-Apps-with-ASP-NET-Jump-Start/Building-Web-Apps-with-ASPNET-Jump-Start-02-Building-and-Deploying-Websites-with-ASPNET-MVC-4": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows/building-web-apps-with-asp-net-jump-start/building-web-apps-with-aspnet-jump-start-02-building-and-deploying-websites-with-aspnet-mvc-4",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Series/Building-Web-Apps-with-ASP-NET-Jump-Start/Building-Web-Apps-with-ASPNET-Jump-Start-03-Creating-HTML5-Applications-with-jQuery": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows/building-web-apps-with-asp-net-jump-start/building-web-apps-with-aspnet-jump-start-03-creating-html5-applications-with-jquery",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Series/Building-Web-Apps-with-ASP-NET-Jump-Start/Building-Web-Apps-with-ASPNET-Jump-Start-04-Building-a-Service-Layer-with-ASPNET-Web-API": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows/building-web-apps-with-asp-net-jump-start/building-web-apps-with-aspnet-jump-start-04-building-a-service-layer-with-aspnet-web-api",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Series/Building-Web-Apps-with-ASP-NET-Jump-Start/Building-Web-Apps-with-ASPNET-Jump-Start-05-Leveraging-Your-ASPNET-Development-Skills-to-Build-Offic": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows/building-web-apps-with-asp-net-jump-start/building-web-apps-with-aspnet-jump-start-05-leveraging-your-aspnet-development-skills-to-build-offic",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Series/Building-Web-Apps-with-ASP-NET-Jump-Start/Building-Web-Apps-with-ASPNET-Jump-Start-06-Building-and-Leveraging-Social-Services-in-ASPNET": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows/building-web-apps-with-asp-net-jump-start/building-web-apps-with-aspnet-jump-start-06-building-and-leveraging-social-services-in-aspnet",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Series/Building-Web-Apps-with-ASP-NET-Jump-Start/Building-Web-Apps-with-ASPNET-Jump-Start-07-Building-for-the-Mobile-Web": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows/building-web-apps-with-asp-net-jump-start/building-web-apps-with-aspnet-jump-start-07-building-for-the-mobile-web",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Series/Building-Web-Apps-with-ASP-NET-Jump-Start/Building-Web-Apps-with-ASPNET-Jump-Start-08-Real-time-Communication-with-SignalR": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows/building-web-apps-with-asp-net-jump-start/building-web-apps-with-aspnet-jump-start-08-real-time-communication-with-signalr",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Series/Building-Web-Apps-with-ASP-NET-Jump-Start/Building-Web-Apps-with-ASPNET-Jump-Start-09-Taking-Advantage-of-Windows-Azure-Services": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows/building-web-apps-with-asp-net-jump-start/building-web-apps-with-aspnet-jump-start-09-taking-advantage-of-windows-azure-services",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Series/Web-Camp-Belgium-2011/": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows/web-camp-belgium-2011",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/ShowPost.aspx?PostID=215282": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Showpost.aspx?postid=206237": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Showpost.aspx?postid=220870": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Showpost.aspx?postid=304490": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Showpost.aspx?postid=304497": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Showpost.aspx?postid=304506": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Showpost.aspx?postid=304513": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Showpost.aspx?postid=304514": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Showpost.aspx?postid=304524": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Showpost.aspx?postid=304530": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Showpost.aspx?postid=304610": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Shows/Web+Camps+TV/": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows/web+camps+tv",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Shows/Web+Camps+TV/Announcing-Windows-Azure-Web-Sites-Shared-Plan-CodePlex-and-GitHub": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows/web+camps+tv/announcing-windows-azure-web-sites-shared-plan-codeplex-and-github",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Shows/Web+Camps+TV/NET-Framework-45-Support-in-Windows-Azure-Web-Sites": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows/web+camps+tv/net-framework-45-support-in-windows-azure-web-sites",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Shows/Web+Camps+TV/Vishal-Joshi-Introduces-WebMatrix-3": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows/web+camps+tv/vishal-joshi-introduces-webmatrix-3",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Shows/Web+Camps+TV/Windows-Azure-Web-Sites-Internals-with-Nir-Mashkowski": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows/web+camps+tv/windows-azure-web-sites-internals-with-nir-mashkowski",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/Tags/webmatrix": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/events/windowsazure/learn": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/events/windowsazure/learn",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/learn/courses/Silverlight4/": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/playground/wpfe/Sprawl/default.html": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/posts/Charles/Scott-Guthrie-Silverlight-3-is-here/": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/posts/Glucose/Hanselminutes-on-9-ASPNET-MVC-3-and-NEW-ASPNET-Futures-with-Phil-Haack-and-Morgan-the-Intern/": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/posts/egibson/Windows-Phone-7-Jump-Start-Session-1-of-12-Introduction/": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/showpost.aspx?postid=304508": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://channel9.msdn.com/showpost.aspx?postid=308460": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/shows",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/shows/",
   "ssl_verify_failed": true
  },
  "http://charlespetzold.com/phone/index.html": {
@@ -1409,9 +1463,9 @@
   "ssl_verify_failed": true
  },
  "http://code.msdn.microsoft.com/windowsazure/MyCompany-demo-applications-eedab900": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/windowsazure/MyCompany-demo-applications-eedab900",
+  "status": "not-found",
+  "code": 404,
+  "final": "https://learn.microsoft.com/en-us/windowsazure/MyCompany-demo-applications-eedab900",
   "ssl_verify_failed": true
  },
  "http://code.visualstudio.com/": {
@@ -1484,7 +1538,18 @@
   "final": "https://blog.jquery.com/2009/01/14/jquery-1-3-released/",
   "ssl_verify_failed": true
  },
+ "http://dotnetperls.com/": {
+  "status": "ok",
+  "code": 200,
+  "final": "https://dotnetperls.com/",
+  "ssl_verify_failed": true
+ },
  "http://dotnetslackers.com/columns/ajax/MashitUpwithASPNETAJAX.aspx": {
+  "status": "ok",
+  "code": 200,
+  "final": null
+ },
+ "http://dotnetslackers.com/community/blogs/haissam/default.aspx": {
   "status": "ok",
   "code": 200,
   "final": null
@@ -1492,41 +1557,41 @@
  "http://download.microsoft.com/download/0/e/2/0e255cf3-b11f-44cb-b42c-7d55ed7b556c/csharp_3.0_language_enhancements_hands_on_lab.doc": {
   "status": "ok",
   "code": 200,
-  "final": "https://download.microsoft.com/download/0/e/2/0e255cf3-b11f-44cb-b42c-7d55ed7b556c/csharp_3.0_language_enhancements_hands_on_lab.doc"
+  "final": null
  },
  "http://download.microsoft.com/download/0/e/2/0e255cf3-b11f-44cb-b42c-7d55ed7b556c/linq_hands_on_lab.docx": {
   "status": "ok",
   "code": 200,
-  "final": "https://download.microsoft.com/download/0/e/2/0e255cf3-b11f-44cb-b42c-7d55ed7b556c/linq_hands_on_lab.docx"
+  "final": null
  },
  "http://download.microsoft.com/download/3/5/a/35a8cb9f-1349-4645-ac2a-49ba61834826/First-Look-2007-Microsoft-Office-System.pdf": {
   "status": "ok",
   "code": 200,
-  "final": "https://download.microsoft.com/download/3/5/a/35a8cb9f-1349-4645-ac2a-49ba61834826/First-Look-2007-Microsoft-Office-System.pdf"
+  "final": null
  },
  "http://download.microsoft.com/download/4/a/3/4a3c7c55-84ab-4588-84a4-f96424a7d82d/NET35_Namespaces_Poster_LORES.pdf": {
   "status": "ok",
   "code": 200,
-  "final": "https://download.microsoft.com/download/4/a/3/4a3c7c55-84ab-4588-84a4-f96424a7d82d/NET35_Namespaces_Poster_LORES.pdf"
+  "final": null
  },
  "http://download.microsoft.com/download/8/0/e/80e3f901-9bcc-4b8b-ba66-c49e24559fbc/vcs_samples_vs2008_beta2_02.exe": {
   "status": "not-found",
-  "code": 404,
-  "final": "https://download.microsoft.com/download/8/0/e/80e3f901-9bcc-4b8b-ba66-c49e24559fbc/vcs_samples_vs2008_beta2_02.exe"
+  "code": 400,
+  "final": null
  },
  "http://download.microsoft.com/download/a/9/4/a94270c7-ed16-4c72-8280-658c66315719/Windows%20Powershell%20-%20EN.zip": {
   "status": "not-found",
-  "code": 404,
-  "final": "https://download.microsoft.com/download/a/9/4/a94270c7-ed16-4c72-8280-658c66315719/Windows%20Powershell%20-%20EN.zip"
+  "code": 400,
+  "final": null
  },
  "http://download.microsoft.com/download/d/f/1/df16cc9d-83c4-45b4-8595-e759e8ff455c/Silverlight.chm": {
   "status": "not-found",
-  "code": 404,
-  "final": "https://download.microsoft.com/download/d/f/1/df16cc9d-83c4-45b4-8595-e759e8ff455c/Silverlight.chm"
+  "code": 400,
+  "final": null
  },
  "http://en.wikipedia.org/wiki/Ambiguity": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 429,
   "final": "https://en.wikipedia.org/wiki/Ambiguity",
   "ssl_verify_failed": true
  },
@@ -1537,8 +1602,8 @@
   "ssl_verify_failed": true
  },
  "http://en.wikipedia.org/wiki/Badminton": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 429,
   "final": "https://en.wikipedia.org/wiki/Badminton",
   "ssl_verify_failed": true
  },
@@ -1636,6 +1701,11 @@
   "code": null,
   "final": null
  },
+ "http://fdsafdsa": {
+  "status": "dns",
+  "code": null,
+  "final": null
+ },
  "http://feeds.feedburner.com/netslave": {
   "status": "ok",
   "code": 200,
@@ -1652,9 +1722,9 @@
   "final": "http://finnishnightmares.blogspot.com/"
  },
  "http://forums.asp.net": {
-  "status": "blocked",
-  "code": 429,
-  "final": "https://learn.microsoft.com/en-us/answers/tags/97/dotnet",
+  "status": "ok",
+  "code": 200,
+  "final": "https://learn.microsoft.com/en-us/answers/tags/828/developer-technologies",
   "ssl_verify_failed": true
  },
  "http://forums.asp.net/": {
@@ -1739,6 +1809,11 @@
   "code": null,
   "final": null
  },
+ "http://gabriel.lozano-moran.name": {
+  "status": "dns",
+  "code": null,
+  "final": null
+ },
  "http://gallery.live.com/": {
   "status": "ok",
   "code": 200,
@@ -1773,27 +1848,21 @@
   "final": "https://gizmodo.com/adobe-edge-may-become-beginning-of-the-end-for-flash-5826448",
   "ssl_verify_failed": true
  },
- "http://global.windowsazurebootcamp.com/": {
-  "status": "not-found",
-  "code": 410,
-  "final": "https://ww38.windowsazurebootcamp.com/",
-  "ssl_verify_failed": true
- },
  "http://go.microsoft.com/?linkid=6895278": {
   "status": "ok",
   "code": 200,
   "final": "https://www.bing.com?ref=go&linkid=6895278"
  },
  "http://go.microsoft.com/fwlink/?LinkID=124807": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/lifecycle/products/silverlight-5?v=4.0",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/lifecycle/products/silverlight-5?v=4.0",
   "ssl_verify_failed": true
  },
  "http://go.microsoft.com/fwlink/?LinkID=193026&clcid=0x409": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/answers/tags/828/developer-technologies",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/en-us/answers/tags/97/dotnet",
   "ssl_verify_failed": true
  },
  "http://go.microsoft.com/fwlink/?LinkID=195072&clcid=0x409": {
@@ -1809,15 +1878,15 @@
   "ssl_verify_failed": true
  },
  "http://go.microsoft.com/fwlink/?LinkID=195074&clcid=0x409": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/answers/tags/828/developer-technologies",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/en-us/answers/tags/97/dotnet",
   "ssl_verify_failed": true
  },
  "http://go.microsoft.com/fwlink/?LinkID=195075&clcid=0x409": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/iis/extensions/introduction-to-iis-express/iis-express-overview",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/iis/extensions/introduction-to-iis-express",
   "ssl_verify_failed": true
  },
  "http://go.microsoft.com/fwlink/?LinkID=195076&clcid=0x409": {
@@ -1865,9 +1934,9 @@
   "final": "https://www.bing.com?ref=go&linkid=91175"
  },
  "http://go2.microsoft.com/fwlink/?LinkID=114576&v=2.0": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/lifecycle/products/silverlight-5?v=2.0&v=2.0",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/lifecycle/products/silverlight-5?v=2.0&v=2.0",
   "ssl_verify_failed": true
  },
  "http://gulpjs.com": {
@@ -1921,6 +1990,11 @@
   "final": "https://www.iis.net/?tabid=7",
   "ssl_verify_failed": true
  },
+ "http://ikemacintosh.be": {
+  "status": "dns",
+  "code": null,
+  "final": null
+ },
  "http://isamrad.com/dgainer/1_02-23-2006.pdf": {
   "status": "timeout",
   "code": null,
@@ -1930,6 +2004,12 @@
   "status": "ok",
   "code": 200,
   "final": "https://itnetx.ch/",
+  "ssl_verify_failed": true
+ },
+ "http://jclaes.blogspot.com": {
+  "status": "not-found",
+  "code": 404,
+  "final": "https://jclaes.blogspot.com/",
   "ssl_verify_failed": true
  },
  "http://jeremiedevillard.wordpress.com/2012/05/16/meet-the-cloudwindows-azure-event-7th-june/": {
@@ -1978,6 +2058,16 @@
   "code": 200,
   "final": "https://www.jslint.com/",
   "ssl_verify_failed": true
+ },
+ "http://june-js.com/": {
+  "status": "dns",
+  "code": null,
+  "final": null
+ },
+ "http://kampanyepemiludamaiindonesia.com/": {
+  "status": "dns",
+  "code": null,
+  "final": null
  },
  "http://kangax.github.io/compat-table/es5/": {
   "status": "not-found",
@@ -2036,9 +2126,9 @@
   "detail": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
  },
  "http://msdn.microsoft.com/": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/asp.net/reference/design/default.aspx?pull=/library/en-us/dnaspp/html/aspnetusstan.asp": {
@@ -2054,93 +2144,93 @@
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/en-us/library/bb399567.aspx": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 429,
   "final": "https://learn.microsoft.com/en-us/dotnet/framework/data/adonet/ef/overview?redirectedfrom=MSDN",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/en-us/library/dd565628(VS.85).aspx": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 429,
   "final": "https://learn.microsoft.com/en-us/previous-versions//dd565628(v=vs.85)?redirectedfrom=MSDN",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/en-us/library/dn568099.aspx": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 429,
   "final": "https://learn.microsoft.com/en-us/previous-versions/msp-n-p/dn568099(v=pandp.10)?redirectedfrom=MSDN",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/en-us/library/ff402535(VS.92).aspx": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 429,
   "final": "https://learn.microsoft.com/en-us/previous-versions/windows/?redirectedfrom=MSDN",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/en-us/library/ff402551(v=VS.92).aspx": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 429,
   "final": "https://learn.microsoft.com/en-us/previous-versions/windows/?redirectedfrom=MSDN",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/en-us/library/ms186301.aspx": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/sql/t-sql/functions/object-name-transact-sql?view=sql-server-ver17&redirectedfrom=MSDN",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/en-us/sql/t-sql/functions/object-name-transact-sql?redirectedfrom=MSDN",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/en-us/library/system.web.optimization%28v=vs.110%29.aspx": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 429,
   "final": "https://learn.microsoft.com/en-us/previous-versions/aspnet/hh195125(v=vs.110)?redirectedfrom=MSDN",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/en-us/library/system.web.ui.control.clientid.aspx": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/dotnet/api/system.web.ui.control.clientid?view=netframework-4.8.1&redirectedfrom=MSDN#System_Web_UI_Control_ClientID",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/en-us/dotnet/api/system.web.ui.control.clientid?redirectedfrom=MSDN#System_Web_UI_Control_ClientID",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/en-us/library/system.web.ui.scriptmanager.loadscriptsbeforeui.aspx": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/dotnet/api/system.web.ui.scriptmanager.loadscriptsbeforeui?view=netframework-4.8.1&redirectedfrom=MSDN#System_Web_UI_ScriptManager_LoadScriptsBeforeUI",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/en-us/dotnet/api/system.web.ui.scriptmanager.loadscriptsbeforeui?redirectedfrom=MSDN#System_Web_UI_ScriptManager_LoadScriptsBeforeUI",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/en-us/library/system.web.ui.scriptreference.aspx": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/dotnet/api/system.web.ui.scriptreference?view=netframework-4.8.1&redirectedfrom=MSDN",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/en-us/dotnet/api/system.web.ui.scriptreference?redirectedfrom=MSDN",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/en-us/library/system.web.ui.webcontrols.datalist.aspx": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/dotnet/api/system.web.ui.webcontrols.datalist?view=netframework-4.8.1&redirectedfrom=MSDN",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/en-us/dotnet/api/system.web.ui.webcontrols.datalist?redirectedfrom=MSDN",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/en-us/library/system.web.ui.webcontrols.datalist.selectedindex.aspx": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/dotnet/api/system.web.ui.webcontrols.datalist.selectedindex?view=netframework-4.8.1&redirectedfrom=MSDN#System_Web_UI_WebControls_DataList_SelectedIndex",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/en-us/dotnet/api/system.web.ui.webcontrols.datalist.selectedindex?redirectedfrom=MSDN#System_Web_UI_WebControls_DataList_SelectedIndex",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/en-us/library/system.web.ui.webcontrols.menu.aspx": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/dotnet/api/system.web.ui.webcontrols.menu?view=netframework-4.8.1&redirectedfrom=MSDN",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/en-us/dotnet/api/system.web.ui.webcontrols.menu?redirectedfrom=MSDN",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/en-us/library/system.web.ui.webcontrols.repeater.aspx": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/dotnet/api/system.web.ui.webcontrols.repeater?view=netframework-4.8.1&redirectedfrom=MSDN",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/en-us/dotnet/api/system.web.ui.webcontrols.repeater?redirectedfrom=MSDN",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/en-us/library/system.web.ui.webcontrols.treeview.aspx": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/dotnet/api/system.web.ui.webcontrols.treeview?view=netframework-4.8.1&redirectedfrom=MSDN",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/en-us/dotnet/api/system.web.ui.webcontrols.treeview?redirectedfrom=MSDN",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/en-us/library/windowsazure/ee732537.aspx": {
@@ -2149,21 +2239,21 @@
   "final": null
  },
  "http://msdn.microsoft.com/en-us/library/windowsazure/hh698321(v=vs.103).aspx": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/en-us/magazine/cc163854.aspx": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 429,
   "final": "https://learn.microsoft.com/en-us/archive/msdn-magazine/2005/january/asp-net-10-tips-for-writing-high-performance-web-applications",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/en-us/vstudio/cc533448.aspx": {
-  "status": "blocked",
-  "code": 403,
-  "final": "https://msdn.microsoft.com/aa718325(msdn.10)",
+  "status": "redirect-home",
+  "code": 200,
+  "final": "https://visualstudio.microsoft.com/",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/en-us/vstudio/hh487283": {
@@ -2179,105 +2269,111 @@
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/fr-be/ff718229.aspx": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/fr-fr/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/fr-fr",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/library/default.asp?url=/library/en-us/cpref/html/frlrfsystemwebuiattributecollectionclasstopic.asp": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/docs/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/docs",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/library/default.asp?url=/library/en-us/cpref/html/frlrfsystemwebuiwebcontrolswebcontrolclassattributestopic.asp": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/docs/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/docs",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/library/default.asp?url=/library/en-us/dnaspp/html/UploadASP2.asp": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/docs/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/docs",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/library/default.asp?url=/library/en-us/dnaspp/html/aspnet-fileupload.asp": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/docs/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/docs",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/library/default.asp?url=/library/en-us/tsqlref/ts_sp_ae-az_4wrm.asp": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/docs/",
+  "status": "blocked",
+  "code": 403,
+  "final": "https://msdn.microsoft.com/ms123401(v=msdn_updated.10)",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/msdnmag/": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/msdnmag/code/Default.aspx?level=root&file=procs.sql&url=http%3a%2f%2fmsdn.microsoft.com%2fmsdnmag%2fissues%2f06%2f06%2fDataPoints%2fdefault.aspx": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/msdnmag/issues/06/06/DataPoints/default.aspx": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/msdnmag/issues/06/07/CodeAndSeek/default.aspx": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/",
+  "status": "blocked",
+  "code": 403,
+  "final": "https://msdn.microsoft.com/en-us/msdnmag/issues/06/07/CodeAndSeek/default.aspx",
+  "ssl_verify_failed": true
+ },
+ "http://msdn.microsoft.com/msdnmag/issues/06/10/ExtremeASPNET/default.aspx": {
+  "status": "blocked",
+  "code": 403,
+  "final": "https://msdn.microsoft.com/en-us/msdnmag/issues/06/10/ExtremeASPNET/default.aspx",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/nl-BE/ff872149": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 429,
   "final": "https://learn.microsoft.com/nl-be/previous-versions/ff872149(v=msdn.10)?redirectedfrom=MSDN",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/nl-be/ff718229": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 429,
   "final": "https://learn.microsoft.com/nl-be/previous-versions/ff718229(v=msdn.10)?redirectedfrom=MSDN",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/nl-be/ff718229.aspx": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 429,
   "final": "https://learn.microsoft.com/nl-be/previous-versions/ff718229(v=msdn.10)?redirectedfrom=MSDN",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/nl-be/ff793345?ocid=nlc-n-be-loc--sumdevhtml5msdnflashnl": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 429,
   "final": "https://learn.microsoft.com/nl-be/previous-versions/ff793345(v=msdn.10)?redirectedfrom=MSDN",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/nl-be/ff872142": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/nl-be/previous-versions/ff872142(v=msdn.10)?redirectedfrom=MSDN",
+  "status": "blocked",
+  "code": 403,
+  "final": "https://msdn.microsoft.com/nl-be/ff872142",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/nl-be/ff923221.aspx": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/nl-be/previous-versions/ff923221(v=msdn.10)?redirectedfrom=MSDN",
+  "status": "blocked",
+  "code": 403,
+  "final": "https://msdn.microsoft.com/nl-be/ff923221.aspx",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/nl-be/hh560770?ocid=ban-n-be-loc--meetmsdnnl": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://www.microsoft.com/nl-be",
+  "status": "blocked",
+  "code": 403,
+  "final": "https://msdn.microsoft.com/nl-be/hh560770?ocid=ban-n-be-loc--meetmsdnnl",
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/nl-be/scriptjunkie/default(en-us).aspx": {
@@ -2295,7 +2391,7 @@
  "http://msdn.microsoft.com/theshow/episode.aspx?xml=theshow/en/Episode056/manifest.xml": {
   "status": "blocked",
   "code": 403,
-  "final": "https://msdn.microsoft.com/theshow/episode.aspx?xml=theshow/en/Episode056/manifest.xml",
+  "final": null,
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/vstudio/express/beginner/default.aspx": {
@@ -2313,7 +2409,7 @@
  "http://msdn.microsoft.com/vstudio/express/vwd/download/": {
   "status": "blocked",
   "code": 403,
-  "final": "https://msdn.microsoft.com/vstudio/express/vwd/download/",
+  "final": null,
   "ssl_verify_failed": true
  },
  "http://msdn.microsoft.com/vstudio/products/compare/vs05_dw/": {
@@ -2447,6 +2543,11 @@
   "code": null,
   "final": null
  },
+ "http://msmvps.com/blogs/vcsjones": {
+  "status": "timeout",
+  "code": null,
+  "final": null
+ },
  "http://mvp.microsoft.com/en-us/PublicProfile/38656?fullName=Kris%20van%20der%20Mast": {
   "status": "ok",
   "code": 200,
@@ -2524,6 +2625,16 @@
   "final": "https://www.insightextractor.com/p/get-started-on-windows-azure-attend-meet-windows-azure-event-online",
   "ssl_verify_failed": true
  },
+ "http://pieter.gheysens.net/Blog": {
+  "status": "dns",
+  "code": null,
+  "final": null
+ },
+ "http://proxy.flyy.info": {
+  "status": "dns",
+  "code": null,
+  "final": null
+ },
  "http://read.humanjavascript.com/ch00-foreword.html": {
   "status": "ok",
   "code": 200,
@@ -2534,15 +2645,26 @@
   "code": 410,
   "final": null
  },
+ "http://russianbattle.5gigs.com/cellulite-out-of-the-skin.html": {
+  "status": "dns",
+  "code": null,
+  "final": null
+ },
  "http://search.live.com/": {
   "status": "ok",
   "code": 200,
-  "final": "https://www.bing.com:443/?fdr=lc&toHttps=1&redig=7A1DD5C38DA145F9853F8CD1DE466E54"
+  "final": "https://www.bing.com:443/?fdr=lc&toHttps=1&redig=4322F4A07231413DB6E409203AC5F078"
  },
  "http://sethgodin.typepad.com/seths_blog/2006/01/flipping_the_fu.html": {
   "status": "blocked",
   "code": 403,
   "final": "https://www.networksolutions.com/typepad?siteID=100&channelID=P99C100S653N0B5A1D0E0000V111",
+  "ssl_verify_failed": true
+ },
+ "http://shop3461410.taobao.com": {
+  "status": "ok",
+  "code": 200,
+  "final": "https://shop3461410.taobao.com/",
   "ssl_verify_failed": true
  },
  "http://signalr.net/": {
@@ -2590,15 +2712,15 @@
   "ssl_verify_failed": true
  },
  "http://social.technet.microsoft.com/wiki/contents/articles/sql-azure-data-sync-faq.aspx": {
-  "status": "not-found",
-  "code": 404,
-  "final": "https://learn.microsoft.com/en-us/archive/technet-wiki/sql-azure-data-sync-faq",
+  "status": "blocked",
+  "code": 403,
+  "final": "https://social.technet.microsoft.com/wiki/contents/articles/sql-azure-data-sync-faq.aspx",
   "ssl_verify_failed": true
  },
  "http://social.technet.microsoft.com/wiki/contents/articles/sql-azure-data-sync-overview.aspx": {
-  "status": "blocked",
-  "code": 403,
-  "final": "https://social.technet.microsoft.com/wiki/contents/articles/sql-azure-data-sync-overview.aspx",
+  "status": "not-found",
+  "code": 404,
+  "final": "https://learn.microsoft.com/en-us/archive/technet-wiki/sql-azure-data-sync-overview",
   "ssl_verify_failed": true
  },
  "http://social.technet.microsoft.com/wiki/contents/articles/sql-azure-reporting-overview.aspx": {
@@ -2612,6 +2734,12 @@
   "code": 403,
   "final": null
  },
+ "http://spazzarama.wordpress.com": {
+  "status": "ok",
+  "code": 200,
+  "final": "https://spazzarama.wordpress.com/",
+  "ssl_verify_failed": true
+ },
  "http://sqlfiddle.com/": {
   "status": "ok",
   "code": 200,
@@ -2622,6 +2750,18 @@
   "status": "ok",
   "code": 200,
   "final": null
+ },
+ "http://stefaan.wordpress.com": {
+  "status": "ok",
+  "code": 200,
+  "final": "https://stefaan.wordpress.com/",
+  "ssl_verify_failed": true
+ },
+ "http://stefaan.wordpress.com/": {
+  "status": "ok",
+  "code": 200,
+  "final": "https://stefaan.wordpress.com/",
+  "ssl_verify_failed": true
  },
  "http://steven.wilssens.net/MicrosoftTheUEFAChampionsLeagueAndMe.aspx": {
   "status": "redirect-home",
@@ -2712,6 +2852,17 @@
   "final": "https://unlocalize.com/news",
   "ssl_verify_failed": true
  },
+ "http://upcoming.yahoo.com/event/349465": {
+  "status": "redirect-home",
+  "code": 200,
+  "final": "https://www.yahoo.com/",
+  "ssl_verify_failed": true
+ },
+ "http://vaultofthoughts.net": {
+  "status": "dns",
+  "code": null,
+  "final": null
+ },
  "http://vishaljoshi.blogspot.be/2012/09/webmatrix-2-is-live.html": {
   "status": "ok",
   "code": 200,
@@ -2742,6 +2893,12 @@
   "status": "ok",
   "code": 200,
   "final": "https://weblogs.asp.net/dwahlin/",
+  "ssl_verify_failed": true
+ },
+ "http://weblogs.asp.net/jgalloway/archive/2007/02/16/passing-lists-to-sql-server-2005-with-xml-parameters.aspx": {
+  "status": "not-found",
+  "code": 404,
+  "final": "https://weblogs.asp.net/jgalloway/archive/2007/02/16/passing-lists-to-sql-server-2005-with-xml-parameters.aspx",
   "ssl_verify_failed": true
  },
  "http://weblogs.asp.net/scottgu": {
@@ -2812,6 +2969,12 @@
   "status": "timeout",
   "code": null,
   "final": null
+ },
+ "http://wpfreeblogs.com/": {
+  "status": "ok",
+  "code": 200,
+  "final": "https://angkanetofc.com/",
+  "ssl_verify_failed": true
  },
  "http://www.4guysfromrolla.com/": {
   "status": "ok",
@@ -2952,6 +3115,11 @@
  "http://www.ajaxpatterns.org/": {
   "status": "ok",
   "code": 200,
+  "final": null
+ },
+ "http://www.anasghanem.com": {
+  "status": "dns",
+  "code": null,
   "final": null
  },
  "http://www.asp.net": {
@@ -3497,6 +3665,18 @@
   "code": 200,
   "final": null
  },
+ "http://www.chinawholesalegift.com/Sports-Outdoor-Leisure-Gifts/B": {
+  "status": "not-found",
+  "code": 404,
+  "final": "https://www.chinawholesalegift.com/Sports-Outdoor-Leisure-Gifts/B",
+  "ssl_verify_failed": true
+ },
+ "http://www.chinawholesalegift.com/Sports-Outdoor-Leisure-Gifts/Badminton/": {
+  "status": "not-found",
+  "code": 404,
+  "final": "https://www.chinawholesalegift.com/Sports-Outdoor-Leisure-Gifts/Badminton/",
+  "ssl_verify_failed": true
+ },
  "http://www.cloudbrew.be": {
   "status": "ok",
   "code": 200,
@@ -3632,6 +3812,11 @@
   "code": 200,
   "final": null
  },
+ "http://www.dasblog.info/CreateMacro.aspx": {
+  "status": "redirect-home",
+  "code": 200,
+  "final": "https://dasblog.info/"
+ },
  "http://www.defabrique.nl/": {
   "status": "ok",
   "code": 200,
@@ -3644,8 +3829,18 @@
   "final": "https://www.developerfusion.com/utilities/convertcsharptovb.aspx",
   "ssl_verify_failed": true
  },
+ "http://www.devitect.net": {
+  "status": "dns",
+  "code": null,
+  "final": null
+ },
  "http://www.dnnwiki.net/": {
   "status": "dns",
+  "code": null,
+  "final": null
+ },
+ "http://www.dnup.dk": {
+  "status": "timeout",
   "code": null,
   "final": null
  },
@@ -3654,6 +3849,17 @@
   "code": 200,
   "final": "https://www.dotnetconf.net/",
   "ssl_verify_failed": true
+ },
+ "http://www.dotnetcurry.com": {
+  "status": "ok",
+  "code": 200,
+  "final": "https://www.dotnetcurry.com/",
+  "ssl_verify_failed": true
+ },
+ "http://www.dotnetkicks.com/": {
+  "status": "blocked",
+  "code": 403,
+  "final": null
  },
  "http://www.e-mago.co.il/Editor/world-1114.htm": {
   "status": "not-found",
@@ -3710,6 +3916,12 @@
   "status": "ok",
   "code": 200,
   "final": null
+ },
+ "http://www.gosylvester.com": {
+  "status": "ok",
+  "code": 200,
+  "final": "https://www.gosylvester.com/",
+  "ssl_verify_failed": true
  },
  "http://www.haacked.com": {
   "status": "ok",
@@ -3857,6 +4069,11 @@
   "final": "https://knockoutjs.com/",
   "ssl_verify_failed": true
  },
+ "http://www.kogmedia.com": {
+  "status": "ok",
+  "code": 200,
+  "final": "http://www.kogmedia.com/"
+ },
  "http://www.kompozure.com/home": {
   "status": "not-found",
   "code": 404,
@@ -3869,15 +4086,20 @@
   "final": "https://www.kopernik.org.pl/en",
   "ssl_verify_failed": true
  },
+ "http://www.krisvandermast.com": {
+  "status": "ok",
+  "code": 200,
+  "final": "http://www.krisvandermast.com/"
+ },
  "http://www.krisvandermast.com/": {
   "status": "ok",
   "code": 200,
   "final": null
  },
  "http://www.lego.com/": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://www.lego.com/en-be",
+  "status": "blocked",
+  "code": 403,
+  "final": "https://www.lego.com/",
   "ssl_verify_failed": true
  },
  "http://www.linkedin.com/in/jcgregoire": {
@@ -3907,6 +4129,12 @@
   "status": "ok",
   "code": 200,
   "final": "https://www.logitech.com/en-us",
+  "ssl_verify_failed": true
+ },
+ "http://www.love2trade.com": {
+  "status": "blocked",
+  "code": 403,
+  "final": "https://www.hugedomains.com/domain_profile.cfm?d=love2trade.com",
   "ssl_verify_failed": true
  },
  "http://www.maartenballiauw.be": {
@@ -3957,6 +4185,12 @@
   "status": "ok",
   "code": 200,
   "final": "https://www.microsoft.com/fr-be",
+  "ssl_verify_failed": true
+ },
+ "http://www.microsoft.com/MSPress/books/8377.asp": {
+  "status": "not-found",
+  "code": 404,
+  "final": "https://casoneroutegold-prod-bggfgca0dkaag8a8.b01.azurefd.net/MSPress/books/8377.asp",
   "ssl_verify_failed": true
  },
  "http://www.microsoft.com/belux/devitprodays/agenda/overview.aspx": {
@@ -4185,6 +4419,12 @@
   "final": "https://support.microsoft.com/en-us/internet-explorer/internet-explorer-help",
   "ssl_verify_failed": true
  },
+ "http://www.microsoft.com/mspress/books/6522.asp": {
+  "status": "not-found",
+  "code": 404,
+  "final": "https://casoneroutegold-prod-bggfgca0dkaag8a8.b01.azurefd.net/mspress/books/6522.asp",
+  "ssl_verify_failed": true
+ },
  "http://www.microsoft.com/mvp": {
   "status": "redirect-home",
   "code": 200,
@@ -4354,6 +4594,12 @@
   "final": "https://androidkosmos.de/iisnet/",
   "ssl_verify_failed": true
  },
+ "http://www.mikesdotnetting.com": {
+  "status": "ok",
+  "code": 200,
+  "final": "https://www.mikesdotnetting.com/",
+  "ssl_verify_failed": true
+ },
  "http://www.mitchlacey.com/": {
   "status": "ok",
   "code": 200,
@@ -4370,6 +4616,11 @@
   "code": 200,
   "final": "https://www.microsoft.com/nl-be",
   "ssl_verify_failed": true
+ },
+ "http://www.msmvps.com/brianmadsen": {
+  "status": "server-error",
+  "code": 502,
+  "final": null
  },
  "http://www.mswebcafe.be/en/Archive/9_webcafe-phl": {
   "status": "dns",
@@ -4389,8 +4640,8 @@
   "ssl_verify_failed": true
  },
  "http://www.netfx3.com/": {
-  "status": "server-error",
-  "code": 502,
+  "status": "timeout",
+  "code": null,
   "final": null
  },
  "http://www.netfx3.com/blogs/news_and_announcements/archive/2006/11/06/.NET-Framework-3.0-has-been-released_2100_.aspx": {
@@ -4399,10 +4650,15 @@
   "final": null
  },
  "http://www.nibblestutorials.net/": {
-  "status": "server-error",
-  "code": 502,
-  "final": "https://ww16.nibblestutorials.net/?sub1=20261219-0011-1559-a155-8586213f1633",
+  "status": "not-found",
+  "code": 410,
+  "final": "https://ww38.nibblestutorials.net/",
   "ssl_verify_failed": true
+ },
+ "http://www.noctovis.net/blog": {
+  "status": "dns",
+  "code": null,
+  "final": null
  },
  "http://www.nuget.org/": {
   "status": "ok",
@@ -4443,6 +4699,12 @@
   "status": "timeout",
   "code": null,
   "final": null
+ },
+ "http://www.onlyshare.net": {
+  "status": "ok",
+  "code": 200,
+  "final": "https://ww17.onlyshare.net/",
+  "ssl_verify_failed": true
  },
  "http://www.oracle.com/technetwork/topics/cloud/faq-1963009.html": {
   "status": "not-found",
@@ -4493,6 +4755,12 @@
   "code": null,
   "final": null
  },
+ "http://www.pointerx.net": {
+  "status": "ok",
+  "code": 200,
+  "final": "https://www.pointerx.net/",
+  "ssl_verify_failed": true
+ },
  "http://www.pointerx.net/": {
   "status": "ok",
   "code": 200,
@@ -4541,6 +4809,12 @@
   "status": "ok",
   "code": 200,
   "final": "https://www.red-gate.com/products/sql-prompt/"
+ },
+ "http://www.rgc.co.il/": {
+  "status": "blocked",
+  "code": 403,
+  "final": "https://iac.ac.il/rgc",
+  "ssl_verify_failed": true
  },
  "http://www.samerchidiac.com/": {
   "status": "ok",
@@ -4689,13 +4963,13 @@
  "http://www.snowball.be/Leaving+For+Las+Vegas.aspx": {
   "status": "blocked",
   "code": 429,
-  "final": "https://snowball.be/Leaving+For+Las+Vegas.aspx",
+  "final": "https://www.snowball.be/Leaving+For+Las+Vegas.aspx",
   "ssl_verify_failed": true
  },
  "http://www.snowball.be/WOW+I+Just+Became+An+MVP+Visual+Web+Developer+ASPNET.aspx": {
   "status": "blocked",
   "code": 429,
-  "final": "https://www.snowball.be/WOW+I+Just+Became+An+MVP+Visual+Web+Developer+ASPNET.aspx",
+  "final": "https://snowball.be/WOW+I+Just+Became+An+MVP+Visual+Web+Developer+ASPNET.aspx",
   "ssl_verify_failed": true
  },
  "http://www.snowball.be/Windows+Vista+Tips+Tricks+3+Disable+UAC+User+Access+Control.aspx": {
@@ -4748,9 +5022,20 @@
   "code": 200,
   "final": null
  },
+ "http://www.sunnynagi.com": {
+  "status": "server-error",
+  "code": 502,
+  "final": "https://www.sunnynagi.com/",
+  "ssl_verify_failed": true
+ },
  "http://www.tafiti.com/": {
   "status": "ok",
   "code": 200,
+  "final": null
+ },
+ "http://www.tagesgeld-angebote.de": {
+  "status": "timeout",
+  "code": null,
   "final": null
  },
  "http://www.taskmarket.com/Home.aspx": {
@@ -4816,6 +5101,11 @@
   "status": "ok",
   "code": 200,
   "final": "http://www.vaha.be/"
+ },
+ "http://www.vandeputte.org": {
+  "status": "ok",
+  "code": 200,
+  "final": "http://www.vandeputte.org/"
  },
  "http://www.vandeputte.org/2008/01/yoohoo-i-am-mvp.html": {
   "status": "ok",
@@ -4965,15 +5255,15 @@
   "final": null
  },
  "http://www.wrox.com/WileyCDA/Section/id-292013.html": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://www.wiley.com/en-be",
+  "status": "blocked",
+  "code": 403,
+  "final": "https://www.wrox.com/WileyCDA/Section/id-292013.html",
   "ssl_verify_failed": true
  },
  "http://www.wrox.com/WileyCDA/WroxTitle/productCd-0764584367.html": {
-  "status": "not-found",
-  "code": 404,
-  "final": "https://www.wiley.com/en-be/-p-0764584367.html",
+  "status": "blocked",
+  "code": 403,
+  "final": "https://www.wrox.com/WileyCDA/WroxTitle/productCd-0764584367.html",
   "ssl_verify_failed": true
  },
  "http://www.xamarin.com": {
@@ -5032,6 +5322,11 @@
   "status": "ok",
   "code": 200,
   "final": "https://www.youtube.com/watch?v=twOJ5CoRJag"
+ },
+ "http://www.zilverlight.com": {
+  "status": "dns",
+  "code": null,
+  "final": null
  },
  "http://xkcd.com/221/": {
   "status": "ok",
@@ -5124,8 +5419,8 @@
   "ssl_verify_failed": true
  },
  "https://aka.ms/docs/player?id=fc2abb92-981a-44c3-b1a9-ae66dfa0a126": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 429,
   "final": "https://learn.microsoft.com/_themes/docs.theme/master/en-us/_themes/global/video-embed-one-stream.html?id=fc2abb92-981a-44c3-b1a9-ae66dfa0a126",
   "ssl_verify_failed": true
  },
@@ -5195,75 +5490,75 @@
   "ssl_verify_failed": true
  },
  "https://channel9.msdn.com/Events/Visual-Studio/Visual-Studio-2017-Launch": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/shows/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/events/visual-studio/visual-studio-2017-launch",
   "ssl_verify_failed": true
  },
  "https://channel9.msdn.com/Events/Visual-Studio/Visual-Studio-2017-Launch/100": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/shows/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/events/visual-studio/visual-studio-2017-launch/100",
   "ssl_verify_failed": true
  },
  "https://channel9.msdn.com/Events/Windows/Windows-10-Dev-Day-Belgium/Building-an-adaptive-UI?Wt.mc_id=DX_38656": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/shows/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/events/windows/windows-10-dev-day-belgium/building-an-adaptive-ui?wt.mc_id=dx_38656",
   "ssl_verify_failed": true
  },
  "https://channel9.msdn.com/Events/Windows/Windows-10-Dev-Day-Belgium/Cloud-Services?Wt.mc_id=DX_38656": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/shows/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/events/windows/windows-10-dev-day-belgium/cloud-services?wt.mc_id=dx_38656",
   "ssl_verify_failed": true
  },
  "https://channel9.msdn.com/Events/Windows/Windows-10-Dev-Day-Belgium/Introduction-to-Windows-10-UWP-Universal-Windows-Platform?Wt.mc_id=DX_38656": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/shows/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/events/windows/windows-10-dev-day-belgium/introduction-to-windows-10-uwp-universal-windows-platform?wt.mc_id=dx_38656",
   "ssl_verify_failed": true
  },
  "https://channel9.msdn.com/Events/Windows/Windows-10-Dev-Day-Belgium/Live-Tiles-and-Notifications?Wt.mc_id=DX_38656": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/shows/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/events/windows/windows-10-dev-day-belgium/live-tiles-and-notifications?wt.mc_id=dx_38656",
   "ssl_verify_failed": true
  },
  "https://channel9.msdn.com/Events/Windows/Windows-10-Dev-Day-Belgium/Microsoft-Edge-and-Hosted-Web-Apps?Wt.mc_id=DX_38656": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/shows/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/events/windows/windows-10-dev-day-belgium/microsoft-edge-and-hosted-web-apps?wt.mc_id=dx_38656",
   "ssl_verify_failed": true
  },
  "https://channel9.msdn.com/Events/Windows/Windows-10-Dev-Day-Belgium/More-Personal-Computing?Wt.mc_id=DX_38656": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/shows/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/events/windows/windows-10-dev-day-belgium/more-personal-computing?wt.mc_id=dx_38656",
   "ssl_verify_failed": true
  },
  "https://channel9.msdn.com/Events/Windows/Windows-10-Dev-Day-Belgium/Store-and-Monetization?Wt.mc_id=DX_38656": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/shows/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/events/windows/windows-10-dev-day-belgium/store-and-monetization?wt.mc_id=dx_38656",
   "ssl_verify_failed": true
  },
  "https://channel9.msdn.com/Events/Windows/Windows-10-Dev-Day-Belgium?Wt.mc_id=DX_38656": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/shows/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/events/windows/windows-10-dev-day-belgium?wt.mc_id=dx_38656",
   "ssl_verify_failed": true
  },
  "https://channel9.msdn.com/Series/ConnectOn-Demand/217": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/shows/connecton-demand/217",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/shows/connecton-demand/217",
   "ssl_verify_failed": true
  },
  "https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Exploring-our-newest-sample-app-BikeSharing360": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/shows/visual-studio-toolbox/exploring-our-newest-sample-app-bikesharing360",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/shows/visual-studio-toolbox/exploring-our-newest-sample-app-bikesharing360",
   "ssl_verify_failed": true
  },
  "https://clusity.be/": {
@@ -5307,75 +5602,75 @@
   "ssl_verify_failed": true
  },
  "https://docs.microsoft.com/en-us/azure/azure-functions/": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 429,
   "final": "https://learn.microsoft.com/en-us/azure/azure-functions/",
   "ssl_verify_failed": true
  },
  "https://docs.microsoft.com/en-us/azure/bot-service/?view=azure-bot-service-4.0": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 429,
   "final": "https://learn.microsoft.com/en-us/azure/bot-service/?view=azure-bot-service-4.0",
   "ssl_verify_failed": true
  },
  "https://docs.microsoft.com/en-us/azure/event-grid/": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 429,
   "final": "https://learn.microsoft.com/en-us/azure/event-grid/",
   "ssl_verify_failed": true
  },
  "https://docs.microsoft.com/en-us/azure/logic-apps/": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 429,
   "final": "https://learn.microsoft.com/en-us/azure/logic-apps/",
   "ssl_verify_failed": true
  },
  "https://docs.microsoft.com/en-us/azure/storage/common/storage-use-emulator": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 429,
   "final": "https://learn.microsoft.com/en-us/azure/storage/common/storage-use-emulator",
   "ssl_verify_failed": true
  },
  "https://docs.microsoft.com/en-us/dotnet/api/system.data.sqlclient.sqlbulkcopy?view=dotnet-plat-ext-6.0": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/dotnet/api/system.data.sqlclient.sqlbulkcopy?view=netframework-4.8.1&viewFallbackFrom=dotnet-plat-ext-6.0",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/en-us/dotnet/api/system.data.sqlclient.sqlbulkcopy?view=dotnet-plat-ext-6.0",
   "ssl_verify_failed": true
  },
  "https://docs.microsoft.com/en-us/ef/": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 429,
   "final": "https://learn.microsoft.com/en-us/ef/",
   "ssl_verify_failed": true
  },
  "https://docs.microsoft.com/en-us/ef/core/managing-schemas/migrations/?tabs=dotnet-core-cli": {
-  "status": "ok",
-  "code": 200,
+  "status": "blocked",
+  "code": 429,
   "final": "https://learn.microsoft.com/en-us/ef/core/managing-schemas/migrations/?tabs=dotnet-core-cli",
   "ssl_verify_failed": true
  },
  "https://docs.microsoft.com/en-us/ef/core/miscellaneous/cli/powershell": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/ef/core/cli/powershell",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/en-us/ef/core/miscellaneous/cli/powershell",
   "ssl_verify_failed": true
  },
  "https://docs.microsoft.com/en-us/learn/": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/training/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/en-us/learn/",
   "ssl_verify_failed": true
  },
  "https://docs.microsoft.com/en-us/learn/azure/": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/training/azure/",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/en-us/learn/azure/",
   "ssl_verify_failed": true
  },
  "https://docs.microsoft.com/en-us/visualstudio/ide/reference/safemode-devenv-exe": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/visualstudio/ide/reference/safemode-devenv-exe?view=visualstudio",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/en-us/visualstudio/ide/reference/safemode-devenv-exe",
   "ssl_verify_failed": true
  },
  "https://dotnet.microsoft.com/en-us/apps/aspnet/apis": {
@@ -5397,15 +5692,15 @@
   "ssl_verify_failed": true
  },
  "https://forums.asp.net": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/answers/tags/828/developer-technologies",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/en-us/answers/tags/97/dotnet",
   "ssl_verify_failed": true
  },
  "https://forums.asp.net/": {
-  "status": "ok",
-  "code": 200,
-  "final": "https://learn.microsoft.com/en-us/answers/tags/828/developer-technologies",
+  "status": "blocked",
+  "code": 429,
+  "final": "https://learn.microsoft.com/en-us/answers/tags/97/dotnet",
   "ssl_verify_failed": true
  },
  "https://github.com/Azure/azure-content/pull/3463": {
@@ -5659,7 +5954,7 @@
  "https://msdn.microsoft.com/en-us/subscriptions/": {
   "status": "ok",
   "code": 200,
-  "final": "https://login.microsoftonline.com/common/oauth2/authorize?client_id=499b84ac-1321-427f-aa17-267ca6975798&site_id=501446&response_mode=form_post&response_type=code+id_token&redirect_uri=https%3A%2F%2Fspsprodeus25.vssps.visualstudio.com%2F_signedin&nonce=745dea71-4a10-4532-9eb0-fcf80c8bbc7a&state=realm%3Dspsprodeus25.vssps.visualstudio.com%26allow_passthrough%3DTrue%26reply_to%3Dhttps%253A%252F%252Fmy.visualstudio.com%253A443%252F%253Fwt.mc_id%253Do%25257emsft%25257emsdn%25257eoldPortal%2526amp%25253butm_source%253DMSDNPortal%2526auth_redirect%253Dtrue%26protocol%3Dcookieless%26nonce%3D745dea71-4a10-4532-9eb0-fcf80c8bbc7a&resource=499b84ac-1321-427f-aa17-267ca6975798&cid=745dea71-4a10-4532-9eb0-fcf80c8bbc7a&wsucxt=1&githubsi=true&msaoauth2=true&instance_aware=true&prompt=select_account",
+  "final": "https://login.microsoftonline.com/common/oauth2/authorize?client_id=499b84ac-1321-427f-aa17-267ca6975798&site_id=501446&response_mode=form_post&response_type=code+id_token&redirect_uri=https%3A%2F%2Fspsprodeus25.vssps.visualstudio.com%2F_signedin&nonce=8160d4f3-6bc2-4739-b5c0-bf5d81a599fc&state=realm%3Dspsprodeus25.vssps.visualstudio.com%26allow_passthrough%3DTrue%26reply_to%3Dhttps%253A%252F%252Fmy.visualstudio.com%253A443%252F%253Fwt.mc_id%253Do%25257emsft%25257emsdn%25257eoldPortal%2526amp%25253butm_source%253DMSDNPortal%2526auth_redirect%253Dtrue%26protocol%3Dcookieless%26nonce%3D8160d4f3-6bc2-4739-b5c0-bf5d81a599fc&resource=499b84ac-1321-427f-aa17-267ca6975798&cid=8160d4f3-6bc2-4739-b5c0-bf5d81a599fc&wsucxt=1&githubsi=true&msaoauth2=true&instance_aware=true&prompt=select_account",
   "ssl_verify_failed": true
  },
  "https://msevents.microsoft.com/CUI/EventDetail.aspx?EventID=1032498902&Culture=nl-BE": {
@@ -5816,6 +6111,12 @@
   "final": null,
   "ssl_verify_failed": true
  },
+ "https://stackoverflow.com/questions/12211680/what-difference-does-asnotracking-make": {
+  "status": "blocked",
+  "code": 403,
+  "final": null,
+  "ssl_verify_failed": true
+ },
  "https://t.co/DWVALHX6gD": {
   "status": "ok",
   "code": 200,
@@ -5862,6 +6163,12 @@
   "status": "ok",
   "code": 200,
   "final": "https://x.com/KrisvanderMast",
+  "ssl_verify_failed": true
+ },
+ "https://twitter.com/KrisvanderMast/status/959840232890949632": {
+  "status": "ok",
+  "code": 200,
+  "final": "https://x.com/KrisvanderMast/status/959840232890949632",
   "ssl_verify_failed": true
  },
  "https://twitter.com/KrisvanderMast?ref_src=twsrc%5Etfw": {
@@ -6939,6 +7246,11 @@
   "code": null,
   "final": null
  },
+ "https://web.archive.org/web/20261116101702/http://global.windowsazurebootcamp.com/": {
+  "status": "archive",
+  "code": null,
+  "final": null
+ },
  "https://web.archive.org/web/20261217162053/https://www.parallels.com/": {
   "status": "archive",
   "code": null,
@@ -7086,15 +7398,15 @@
   "ssl_verify_failed": true
  },
  "https://www.linkedin.com/in/sammydeprez/": {
-  "status": "blocked",
-  "code": 999,
+  "status": "ok",
+  "code": 200,
   "final": "https://www.linkedin.com/in/sammydeprez",
   "ssl_verify_failed": true
  },
  "https://www.linkedin.com/in/sqlwaldorf/": {
   "status": "blocked",
   "code": 999,
-  "final": "https://www.linkedin.com/in/sqlwaldorf",
+  "final": null,
   "ssl_verify_failed": true
  },
  "https://www.linkedin.com/in/xaviergeerinck/": {
@@ -7164,10 +7476,10 @@
   "ssl_verify_failed": true
  },
  "https://www.particular.com/": {
-  "status": "error",
-  "code": null,
-  "final": null,
-  "detail": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "status": "ok",
+  "code": 200,
+  "final": "https://particular.com/",
+  "ssl_verify_failed": true
  },
  "https://www.pluralsight.com/courses/azure-architecture-getting-started": {
   "status": "not-found",

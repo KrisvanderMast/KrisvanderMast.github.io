@@ -1,17 +1,7 @@
 {
  "pages": 630,
  "pages_not_200": {},
- "broken_internal": {
-  "http://127.0.0.1:4000/2017/03/29/$VisualStudio2017_ProductLaunchPoster.pdf": {
-   "status": 404,
-   "sources": [
-    "http://127.0.0.1:4000/2017/03/29/visual-studio-2017-launch-poster.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  }
- },
+ "broken_internal": {},
  "external": {
   "http://en.wikipedia.org/wiki/Hello%2C_world%21": {
    "sources": [

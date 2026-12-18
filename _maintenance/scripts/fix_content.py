@@ -26,6 +26,7 @@ MANUAL_LINKS = {
     "/learn/videos_orcas.aspx": WB + "20080301133549/http://www.asp.net:80/learn/",
     "/learn/videos_linq.aspx": WB + "20080301133549/http://www.asp.net:80/learn/",
     "speakers.html#steveballmer": WB + "20080324232505/http://www.microsoft.com:80/belux/mix08/speakers.html#steveballmer",
+    "$VisualStudio2017_ProductLaunchPoster.pdf": "/images/VisualStudio2017_ProductLaunchPoster.pdf",
 }
 KICK_RE = re.compile(r"^[ \t]*\[!\[kick it on DotNetKicks\.com\]\([^\n]*\n(?:[ \t]*\n)?", re.M | re.I)
 TECHNORATI_RE = re.compile(r"^[ \t]*Technorati tags:[^\n]*technorati\.com[^\n]*\n(?:[ \t]*\n)?", re.M | re.I)
