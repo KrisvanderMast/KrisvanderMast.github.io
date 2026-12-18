@@ -20,7 +20,7 @@ last_modified_at: 2012-10-07T09:18:31.653544-04:00
 
 ### Windows Azure Service Bus
 
-[Windows Azure Service Bus, WASB](https://www.windowsazure.com/en-us/home/features/messaging/ "Windows Azure Service Bus"), has been around for quite a while already but I just noticed that it appeared now as well in the [Preview portal](https://manage.windowsazure.com/ "Windows Azure Preview portal") which is cool. It shows off the continued investment by the Microsoft teams to port all of the goodness that Windows Azure provides to the renewed portal instead of keeping it in the old Silverlight based one. I sure do hope soon all, and of course new, features are all ported over and we can make use of the new portal entirely without having to switch back and forth each time.
+[Windows Azure Service Bus, WASB](https://www.windowsazure.com/en-us/home/features/messaging/ "Windows Azure Service Bus"), has been around for quite a while already but I just noticed that it appeared now as well in the [Preview portal](https://web.archive.org/web/20201224095920/https://manage.windowsazure.com/ "Windows Azure Preview portal") *(archived)* which is cool. It shows off the continued investment by the Microsoft teams to port all of the goodness that Windows Azure provides to the renewed portal instead of keeping it in the old Silverlight based one. I sure do hope soon all, and of course new, features are all ported over and we can make use of the new portal entirely without having to switch back and forth each time.
 
 Some screenshots:
 

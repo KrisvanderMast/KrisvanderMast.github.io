@@ -2,7 +2,7 @@
 layout: post
 title: "How to get Intellisense back in standalone javascript files in Visual Studio"
 date: 2011-09-01T16:18:55.550917-04:00
-tags: ["jQuery", "Javascript", "Visual Studio 2010", "Intellisense"]
+tags: ["jQuery", "JavaScript", "Visual Studio 2010", "Intellisense"]
 author: "adminKris"
 guid: "a7ed40c8-5361-4dbe-a4a4-94b80070b661"
 redirect_from:

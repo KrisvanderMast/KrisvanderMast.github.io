@@ -16,6 +16,6 @@ show_on_front: true
 last_modified_at: 2006-07-24T09:59:58.390625-07:00
 ---
 
-Just to good to let it go: [Boten Anna](http://basshunter.m0o.eu/anna/index_nl.php). Check out the subtitles of the song...
+Just to good to let it go: [Boten Anna](https://web.archive.org/web/20061114025547/http://basshunter.m0o.eu:80/anna/index_nl.php) *(archived)*. Check out the subtitles of the song...
 
 Grz, Kris.

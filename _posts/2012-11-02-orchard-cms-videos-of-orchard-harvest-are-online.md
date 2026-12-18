@@ -39,6 +39,6 @@ Performance and deployment
 
 I do hope that the rest of the videos come online soon as well.
 
-Btw, in case you didn’t know it yet, Orchard 1.6 recently came out. You can download the source from [Codeplex](http://orchard.codeplex.com/ "Orchard CMS on Codeplex") or get a running site via [WebPI](http://www.microsoft.com/web/downloads/platform.aspx "Web Platform Installer") or [WebMatrix](http://www.microsoft.com/web/webmatrix/ "WebMatrix").
+Btw, in case you didn’t know it yet, Orchard 1.6 recently came out. You can download the source from [Codeplex](https://web.archive.org/web/20180126041037/http://orchard.codeplex.com:80/ "Orchard CMS on Codeplex") *(archived)* or get a running site via [WebPI](http://www.microsoft.com/web/downloads/platform.aspx "Web Platform Installer") or [WebMatrix](http://www.microsoft.com/web/webmatrix/ "WebMatrix").
 
 Grz, Kris.

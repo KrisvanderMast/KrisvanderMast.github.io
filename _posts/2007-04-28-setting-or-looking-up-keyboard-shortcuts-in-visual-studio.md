@@ -36,6 +36,3 @@ If you want to fine grain where a certain keyboard combination is used you can s
 
 Grz, Kris.
 
-Technorati tags: [Visual Studio 2005](http://technorati.com/tags/Visual%20Studio%202005), [Keyboard shortcuts](http://technorati.com/tags/Keyboard%20shortcuts)
-
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/SettingOrLookingUpKeyboardShortcutsInVisualStudio.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/SettingOrLookingUpKeyboardShortcutsInVisualStudio.aspx)

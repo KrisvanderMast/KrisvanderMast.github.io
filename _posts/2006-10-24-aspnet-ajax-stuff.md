@@ -2,7 +2,7 @@
 layout: post
 title: "ASP.NET AJAX stuff"
 date: 2006-10-24T05:56:18.653875-07:00
-tags: ["Books", "ASP.NET|ASP.NET AJAX", "Blogosphere"]
+tags: ["ASP.NET", "ASP.NET AJAX", "Books", "Blogosphere"]
 author: "adminKris"
 guid: "14016c31-81e2-4280-80a5-1733d48b16d7"
 redirect_from:
@@ -16,7 +16,7 @@ show_on_front: true
 last_modified_at: 2006-10-24T05:56:18.653875-07:00
 ---
 
-You can listen to the podcast from [Hanselminutes.com](http://www.hanselminutes.com/ "Hanselminutes.com"). [Podcast 37](http://perseus.franklins.net/hanselminutes_0037.mp3) is an interview with [Scott Guthrie](http://weblogs.asp.net/scottgu "Weblog Scott Guthrie").
+You can listen to the podcast from [Hanselminutes.com](http://www.hanselminutes.com/ "Hanselminutes.com"). [Podcast 37](https://web.archive.org/web/20090918085403/http://perseus.franklins.net/hanselminutes_0037.mp3) *(archived)* is an interview with [Scott Guthrie](http://weblogs.asp.net/scottgu "Weblog Scott Guthrie").
 
 Also Dino Esposito was busy writing about/teaching ASP.NET AJAX. This resulted in an upcoming book called Introducing ASP.NET 2.0 AJAX Extensions. Best of all, [you can download a free chapter of it here](http://www.telerik.com/products/ui-components/atlas-book.aspx).
 

@@ -28,10 +28,7 @@ most ASP.NET developers probably already know that there's a wealth of informati
 [Videos on Visual Studio 2005 Add-ins](http://www.asp.net/#vsaddins) 
 [Videos on Migrating to ASP.NET](http://www.asp.net/#migrating)
 
-Also I found out that there's also some other interesting video material out there: [http://blogs.interfacett.com/dan-wahlins-blog/](http://blogs.interfacett.com/dan-wahlins-blog/ "http://blogs.interfacett.com/dan-wahlins-blog/"). It has several nice videos on creating and calling web services, C# delegates & events, creating a webservice with WCF, ... Be sure to check it out.
+Also I found out that there's also some other interesting video material out there: [http://blogs.interfacett.com/dan-wahlins-blog/](https://web.archive.org/web/20110624063605/http://blogs.interfacett.com:80/dan-wahlins-blog "http://blogs.interfacett.com/dan-wahlins-blog/") *(archived)*. It has several nice videos on creating and calling web services, C# delegates & events, creating a webservice with WCF, ... Be sure to check it out.
 
 Grz, Kris.
 
-Technorati tags: [Video](http://technorati.com/tags/Video), [ASP.NET](http://technorati.com/tags/ASP.NET), [WCF](http://technorati.com/tags/WCF)
-
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/VideoMaterialOnASPNET.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/VideoMaterialOnASPNET.aspx)

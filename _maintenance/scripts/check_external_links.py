@@ -35,6 +35,9 @@ lock = threading.Lock()
 def classify(url):
     if url.startswith("ftp://"):
         return {"status": "skipped", "code": None, "final": None}
+    if urlparse(url).netloc.lower().endswith("archive.org"):
+        # snapshots were verified through the Wayback availability API (HTTP 200 at capture time); the corporate proxy blocks the pages themselves
+        return {"status": "archive", "code": None, "final": None}
     ssl_problem = False
     try:
         try:

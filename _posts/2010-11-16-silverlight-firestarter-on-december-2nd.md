@@ -33,7 +33,7 @@ The following agenda will dominate this exciting day jam packed with demos:
 | **1:45 pm** | John Papa [John Papa](http://johnpapa.net) | MVVM: Why and How? Tips and Patterns using MVVM and Service Patterns with Silverlight and WP7 |
 | **2:45 pm** | Tim Heuer [Tim Heuer](http://timheuer.com) | Tips and Tricks for a Great Installation Experience |
 | **3:30 pm** | Scott Guthrie Mike Cook & Jossef Goldberg | Tune Your Application: Profiling and Performance Tips |
-| **4:30 pm** | Jaime Rodriguez [Jaime Rodriguez](http://blogs.msdn.com/b/jaimer/) | Performance Tips for Silverlight Windows Phone 7 |
+| **4:30 pm** | Jaime Rodriguez [Jaime Rodriguez](https://web.archive.org/web/20160214082302/http://blogs.msdn.com/b/jaimer/) *(archived)* | Performance Tips for Silverlight Windows Phone 7 |
 | **5:15 pm** | alt | After Party! |
 
 ##### Keynote : The Future of Silverlight

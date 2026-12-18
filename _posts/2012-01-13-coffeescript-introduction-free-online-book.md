@@ -16,7 +16,7 @@ show_on_front: true
 last_modified_at: 2012-01-13T07:53:35.854034-05:00
 ---
 
-Today I found out about a [freely available online book about Coffeescript](http://arcturo.github.com/library/coffeescript/index.html "The Little Book on CoffeeScript").
+Today I found out about a [freely available online book about Coffeescript](https://web.archive.org/web/20130129074656/http://arcturo.github.com:80/library/coffeescript/index.html "The Little Book on CoffeeScript") *(archived)*.
 
 If you don’t know what Coffeescript is all about then please take a look at this short introduction taken from [Wikipedia](http://en.wikipedia.org/wiki/Coffeescript "Coffeescript on Wikipedia"):
 

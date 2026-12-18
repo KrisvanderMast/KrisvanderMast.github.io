@@ -16,6 +16,6 @@ show_on_front: true
 last_modified_at: 2008-02-08T13:54:21.325000-08:00
 ---
 
-Just launched on the ASP.NET website: the [ASP.NET wiki](http://wiki.asp.net/). Take a look at it and see if you can contribute. Also take a look at the [publishing guidelines](http://wiki.asp.net/page.aspx/92/publishing-guidelines/).
+Just launched on the ASP.NET website: the [ASP.NET wiki](https://web.archive.org/web/20130912005322/http://wiki.asp.net:80/) *(archived)*. Take a look at it and see if you can contribute. Also take a look at the [publishing guidelines](https://web.archive.org/web/20130328135803/http://wiki.asp.net/page.aspx/92/publishing-guidelines/) *(archived)*.
 
 Grz, Kris.

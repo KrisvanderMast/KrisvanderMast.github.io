@@ -20,7 +20,7 @@ When I was still a kid I enjoyed creating stuff from paper or carton. A bit of g
 
 I stumbled upon this site today but I did find a great resource of paper models and origami that you can print out and fold. Boy, why didn't this stuff exist 20 years ago?
 
-Well, here's the link to the good stuff: [http://cp.c-ij.com/english/3D-papercraft/](http://cp.c-ij.com/english/3D-papercraft/ "http://cp.c-ij.com/english/3D-papercraft/").
+Well, here's the link to the good stuff: [http://cp.c-ij.com/english/3D-papercraft/](https://web.archive.org/web/20080928102102/http://cp.c-ij.com:80/english/3D-papercraft/ "http://cp.c-ij.com/english/3D-papercraft/") *(archived)*.
 
 If someone knows where I can find a tutorial on creating a paper/carton clock please tell me.
 

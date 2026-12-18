@@ -22,7 +22,7 @@ Not only that but also [Visual Studio 2012](https://msdn.microsoft.com/en-us/sub
 
 And Because Microsoft likes to hand out good stuff they also released [Entity Framework 5](http://blogs.msdn.com/b/adonet/archive/2012/08/15/ef5-released.aspx "Entity Framework 5"), [ASP.NET MVC 4 and Web API](http://www.asp.net/mvc/mvc4 "ASP.NET MVC 4 and Web API"), …
 
-Of course popular things couldn’t stay behind. Mads Kristensen released the new [Web Essentials for VS2012](http://madskristensen.net/post/Web-Essentials-2012-released.aspx "Web Essentials for VS2012") and [Orchard can be proud to say to be the first CMS to be released with ASP.NET MVC 4](http://orchard.codeplex.com/SourceControl/changeset/5d1da6c35ace "Orchard CMS").
+Of course popular things couldn’t stay behind. Mads Kristensen released the new [Web Essentials for VS2012](https://web.archive.org/web/20130809000253/http://madskristensen.net/post/Web-Essentials-2012-released.aspx "Web Essentials for VS2012") *(archived)* and [Orchard can be proud to say to be the first CMS to be released with ASP.NET MVC 4](http://orchard.codeplex.com/SourceControl/changeset/5d1da6c35ace "Orchard CMS").
 
 I’m convinced more tools, open source frameworks building on these awesome things will find their way the coming days and weeks. So stay tuned!
 

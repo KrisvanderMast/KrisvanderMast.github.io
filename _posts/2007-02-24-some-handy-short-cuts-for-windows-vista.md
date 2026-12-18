@@ -2,7 +2,7 @@
 layout: post
 title: "Some handy short cuts for Windows Vista"
 date: 2007-02-24T08:12:50.843000-08:00
-tags: ["Sidebar gadgets", "Windows|Vista"]
+tags: ["Vista", "Windows", "Sidebar gadgets"]
 author: "adminKris"
 guid: "c2646055-a754-4060-bfc5-99112d4e9b51"
 redirect_from:
@@ -26,4 +26,3 @@ I like keyboard shortcuts a lot and use them wherever I can, especially while de
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/SomeHandyShortCutsForWindowsVista.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/SomeHandyShortCutsForWindowsVista.aspx)

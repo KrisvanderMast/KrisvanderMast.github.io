@@ -26,6 +26,6 @@ CardSpace looks promising but I still need to see it in practice. If it can live
 
 Then Ingo showed us WCF and later on WF. This was for me the first time I saw WF in action. Boy did I wish I could already use it in my current project, it would a great time saver for the workflows I need to implement.
 
-The last session, and also the most interesting probably, was the one where WCF and WF were used together. I just checked Ingo's blog and as he promised he uploaded the slides and demo applications. [You can download them here](http://www.thinktecture.com/Conferences/slides/MsdnBrussels/default.html).
+The last session, and also the most interesting probably, was the one where WCF and WF were used together. I just checked Ingo's blog and as he promised he uploaded the slides and demo applications. [You can download them here](https://web.archive.org/web/20061124184402/http://www.thinktecture.com/Conferences/slides/MsdnBrussels/default.html) *(archived)*.
 
 Grz, Kris.

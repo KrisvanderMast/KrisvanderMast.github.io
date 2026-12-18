@@ -20,4 +20,3 @@ Microsoft recently release the new version of their Anti-Cross Site Scripting (X
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/AntiCrossSiteScriptingLibrary.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/AntiCrossSiteScriptingLibrary.aspx)

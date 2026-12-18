@@ -18,6 +18,6 @@ last_modified_at: 2010-04-13T04:59:00.898575-04:00
 
 A long awaited arrival of Visual Studio 2010 came true today as Microsoft shipped the product. This is one version that I installed also during the alpha and beta periods to test out and provide feedback towards Microsoft about things that could be made better or bugs. I’m looking forward into using it as soon as possible at work as well.
 
-You can read more about the announcement here: [http://weblogs.asp.net/scottgu/archive/2010/04/12/visual-studio-2010-and-net-4-released.aspx](http://weblogs.asp.net/scottgu/archive/2010/04/12/visual-studio-2010-and-net-4-released.aspx "Visual Studio 2010 and .NET 4 released").
+You can read more about the announcement here: [http://weblogs.asp.net/scottgu/archive/2010/04/12/visual-studio-2010-and-net-4-released.aspx](https://web.archive.org/web/20140326221815/http://weblogs.asp.net/scottgu/archive/2010/04/12/visual-studio-2010-and-net-4-released.aspx "Visual Studio 2010 and .NET 4 released") *(archived)*.
 
 Grz, Kris.

@@ -18,8 +18,7 @@ last_modified_at: 2007-10-15T11:47:15.789000-07:00
 
 I found out about these thanks to [Gabriel](http://www.pointerx.net/).
 
-* [Visual C# 2005 keyboard shortcut reference poster](http://www.microsoft.com/downloads/details.aspx?FamilyID=c15d210d-a926-46a8-a586-31f8a2e576fe&DisplayLang=en)* [Visual Basic 2005 keyboard shortcut reference poster](http://www.microsoft.com/downloads/details.aspx?FamilyID=6bb41456-9378-4746-b502-b4c5f7182203&DisplayLang=en)* [Visual C++ 2005 keyboard shortcut reference poster](http://www.microsoft.com/downloads/details.aspx?FamilyID=bccf84f4-4136-48b2-b4ec-83eaa484da20&DisplayLang=en)
+* [Visual C# 2005 keyboard shortcut reference poster](https://web.archive.org/web/20100805054714/http://www.microsoft.com:80/downloads/details.aspx?FamilyID=c15d210d-a926-46a8-a586-31f8a2e576fe&DisplayLang=en) *(archived)** [Visual Basic 2005 keyboard shortcut reference poster](https://web.archive.org/web/20100708032300/http://www.microsoft.com:80/downloads/details.aspx?familyid=6BB41456-9378-4746-B502-B4C5F7182203&displaylang=en) *(archived)** [Visual C++ 2005 keyboard shortcut reference poster](https://web.archive.org/web/20100609140427/http://www.microsoft.com:80/downloads/details.aspx?familyid=BCCF84F4-4136-48B2-B4EC-83EAA484DA20&displaylang=en) *(archived)*
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/KeyboardShortcutsForVisualStudio2005.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/KeyboardShortcutsForVisualStudio2005.aspx)

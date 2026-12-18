@@ -2,7 +2,7 @@
 layout: post
 title: "Human javascript free eBook"
 date: 2014-07-23T03:14:38.292466-04:00
-tags: ["Books", "Javascript"]
+tags: ["Books", "JavaScript"]
 author: "adminKris"
 guid: "639556e4-6f01-4405-9787-69fc9085877b"
 redirect_from:

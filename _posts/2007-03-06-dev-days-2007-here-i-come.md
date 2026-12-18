@@ -20,4 +20,4 @@ I received a VIP access for Dev Days 2007 which will start on March 27th. And th
 
 Grz, Kris.
 
-[![](/images/curious_me_orange_304x100-6.png)](http://www.dev-itprodays.be/)
+[![](/images/curious_me_orange_304x100-6.png)](https://web.archive.org/web/20170613154125/http://dev-itprodays.be/) *(archived)*

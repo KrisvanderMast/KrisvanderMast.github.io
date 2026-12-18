@@ -2,7 +2,7 @@
 layout: post
 title: "ASP.NET AJAX presentation"
 date: 2007-02-01T01:48:33.640000-08:00
-tags: ["Personal", "ASP.NET|ASP.NET AJAX", "Presentation"]
+tags: ["ASP.NET", "ASP.NET AJAX", "Personal", "Presentation"]
 author: "adminKris"
 guid: "3f9e9286-80a6-4bbc-bf08-1e11f85ae104"
 redirect_from:
@@ -24,10 +24,9 @@ I'll post the demo + slides after some cleaning up and providing somewhat more d
 
 This evening I'll also be attending the talk provided by Scott Guthrie so I hope to see some familiar faces there too.
 
-Another interesting thing to note: the source code of ASP.NET AJAX Extensions has been made available. [Grab the bits here](http://www.microsoft.com/downloads/details.aspx?FamilyID=ef2c1acc-051a-4fe6-ad72-f3bed8623b43&DisplayLang=en "ASP.NET AJAX Extensions source code").
+Another interesting thing to note: the source code of ASP.NET AJAX Extensions has been made available. [Grab the bits here](https://web.archive.org/web/20100314114239/http://www.microsoft.com:80/downloads/details.aspx?FamilyID=ef2c1acc-051a-4fe6-ad72-f3bed8623b43&displaylang=en "ASP.NET AJAX Extensions source code") *(archived)*.
 
-Another thing to note: Apparently there's a small issue with the current release of ASP.NET AJAX but there's a workaround. Take a look at the following article: [How to work around the "Access denied" cross-domain frame issue in ASP.NET Ajax 1.0.](http://weblogs.asp.net/bleroy/archive/2007/01/31/how-to-work-around-the-quot-access-denied-quot-cross-domain-frame-issue-in-asp-net-ajax-1-0.aspx)
+Another thing to note: Apparently there's a small issue with the current release of ASP.NET AJAX but there's a workaround. Take a look at the following article: [How to work around the "Access denied" cross-domain frame issue in ASP.NET Ajax 1.0.](https://web.archive.org/web/20130914035551/http://weblogs.asp.net:80/bleroy/archive/2007/01/31/how-to-work-around-the-quot-access-denied-quot-cross-domain-frame-issue-in-asp-net-ajax-1-0.aspx) *(archived)*
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/ASPNETAJAXPresentation.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/ASPNETAJAXPresentation.aspx)

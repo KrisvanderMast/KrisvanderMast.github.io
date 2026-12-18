@@ -22,4 +22,3 @@ Nice to see that he describes the state machine side of WF. Ingo Rammer did a gr
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/ArticleAboutStateMachineWorkflowsInMicrosoftWF.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/ArticleAboutStateMachineWorkflowsInMicrosoftWF.aspx)

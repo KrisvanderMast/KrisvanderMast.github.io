@@ -24,6 +24,3 @@ Go to control panel | Programs | Turn Windows featurs on or off | Internet Infor
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/SettingUpClassicASPOnWindowsVistaAndIIS7.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/SettingUpClassicASPOnWindowsVistaAndIIS7.aspx)
-
-Technorati tags: [IIS7](http://technorati.com/tags/IIS7), [Windows](http://technorati.com/tags/Windows), [Vista](http://technorati.com/tags/Vista)

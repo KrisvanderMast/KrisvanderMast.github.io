@@ -25,6 +25,6 @@ Taken from the download site:
 * *Service Pack Uninstall – You are now able to uninstall only the Service Pack (without removing the whole instance)*
 * *Report Builder 2.0 Click Once capability*
 
-Download it [here](http://www.microsoft.com/downloads/details.aspx?displaylang=en&FamilyID=66ab3dbb-bf3e-4f46-9559-ccc6a4f9dc19).
+Download it [here](https://web.archive.org/web/20100909032609/http://www.microsoft.com:80/downloads/details.aspx?FamilyID=66ab3dbb-bf3e-4f46-9559-ccc6a4f9dc19&displaylang=en) *(archived)*.
 
 Grz, Kris.

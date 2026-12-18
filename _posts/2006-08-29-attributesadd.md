@@ -2,7 +2,7 @@
 layout: post
 title: "Attributes.Add()"
 date: 2006-08-29T11:21:02.936000-07:00
-tags: ["ASP.NET", "Tutorial", "Javascript"]
+tags: ["ASP.NET", "Tutorial", "JavaScript"]
 author: "adminKris"
 guid: "eb46715d-a7a9-467e-8189-85d71ad06ddb"
 redirect_from:

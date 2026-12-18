@@ -24,6 +24,3 @@ Another interesting piece of information are the [SQL Server 2005 Express For Be
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/MicrosoftVisualStudioExpressEditionsBeginnerDeveloperLearningCenter.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/MicrosoftVisualStudioExpressEditionsBeginnerDeveloperLearningCenter.aspx)
-
-Technorati tags: [Visual Studio 2005](http://technorati.com/tags/Visual%20Studio%202005), [Learning Center](http://technorati.com/tags/Learning%20Center), [Screencast](http://technorati.com/tags/Screencast), [.NET](http://technorati.com/tags/.NET), [Express](http://technorati.com/tags/Express)

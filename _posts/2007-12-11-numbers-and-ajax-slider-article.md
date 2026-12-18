@@ -2,7 +2,7 @@
 layout: post
 title: "Numbers and AJAX Slider article"
 date: 2007-12-11T03:47:15.703125-08:00
-tags: ["Links", "ASP.NET|ASP.NET AJAX"]
+tags: ["ASP.NET", "ASP.NET AJAX", "Links"]
 author: "adminKris"
 guid: "54055202-6062-4d86-8289-8a8693651de9"
 redirect_from:

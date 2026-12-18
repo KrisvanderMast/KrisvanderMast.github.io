@@ -16,7 +16,7 @@ show_on_front: true
 last_modified_at: 2010-07-06T16:07:33.071520-04:00
 ---
 
-Scott Guthrie has been blogging several days since last week about new cool things coming out soon: [IIS Express](http://weblogs.asp.net/scottgu/archive/2010/06/28/introducing-iis-express.aspx "IIS Express"), [SQL Server Compact Edition](http://weblogs.asp.net/scottgu/archive/2010/06/30/new-embedded-database-support-with-asp-net.aspx "SQL Server Compact Edition") & [Razor](http://weblogs.asp.net/scottgu/archive/2010/07/02/introducing-razor.aspx "Razor"). That means in that order: a follow up for Cassini, an equivalent for SQL Lite and a new cool viewengine which can be used in [ASP.NET MVC](http://www.asp.net/mvc "ASP.NET MVC").
+Scott Guthrie has been blogging several days since last week about new cool things coming out soon: [IIS Express](https://web.archive.org/web/20140328201349/http://weblogs.asp.net/scottgu/archive/2010/06/28/introducing-iis-express.aspx "IIS Express") *(archived)*, [SQL Server Compact Edition](https://web.archive.org/web/20140326172257/http://weblogs.asp.net/scottgu/archive/2010/06/30/new-embedded-database-support-with-asp-net.aspx "SQL Server Compact Edition") *(archived)* & [Razor](https://web.archive.org/web/20140329065144/http://weblogs.asp.net/scottgu/archive/2010/07/02/introducing-razor.aspx "Razor") *(archived)*. That means in that order: a follow up for Cassini, an equivalent for SQL Lite and a new cool viewengine which can be used in [ASP.NET MVC](http://www.asp.net/mvc "ASP.NET MVC").
 
 But today there was something new which got it all together to make websites: [WebMatrix](http://www.microsoft.com/web/webmatrix/ "Webmatrix").
 
@@ -47,7 +47,7 @@ I like the stapled blocks which form the logo of this new free tool:
 
 And here’s an introduction video about it:
 
-[![WebMatrix Video Player: Overview](http://www.microsoft.com/web/media/webx-watch-overview.jpg)](http://mediadl.microsoft.com/mediadl/www/s/silverlight/video/web/webmatrix/intro.mp4 "Introduction to WebMatrix")
+[WebMatrix Video Player: Overview](http://mediadl.microsoft.com/mediadl/www/s/silverlight/video/web/webmatrix/intro.mp4 "Introduction to WebMatrix")
 
 If you want to play with it I say go! Razor’s pretty cool to play around with it and if you have question then there are 2 dedicated forums already available:
 

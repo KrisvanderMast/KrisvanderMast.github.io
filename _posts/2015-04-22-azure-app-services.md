@@ -35,9 +35,9 @@ Two newcomers in the arena are
 There are several great videos available that show you a quick introduction:
 
 * [Announcement by Scott Guthrie and Bill Staples](http://azure.microsoft.com/en-us/campaigns/azure-march-announcement/)
-* [Web Apps](http://channel9.msdn.com/Shows/Azure-Friday/Azure-App-Service-Web-Apps-with-Yochay-Kiriaty)
-* [Mobile Apps](http://channel9.msdn.com/Shows/Azure-Friday/Azure-App-Service-Mobile-Apps-with-Kirill-Gavrylyuk)
-* [Logic Apps](http://channel9.msdn.com/Shows/Azure-Friday/Azure-App-Service-Logic-Apps-with-Josh-Twist)
-* [API Apps](http://channel9.msdn.com/Shows/Azure-Friday/Azure-App-Service-API-Apps-with-Scott-Hunter)
+* [Web Apps](https://web.archive.org/web/20210616222854/https://channel9.msdn.com/Shows/Azure-Friday/Azure-App-Service-Web-Apps-with-Yochay-Kiriaty) *(archived)*
+* [Mobile Apps](https://web.archive.org/web/20200905070154/https://channel9.msdn.com/Shows/Azure-Friday/Azure-App-Service-Mobile-Apps-with-Kirill-Gavrylyuk) *(archived)*
+* [Logic Apps](https://web.archive.org/web/20210928082621/https://channel9.msdn.com/Shows/Azure-Friday/Azure-App-Service-Logic-Apps-with-Josh-Twist) *(archived)*
+* [API Apps](https://web.archive.org/web/20210726134216/https://channel9.msdn.com/Shows/Azure-Friday/Azure-App-Service-API-Apps-with-Scott-Hunter) *(archived)*
 
 Grz, Kris.

@@ -94,4 +94,3 @@ Grz, Kris.
 (1): [Testing upon Nullable types in C# 2.0](/2006/06/28/testing-upon-nullable-types-in-c-20.html) and [Be sure to put in some default value when testing with Nullable types in .NET 2.0](/2006/06/18/be-sure-to-put-in-some-default-value-when-testing-with-nullable-types-in-net-20.html). 
 (2): [operator precedence in C#](http://msdn2.microsoft.com/en-us/library/6a71f45d.aspx)
 
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/UseParenthesisWhenUsingTheNullCoalescingOperatorOperatorPrecedenceAlert.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/UseParenthesisWhenUsingTheNullCoalescingOperatorOperatorPrecedenceAlert.aspx)

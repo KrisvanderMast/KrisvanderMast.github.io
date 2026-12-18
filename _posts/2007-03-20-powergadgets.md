@@ -20,6 +20,3 @@ A couple of weeks ago I was looking at creating Windows Vista Sidebar Gadgets ba
 
 Grz, Kris.
 
-Technorati tags: [Vista](http://technorati.com/tags/Vista), [Gadgets](http://technorati.com/tags/Gadgets), [Powergadgets](http://technorati.com/tags/Powergadgets), [Powershell](http://technorati.com/tags/Powershell)
-
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/Powergadgets.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/Powergadgets.aspx)

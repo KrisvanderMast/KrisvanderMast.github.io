@@ -16,7 +16,7 @@ show_on_front: true
 last_modified_at: 2012-08-12T14:45:22.736367-04:00
 ---
 
-A couple of days ago [LEGO](http://www.lego.com/en-us/Default.aspx "LEGO") turned 80 years old. Watch this short movie, a great one I assure you, on how it all started out.
+A couple of days ago [LEGO](https://web.archive.org/web/20220630144421/https://www.lego.com/en-us/default.aspx "LEGO") *(archived)* turned 80 years old. Watch this short movie, a great one I assure you, on how it all started out.
 
 For me personally, I’ve always loved this little tiny bricks, thinking out ideas, sometimes assembling things with the help of non LEGO bricks just to build something cool. I think I got my first set at the age of 5 or so from my parents. A tiny car with and the driver had a white cowboy hat and also a smiley face. The LEGO I saw before that were mostly very old bricks my grandparents bought for their children, my uncle and aunt. When I grew up I mostly asked for LEGO for my birthday, Sinterklaas, Christmas eve, sometimes I got it even for making good grades at school. I also witnessed every year more specialized blocks coming out with more dedicated purposes. Personally I still like to believe that the magic of the bricks, the imagination unleashed that came from it and my LEGO Technic sets started off the spark to become an engineer later on. Not only LEGO of course but also some other influences got me there , which is for another story one day, but it for sure did help.
 

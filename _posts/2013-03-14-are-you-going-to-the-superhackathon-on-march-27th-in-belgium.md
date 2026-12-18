@@ -25,7 +25,7 @@ One day – four locations – on site experts – prizes – fun. That’s basi
 
 Like in the past there are 2 main sessions: one at day and one at night so you can choose yourself when you want to sleep or try to win a prize. Talking about prizes this might certainly interest you and get you engaged:
 
-* 1st Place: free & full entrance to [TechEd Madrid](http://www.msteched.com/) 25-28 June
+* 1st Place: free & full entrance to [TechEd Madrid](https://web.archive.org/web/20130927235430/http://www.msteched.com:80/) *(archived)* 25-28 June
 * 2nd Place: Marvellous Asus Vivo Tab
 * 3rd Place: Hot Windows Phone 8
 

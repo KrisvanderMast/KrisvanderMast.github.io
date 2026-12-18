@@ -16,7 +16,7 @@ show_on_front: true
 last_modified_at: 2012-10-02T15:08:04.192677-04:00
 ---
 
-If you’ve already opened the [new portal of Windows Azure](https://manage.windowsazure.com/ "Windows Azure portal") then you’ll probably have noticed that both the .NET version and PHP version installed on Windows Azure Web Sites are filled in. However there’s no such thing currently for which version of [node.js](http://nodejs.org/ "node.js") can be run on it. Bummer.
+If you’ve already opened the [new portal of Windows Azure](https://web.archive.org/web/20201224095920/https://manage.windowsazure.com/ "Windows Azure portal") *(archived)* then you’ll probably have noticed that both the .NET version and PHP version installed on Windows Azure Web Sites are filled in. However there’s no such thing currently for which version of [node.js](http://nodejs.org/ "node.js") can be run on it. Bummer.
 
 Of course, it’s not that difficult to find out for yourself, or find out near the end of this article. The steps involved make use of Git deployment as I just wanted to play around with that but FTP or web publishing can also be used of course.
 
@@ -90,6 +90,6 @@ This article simply showed how to create a small node.js script, make use of Git
 
 A tip: if you want to start with node.js and have some fancy debugging capabilities and easy web publishing, or ftp, to Windows Azure Web Sites then make use of the new cool tool on the block: **[WebMatrix 2](http://www.microsoft.com/web/webmatrix/ "WebMatrix 2")**.
 
-For more instructional videos be sure to check out [http://www.meetwindowsazure.com/DigitalChalkTalks](http://www.meetwindowsazure.com/DigitalChalkTalks "Digital chalk talks about Windows Azure") and [http://www.youtube.com/user/windowsazure](http://www.youtube.com/user/windowsazure "Windows Azure video tutorials on Youtube").
+For more instructional videos be sure to check out [http://www.meetwindowsazure.com/DigitalChalkTalks](https://web.archive.org/web/20121024020153/http://www.meetwindowsazure.com:80/DigitalChalkTalks "Digital chalk talks about Windows Azure") *(archived)* and [http://www.youtube.com/user/windowsazure](http://www.youtube.com/user/windowsazure "Windows Azure video tutorials on Youtube").
 
 Grz, Kris.

@@ -34,6 +34,6 @@ The Visual Studio 2010 and .NET Framework 4 Training Kit includes presentations,
 
 This version of the Training Kit works with Visual Studio 2010 RC and .NET Framework 4 RC.
 
-[Grab it here](http://www.microsoft.com/downloads/details.aspx?FamilyID=752CB725-969B-4732-A383-ED5740F02E93&displaylang=en "Visual Studio 2010 and .NET Framework 4 Training Kit - February Release").
+[Grab it here](https://web.archive.org/web/20100906162851/http://www.microsoft.com:80/downloads/details.aspx?FamilyID=752cb725-969b-4732-a383-ed5740f02e93&displaylang=en "Visual Studio 2010 and .NET Framework 4 Training Kit - February Release") *(archived)*.
 
 Grz, Kris.

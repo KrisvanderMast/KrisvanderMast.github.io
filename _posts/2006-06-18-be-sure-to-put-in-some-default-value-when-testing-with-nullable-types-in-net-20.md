@@ -116,4 +116,3 @@ Take a look at the comment in the code, or better yet: debug it on your own dev 
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/BeSureToPutInSomeDefaultValueWhenTestingWithNullableTypesInNET20.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/BeSureToPutInSomeDefaultValueWhenTestingWithNullableTypesInNET20.aspx)

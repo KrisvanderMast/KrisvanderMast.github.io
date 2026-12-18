@@ -22,7 +22,7 @@ From the Swiss MSDN blog:
 
 *The solution will be an order-management system that shows a list of orders in a data grid and details of a selected order in a details pane. The system will validate user entries and have the capabilities of printing order reports and exporting order lists to Microsoft Excel.*
 
-*[Download the hands-on lab manual in PDF and Word format, the database and the final sample solution.](http://download.microsoft.com/download/7/4/D/74D51112-BC02-46DA-ACDD-E6138940306A/SL4-LOB-RIA-Lab.zip "Silverlight 4 and WCF RIA services Hand-on lab")*
+*[Download the hands-on lab manual in PDF and Word format, the database and the final sample solution.](https://web.archive.org/web/20160120224206/http://download.microsoft.com/download/7/4/D/74D51112-BC02-46DA-ACDD-E6138940306A/SL4-LOB-RIA-Lab.zip "Silverlight 4 and WCF RIA services Hand-on lab") *(archived)**
 
 *These features are implemented in the lab:*
 

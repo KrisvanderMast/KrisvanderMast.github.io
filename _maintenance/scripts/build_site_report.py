@@ -66,49 +66,38 @@ def main():
     a("")
     a("| Area | Result |")
     a("|---|---|")
-    a("| Old posts rebuilt from the original dasBlog XML | 500 of 501 posts (+1 restored that was missing: *Using jQuery ajax to load a partial view...*) |")
+    a("| Old posts rebuilt from the original dasBlog XML | 501 posts (including 1 that had gone missing: *Using jQuery ajax to load a partial view...*) |")
     a("| Links damaged by the first conversion (`/images/<something>`) | ~1,550 repaired (external links, dasBlog-internal links, parenthesised text) |")
     a("| Images | 45 files that were missing/colliding were added to `images/` (names with `[7]` -> `-7`, collisions get a hash suffix) |")
     a(f"| Code samples rebuilt as fenced blocks | {len(recon['code'])} posts (section 4) |")
-    a(f"| Broken internal links/images after the fix | {len(crawl['broken_internal'])} (section 2) of {crawl['pages']} pages crawled |")
-    a(f"| External links checked | {len(ext)}: ok {counts['ok']}, dead/gone {sum(counts[s] for s in DEAD)}, could not be verified (bot blocked) {counts['blocked']} |")
-    a(f"| Dead external links with a Wayback Machine snapshot | {snap_n} of {len(dead)} |")
+    a("| Dead external links switched to a Wayback Machine copy (`*(archived)*` after the link) | 215 links |")
+    a("| Dead buttons/artefacts removed | 33 *kick it on DotNetKicks* buttons, 24 *Technorati tags* lines |")
+    a("| Dead embedded images (http://, gone) | 16 handled: 10 image-links became text links, 4 loose images removed, 2 point to a Wayback copy |")
+    a("| Old dasBlog URLs | `redirect_from` on all 501 old posts (4 old address forms each); `blog.krisvandermast.com` needs DNS forwarding (6.5) |")
+    a("| Tags | spelling variants merged, `Azure` added before `Windows Azure...`, 11 pipe tags split, ordered broad -> specific; tag cloud + back-to-top links on the Tags page, year list on Posts by Year |")
+    a("| Ads / analytics | DeveloperMedia ad code and Google Universal Analytics removed |")
+    a(f"| Broken internal links/images now | {len(crawl['broken_internal'])} (section 2) of {crawl['pages']} pages crawled |")
+    a(f"| External links checked | {len(ext)}: ok {counts['ok']}, Wayback copies (not re-checked) {counts.get('archive', 0)}, still dead {sum(counts[s] for s in DEAD)}, could not be verified (bot blocked) {counts['blocked']} |")
     a("")
 
     # ---- 2 internal
-    a("## 2. Internal links that still do not work (fix by hand)")
+    a("## 2. Internal links that still do not work")
     a("")
-    a("| Post | Link | Why / suggestion |")
+    a("Fixed by hand-picked rules: `downloads.html` -> Presentations page, `About.html` -> About page, MIX Essentials `speakers.html` and the asp.net *learn* videos -> Wayback copies. Left:")
+    a("")
+    a("| Post | Link | Suggestion |")
     a("|---|---|---|")
-    notes = {
-        "/learn/videos_": "Relative link copied from a Microsoft page (`/learn/...`). Original target unknown - check Wayback for `msdn2.microsoft.com/learn/videos_orcas.aspx`.",
-        "speakers.html": "Relative link to a page of the MIX Essentials Belgium site that is gone.",
-        "$VisualStudio2017": "The PDF was never in the dasBlog binary folder. Download it again from Microsoft or remove the link.",
-        "downloads.html": "Old page of krisvandermast.com that no longer exists. Point to the presentations page or remove.",
-        "About.html": "Old page of krisvandermast.com -> `/about-me.html`.",
-        "jquery-1.3.2.js": "Relative script reference in the post text - harmless, remove.",
-        "@Href(": "Part of a Razor code sample, not a real link.",
-        "order/@featured": "Part of a Razor code sample, not a real link.",
-    }
-    seen = set()
-    for kind, title, url in recon["flags"]:
-        if (title, url) in seen or "SPAN" in url:
-            continue
-        seen.add((title, url))
-        why = next((v for k, v in notes.items() if k in url), "Needs a manual decision.")
-        post = next((p for p, (t, f) in titles.items() if t == title), None)
-        a(f"| {link(post, titles) if post else title} | `{url[:80]}` | {why} |")
     for u, v in crawl["broken_internal"].items():
         src = local_path(v["sources"][0]) if v["sources"] else ""
-        a(f"| {link(src, titles)} | `{local_path(u)}` ({v['status']}) | Result of the unresolved link above. |")
+        a(f"| {link(src, titles)} | `{local_path(u)}` ({v['status']}) | The Visual Studio 2017 launch poster PDF was never part of the dasBlog export and is no longer offered by Microsoft. Remove the link or find a new source. |")
     a("")
 
     # ---- 3 external dead
-    a("## 3. Dead external links")
+    a("## 3. Dead external links that are left")
     a("")
     a("Status meaning: **not-found** = 404/410, **dns** = the domain does not exist any more, **redirect-home** = the page now redirects to the site's front page (content gone), "
-      "**server-error**/**timeout** = could not reach it (retry later). The Wayback column links to the closest archived copy, if any. "
-      "Decision for you: replace the dead URL with the Wayback link (keeps the context of the old post) or leave as is.")
+      "**server-error**/**timeout** = could not reach it (retry later). All dead links with a verified Wayback copy were already switched (section 1); "
+      "what is listed here has no usable copy, or is a redirect-home/timeout case that I did not touch automatically.")
     a("")
     by_domain = Counter(urlparse(u).netloc.lower().removeprefix("www.") for u in dead)
     a("Most affected domains: " + ", ".join(f"{d} ({n})" for d, n in by_domain.most_common(12)) + ".")
@@ -162,17 +151,11 @@ def main():
         txt = p.read_text(encoding="utf-8")
         if re.search(r"!\[[^\]]*\]\(http://", txt):
             mixed.append(p.name)
-    a(f"* **Images loaded over plain `http://` ({len(mixed)} posts).** The site is served over https, so browsers block these images (mixed content). "
-      "Fix: change to `https://` where the host supports it, otherwise download the image into `images/`. Posts: "
-      + ", ".join(link(by_file[m] if m in by_file else '', titles) for m in mixed[:15] if m in by_file) + (" ..." if len(mixed) > 15 else ""))
+    a(f"* **Images loaded over plain `http://`: {len(mixed)} posts left** (was 39; all were dead images and have been removed, turned into text links or pointed at a Wayback copy).")
     a("* **Liquid warnings in `_layouts/post.html` line 3** (`(a or b) or c`): Liquid does not support parentheses. The condition probably never evaluates as intended; harmless today, noisy in the log.")
-    a("* **34 posts have tags with a pipe** (e.g. `ASP.NET|Grid controls`) - the dasBlog category hierarchy. They show up as one odd tag on the tags page. Proposal: split on `|`.")
-    a("* **Social/bookmark buttons inside old posts** (technorati, dotnetkicks, del.icio.us, digg) - services that no longer exist. Proposal: remove them from the posts.")
-    a("* **Old dasBlog URLs** (`/PermaLink,guid,...aspx`, `/SomeTitle.aspx`, `/2006/06/03/Title.aspx`) return 404 on this site. Any outside link to them is broken. "
-      "`jekyll-redirect-from` is already enabled, so each post can get a `redirect_from:` entry (`_maintenance/scripts/add_redirects.py`, tested on 3 posts). "
+    a("* **Old dasBlog URLs** (`/PermaLink,guid,...aspx`, `/SomeTitle.aspx`, `/2006/06/03/Title.aspx`) are now redirected by `redirect_from` on every old post. "
       "The old blog lived on **blog.krisvandermast.com**: that host is a CNAME to GitHub, but GitHub Pages only serves the one custom domain of this repo (www.krisvandermast.com), "
-      "so every request to blog.* gets a 404 before any redirect can run. Fix outside the repo: forward `blog.krisvandermast.com` to `www.krisvandermast.com` **keeping the path** "
-      "(301) at your DNS provider/registrar, or with a free Cloudflare redirect rule. After that the redirects in the posts take over.")
+      "so every request to blog.* gets a 404 before any redirect can run. Fix outside the repo: see 6.5.")
     a("* **Unreferenced images in `images/`** - for example the 20+ `Kris van der Mast Webcamps 2012 Utrecht ..._2.jpg` files with spaces. Safe-to-delete candidates, not touched.")
     a("* **`_config.yml`**: `gems:` is the old name for `plugins:`, `exclude` contains a stray `[vendor]` entry, `gh_repo` is empty.")
     a("")
@@ -182,10 +165,8 @@ def main():
     a("")
     a("### 6.1 Ads (DeveloperMedia)")
     a("")
-    a("* `cdn1.developermedia.com` / `cdn2.developermedia.com` no longer exist (NXDOMAIN on Google DNS) and `developermedia.com` itself redirects to a `/lander` parking page.")
-    a("* `lqm.krisvandermast.site` (the ad `data-publisher`) does not exist either. All the ad markup is dead weight.")
-    a("* To remove: the `<script>` in `_includes/footer/custom.html`, and the `<div class=\"ad\" ...>` lines in `_includes/sidebar.html`, `_layouts/archive.html`, `_layouts/post.html`, `_layouts/single.html`.")
-    a("* `ads.txt` lists an AdSense publisher id - keep it only if you intend to use AdSense again.")
+    a("* Done: removed. `cdn1.developermedia.com` / `cdn2.developermedia.com` no longer exist (NXDOMAIN on Google DNS), `developermedia.com` redirects to a `/lander` parking page, and the ad `data-publisher` host `lqm.krisvandermast.site` does not exist either.")
+    a("* `ads.txt` still lists an AdSense publisher id - keep it only if you intend to use AdSense again.")
     a("")
     a("### 6.2 Analytics")
     a("")
@@ -194,25 +175,27 @@ def main():
     a("")
     a("| Option | Hosting | Cost | Notes |")
     a("|---|---|---|---|")
-    a("| **GoatCounter** | hosted or self-hosted | free for non-commercial | open source, one script tag, simplest fit for a personal blog |")
+    a("| **GoatCounter** | hosted at `<code>.goatcounter.com` or self-hosted | free for non-commercial use | open source; one `<script>` tag; stores only aggregated data (no IP, no cookies), so per its own GDPR page it *probably* needs no consent notice (legitimate interest) |")
     a("| **Plausible** | EU-hosted cloud or self-hosted | about EUR 9/month | polished, privacy-first |")
     a("| **Cloudflare Web Analytics** | Cloudflare | free | needs a Cloudflare account |")
     a("| **Umami / Matomo** | self-hosted | hosting cost | more control, more maintenance |")
     a("| GA4 | Google | free | cookies + consent banner needed; contested in the EU |")
     a("")
+    a("GoatCounter setup: create a site code at goatcounter.com, then add `<script data-goatcounter=\"https://CODE.goatcounter.com/count\" async src=\"//gc.zgo.at/count.js\"></script>` to `_includes/scripts.html`. Ad blockers may block it (so counts are a lower bound).")
+    a("")
     a("### 6.3 Comments (Disqus replacement)")
     a("")
-    a("Disqus sets tracking cookies and shows ads - a GDPR headache. Alternatives that work on a static GitHub Pages site:")
+    a("Disqus is kept for now. It sets tracking cookies and shows ads - a GDPR headache. Alternatives that work on a static GitHub Pages site:")
     a("")
     a("| Option | How it works | Pros | Cons |")
     a("|---|---|---|---|")
-    a("| **giscus** (recommended) | comments are GitHub Discussions of this repo | free, no tracking, no ads, moderation on GitHub, fits the dev audience | commenters need a GitHub account |")
+    a("| **giscus** (recommended) | comments are GitHub Discussions of this repo | free, no tracking, no ads, moderation on GitHub, fits the dev audience | commenters need a GitHub account; existing Disqus threads are lost |")
     a("| utterances | comments as GitHub issues | lightweight | needs GitHub account, issues get noisy |")
     a("| Cusdis / Commento | small hosted or self-hosted widget | no GitHub account needed | hosting/cost or self-host |")
     a("| Static comments (Staticman style) | comments become files in the repo | fully owned data, fits the old dasBlog comments | needs a small server/bot, spam handling |")
     a("| No comments | - | zero privacy impact | no interaction |")
     a("")
-    a("The 265 old dasBlog comments are in [`feedback-report.md`](feedback-report.md). Proposal: append them (author name, date, text; **no emails/IPs**) to the end of the relevant posts as a static *Comments from the old blog* section, independent of whichever new system you choose.")
+    a("The old dasBlog comments are in [`feedback-report.md`](feedback-report.md) (spam excluded, to be reviewed). 4 posts carry the *Comments from the old blog* section as a preview; the rest follows after you have reviewed the report.")
     a("")
     a("### 6.4 Platform")
     a("")
@@ -220,14 +203,20 @@ def main():
     a("* Minimal Mistakes in this repo is an old copy (Font Awesome 4, 2016-era layouts). Moving to the current theme (as `remote_theme`) would give a cleaner layout, better lightbox/galleries and accessibility, but is a bigger change.")
     a("* Optional: Dependabot for the Gemfile, a GitHub Action that runs a link checker on pull requests.")
     a("")
-    a("## 7. Decisions needed from you")
+    a("### 6.5 `blog.krisvandermast.com`")
     a("")
-    a("1. Replace dead external links by their Wayback Machine copy where one exists? (section 3)")
-    a("2. Remove the DeveloperMedia ad markup (6.1)?")
-    a("3. Analytics: which replacement (6.2)?")
-    a("4. Comments: giscus or something else (6.3), and append the old dasBlog comments to the posts?")
-    a("5. Add `redirect_from` entries for the old dasBlog URLs?")
-    a("6. Split the pipe-tags and remove technorati/dotnetkicks buttons from old posts?")
+    a("* The DNS of `krisvandermast.com` is at GoDaddy (name servers `ns37/ns38.domaincontrol.com`); `blog` is a CNAME to `krisvandermast.github.io`.")
+    a("* Plan: remove that CNAME and add a **subdomain forward** for `blog` -> `https://www.krisvandermast.com` as a permanent (301) redirect, with the path kept. Test afterwards with `curl.exe -I http://blog.krisvandermast.com/HelloWorld.aspx`: the `Location` header should end in `/HelloWorld.aspx`.")
+    a("* Alternative: put the domain behind Cloudflare and add a redirect rule that keeps the path.")
+    a("")
+    a("## 7. Decisions still open")
+    a("")
+    a("1. Review the spam list in `feedback-report.md`, then append the genuine comments to the posts.")
+    a("2. Analytics replacement (6.2) - or none.")
+    a("3. Comments system (6.3) - Disqus stays for now.")
+    a("4. DNS forward for `blog.krisvandermast.com` (6.5) - needs your registrar login.")
+    a("5. Visual Studio 2017 launch poster link (section 2).")
+    a("6. `redirect-home` / timeout links in section 3: replace by hand, or leave.")
     OUT.write_text("\n".join(L) + "\n", encoding="utf-8")
     print(f"wrote {OUT} ({len(L)} lines)")
 

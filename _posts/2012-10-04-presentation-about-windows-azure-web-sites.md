@@ -28,11 +28,11 @@ The topics I talked about were the following:
 * Architecture. Windows Azure Web Sites or short WAWS is a great piece of technology which is built on top of Windows Azure components which have been around for quite some time now. Abstracting away parts might give a bit less flexibility but one simply gets a lot for that in return so that one can get things up and running very easily and fast as well.
 * Questions and Answers.
 
-If you want to take a look at the slide deck then download it from here: [http://www.krisvandermast.com/downloads.html](http://www.krisvandermast.com/downloads.html "Downloads page"). Or watch it on Slideshare:
+If you want to take a look at the slide deck then download it from here: [http://www.krisvandermast.com/downloads.html](/talks-presentations.html "Downloads page"). Or watch it on Slideshare:
 
 **[Windows Azure Web Sites](http://www.slideshare.net/KrisvdM/windows-azure-web-sites-14592798 "Windows Azure Web Sites")** from **[Kris van der Mast](http://www.slideshare.net/KrisvdM)**
 
-Also be sure to check out the blogs of other speakers like [Kristof Rennen](http://blog.kristofrennen.be/ "Kristof Rennen") and [Mike Martin](http://techmike2kx.wordpress.com/2012/10/04/talks-of-the-last-weeks-on-windowsazure/ "Mike Martin"). Both two homies of [AZUG](http://www.azug.be "AZUG") as well.
+Also be sure to check out the blogs of other speakers like [Kristof Rennen](https://web.archive.org/web/20140329093506/http://blog.kristofrennen.be:80/ "Kristof Rennen") *(archived)* and [Mike Martin](http://techmike2kx.wordpress.com/2012/10/04/talks-of-the-last-weeks-on-windowsazure/ "Mike Martin"). Both two homies of [AZUG](http://www.azug.be "AZUG") as well.
 
 Me in action:
 

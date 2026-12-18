@@ -2,7 +2,7 @@
 layout: post
 title: "Study at the university"
 date: 2007-02-18T01:59:10.649000-08:00
-tags: ["ASP.NET|ASP.NET AJAX", "Vista", "WPF", "Sidebar gadgets"]
+tags: ["ASP.NET", "ASP.NET AJAX", "Vista", "WPF", "Sidebar gadgets"]
 author: "adminKris"
 guid: "0d636c18-be03-4611-9976-94d79bf00e44"
 redirect_from:

@@ -2,7 +2,7 @@
 layout: post
 title: "Performance tips for web development"
 date: 2009-02-05T02:46:00-08:00
-tags: ["Javascript", "Performance"]
+tags: ["JavaScript", "Performance"]
 author: "adminKris"
 guid: "34368bf8-0f61-46f8-aa29-5957c965b598"
 redirect_from:

@@ -24,4 +24,3 @@ I used these myself in the past and thought it would be nice to share them:
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/SomeGreatResourcesForCSSBasedLayouts.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/SomeGreatResourcesForCSSBasedLayouts.aspx)

@@ -16,7 +16,7 @@ show_on_front: true
 last_modified_at: 2010-11-30T15:11:45.025209-05:00
 ---
 
-Microsoft released a new SDK and toolset for Windows Azure, currently version 1.3. [Be sure to check it out](http://www.microsoft.com/downloads/en/details.aspx?FamilyID=7a1089b6-4050-4307-86c4-9dadaa5ed018 "Windows Azure SDK and Windows Azure Tools for Microsoft Visual Studio November 2010"):
+Microsoft released a new SDK and toolset for Windows Azure, currently version 1.3. [Be sure to check it out](https://web.archive.org/web/20110610214833/http://www.microsoft.com:80/downloads/en/details.aspx?FamilyID=7a1089b6-4050-4307-86c4-9dadaa5ed018 "Windows Azure SDK and Windows Azure Tools for Microsoft Visual Studio November 2010") *(archived)*:
 
 Windows Azure™ is a cloud services operating system that serves as the development, service hosting and service management environment for the Windows Azure platform. Windows Azure provides developers with on-demand compute and storage to host, scale, and manage web applications on the internet through Microsoft® datacenters. 
 Windows Azure is a flexible platform that supports multiple languages and integrates with your existing on-premises environment. To build applications and services on Windows Azure, developers can use their existing Microsoft Visual Studio® expertise. In addition, Windows Azure supports popular standards, protocols and languages including SOAP, REST, XML, Java, PHP and Ruby. Windows Azure is now commercially available in 41 countries. 

@@ -2,7 +2,7 @@
 layout: post
 title: "MSDN Evening: Securing ASP.NET AJAX enabled web applications, lessons from the field"
 date: 2007-05-18T01:07:54.039875-07:00
-tags: ["Personal", "MSDN", "ASP.NET|ASP.NET AJAX", "Presentation", "Security"]
+tags: ["ASP.NET", "ASP.NET AJAX", "Personal", "MSDN", "Presentation", "Security"]
 author: "adminKris"
 guid: "a3182b03-9665-41bb-8683-1b345869579e"
 redirect_from:

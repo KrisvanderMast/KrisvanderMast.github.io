@@ -16,6 +16,6 @@ show_on_front: true
 last_modified_at: 2010-08-21T04:53:13.235449-04:00
 ---
 
-Microsoft released training material on how to create high performing application in Silverlight for their upcoming Phone 7. [Check it out](http://www.microsoft.com/downloads/details.aspx?displaylang=en&FamilyID=3a8636bf-185f-449a-a0ce-83502b9ec0ec "Silverlight high performance applications for Windows Phone 7").
+Microsoft released training material on how to create high performing application in Silverlight for their upcoming Phone 7. [Check it out](https://web.archive.org/web/20100826185046/http://www.microsoft.com:80/downloads/details.aspx?displaylang=en&FamilyID=3a8636bf-185f-449a-a0ce-83502b9ec0ec "Silverlight high performance applications for Windows Phone 7") *(archived)*.
 
 Grz, Kris.

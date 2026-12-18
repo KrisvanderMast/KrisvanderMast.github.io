@@ -22,7 +22,7 @@ To give you an impression of how the start looked like (I’m somewhere one of t
 
 [![7-000-lopers-trotseren-slechte-weer-op-night-run-id4879835-1000x800-n](/images/7-000-lopers-trotseren-slechte-weer-op-night-run-id4879835-1000x800-n_thumb.jpg "7-000-lopers-trotseren-slechte-weer-op-night-run-id4879835-1000x800-n")](/images/7-000-lopers-trotseren-slechte-weer-op-night-run-id4879835-1000x800-n_2.jpg)
 
-Picture originally shared on the [GVA website](http://www.gva.be/regio-antwerpen-stad/deurne/7-000-lopers-trotseren-slecht-weer-op-night-run.aspx).
+Picture originally shared on the [GVA website](https://web.archive.org/web/20131124050246/http://www.gva.be:80/regio-antwerpen-stad/deurne/7-000-lopers-trotseren-slecht-weer-op-night-run.aspx) *(archived)*.
 
 I look forward to doing it again next year as well together with my awesome colleagues.
 

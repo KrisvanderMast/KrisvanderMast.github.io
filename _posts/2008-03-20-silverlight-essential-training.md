@@ -16,6 +16,6 @@ show_on_front: true
 last_modified_at: 2008-03-20T05:14:17.995625-07:00
 ---
 
-I just [found out](http://blogs.msdn.com/koenvant/archive/2008/03/19/free-silverlight-essential-training.aspx) about this one: [Silverlight Essential Training](http://movielibrary.lynda.com/html/modPage.asp?ID=473). Extra video material for free. Man, I really need a couple of weeks off soon to dive into the cool stuff. 
+I just [found out](https://web.archive.org/web/20080325163605/http://blogs.msdn.com:80/koenvant/archive/2008/03/19/free-silverlight-essential-training.aspx) *(archived)* about this one: [Silverlight Essential Training](https://web.archive.org/web/20090130040813/http://movielibrary.lynda.com:80/html/modPage.asp?ID=473) *(archived)*. Extra video material for free. Man, I really need a couple of weeks off soon to dive into the cool stuff. 
  
 Grz, Kris.

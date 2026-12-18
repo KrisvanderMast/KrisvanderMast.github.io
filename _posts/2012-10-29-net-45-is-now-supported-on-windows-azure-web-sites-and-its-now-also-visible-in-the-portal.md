@@ -16,7 +16,7 @@ show_on_front: true
 last_modified_at: 2012-10-29T11:08:50.308157-04:00
 ---
 
-[Last week there was already the news that .NET 4.5, the latest version of the framework at this moment, was deployed on Windows Azure Web Sites](http://weblogs.asp.net/scottgu/archive/2012/10/25/net-4-5-now-supported-with-windows-azure-web-sites.aspx). However what confused a lot of people was that it didn’t show up in the portal. As of now it does.
+[Last week there was already the news that .NET 4.5, the latest version of the framework at this moment, was deployed on Windows Azure Web Sites](https://web.archive.org/web/20140205043203/http://weblogs.asp.net:80/scottgu/archive/2012/10/25/net-4-5-now-supported-with-windows-azure-web-sites.aspx) *(archived)*. However what confused a lot of people was that it didn’t show up in the portal. As of now it does.
 
 So instead of seeing this under the Configure tab:
 

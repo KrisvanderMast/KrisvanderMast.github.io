@@ -24,4 +24,3 @@ last_modified_at: 2007-04-16T11:18:40.914875-07:00
 
 Grz, Kris.
 
-Technorati tags: [Silverlight](http://technorati.com/tags/Silverlight), [Microsoft](http://technorati.com/tags/Microsoft), [Flash](http://technorati.com/tags/Flash)

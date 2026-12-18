@@ -2,7 +2,7 @@
 layout: post
 title: "Setting properties on a User Control declaratively"
 date: 2006-07-21T11:39:14.865000-07:00
-tags: ["ASP.NET", "ASP.NET|User Controls", "Tutorial"]
+tags: ["ASP.NET", "Tutorial", "User Controls"]
 author: "adminKris"
 guid: "783e984c-f19b-45f1-975a-6230dfce1458"
 redirect_from:

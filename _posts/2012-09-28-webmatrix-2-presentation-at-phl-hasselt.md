@@ -29,6 +29,6 @@ The stuff I showed during that very limited amount of time was:
 
 If you would like to see more about WebMatrix 2 and what it can mean for you be sure to check out the videos about it on [WebCamps TV](http://channel9.msdn.com/Shows/Web+Camps+TV/ "WebCamps TV").
 
-If you’re interested in the slide deck I used during my presentation be sure to check out the [Downloads page](http://www.krisvandermast.com/downloads.html "Downloads page").
+If you’re interested in the slide deck I used during my presentation be sure to check out the [Downloads page](/talks-presentations.html "Downloads page").
 
 Grz, Kris.

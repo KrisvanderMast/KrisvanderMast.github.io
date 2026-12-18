@@ -2,7 +2,7 @@
 layout: post
 title: "Creating custom macros for dasBlog"
 date: 2006-07-07T11:42:12.400000-07:00
-tags: ["Tutorial", "dasBlog", "dasBlog|Macros"]
+tags: ["Tutorial", "dasBlog", "Macros"]
 author: "adminKris"
 guid: "c004a971-c437-4234-8c9d-aeca21fdeddd"
 redirect_from:
@@ -158,12 +158,11 @@ The call can be easily identified, it's the first macro in our example EmailIt. 
 Resources:
 
 - (1): [dasBlog download](https://sourceforge.net/project/showfiles.php?group_id=127624). 
-- (2): [Compiling the dasBlog source code](http://robosapient.com/2006/06/07/RePost+Of+Compiling+The+DasBlog+Source+Code+From+DasBloginfo.aspx). 
+- (2): [Compiling the dasBlog source code](https://web.archive.org/web/20121125090505/http://robosapient.com:80/2006/06/07/RePost+Of+Compiling+The+DasBlog+Source+Code+From+DasBloginfo.aspx) *(archived)*. 
 - The class FooMacros in the dasBlog total solution. 
-- [Creating dasBlog macros](http://www.vasanth.in/2006/02/01/CreatingMacrosForDasBlog.aspx).
+- [Creating dasBlog macros](https://web.archive.org/web/20080117113325/http://www.vasanth.in:80/2006/02/01/CreatingMacrosForDasBlog.aspx) *(archived)*.
 
 Well that's it for this article. I hope you found it interesting and if you create new macros yourself or have questions feel free to use the Comments field to let me know.
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/CreatingCustomMacrosForDasBlog.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/CreatingCustomMacrosForDasBlog.aspx)

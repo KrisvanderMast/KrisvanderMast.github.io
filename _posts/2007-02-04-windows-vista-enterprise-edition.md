@@ -2,7 +2,7 @@
 layout: post
 title: "Windows Vista Enterprise edition"
 date: 2007-02-04T04:52:06.350000-08:00
-tags: ["Windows|Vista"]
+tags: ["Vista", "Windows"]
 author: "adminKris"
 guid: "2a8da930-c24c-46f4-b2bd-a424126d83f0"
 redirect_from:

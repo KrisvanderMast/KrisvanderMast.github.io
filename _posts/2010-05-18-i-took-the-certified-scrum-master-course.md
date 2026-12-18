@@ -16,6 +16,6 @@ show_on_front: true
 last_modified_at: 2010-05-18T14:52:57.919461-04:00
 ---
 
-My company [Ordina](http://www.ordina.be "Ordina Belgium") gave me the opportunity to follow a 2 day course to become a Scrum Master. The course itself was given by [Mitch Lacey](http://www.mitchlacey.com/ "Mitch Lacey") who gave some great information about Scrum itself and gave the entire group, about 30+ attendees, several exercises to accomplish. These introduced people to think about solutions and create a group spirit. I liked this hands on approach a lot.
+My company [Ordina](https://web.archive.org/web/20230130073518/https://www.ordina.be/ "Ordina Belgium") *(archived)* gave me the opportunity to follow a 2 day course to become a Scrum Master. The course itself was given by [Mitch Lacey](http://www.mitchlacey.com/ "Mitch Lacey") who gave some great information about Scrum itself and gave the entire group, about 30+ attendees, several exercises to accomplish. These introduced people to think about solutions and create a group spirit. I liked this hands on approach a lot.
 
 Grz, Kris.

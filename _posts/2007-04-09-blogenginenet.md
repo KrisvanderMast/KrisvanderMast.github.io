@@ -22,4 +22,3 @@ If you're interested you can grab the source code here: [http://www.codeplex.com
 
 Grz, Kris.
 
-Technorati tags: [blog](http://technorati.com/tags/blog), [engine](http://technorati.com/tags/engine), [.NET](http://technorati.com/tags/.NET), [ASP.NET](http://technorati.com/tags/ASP.NET)

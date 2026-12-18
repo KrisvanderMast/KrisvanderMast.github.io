@@ -22,6 +22,6 @@ last_modified_at: 2011-08-29T09:12:26.875567-04:00
 
 [![microsoftmathematics4](/images/microsoftmathematics4_thumb.png "microsoftmathematics4")](/images/microsoftmathematics4_2.png)
 
-Download it from **[Microsoft Mathematics 4.0](http://www.microsoft.com/download/en/details.aspx?id=15702)**. There’s also a **[Word and OneNote edition of the tool](http://www.microsoft.com/download/en/details.aspx?id=17786)**.
+Download it from **[Microsoft Mathematics 4.0](https://web.archive.org/web/20120419144407/http://www.microsoft.com:80/download/en/details.aspx?id=15702) *(archived)***. There’s also a **[Word and OneNote edition of the tool](https://web.archive.org/web/20120426080310/http://www.microsoft.com:80/download/en/details.aspx?id=17786) *(archived)***.
 
 Grz, Kris.

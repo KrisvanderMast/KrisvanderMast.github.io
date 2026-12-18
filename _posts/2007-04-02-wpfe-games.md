@@ -20,7 +20,7 @@ Soon, at [MIX 07](http://www.visitmix.com/ "MIX 07"), WPF/e will be renamed as w
 
 Why do I think that WPF/e, or the soon to be renamed version, will become a hit? GAMES! I got to know Flash several years ago, when it was still version 3, and I had to design a website for one of the parties I and a couple of friends organised (back in 1998). It became silently more and more popular, especially when it wasn't only timelines and stuff anymore but became a rich environment a developer could program with Actionscript. Especially games made it popular. Heck, even my mother likes to play those flash games online.
 
-Ok, enough babbling from my side, [get the plugin](http://www.microsoft.com/downloads/details.aspx?FamilyId=E63992D3-CCF5-40B9-B98A-D16BCA57467C&displaylang=en "WPF/e plugin february CTP"), and get gaming:
+Ok, enough babbling from my side, [get the plugin](https://web.archive.org/web/20070503210213/http://www.microsoft.com:80/downloads/details.aspx?familyid=E63992D3-CCF5-40B9-B98A-D16BCA57467C&displaylang=en "WPF/e plugin february CTP") *(archived)*, and get gaming:
 
 * [Magnet game](http://www.simplegeek.com/mharsh/magnetgame "Magnet game")* [Sprawl game](http://channel9.msdn.com/playground/wpfe/Sprawl/default.html "Sprawl game")
 

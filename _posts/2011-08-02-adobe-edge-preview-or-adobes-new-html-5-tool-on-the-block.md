@@ -18,19 +18,19 @@ last_modified_at: 2011-08-03T10:54:45.643559-04:00
 
 Today Adobe released it’s latest tool in preview mode: Edge.
 
-From the [announcing site](http://labs.adobe.com/technologies/edge/ "Adobe Edge"):
+From the [announcing site](https://web.archive.org/web/20120918200529/http://labs.adobe.com/technologies/edge/ "Adobe Edge") *(archived)*:
 
 > Adobe® Edge is a new web motion and interaction design tool that allows designers to bring animated content to websites, using web standards like HTML5, JavaScript, and CSS3.
 >
 > Edge will be updated regularly to add new functionality, stay ahead of evolving web standards, and incorporate user feedback to provide the best functionality and experience possible. This is an early look at Edge with more capabilities to come.
 
-For samples take a look here: [http://labs.adobe.com/technologies/edge/resources/](http://labs.adobe.com/technologies/edge/resources/ "Adobe Edge resources and samples").
+For samples take a look here: [http://labs.adobe.com/technologies/edge/resources/](https://web.archive.org/web/20120514111210/http://labs.adobe.com/technologies/edge/resources/ "Adobe Edge resources and samples") *(archived)*.
 
 For a nice video showing off some of the capabilities take a look at [this article and youtube movie](http://gizmodo.com/5826448/adobe-ditches-flash-for-adobe-edge "Adobe Edge capabilities").
 
 It’s cool to see that there are coming tools on the market from big vendors targeting HTML 5. I hope others do too.
 
-Microsoft's [Expression Web 4 SP1 adds HTML 5 + CSS 3 support](http://www.microsoft.com/download/en/details.aspx?id=1787 "Expression Web 4 SP1") already.
+Microsoft's [Expression Web 4 SP1 adds HTML 5 + CSS 3 support](https://web.archive.org/web/20120418195525/http://www.microsoft.com:80/download/en/details.aspx?id=1787 "Expression Web 4 SP1") *(archived)* already.
 
 [![html5](/images/html5_thumb.jpg "html5")](/images/html5_2.jpg)
 

@@ -2,7 +2,7 @@
 layout: post
 title: "Setting the Width of a Control"
 date: 2006-10-23T03:05:53.560000-07:00
-tags: ["ASP.NET", "ASP.NET|Controls", "Tutorial"]
+tags: ["ASP.NET", "Tutorial", "Controls"]
 author: "adminKris"
 guid: "835b0dfe-7ea2-4228-a4ce-baeeb9cc45c3"
 redirect_from:

@@ -20,4 +20,3 @@ Always nice to see a working example when learning something new. I just noticed
 
 Grz, Kris.
 
-Technorati tags: [Starterkit](http://technorati.com/tags/Starterkit), [ASP.NET](http://technorati.com/tags/ASP.NET), [Microsoft](http://technorati.com/tags/Microsoft)

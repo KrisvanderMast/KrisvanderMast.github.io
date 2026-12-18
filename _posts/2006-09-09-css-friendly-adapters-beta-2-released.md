@@ -2,7 +2,7 @@
 layout: post
 title: "CSS Friendly Adapters Beta 2 released"
 date: 2006-09-09T08:10:00.031000-07:00
-tags: ["ASP.NET", "ASP.NET|CSSAdapters", "Links"]
+tags: ["ASP.NET", "Links", "CSSAdapters"]
 author: "adminKris"
 guid: "f6ed8406-65cd-42bd-aa38-8830c40a324e"
 redirect_from:
@@ -27,4 +27,3 @@ A small overview of what's new in the Beta 2 release:
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/CSSFriendlyAdaptersBeta2Released.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/CSSFriendlyAdaptersBeta2Released.aspx)

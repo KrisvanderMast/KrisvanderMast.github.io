@@ -2,7 +2,7 @@
 layout: post
 title: "IE7 Released"
 date: 2006-10-19T00:34:56.951559-07:00
-tags: ["IE", "Windows"]
+tags: ["Windows", "IE"]
 author: "adminKris"
 guid: "043f15ed-77a5-4460-8628-cc422b3af417"
 redirect_from:

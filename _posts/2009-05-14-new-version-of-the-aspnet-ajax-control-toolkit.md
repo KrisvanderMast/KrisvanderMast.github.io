@@ -16,7 +16,7 @@ show_on_front: true
 last_modified_at: 2009-05-14T00:59:24.424875-07:00
 ---
 
-Just saw on [Twitter](http://www.twitter.com/) that there’s a new version of the [ASP.NET AJAX Control toolkit](http://ajaxcontroltoolkit.codeplex.com/Release/ProjectReleases.aspx?ReleaseId=27326) available on [codeplex](http://www.codeplex.com/). There are 3 new controls available:
+Just saw on [Twitter](http://www.twitter.com/) that there’s a new version of the [ASP.NET AJAX Control toolkit](https://web.archive.org/web/20131025182457/http://ajaxcontroltoolkit.codeplex.com/Release/ProjectReleases.aspx?ReleaseId=27326) *(archived)* available on [codeplex](http://www.codeplex.com/). There are 3 new controls available:
 
 * **HTMLEditor**: The HTMLEditor control allows you to easily create and edit HTML content. You can edit in design mode, as a rich text editor, or in source view to edit the HTML markup directly. [HTMLEditor demonstration](http://www.asp.net/AJAX/AjaxControlToolkit/Samples/HTMLEditor/HTMLEditor.aspx).
 * **ComboBox**: The ComboBox control provides a DropDownList of items, combined with TextBox. Different modes determine the interplay between the text entry and the list of items. [ComboBox demonstration](http://www.asp.net/AJAX/AjaxControlToolkit/Samples/ComboBox/ComboBox.aspx).

@@ -2,7 +2,7 @@
 layout: post
 title: "First experiments with ASP.NET AJAX"
 date: 2007-01-06T10:35:12.281000-08:00
-tags: ["ASP.NET|ASP.NET AJAX"]
+tags: ["ASP.NET", "ASP.NET AJAX"]
 author: "adminKris"
 guid: "e0635c26-60c5-4d24-8684-09c50e09a082"
 redirect_from:
@@ -42,4 +42,3 @@ Now I hope to find something in ASP.NET AJAX like drag & drop and auto updating 
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/FirstExperimentsWithASPNETAJAX.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/FirstExperimentsWithASPNETAJAX.aspx)

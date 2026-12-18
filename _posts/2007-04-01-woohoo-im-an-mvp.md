@@ -28,4 +28,3 @@ Of course I'm very happy with this recognition and I hope to be able to help out
 
 Grz, Kris.
 
-Technorati tags: [MVP](http://technorati.com/tags/MVP), [Microsoft](http://technorati.com/tags/Microsoft), [Recognition](http://technorati.com/tags/Recognition), [Award](http://technorati.com/tags/Award), [ASP.NET](http://technorati.com/tags/ASP.NET)

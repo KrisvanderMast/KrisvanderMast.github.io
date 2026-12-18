@@ -2,33 +2,6 @@
  "pages": 630,
  "pages_not_200": {},
  "broken_internal": {
-  "http://127.0.0.1:4000/learn/videos_orcas.aspx": {
-   "status": 404,
-   "sources": [
-    "http://127.0.0.1:4000/2007/12/12/some-new-video-material-on-visual-studio-2008-net-35-and-linq.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://127.0.0.1:4000/learn/videos_linq.aspx": {
-   "status": 404,
-   "sources": [
-    "http://127.0.0.1:4000/2007/12/12/some-new-video-material-on-visual-studio-2008-net-35-and-linq.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://127.0.0.1:4000/2008/03/28/speakers.html": {
-   "status": 404,
-   "sources": [
-    "http://127.0.0.1:4000/2008/03/28/ill-be-attending-mix-essentials-belgium.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
   "http://127.0.0.1:4000/2017/03/29/$VisualStudio2017_ProductLaunchPoster.pdf": {
    "status": 404,
    "sources": [
@@ -77,6 +50,39 @@
     "a"
    ]
   },
+  "http://www.bhaidar.net": {
+   "sources": [
+    "http://127.0.0.1:4000/2006/05/27/hello-world.html",
+    "http://127.0.0.1:4000/2007/12/12/some-new-video-material-on-visual-studio-2008-net-35-and-linq.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://www.edream.org": {
+   "sources": [
+    "http://127.0.0.1:4000/2006/05/27/hello-world.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://www.terrimorton.com": {
+   "sources": [
+    "http://127.0.0.1:4000/2006/05/27/hello-world.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://www.e-mago.co.il/Editor/world-1114.htm": {
+   "sources": [
+    "http://127.0.0.1:4000/2006/05/27/hello-world.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
   "http://www.asp.net/downloads/starterkits/default.aspx?tabid=62": {
    "sources": [
     "http://127.0.0.1:4000/2006/05/29/attaching-a-mdf-file-when-you-dont-have-the-ldf-file-available.html"
@@ -101,7 +107,7 @@
     "a"
    ]
   },
-  "http://www.red-gate.com/products/sql_prompt/Images/SQL_Prompt_Animated_Image.gif": {
+  "https://web.archive.org/web/20081016032215im_/http://www.red-gate.com/products/sql_prompt/Images/SQL_Prompt_Animated_Image.gif": {
    "sources": [
     "http://127.0.0.1:4000/2006/05/31/sql-prompt-intellisense-for-sql-server.html"
    ],
@@ -198,7 +204,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?familyid=4C6BA9FD-319A-4887-BC75-3B02B5E48A40&displaylang=en": {
+  "https://web.archive.org/web/20100821164145/http://www.microsoft.com:80/downloads/details.aspx?FamilyId=4C6BA9FD-319A-4887-BC75-3B02B5E48A40&displaylang=en": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/03/microsoft-sql-server-2005-express-edition-with-advanced-services.html"
    ],
@@ -230,7 +236,7 @@
     "a"
    ]
   },
-  "http://www.wegenerdm.be/?pag=34": {
+  "https://web.archive.org/web/20070528020933/http://www.wegenerdm.be:80/?pag=34": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/04/how-popular-wasis-your-name-in-belgium.html"
    ],
@@ -238,7 +244,7 @@
     "a"
    ]
   },
-  "http://www.wegenerdm.be/?pag=36&lang=NL": {
+  "https://web.archive.org/web/20070208202444/http://www.wegenerdm.be:80/?pag=36&lang=NL": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/04/how-popular-wasis-your-name-in-belgium.html"
    ],
@@ -246,7 +252,7 @@
     "a"
    ]
   },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/AutonumberingASPNETGridControls.aspx": {
+  "http://www.soetamrizky.net": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/05/autonumbering-aspnet-grid-controls.html"
    ],
@@ -254,12 +260,13 @@
     "a"
    ]
   },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/AutonumberingASPNETGridControls.aspx": {
+  "http://www.krisvandermast.com/": {
    "sources": [
-    "http://127.0.0.1:4000/2006/06/05/autonumbering-aspnet-grid-controls.html"
+    "http://127.0.0.1:4000/2006/06/05/autonumbering-aspnet-grid-controls.html",
+    "http://127.0.0.1:4000/2006/06/24/using-vbnet-and-c-in-the-same-aspnet-20-project.html"
    ],
    "kinds": [
-    "img"
+    "a"
    ]
   },
   "http://www.storewars.com/flash/index.html": {
@@ -270,7 +277,7 @@
     "a"
    ]
   },
-  "http://www.storewars.org/flash/index.html": {
+  "https://web.archive.org/web/20260423121421/https://www.storewars.org/flash/index.html": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/06/store-wars.html"
    ],
@@ -278,7 +285,7 @@
     "a"
    ]
   },
-  "http://channel9.msdn.com/shows/In_the_Office": {
+  "https://web.archive.org/web/20100121050848/http://channel9.msdn.com:80/shows/in_the_office/": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/06/2007-office-system-some-resources-for-developers-and-people-interested-in-taking-a-first-look-at-the-new-ui.html"
    ],
@@ -286,7 +293,7 @@
     "a"
    ]
   },
-  "http://download.microsoft.com/download/7/c/5/7c51c83b-d873-40ce-9405-7f792927eeca/Forr%20060522%20Rymer%20-%20Developers,%20Get%20Ready%202007%20Office.pdf": {
+  "https://web.archive.org/web/20070127080137/http://download.microsoft.com:80/download/7/c/5/7c51c83b-d873-40ce-9405-7f792927eeca/Forr%20060522%20Rymer%20-%20Developers,%20Get%20Ready%202007%20Office.pdf": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/06/2007-office-system-some-resources-for-developers-and-people-interested-in-taking-a-first-look-at-the-new-ui.html"
    ],
@@ -302,7 +309,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?FamilyID=38ca6b32-44be-4489-8526-f09c57cd13a5&displaylang=en": {
+  "https://web.archive.org/web/20110530213054/http://www.microsoft.com:80/downloads/details.aspx?FamilyID=38ca6b32-44be-4489-8526-f09c57cd13a5&displaylang=en": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/06/2007-office-system-some-resources-for-developers-and-people-interested-in-taking-a-first-look-at-the-new-ui.html"
    ],
@@ -350,7 +357,7 @@
     "a"
    ]
   },
-  "http://scottonwriting.net/sowblog/posts/8007.aspx": {
+  "https://web.archive.org/web/20101220095655/http://scottonwriting.net/sowblog/posts/8007.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/12/working-with-data-in-aspnet-20-by-scott-mitchell.html"
    ],
@@ -415,22 +422,6 @@
     "a"
    ]
   },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/BeSureToPutInSomeDefaultValueWhenTestingWithNullableTypesInNET20.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/06/18/be-sure-to-put-in-some-default-value-when-testing-with-nullable-types-in-net-20.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/BeSureToPutInSomeDefaultValueWhenTestingWithNullableTypesInNET20.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/06/18/be-sure-to-put-in-some-default-value-when-testing-with-nullable-types-in-net-20.html"
-   ],
-   "kinds": [
-    "img"
-   ]
-  },
   "http://search.live.com/": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/20/windows-live-messenger.html",
@@ -448,7 +439,7 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/jan/archive/2006/06/20/free-sharepoint-2007-e-book.aspx": {
+  "https://web.archive.org/web/20080630053127/http://weblogs.asp.net:80/jan/archive/2006/06/20/Free-SharePoint-2007-e-Book.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/21/free-sharepoint-2007-book.html"
    ],
@@ -456,7 +447,7 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/erobillard/archive/2006/06/19/Free-SharePoint-2007-Book.aspx": {
+  "https://web.archive.org/web/20121230120844/http://weblogs.asp.net:80/erobillard/archive/2006/06/19/Free-SharePoint-2007-Book.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/21/free-sharepoint-2007-book.html"
    ],
@@ -464,7 +455,7 @@
     "a"
    ]
   },
-  "http://download.microsoft.com/download/0/2/f/02f0f661-88e1-43c2-b523-88d2e9e6802f/7%20Development%20Projects%20with%20the%202007%20Microsoft%20Office%20System%20and%20Windows%20SharePoint%20Services%202007.pdf": {
+  "https://web.archive.org/web/20160305023104/http://download.microsoft.com/download/0/2/f/02f0f661-88e1-43c2-b523-88d2e9e6802f/7%20Development%20Projects%20with%20the%202007%20Microsoft%20Office%20System%20and%20Windows%20SharePoint%20Services%202007.pdf": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/21/free-sharepoint-2007-book.html"
    ],
@@ -472,7 +463,7 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/jan/default.aspx": {
+  "https://web.archive.org/web/20140518053825/http://weblogs.asp.net:80/jan/default.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/24/office-2007-msdn-evening-chapter.html"
    ],
@@ -480,20 +471,12 @@
     "a"
    ]
   },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/TestingUponNullableTypesInC20.aspx": {
+  "http://www.stream.com": {
    "sources": [
-    "http://127.0.0.1:4000/2006/06/28/testing-upon-nullable-types-in-c-20.html"
+    "http://127.0.0.1:4000/2006/06/24/using-vbnet-and-c-in-the-same-aspnet-20-project.html"
    ],
    "kinds": [
     "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/TestingUponNullableTypesInC20.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/06/28/testing-upon-nullable-types-in-c-20.html"
-   ],
-   "kinds": [
-    "img"
    ]
   },
   "http://www.microsoft.com/downloads/details.aspx?familyid=4C1A8FBE-FB6A-47AC-867D-BB1F17E477EE&displaylang=en": {
@@ -512,7 +495,7 @@
     "a"
    ]
   },
-  "http://www.nikhilk.net/Entry.aspx?id=134": {
+  "https://web.archive.org/web/20121005112830/http://www.nikhilk.net/Entry.aspx?id=134": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/30/atlas-goes-m22-or-june-ctp.html"
    ],
@@ -520,7 +503,7 @@
     "a"
    ]
   },
-  "http://atlas.asp.net/default.aspx?tabid=47&subtabid=471": {
+  "https://web.archive.org/web/20120726163532/http://atlas.asp.net/default.aspx?tabid=47&subtabid=471": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/30/atlas-goes-m22-or-june-ctp.html"
    ],
@@ -536,7 +519,7 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/scottgu/archive/2006/06/19/More-Atlas-Resources-_2800_Videos_2C00_-Articles_2C00_-WebCasts-and-Books_2900_.aspx": {
+  "https://web.archive.org/web/20130921135454/http://weblogs.asp.net/scottgu/archive/2006/06/19/More-Atlas-Resources-_2800_Videos_2C00_-Articles_2C00_-WebCasts-and-Books_2900_.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/30/atlas-videos.html"
    ],
@@ -544,7 +527,7 @@
     "a"
    ]
   },
-  "http://atlas.asp.net/default.aspx?tabid=47&subtabid=478": {
+  "https://web.archive.org/web/20061009132616/http://atlas.asp.net:80/default.aspx?tabid=47&subtabid=478": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/30/atlas-videos.html"
    ],
@@ -552,7 +535,7 @@
     "a"
    ]
   },
-  "http://www.visug.be/NewsItemDetails.aspx?Id=e245ae0a-ea52-4e0d-9a8d-42b1cba8373b": {
+  "https://web.archive.org/web/20060630033402/http://www.visug.be:80/NewsItemDetails.aspx?Id=e245ae0a-ea52-4e0d-9a8d-42b1cba8373b": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/30/visual-team-system-2005-course.html"
    ],
@@ -576,7 +559,7 @@
     "a"
    ]
   },
-  "http://robosapient.com/2006/06/07/RePost+Of+Compiling+The+DasBlog+Source+Code+From+DasBloginfo.aspx": {
+  "https://web.archive.org/web/20121125090505/http://robosapient.com:80/2006/06/07/RePost+Of+Compiling+The+DasBlog+Source+Code+From+DasBloginfo.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2006/07/07/creating-custom-macros-for-dasblog.html",
     "http://127.0.0.1:4000/2006/07/07/latest-code-of-dasblog-installed-1861273.html"
@@ -593,28 +576,12 @@
     "a"
    ]
   },
-  "http://www.vasanth.in/2006/02/01/CreatingMacrosForDasBlog.aspx": {
+  "https://web.archive.org/web/20080117113325/http://www.vasanth.in:80/2006/02/01/CreatingMacrosForDasBlog.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2006/07/07/creating-custom-macros-for-dasblog.html"
    ],
    "kinds": [
     "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/CreatingCustomMacrosForDasBlog.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/07/07/creating-custom-macros-for-dasblog.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/CreatingCustomMacrosForDasBlog.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/07/07/creating-custom-macros-for-dasblog.html"
-   ],
-   "kinds": [
-    "img"
    ]
   },
   "http://blogs.msdn.com/petel/archive/2006/07/07/659382.aspx": {
@@ -639,22 +606,6 @@
    ],
    "kinds": [
     "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/ASPNET20PageLifeCycle.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/07/10/aspnet-20-page-life-cycle.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/ASPNET20PageLifeCycle.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/07/10/aspnet-20-page-life-cycle.html"
-   ],
-   "kinds": [
-    "img"
    ]
   },
   "http://www.microsoft.com/windows/virtualpc/": {
@@ -697,44 +648,12 @@
     "a"
    ]
   },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/SomeGreatResourcesForCSSBasedLayouts.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/07/14/some-great-resources-for-css-based-layouts.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/SomeGreatResourcesForCSSBasedLayouts.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/07/14/some-great-resources-for-css-based-layouts.html"
-   ],
-   "kinds": [
-    "img"
-   ]
-  },
-  "http://teamsystemexperts.com/widgets.aspx": {
+  "https://web.archive.org/web/20200919104531/http://teamsystemexperts.com/widgets.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2006/07/17/team-system-widgets.html"
    ],
    "kinds": [
     "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/TeamSystemWidgets.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/07/17/team-system-widgets.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/TeamSystemWidgets.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/07/17/team-system-widgets.html"
-   ],
-   "kinds": [
-    "img"
    ]
   },
   "http://www.microsoft.com/windows/desktopsearch/default.mspx": {
@@ -785,7 +704,7 @@
     "a"
    ]
   },
-  "http://basshunter.m0o.eu/anna/index_nl.php": {
+  "https://web.archive.org/web/20061114025547/http://basshunter.m0o.eu:80/anna/index_nl.php": {
    "sources": [
     "http://127.0.0.1:4000/2006/07/24/boten-anna.html"
    ],
@@ -850,7 +769,7 @@
     "a"
    ]
   },
-  "http://www.harding.edu/USER/fmccown/WWW/vbnet_csharp_comparison.html": {
+  "https://web.archive.org/web/20081123052154/http://www.harding.edu/USER/fmccown/WWW/vbnet_csharp_comparison.html": {
    "sources": [
     "http://127.0.0.1:4000/2006/08/06/vbnet-c-comparison-cheat-sheets.html"
    ],
@@ -858,7 +777,7 @@
     "a"
    ]
   },
-  "http://aspalliance.com/625": {
+  "https://web.archive.org/web/20241009065620/http://aspalliance.com/625": {
    "sources": [
     "http://127.0.0.1:4000/2006/08/06/vbnet-c-comparison-cheat-sheets.html"
    ],
@@ -874,31 +793,16 @@
     "a"
    ]
   },
-  "http://www.developerfusion.co.uk/utilities/convertvbtocsharp.aspx": {
+  "https://web.archive.org/web/20080724021633/http://www.developerfusion.co.uk/utilities/convertvbtocsharp.aspx": {
    "sources": [
-    "http://127.0.0.1:4000/2006/08/06/vbnet-c-comparison-cheat-sheets.html"
+    "http://127.0.0.1:4000/2006/08/06/vbnet-c-comparison-cheat-sheets.html",
+    "http://127.0.0.1:4000/2007/04/03/code-convertors.html"
    ],
    "kinds": [
     "a"
    ]
   },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/VBNETCComparisonCheatSheets.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/08/06/vbnet-c-comparison-cheat-sheets.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/VBNETCComparisonCheatSheets.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/08/06/vbnet-c-comparison-cheat-sheets.html"
-   ],
-   "kinds": [
-    "img"
-   ]
-  },
-  "http://www.computerzen.com/": {
+  "https://web.archive.org/web/20090105171529/http://computerzen.com/": {
    "sources": [
     "http://127.0.0.1:4000/2006/08/14/my-article-on-creating-custom-macros-for-dasblog-is-featured-on-the-dasbloginfo-site.html"
    ],
@@ -922,7 +826,7 @@
     "a"
    ]
   },
-  "http://windowslivewriter.spaces.live.com/": {
+  "https://web.archive.org/web/20140527153015/https://windowslivewriter.spaces.live.com/": {
    "sources": [
     "http://127.0.0.1:4000/2006/08/17/windows-live-writer.html"
    ],
@@ -984,7 +888,7 @@
     "a"
    ]
   },
-  "http://www.istaysharp.net/index.php?title=SyntaxColor4Writer": {
+  "https://web.archive.org/web/20190915074415/http://www.istaysharp.net/index.php?title=SyntaxColor4Writer": {
    "sources": [
     "http://127.0.0.1:4000/2006/08/17/windows-live-writer.html",
     "http://127.0.0.1:4000/2007/11/11/windows-live-writer-out-of-beta.html"
@@ -993,7 +897,7 @@
     "a"
    ]
   },
-  "http://timheuer.com/blog/archive/2006/08/14/13277.aspx": {
+  "https://web.archive.org/web/20190825222559/http://timheuer.com/blog/archive/2006/08/14/13277.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2006/08/17/windows-live-writer.html"
    ],
@@ -1001,28 +905,12 @@
     "a"
    ]
   },
-  "http://nayyeri.net/archive/2006/08/15/Write-a-Windows-Live-Writer-plugin-using-C_2300_.aspx": {
+  "https://web.archive.org/web/20240621024535/https://nayyeri.net/archive/2006/08/15/Write-a-Windows-Live-Writer-plugin-using-C_2300_.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2006/08/17/windows-live-writer.html"
    ],
    "kinds": [
     "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/WindowsLiveWriter.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/08/17/windows-live-writer.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/WindowsLiveWriter.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/08/17/windows-live-writer.html"
-   ],
-   "kinds": [
-    "img"
    ]
   },
   "http://www.aisto.com/roeder/dotnet/": {
@@ -1225,22 +1113,6 @@
     "a"
    ]
   },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/UseParenthesisWhenUsingTheNullCoalescingOperatorOperatorPrecedenceAlert.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/08/18/use-parenthesis-when-using-the-null-coalescing-operator-operator-precedence-alert.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/UseParenthesisWhenUsingTheNullCoalescingOperatorOperatorPrecedenceAlert.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/08/18/use-parenthesis-when-using-the-null-coalescing-operator-operator-precedence-alert.html"
-   ],
-   "kinds": [
-    "img"
-   ]
-  },
   "http://www.microsoft.com/windows/ie/downloads/default.mspx": {
    "sources": [
     "http://127.0.0.1:4000/2006/08/28/internet-explorer-7-rc1.html"
@@ -1265,7 +1137,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?FamilyId=19E21845-F5E3-4387-95FF-66788825C1AF&displaylang=en": {
+  "https://web.archive.org/web/20070204040023/http://www.microsoft.com:80/downloads/details.aspx?FamilyId=19E21845-F5E3-4387-95FF-66788825C1AF&displaylang=en": {
    "sources": [
     "http://127.0.0.1:4000/2006/09/04/microsoft-pre-release-net-framework-30-release-candidate.html"
    ],
@@ -1273,28 +1145,12 @@
     "a"
    ]
   },
-  "http://curtas.pontonetpt.com/default.aspx": {
+  "https://web.archive.org/web/20080225102020/http://curtas.pontonetpt.com:80/default.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2006/09/06/video-material-about-atlas.html"
    ],
    "kinds": [
     "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/VideoMaterialAboutAtlas.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/09/06/video-material-about-atlas.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/VideoMaterialAboutAtlas.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/09/06/video-material-about-atlas.html"
-   ],
-   "kinds": [
-    "img"
    ]
   },
   "http://blogs.msdn.com/bgold/archive/2006/09/08/746510.aspx": {
@@ -1377,22 +1233,6 @@
     "a"
    ]
   },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/CSSFriendlyAdaptersBeta2Released.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/09/09/css-friendly-adapters-beta-2-released.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/CSSFriendlyAdaptersBeta2Released.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/09/09/css-friendly-adapters-beta-2-released.html"
-   ],
-   "kinds": [
-    "img"
-   ]
-  },
   "http://www.codeplex.com/Wiki/View.aspx?ProjectName=AtlasControlToolkit": {
    "sources": [
     "http://127.0.0.1:4000/2006/09/13/atlas-renamed.html",
@@ -1402,7 +1242,7 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/scottgu/archive/2006/09/11/_2200_Atlas_2200_-1.0-Naming-and-Roadmap.aspx": {
+  "https://web.archive.org/web/20140329065237/http://weblogs.asp.net/scottgu/archive/2006/09/11/_2200_Atlas_2200_-1.0-Naming-and-Roadmap.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2006/09/13/atlas-renamed.html"
    ],
@@ -1418,7 +1258,7 @@
     "a"
    ]
   },
-  "http://blogs.msdn.com/keiths/archive/2006/09/11/749773.aspx": {
+  "https://web.archive.org/web/20080225204227/http://blogs.msdn.com:80/keiths/archive/2006/09/11/749773.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2006/09/13/atlas-renamed.html"
    ],
@@ -1426,23 +1266,7 @@
     "a"
    ]
   },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/AtlasRenamed.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/09/13/atlas-renamed.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/AtlasRenamed.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/09/13/atlas-renamed.html"
-   ],
-   "kinds": [
-    "img"
-   ]
-  },
-  "http://ajaxian.com/archives/dramatically-improved-ie7-javascript-performance": {
+  "https://web.archive.org/web/20200108015947/http://ajaxian.com:80/archives/dramatically-improved-ie7-javascript-performance": {
    "sources": [
     "http://127.0.0.1:4000/2006/09/13/internet-explorer-7-release-candidate.html"
    ],
@@ -1466,22 +1290,6 @@
     "a"
    ]
   },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/dasBlog19IsOut.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/09/22/dasblog-19-is-out.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/dasBlog19IsOut.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/09/22/dasblog-19-is-out.html"
-   ],
-   "kinds": [
-    "img"
-   ]
-  },
   "http://sourceforge.net/projects/dasblogce": {
    "sources": [
     "http://127.0.0.1:4000/2006/09/24/upgraded-to-dasblog-19.html"
@@ -1490,7 +1298,7 @@
     "a"
    ]
   },
-  "http://www.curiostudio.com/": {
+  "https://web.archive.org/web/20260212125242/https://www.curiostudio.com/": {
    "sources": [
     "http://127.0.0.1:4000/2006/09/24/a-new-feedreader.html"
    ],
@@ -1498,7 +1306,7 @@
     "a"
    ]
   },
-  "http://www.curiostudio.com/feature.html": {
+  "https://web.archive.org/web/20260212134133/https://www.curiostudio.com/feature.html": {
    "sources": [
     "http://127.0.0.1:4000/2006/09/24/a-new-feedreader.html"
    ],
@@ -1514,7 +1322,7 @@
     "a"
    ]
   },
-  "http://www.thinktecture.com/Conferences/slides/MsdnBrussels/default.html": {
+  "https://web.archive.org/web/20061124184402/http://www.thinktecture.com/Conferences/slides/MsdnBrussels/default.html": {
    "sources": [
     "http://127.0.0.1:4000/2006/09/26/net-framework-30-development-msdn-event.html"
    ],
@@ -1538,7 +1346,7 @@
     "a"
    ]
   },
-  "http://microsites.audi.com/audir8/html/index.php?lang=en": {
+  "https://web.archive.org/web/20191031021451/http://microsites.audi.com:80/audir8/html/index.php?lang=en": {
    "sources": [
     "http://127.0.0.1:4000/2006/10/02/audi-r8.html"
    ],
@@ -1560,22 +1368,6 @@
    ],
    "kinds": [
     "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/ArticleAboutStateMachineWorkflowsInMicrosoftWF.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/10/02/article-about-state-machine-workflows-in-microsoft-wf.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/ArticleAboutStateMachineWorkflowsInMicrosoftWF.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/10/02/article-about-state-machine-workflows-in-microsoft-wf.html"
-   ],
-   "kinds": [
-    "img"
    ]
   },
   "http://www.microsoft-watch.com/article2/0,1995,2027423,00.asp?kc=MWRSS02129TX1K0000535": {
@@ -1600,38 +1392,6 @@
    ],
    "kinds": [
     "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/MaximumNumberOfCharactersDisplayedInEachColumn.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/10/22/maximum-number-of-characters-displayed-in-each-column.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/MaximumNumberOfCharactersDisplayedInEachColumn.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/10/22/maximum-number-of-characters-displayed-in-each-column.html"
-   ],
-   "kinds": [
-    "img"
-   ]
-  },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/ExportingAndImportingVisualStudio2005Settings.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/10/22/exporting-and-importing-visual-studio-2005-settings.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/ExportingAndImportingVisualStudio2005Settings.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2006/10/22/exporting-and-importing-visual-studio-2005-settings.html"
-   ],
-   "kinds": [
-    "img"
    ]
   },
   "http://www.on10.net/": {
@@ -1674,7 +1434,7 @@
     "a"
    ]
   },
-  "http://cp.c-ij.com/english/3D-papercraft/": {
+  "https://web.archive.org/web/20080928102102/http://cp.c-ij.com:80/english/3D-papercraft/": {
    "sources": [
     "http://127.0.0.1:4000/2006/10/23/paper-glue-origami-fun.html"
    ],
@@ -1706,7 +1466,7 @@
     "a"
    ]
   },
-  "http://perseus.franklins.net/hanselminutes_0037.mp3": {
+  "https://web.archive.org/web/20090918085403/http://perseus.franklins.net/hanselminutes_0037.mp3": {
    "sources": [
     "http://127.0.0.1:4000/2006/10/24/aspnet-ajax-stuff.html"
    ],
@@ -1766,7 +1526,7 @@
     "a"
    ]
   },
-  "http://www.xerratus.com/2006/10/02/DasBlogCustomMacrosErrorSolved.aspx": {
+  "https://web.archive.org/web/20081010161105/http://www.xerratus.com/2006/10/02/DasBlogCustomMacrosErrorSolved.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2006/11/07/setting-the-correct-framework-version-when-playing-around-with-custom-macros-for-dasblog.html"
    ],
@@ -1798,7 +1558,7 @@
     "a"
    ]
   },
-  "http://forums.asp.net/members/Fredrik+N.aspx": {
+  "https://web.archive.org/web/20151102030042/http://forums.asp.net:80/members/Fredrik+N.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2006/11/07/teched-2006-the-first-day-of-sessions.html"
    ],
@@ -1814,10 +1574,13 @@
     "a"
    ]
   },
-  "http://www.ordina.be/": {
+  "https://web.archive.org/web/20230130073518/https://www.ordina.be/": {
    "sources": [
     "http://127.0.0.1:4000/2006/11/25/zoomit.html",
-    "http://127.0.0.1:4000/2011/01/01/goodbye-2010-hello-2011.html"
+    "http://127.0.0.1:4000/2010/05/18/i-took-the-certified-scrum-master-course.html",
+    "http://127.0.0.1:4000/2011/01/01/goodbye-2010-hello-2011.html",
+    "http://127.0.0.1:4000/2011/12/14/learn-windows-azure-event.html",
+    "http://127.0.0.1:4000/2012/06/22/community-day-2012-recap.html"
    ],
    "kinds": [
     "a"
@@ -1903,44 +1666,12 @@
     "a"
    ]
   },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/FirstExperimentsWithASPNETAJAX.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/01/06/first-experiments-with-aspnet-ajax.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/FirstExperimentsWithASPNETAJAX.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/01/06/first-experiments-with-aspnet-ajax.html"
-   ],
-   "kinds": [
-    "img"
-   ]
-  },
   "http://www.asp.net/downloads/teamprojects/default.aspx?tabid=62": {
    "sources": [
     "http://127.0.0.1:4000/2007/01/13/anti-cross-site-scripting-library.html"
    ],
    "kinds": [
     "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/AntiCrossSiteScriptingLibrary.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/01/13/anti-cross-site-scripting-library.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/AntiCrossSiteScriptingLibrary.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/01/13/anti-cross-site-scripting-library.html"
-   ],
-   "kinds": [
-    "img"
    ]
   },
   "http://forums.asp.net/1107/ShowForum.aspx": {
@@ -1951,7 +1682,7 @@
     "a"
    ]
   },
-  "http://www.visug.be/ScottGuthrieEvent/tabid/69/Default.aspx": {
+  "https://web.archive.org/web/20100107203202/http://www.visug.be:80/ScottGuthrieEvent/tabid/69/Default.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/01/22/scott-guthries-coming-to-belgium.html"
    ],
@@ -1959,7 +1690,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?FamilyID=ca9d90fa-e8c9-42e3-aa19-08e2c027f5d6&DisplayLang=en": {
+  "https://web.archive.org/web/20100906013249/http://www.microsoft.com:80/downloads/details.aspx?familyid=ca9d90fa-e8c9-42e3-aa19-08e2c027f5d6&displaylang=en": {
    "sources": [
     "http://127.0.0.1:4000/2007/01/23/aspnet-ajax-gone-rtm.html"
    ],
@@ -1967,7 +1698,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?FamilyID=4cb52ea3-9548-4064-8137-09b96af97617&displaylang=en": {
+  "https://web.archive.org/web/20100712033718/http://www.microsoft.com:80/downloads/details.aspx?FamilyID=4cb52ea3-9548-4064-8137-09b96af97617&displaylang=en": {
    "sources": [
     "http://127.0.0.1:4000/2007/01/23/aspnet-ajax-gone-rtm.html"
    ],
@@ -1983,28 +1714,12 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/scottgu/archive/2007/01/23/asp-net-ajax-1-0-released.aspx": {
+  "https://web.archive.org/web/20140404151303/http://weblogs.asp.net/scottgu/archive/2007/01/23/asp-net-ajax-1-0-released.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/01/23/aspnet-ajax-gone-rtm.html"
    ],
    "kinds": [
     "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/ASPNETAJAXGoneRTM.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/01/23/aspnet-ajax-gone-rtm.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/ASPNETAJAXGoneRTM.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/01/23/aspnet-ajax-gone-rtm.html"
-   ],
-   "kinds": [
-    "img"
    ]
   },
   "http://www.microsoft.com/technet/sysinternals/utilities/zoomit.mspx": {
@@ -2015,7 +1730,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?FamilyID=ef2c1acc-051a-4fe6-ad72-f3bed8623b43&DisplayLang=en": {
+  "https://web.archive.org/web/20100314114239/http://www.microsoft.com:80/downloads/details.aspx?FamilyID=ef2c1acc-051a-4fe6-ad72-f3bed8623b43&displaylang=en": {
    "sources": [
     "http://127.0.0.1:4000/2007/02/01/aspnet-ajax-presentation.html"
    ],
@@ -2023,7 +1738,7 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/bleroy/archive/2007/01/31/how-to-work-around-the-quot-access-denied-quot-cross-domain-frame-issue-in-asp-net-ajax-1-0.aspx": {
+  "https://web.archive.org/web/20130914035551/http://weblogs.asp.net:80/bleroy/archive/2007/01/31/how-to-work-around-the-quot-access-denied-quot-cross-domain-frame-issue-in-asp-net-ajax-1-0.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/02/01/aspnet-ajax-presentation.html"
    ],
@@ -2031,23 +1746,7 @@
     "a"
    ]
   },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/ASPNETAJAXPresentation.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/02/01/aspnet-ajax-presentation.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/ASPNETAJAXPresentation.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/02/01/aspnet-ajax-presentation.html"
-   ],
-   "kinds": [
-    "img"
-   ]
-  },
-  "http://www.neomatics.be/": {
+  "https://web.archive.org/web/20141218031324/http://neomatics.be/": {
    "sources": [
     "http://127.0.0.1:4000/2007/02/02/scott-guthries-presentation-in-belgium.html"
    ],
@@ -2063,7 +1762,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?FamilyID=c15d210d-a926-46a8-a586-31f8a2e576fe&DisplayLang=en": {
+  "https://web.archive.org/web/20100805054714/http://www.microsoft.com:80/downloads/details.aspx?FamilyID=c15d210d-a926-46a8-a586-31f8a2e576fe&DisplayLang=en": {
    "sources": [
     "http://127.0.0.1:4000/2007/02/05/keyboard-shortcuts-for-visual-studio-2005.html"
    ],
@@ -2071,7 +1770,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?FamilyID=6bb41456-9378-4746-b502-b4c5f7182203&DisplayLang=en": {
+  "https://web.archive.org/web/20100708032300/http://www.microsoft.com:80/downloads/details.aspx?familyid=6BB41456-9378-4746-B502-B4C5F7182203&displaylang=en": {
    "sources": [
     "http://127.0.0.1:4000/2007/02/05/keyboard-shortcuts-for-visual-studio-2005.html"
    ],
@@ -2079,28 +1778,12 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?FamilyID=bccf84f4-4136-48b2-b4ec-83eaa484da20&DisplayLang=en": {
+  "https://web.archive.org/web/20100609140427/http://www.microsoft.com:80/downloads/details.aspx?familyid=BCCF84F4-4136-48B2-B4EC-83EAA484DA20&displaylang=en": {
    "sources": [
     "http://127.0.0.1:4000/2007/02/05/keyboard-shortcuts-for-visual-studio-2005.html"
    ],
    "kinds": [
     "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/KeyboardShortcutsForVisualStudio2005.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/02/05/keyboard-shortcuts-for-visual-studio-2005.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/KeyboardShortcutsForVisualStudio2005.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/02/05/keyboard-shortcuts-for-visual-studio-2005.html"
-   ],
-   "kinds": [
-    "img"
    ]
   },
   "http://www.microsoft.com/windows/virtualpc/default.mspx": {
@@ -2143,22 +1826,6 @@
     "a"
    ]
   },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/SomeHandyShortCutsForWindowsVista.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/02/24/some-handy-short-cuts-for-windows-vista.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/SomeHandyShortCutsForWindowsVista.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/02/24/some-handy-short-cuts-for-windows-vista.html"
-   ],
-   "kinds": [
-    "img"
-   ]
-  },
   "http://john-sheehan.com/blog/wp-content/uploads/msnet-formatting-strings.pdf": {
    "sources": [
     "http://127.0.0.1:4000/2007/02/24/net-string-formatting-cheat-sheet.html"
@@ -2167,28 +1834,12 @@
     "a"
    ]
   },
-  "http://jens-schaller.de/sonictools/sonicfilefinder/index.htm": {
+  "https://web.archive.org/web/20150321014811/http://www.jens-schaller.de/sonictools/sonicfilefinder/index.htm": {
    "sources": [
     "http://127.0.0.1:4000/2007/02/24/sonicfilefinder.html"
    ],
    "kinds": [
     "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/SonicFileFinder.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/02/24/sonicfilefinder.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/SonicFileFinder.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/02/24/sonicfilefinder.html"
-   ],
-   "kinds": [
-    "img"
    ]
   },
   "http://blogs.msdn.com/joestagner/": {
@@ -2231,66 +1882,7 @@
     "a"
    ]
   },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/MicrosoftVisualStudioExpressEditionsBeginnerDeveloperLearningCenter.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/03/03/microsoft-visual-studio-express-editions-beginner-developer-learning-center.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Visual%20Studio%202005": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/03/03/microsoft-visual-studio-express-editions-beginner-developer-learning-center.html",
-    "http://127.0.0.1:4000/2007/04/28/setting-or-looking-up-keyboard-shortcuts-in-visual-studio.html",
-    "http://127.0.0.1:4000/2007/05/13/visual-studio-2005-team-suite-edition.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Learning%20Center": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/03/03/microsoft-visual-studio-express-editions-beginner-developer-learning-center.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Screencast": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/03/03/microsoft-visual-studio-express-editions-beginner-developer-learning-center.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/.NET": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/03/03/microsoft-visual-studio-express-editions-beginner-developer-learning-center.html",
-    "http://127.0.0.1:4000/2007/04/09/blogenginenet.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Express": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/03/03/microsoft-visual-studio-express-editions-beginner-developer-learning-center.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/MicrosoftVisualStudioExpressEditionsBeginnerDeveloperLearningCenter.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/03/03/microsoft-visual-studio-express-editions-beginner-developer-learning-center.html"
-   ],
-   "kinds": [
-    "img"
-   ]
-  },
-  "http://www.dev-itprodays.be/": {
+  "https://web.archive.org/web/20170613154125/http://dev-itprodays.be/": {
    "sources": [
     "http://127.0.0.1:4000/2007/03/06/dev-days-2007-here-i-come.html"
    ],
@@ -2330,145 +1922,15 @@
     "a"
    ]
   },
-  "http://technorati.com/tags/Vista": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/03/20/powergadgets.html",
-    "http://127.0.0.1:4000/2007/05/14/setting-up-classic-asp-on-windows-vista-and-iis7.html",
-    "http://127.0.0.1:4000/2008/03/05/problem-opening-chm-file-under-windows-vista.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Gadgets": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/03/20/powergadgets.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Powergadgets": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/03/20/powergadgets.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Powershell": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/03/20/powergadgets.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/Powergadgets.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/03/20/powergadgets.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/Powergadgets.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/03/20/powergadgets.html"
-   ],
-   "kinds": [
-    "img"
-   ]
-  },
-  "http://blogs.interfacett.com/dan-wahlins-blog/": {
+  "https://web.archive.org/web/20110624063605/http://blogs.interfacett.com:80/dan-wahlins-blog": {
    "sources": [
     "http://127.0.0.1:4000/2007/04/01/video-material-on-aspnet.html"
    ],
    "kinds": [
     "a"
-   ]
-  },
-  "http://technorati.com/tags/Video": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/01/video-material-on-aspnet.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/ASP.NET": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/01/video-material-on-aspnet.html",
-    "http://127.0.0.1:4000/2007/04/01/woohoo-im-an-mvp.html",
-    "http://127.0.0.1:4000/2007/04/09/blogenginenet.html",
-    "http://127.0.0.1:4000/2007/09/14/aspnet-starter-kits-news.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/WCF": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/01/video-material-on-aspnet.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/VideoMaterialOnASPNET.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/01/video-material-on-aspnet.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/VideoMaterialOnASPNET.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/01/video-material-on-aspnet.html"
-   ],
-   "kinds": [
-    "img"
    ]
   },
   "http://www.microsoft.com/mvp": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/01/woohoo-im-an-mvp.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/MVP": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/01/woohoo-im-an-mvp.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Microsoft": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/01/woohoo-im-an-mvp.html",
-    "http://127.0.0.1:4000/2007/04/16/wpfe-becomes-silverlight.html",
-    "http://127.0.0.1:4000/2007/05/01/silverlight-on-channel9.html",
-    "http://127.0.0.1:4000/2007/05/19/popfly-demo.html",
-    "http://127.0.0.1:4000/2007/07/21/windows-server-2008-developer-training-kit-beta-3.html",
-    "http://127.0.0.1:4000/2007/09/14/aspnet-starter-kits-news.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Recognition": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/01/woohoo-im-an-mvp.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Award": {
    "sources": [
     "http://127.0.0.1:4000/2007/04/01/woohoo-im-an-mvp.html"
    ],
@@ -2484,7 +1946,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?FamilyId=E63992D3-CCF5-40B9-B98A-D16BCA57467C&displaylang=en": {
+  "https://web.archive.org/web/20070503210213/http://www.microsoft.com:80/downloads/details.aspx?familyid=E63992D3-CCF5-40B9-B98A-D16BCA57467C&displaylang=en": {
    "sources": [
     "http://127.0.0.1:4000/2007/04/02/wpfe-games.html"
    ],
@@ -2516,22 +1978,6 @@
     "a"
    ]
   },
-  "http://technorati.com/tags/Outlook%202007": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/02/another-cool-feature-in-outlook-2007.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Calendar": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/02/another-cool-feature-in-outlook-2007.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
   "http://converter.telerik.com/": {
    "sources": [
     "http://127.0.0.1:4000/2007/04/03/code-convertors.html"
@@ -2540,15 +1986,7 @@
     "a"
    ]
   },
-  "http://www.developerfusion.co.uk/Utilities/convertcsharptovb.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/03/code-convertors.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.developerfusion.co.uk/Utilities/convertvbtocsharp.aspx": {
+  "https://web.archive.org/web/20080724022036/http://www.developerfusion.co.uk/utilities/convertcsharptovb.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/04/03/code-convertors.html"
    ],
@@ -2573,55 +2011,7 @@
     "a"
    ]
   },
-  "http://technorati.com/tags/C": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/03/code-convertors.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/VB.NET": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/03/code-convertors.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Convert": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/03/code-convertors.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Conversion%20tools": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/03/code-convertors.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/CodeConvertors.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/03/code-convertors.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/CodeConvertors.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/03/code-convertors.html"
-   ],
-   "kinds": [
-    "img"
-   ]
-  },
-  "http://blogs.microsoft.nl/bartwe/archive/2007/04/03/10977.aspx": {
+  "https://web.archive.org/web/20080513071336/http://blogs.microsoft.nl:80/bartwe/archive/2007/04/03/10977.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/04/07/developer-posters-for-2007-office-system.html"
    ],
@@ -2629,47 +2019,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?familyid=771aeb45-9d27-4d1f-acd1-9b950637d64e&displaylang=en": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/07/developer-posters-for-2007-office-system.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Office%202007": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/07/developer-posters-for-2007-office-system.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Posters": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/07/developer-posters-for-2007-office-system.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Free": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/07/developer-posters-for-2007-office-system.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Infopath": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/07/developer-posters-for-2007-office-system.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Sharepoint": {
+  "https://web.archive.org/web/20100809132819/http://www.microsoft.com:80/downloads/details.aspx?FamilyID=771aeb45-9d27-4d1f-acd1-9b950637d64e&DisplayLang=en": {
    "sources": [
     "http://127.0.0.1:4000/2007/04/07/developer-posters-for-2007-office-system.html"
    ],
@@ -2686,22 +2036,6 @@
    ]
   },
   "http://www.codeplex.com/blogengine": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/09/blogenginenet.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/blog": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/09/blogenginenet.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/engine": {
    "sources": [
     "http://127.0.0.1:4000/2007/04/09/blogenginenet.html"
    ],
@@ -2733,48 +2067,12 @@
     "a"
    ]
   },
-  "http://technorati.com/tags/Silverlight": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/16/wpfe-becomes-silverlight.html",
-    "http://127.0.0.1:4000/2007/04/30/silverlight-forums.html",
-    "http://127.0.0.1:4000/2007/05/01/silverlight-on-channel9.html",
-    "http://127.0.0.1:4000/2007/08/31/silverlight-presentation-on-september-20th.html",
-    "http://127.0.0.1:4000/2008/03/05/problem-opening-chm-file-under-windows-vista.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Flash": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/16/wpfe-becomes-silverlight.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
   "http://www.logitech.com/index.cfm?CRID=2166&PAGE=products/details&CONTENTID=12343&countryid=19&languageid=1": {
    "sources": [
     "http://127.0.0.1:4000/2007/04/17/i-bought-a-logitech-alto.html"
    ],
    "kinds": [
     "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/EnableGlobalizationPropertyOnTheScriptManager.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/21/enableglobalization-property-on-the-scriptmanager.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/EnableGlobalizationPropertyOnTheScriptManager.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/21/enableglobalization-property-on-the-scriptmanager.html"
-   ],
-   "kinds": [
-    "img"
    ]
   },
   "http://on10.net/Blogs/larry/windows-live-gallery-goes-20/": {
@@ -2799,30 +2097,6 @@
    ],
    "kinds": [
     "a"
-   ]
-  },
-  "http://technorati.com/tags/Keyboard%20shortcuts": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/28/setting-or-looking-up-keyboard-shortcuts-in-visual-studio.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/SettingOrLookingUpKeyboardShortcutsInVisualStudio.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/28/setting-or-looking-up-keyboard-shortcuts-in-visual-studio.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/SettingOrLookingUpKeyboardShortcutsInVisualStudio.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/28/setting-or-looking-up-keyboard-shortcuts-in-visual-studio.html"
-   ],
-   "kinds": [
-    "img"
    ]
   },
   "http://silverlight.net/GetStarted/": {
@@ -2855,62 +2129,6 @@
    ],
    "kinds": [
     "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/SilverlightForums.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/30/silverlight-forums.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/forum": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/30/silverlight-forums.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/moderator": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/30/silverlight-forums.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/quickstart": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/30/silverlight-forums.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/video": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/30/silverlight-forums.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/whitepaper": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/30/silverlight-forums.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/SilverlightForums.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/30/silverlight-forums.html"
-   ],
-   "kinds": [
-    "img"
    ]
   },
   "http://www.asp.net/downloads/futures/default.aspx?tabid=62": {
@@ -3020,14 +2238,6 @@
     "a"
    ]
   },
-  "http://technorati.com/tags/MIX": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/05/01/silverlight-on-channel9.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
   "http://msdn.microsoft.com/msdnmag/issues/06/06/DataPoints/default.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/05/02/using-a-comma-delimited-string-with-ids-as-input-parameter-for-a-sql-query.html"
@@ -3044,63 +2254,6 @@
     "a"
    ]
   },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/UsingACommaDelimitedStringWithIdsAsInputParameterForASQLQuery.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/05/02/using-a-comma-delimited-string-with-ids-as-input-parameter-for-a-sql-query.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/T-SQL": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/05/02/using-a-comma-delimited-string-with-ids-as-input-parameter-for-a-sql-query.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/SQL%20Server": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/05/02/using-a-comma-delimited-string-with-ids-as-input-parameter-for-a-sql-query.html",
-    "http://127.0.0.1:4000/2007/05/27/create-membership-tables-in-another-database-than-the-standard-aspnetdbmdf.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Function": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/05/02/using-a-comma-delimited-string-with-ids-as-input-parameter-for-a-sql-query.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/GridView": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/05/02/using-a-comma-delimited-string-with-ids-as-input-parameter-for-a-sql-query.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/DataKey": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/05/02/using-a-comma-delimited-string-with-ids-as-input-parameter-for-a-sql-query.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/UsingACommaDelimitedStringWithIdsAsInputParameterForASQLQuery.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/05/02/using-a-comma-delimited-string-with-ids-as-input-parameter-for-a-sql-query.html"
-   ],
-   "kinds": [
-    "img"
-   ]
-  },
   "http://dotnetslackers.com/columns/ajax/MashitUpwithASPNETAJAX.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/05/04/mashup-with-aspnet-ajax-article-by-allesandro-gallo.html"
@@ -3109,7 +2262,7 @@
     "a"
    ]
   },
-  "http://gabriel.lozano-moran.name/blog/": {
+  "https://web.archive.org/web/20131129031320/http://gabriel.lozano-moran.name:80/blog/": {
    "sources": [
     "http://127.0.0.1:4000/2007/05/13/visual-studio-2005-team-suite-edition.html"
    ],
@@ -3117,68 +2270,12 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?FamilyID=7de00386-893d-4142-a778-992b69d482ad&DisplayLang=en": {
+  "https://web.archive.org/web/20100823003119/http://www.microsoft.com:80/downloads/details.aspx?familyid=7de00386-893d-4142-a778-992b69d482ad&displaylang=en": {
    "sources": [
     "http://127.0.0.1:4000/2007/05/13/visual-studio-2005-team-suite-edition.html"
    ],
    "kinds": [
     "a"
-   ]
-  },
-  "http://technorati.com/tags/Database%20Professional": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/05/13/visual-studio-2005-team-suite-edition.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Team%20Suite": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/05/13/visual-studio-2005-team-suite-edition.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Add-on": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/05/13/visual-studio-2005-team-suite-edition.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/SettingUpClassicASPOnWindowsVistaAndIIS7.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/05/14/setting-up-classic-asp-on-windows-vista-and-iis7.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/IIS7": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/05/14/setting-up-classic-asp-on-windows-vista-and-iis7.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Windows": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/05/14/setting-up-classic-asp-on-windows-vista-and-iis7.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/SettingUpClassicASPOnWindowsVistaAndIIS7.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/05/14/setting-up-classic-asp-on-windows-vista-and-iis7.html"
-   ],
-   "kinds": [
-    "img"
    ]
   },
   "http://msevents.microsoft.com/CUI/EventDetail.aspx?EventID=1032340308&Culture=en-US": {
@@ -3197,7 +2294,7 @@
     "a"
    ]
   },
-  "http://www.popfly.ms/Overview/About.aspx": {
+  "https://web.archive.org/web/20240720040040/http://www.popfly.ms/Overview/About.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/05/18/popfly.html"
    ],
@@ -3223,16 +2320,6 @@
     "a"
    ]
   },
-  "http://technorati.com/tags/PopFly": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/05/18/popfly.html",
-    "http://127.0.0.1:4000/2007/05/19/popfly-demo.html",
-    "http://127.0.0.1:4000/2007/05/26/popfly-invitation.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
   "http://www.snowball.be/English+Version+Of+Windows+PowerShell+Course+Book+Available.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/05/19/free-book-on-windows-powershell.html"
@@ -3250,14 +2337,6 @@
    ]
   },
   "http://go.microsoft.com/fwlink/?LinkID=91175": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/05/19/popfly-demo.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Demo": {
    "sources": [
     "http://127.0.0.1:4000/2007/05/19/popfly-demo.html"
    ],
@@ -3297,39 +2376,7 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/scottgu/archive/2005/08/25/423703.aspx": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/05/27/create-membership-tables-in-another-database-than-the-standard-aspnetdbmdf.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/asp.NET": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/05/27/create-membership-tables-in-another-database-than-the-standard-aspnetdbmdf.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/aspnetdb.mdf": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/05/27/create-membership-tables-in-another-database-than-the-standard-aspnetdbmdf.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/configuration": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/05/27/create-membership-tables-in-another-database-than-the-standard-aspnetdbmdf.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/web.config": {
+  "https://web.archive.org/web/20130928101931/http://weblogs.asp.net:80/scottgu/archive/2005/08/25/423703.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/05/27/create-membership-tables-in-another-database-than-the-standard-aspnetdbmdf.html"
    ],
@@ -3353,7 +2400,7 @@
     "a"
    ]
   },
-  "http://ajax.asp.net/docs/overview/UpdatePanelOverview.aspx": {
+  "https://web.archive.org/web/20131120035423/http://ajax.asp.net:80/docs/overview/UpdatePanelOverview.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/06/09/keeping-your-aspnet-webforms-position-on-postback.html"
    ],
@@ -3409,7 +2456,7 @@
     "a"
    ]
   },
-  "http://www.powershellanalyzer.com/demos/psaintrowmv.html": {
+  "https://web.archive.org/web/20080725005539/http://www.powershellanalyzer.com/demos/psaintrowmv.html": {
    "sources": [
     "http://127.0.0.1:4000/2007/07/08/powershell-analyser.html"
    ],
@@ -3417,31 +2464,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?FamilyID=B36EE81A-AFF5-4314-95D7-DAD3ACFA8094&displaylang=en": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/07/21/windows-server-2008-developer-training-kit-beta-3.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Windows%20Server%202008": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/07/21/windows-server-2008-developer-training-kit-beta-3.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Developer%20Training%20Kit": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/07/21/windows-server-2008-developer-training-kit-beta-3.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/DTK": {
+  "https://web.archive.org/web/20100908075340/http://www.microsoft.com:80/downloads/details.aspx?familyid=b36ee81a-aff5-4314-95d7-dad3acfa8094&displaylang=en": {
    "sources": [
     "http://127.0.0.1:4000/2007/07/21/windows-server-2008-developer-training-kit-beta-3.html"
    ],
@@ -3521,47 +2544,6 @@
     "a"
    ]
   },
-  "http://technorati.com/tags/Tafiti": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/08/22/tafiti.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/VISUG": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/08/22/tafiti.html",
-    "http://127.0.0.1:4000/2007/08/31/silverlight-presentation-on-september-20th.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/search%20engine": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/08/22/tafiti.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/google": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/08/22/tafiti.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/live": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/08/22/tafiti.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
   "http://www.asp.net/downloads/starter-kits/": {
    "sources": [
     "http://127.0.0.1:4000/2007/08/28/starter-kits-and-visual-studio-2008-beta-2.html",
@@ -3582,22 +2564,6 @@
   "http://forums.asp.net/members/Curt_5F00_C.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/08/28/starter-kits-and-visual-studio-2008-beta-2.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Presentation": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/08/31/silverlight-presentation-on-september-20th.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/Belgium": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/08/31/silverlight-presentation-on-september-20th.html"
    ],
    "kinds": [
     "a"
@@ -3635,7 +2601,7 @@
     "a"
    ]
   },
-  "http://download.microsoft.com/download/5/5/b/55bc291f-4316-4fd7-9269-dbf9edbaada8/sampleaccessproviders.vsi": {
+  "https://web.archive.org/web/20160306155018/http://download.microsoft.com:80/download/5/5/b/55bc291f-4316-4fd7-9269-dbf9edbaada8/SampleAccessProviders.vsi": {
    "sources": [
     "http://127.0.0.1:4000/2007/09/09/using-access-instead-of-sql-server-for-your-aspnet-application-services.html"
    ],
@@ -3659,15 +2625,7 @@
     "a"
    ]
   },
-  "http://technorati.com/tags/Starterkit": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/09/14/aspnet-starter-kits-news.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.microsoft.com/downloads/details.aspx?familyid=500a33c1-5a68-4fcd-93ef-b27f053539cf&displaylang=en&tm": {
+  "https://web.archive.org/web/20091214092323/http://www.microsoft.com:80/downloads/details.aspx?familyid=500a33c1-5a68-4fcd-93ef-b27f053539cf&displaylang=en&tm": {
    "sources": [
     "http://127.0.0.1:4000/2007/10/10/microsoft-office-live-ebook-on-build-a-web-site-that-sells-10.html"
    ],
@@ -3707,7 +2665,7 @@
     "a"
    ]
   },
-  "http://www.vsdotnet.be/blogs/tommer/": {
+  "https://web.archive.org/web/20251007080521/http://www.vsdotnet.be/blogs/tommer": {
    "sources": [
     "http://127.0.0.1:4000/2007/11/01/silverlight-msdn-event.html"
    ],
@@ -3715,7 +2673,7 @@
     "a"
    ]
   },
-  "http://blogs.microsoft.co.il/blogs/tamir/archive/2007/11/04/poster-of-net-framework-3-5-namespaces.aspx": {
+  "https://web.archive.org/web/20081002175056/http://blogs.microsoft.co.il:80/blogs/tamir/archive/2007/11/04/poster-of-net-framework-3-5-namespaces.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/11/04/net-35-namespaces-poster.html"
    ],
@@ -3756,7 +2714,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?FamilyID=8bdaa836-0bba-4393-94db-6c3c4a0c98a1&DisplayLang=en": {
+  "https://web.archive.org/web/20100906222258/http://www.microsoft.com:80/downloads/details.aspx?FamilyID=8BDAA836-0BBA-4393-94DB-6C3C4A0C98A1&displaylang=en": {
    "sources": [
     "http://127.0.0.1:4000/2007/11/20/visual-studio-2008-and-net-framework-35-training-kit.html"
    ],
@@ -3772,7 +2730,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?FamilyId=25144C27-6514-4AD4-8BCB-E2E051416E03&displaylang=en": {
+  "https://web.archive.org/web/20100620110920/http://www.microsoft.com:80/downloads/details.aspx?FamilyID=25144c27-6514-4ad4-8bcb-e2e051416e03&DisplayLang=en": {
    "sources": [
     "http://127.0.0.1:4000/2007/11/27/silverlight-11-tools-for-visual-studio-2008.html"
    ],
@@ -3813,7 +2771,7 @@
     "a"
    ]
   },
-  "http://download.microsoft.com/documents/uk/msdn/security/The%20Developer%20Highway%20Code.pdf": {
+  "https://web.archive.org/web/20250908092643/https://download.microsoft.com/documents/uk/msdn/security/The%20Developer%20Highway%20Code.pdf": {
    "sources": [
     "http://127.0.0.1:4000/2007/12/03/developer-highway-code-book.html"
    ],
@@ -3845,7 +2803,7 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/scottgu/archive/2007/12/09/asp-net-3-5-extensions-ctp-preview-released.aspx": {
+  "https://web.archive.org/web/20140329035543/http://weblogs.asp.net/scottgu/archive/2007/12/09/asp-net-3-5-extensions-ctp-preview-released.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/12/10/can-you-still-follow-up-with-microsoft.html"
    ],
@@ -3853,7 +2811,7 @@
     "a"
    ]
   },
-  "http://www.thedatafarm.com/blog/2007/12/09/ScottGuOnHowToDealWithTheMicrosoftFirehose.aspx": {
+  "https://web.archive.org/web/20080706173509/http://www.thedatafarm.com/blog/2007/12/09/ScottGuOnHowToDealWithTheMicrosoftFirehose.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/12/10/can-you-still-follow-up-with-microsoft.html"
    ],
@@ -3877,7 +2835,7 @@
     "a"
    ]
   },
-  "http://www.bhaidar.net": {
+  "https://web.archive.org/web/20080301133549/http://www.asp.net:80/learn/": {
    "sources": [
     "http://127.0.0.1:4000/2007/12/12/some-new-video-material-on-visual-studio-2008-net-35-and-linq.html"
    ],
@@ -3949,7 +2907,7 @@
     "a"
    ]
   },
-  "http://www.radio538.nl/clublife/podcast.xml": {
+  "https://web.archive.org/web/20110228145834/http://www.radio538.nl/clublife/podcast.xml": {
    "sources": [
     "http://127.0.0.1:4000/2007/12/24/dj-tieumlsto-podcasts-on-radio-538.html"
    ],
@@ -3989,7 +2947,7 @@
     "a"
    ]
   },
-  "http://scottonwriting.net/sowblog/posts/13093.aspx": {
+  "https://web.archive.org/web/20160423123045/http://scottonwriting.net/sowblog/posts/13093.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2008/02/07/learning-aspnet-security.html"
    ],
@@ -4005,7 +2963,7 @@
     "a"
    ]
   },
-  "http://nayyeri.net/blog/visual-studio-gallery/": {
+  "https://web.archive.org/web/20090425172055/http://nayyeri.net:80/blog/visual-studio-gallery/": {
    "sources": [
     "http://127.0.0.1:4000/2008/02/08/visual-studio-gallery.html"
    ],
@@ -4021,7 +2979,7 @@
     "a"
    ]
   },
-  "http://wiki.asp.net/": {
+  "https://web.archive.org/web/20130912005322/http://wiki.asp.net:80/": {
    "sources": [
     "http://127.0.0.1:4000/2008/02/08/aspnet-wiki.html"
    ],
@@ -4029,7 +2987,7 @@
     "a"
    ]
   },
-  "http://wiki.asp.net/page.aspx/92/publishing-guidelines/": {
+  "https://web.archive.org/web/20130328135803/http://wiki.asp.net/page.aspx/92/publishing-guidelines/": {
    "sources": [
     "http://127.0.0.1:4000/2008/02/08/aspnet-wiki.html"
    ],
@@ -4037,7 +2995,7 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/scottgu/archive/2008/02/22/first-look-at-silverlight-2.aspx": {
+  "https://web.archive.org/web/20140514234450/http://weblogs.asp.net:80/scottgu/archive/2008/02/22/first-look-at-silverlight-2.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2008/02/23/an-early-look-on-silverlight-2.html"
    ],
@@ -4069,7 +3027,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?familyid=38cc4cf1-773a-47e1-8125-ba3369bf54a3&displaylang=en&tm": {
+  "https://web.archive.org/web/20080406123358/http://www.microsoft.com:80/downloads/details.aspx?familyid=38cc4cf1-773a-47e1-8125-ba3369bf54a3&displaylang=en&tm": {
    "sources": [
     "http://127.0.0.1:4000/2008/03/05/aspnet-mvc-preview-2-and-silverlight-20.html"
    ],
@@ -4093,7 +3051,7 @@
     "a"
    ]
   },
-  "http://blogs.microsoft.co.il/blogs/tamir/archive/2007/05/03/Why-my-CHM-file-does-not-work_3F00_.aspx": {
+  "https://web.archive.org/web/20120621061817/http://blogs.microsoft.co.il:80/blogs/tamir/archive/2007/05/03/Why-my-CHM-file-does-not-work_3F00_.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2008/03/05/problem-opening-chm-file-under-windows-vista.html"
    ],
@@ -4101,23 +3059,7 @@
     "a"
    ]
   },
-  "http://technorati.com/tags/chm": {
-   "sources": [
-    "http://127.0.0.1:4000/2008/03/05/problem-opening-chm-file-under-windows-vista.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://technorati.com/tags/documentation": {
-   "sources": [
-    "http://127.0.0.1:4000/2008/03/05/problem-opening-chm-file-under-windows-vista.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://sessions.visitmix.com/": {
+  "https://web.archive.org/web/20110314094946/http://sessions.visitmix.com:80/": {
    "sources": [
     "http://127.0.0.1:4000/2008/03/06/mix08-sessions.html"
    ],
@@ -4141,7 +3083,7 @@
     "a"
    ]
   },
-  "http://blogs.msdn.com/koenvant/archive/2008/03/19/free-silverlight-essential-training.aspx": {
+  "https://web.archive.org/web/20080325163605/http://blogs.msdn.com:80/koenvant/archive/2008/03/19/free-silverlight-essential-training.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2008/03/20/silverlight-essential-training.html"
    ],
@@ -4149,7 +3091,7 @@
     "a"
    ]
   },
-  "http://movielibrary.lynda.com/html/modPage.asp?ID=473": {
+  "https://web.archive.org/web/20090130040813/http://movielibrary.lynda.com:80/html/modPage.asp?ID=473": {
    "sources": [
     "http://127.0.0.1:4000/2008/03/20/silverlight-essential-training.html"
    ],
@@ -4168,6 +3110,14 @@
   "http://www.taskmarket.com/Home.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2008/03/27/a-couple-of-new-sites-from-microsoft-taskmarket-and-expression.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "https://web.archive.org/web/20080324232505/http://www.microsoft.com:80/belux/mix08/speakers.html": {
+   "sources": [
+    "http://127.0.0.1:4000/2008/03/28/ill-be-attending-mix-essentials-belgium.html"
    ],
    "kinds": [
     "a"
@@ -4205,7 +3155,7 @@
     "a"
    ]
   },
-  "http://www.mscui.net/PatientJourneyDemonstrator/": {
+  "https://web.archive.org/web/20100510102414/http://www.mscui.net:80/patientjourneydemonstrator/": {
    "sources": [
     "http://127.0.0.1:4000/2008/05/19/patient-journey-demonstrator.html"
    ],
@@ -4222,7 +3172,7 @@
     "a"
    ]
   },
-  "http://www.communityday.be/CD/Usergroups/tabid/59/Default.aspx": {
+  "https://web.archive.org/web/20090210085139/http://communityday.be:80/cd/Usergroups/tabid/59/Default.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2008/05/20/community-day-2008-in-belgium-on-june-26th.html"
    ],
@@ -4230,7 +3180,7 @@
     "a"
    ]
   },
-  "http://www.communityday.be/CD/Agenda/tabid/57/Default.aspx": {
+  "https://web.archive.org/web/20090207162721/http://communityday.be:80/cd/Agenda/tabid/57/Default.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2008/05/20/community-day-2008-in-belgium-on-june-26th.html"
    ],
@@ -4246,7 +3196,7 @@
     "a"
    ]
   },
-  "http://www.kaxaml.com/": {
+  "https://web.archive.org/web/20240716211255/https://kaxaml.com/": {
    "sources": [
     "http://127.0.0.1:4000/2008/05/23/kaxaml.html"
    ],
@@ -4384,7 +3334,7 @@
     "a"
    ]
   },
-  "http://download.microsoft.com/download/9/5/5/95586df3-dd73-4a90-9bdf-a10f3cd6a254/.NET%20Framework%203.5%20Enhancements%20Training%20Kit-20080811.exe": {
+  "https://web.archive.org/web/20130616122544/http://download.microsoft.com/download/9/5/5/95586df3-dd73-4a90-9bdf-a10f3cd6a254/.NET%20Framework%203.5%20Enhancements%20Training%20Kit-20080811.exe": {
    "sources": [
     "http://127.0.0.1:4000/2008/08/12/training-kit-for-visual-studio-2008-sp1-and-net-35-sp1.html"
    ],
@@ -4392,7 +3342,7 @@
     "a"
    ]
   },
-  "http://blogs.microsoft.co.il/blogs/bursteg/archive/2008/08/11/training-kit-for-vs-2008-sp1-and-net-framework-3-5-sp1.aspx": {
+  "https://web.archive.org/web/20130901203247/http://blogs.microsoft.co.il/blogs/bursteg/archive/2008/08/11/training-kit-for-vs-2008-sp1-and-net-framework-3-5-sp1.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2008/08/12/training-kit-for-visual-studio-2008-sp1-and-net-35-sp1.html"
    ],
@@ -4423,22 +3373,6 @@
    ],
    "kinds": [
     "a"
-   ]
-  },
-  "http://www.codeplex.com/Images/SourceCode.gif": {
-   "sources": [
-    "http://127.0.0.1:4000/2008/09/04/aspnet-ajax-control-toolkit-only-for-35-anymore.html"
-   ],
-   "kinds": [
-    "img"
-   ]
-  },
-  "http://www.codeplex.com/Images/RuntimeBinary.gif": {
-   "sources": [
-    "http://127.0.0.1:4000/2008/09/04/aspnet-ajax-control-toolkit-only-for-35-anymore.html"
-   ],
-   "kinds": [
-    "img"
    ]
   },
   "http://en.wikipedia.org/wiki/Dna": {
@@ -4473,7 +3407,7 @@
     "a"
    ]
   },
-  "http://jqueryjs.googlecode.com/files/jquery-1.2.6-vsdoc.js": {
+  "https://web.archive.org/web/20160120105828/https://jqueryjs.googlecode.com/files/jquery-1.2.6-vsdoc.js": {
    "sources": [
     "http://127.0.0.1:4000/2008/10/28/jquery-visual-studio-documentation-files.html"
    ],
@@ -4481,7 +3415,7 @@
     "a"
    ]
   },
-  "http://blogs.msdn.com/webdevtools/archive/2008/10/28/rich-intellisense-for-jquery.aspx": {
+  "https://web.archive.org/web/20100125033609/http://blogs.msdn.com:80/webdevtools/archive/2008/10/28/rich-IntelliSense-for-jquery.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2008/10/28/jquery-visual-studio-documentation-files.html"
    ],
@@ -4505,7 +3439,7 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/scottgu/archive/2009/01/27/asp-net-mvc-1-0-release-candidate-now-available.aspx": {
+  "https://web.archive.org/web/20140329064200/http://weblogs.asp.net/scottgu/archive/2009/01/27/asp-net-mvc-1-0-release-candidate-now-available.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2009/01/28/aspnet-mvc-rc-is-available.html"
    ],
@@ -4530,7 +3464,7 @@
     "a"
    ]
   },
-  "http://developer.yahoo.com/yui/compressor/": {
+  "https://web.archive.org/web/20170129074056/https://developer.yahoo.com/yui/compressor/": {
    "sources": [
     "http://127.0.0.1:4000/2009/02/05/compressing-and-obfuscating-javascript-and-css-files-with-yuicompressor-in-visual-studio.html",
     "http://127.0.0.1:4000/2009/07/27/some-handy-tools-when-working-with-javascript.html"
@@ -4611,7 +3545,7 @@
     "a"
    ]
   },
-  "http://spazzarama.wordpress.com/2009/02/04/aspnet-lifecycle/": {
+  "https://web.archive.org/web/20111219163558/http://spazzarama.wordpress.com:80/2009/02/04/aspnet-lifecycle/": {
    "sources": [
     "http://127.0.0.1:4000/2009/02/07/cool-aspnet-page-life-cycle-diagram.html"
    ],
@@ -4780,7 +3714,7 @@
     "a"
    ]
   },
-  "http://www.cssdrive.com/imagepalette/index.php": {
+  "https://web.archive.org/web/20260404154828/http://www.cssdrive.com/imagepalette/index.php": {
    "sources": [
     "http://127.0.0.1:4000/2009/02/19/css-color-palette.html"
    ],
@@ -4816,23 +3750,7 @@
     "a"
    ]
   },
-  "http://static.asp.net/themes/silverlight/images/mediaplayer/slplayer_disabled.png": {
-   "sources": [
-    "http://127.0.0.1:4000/2009/03/17/iis-tutorials-for-aspnet.html"
-   ],
-   "kinds": [
-    "img"
-   ]
-  },
-  "http://static-asp-dit.neudesic.com/themes/silverlight/images/mediaplayer/slplayer_disabled.png": {
-   "sources": [
-    "http://127.0.0.1:4000/2009/03/17/iis-tutorials-for-aspnet.html"
-   ],
-   "kinds": [
-    "img"
-   ]
-  },
-  "http://www.microsoft.com/downloads/details.aspx?FamilyID=53289097-73ce-43bf-b6a6-35e00103cb4b&displaylang=en": {
+  "https://web.archive.org/web/20100902092025/http://www.microsoft.com:80/downloads/details.aspx?displaylang=en&FamilyID=53289097-73ce-43bf-b6a6-35e00103cb4b": {
    "sources": [
     "http://127.0.0.1:4000/2009/03/18/aspnet-mvc-1-seems-to-be-out.html"
    ],
@@ -4872,7 +3790,7 @@
     "a"
    ]
   },
-  "http://stephenwalther.com/blog/": {
+  "https://web.archive.org/web/20120523032848/http://stephenwalther.com:80/blog/": {
    "sources": [
     "http://127.0.0.1:4000/2009/03/24/aspnet-mvc-sample-projects.html"
    ],
@@ -4944,7 +3862,7 @@
     "a"
    ]
   },
-  "http://playboy.covertocover.com/": {
+  "https://web.archive.org/web/20100701133339/http://playboy.covertocover.com:80/": {
    "sources": [
     "http://127.0.0.1:4000/2009/03/25/silverlight-and-deepzoom-delivering-content.html"
    ],
@@ -4994,7 +3912,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?displaylang=en&FamilyID=66ab3dbb-bf3e-4f46-9559-ccc6a4f9dc19": {
+  "https://web.archive.org/web/20100909032609/http://www.microsoft.com:80/downloads/details.aspx?FamilyID=66ab3dbb-bf3e-4f46-9559-ccc6a4f9dc19&displaylang=en": {
    "sources": [
     "http://127.0.0.1:4000/2009/04/12/sql-server-2008-service-pack-1-available-for-download.html"
    ],
@@ -5026,20 +3944,12 @@
     "a"
    ]
   },
-  "http://code.msdn.microsoft.com/glimmer/Release/ProjectReleases.aspx?ReleaseId=2578": {
+  "https://web.archive.org/web/20101219132822/http://code.msdn.microsoft.com:80/glimmer/Release/ProjectReleases.aspx?ReleaseId=2578": {
    "sources": [
     "http://127.0.0.1:4000/2009/04/28/glimmer-got-out.html"
    ],
    "kinds": [
     "a"
-   ]
-  },
-  "http://go.microsoft.com/fwlink/?LinkId=108181": {
-   "sources": [
-    "http://127.0.0.1:4000/2009/04/28/glimmer-got-out.html"
-   ],
-   "kinds": [
-    "img"
    ]
   },
   "http://www.twitter.com/": {
@@ -5050,10 +3960,9 @@
     "a"
    ]
   },
-  "http://ajaxcontroltoolkit.codeplex.com/Release/ProjectReleases.aspx?ReleaseId=27326": {
+  "https://web.archive.org/web/20131025182457/http://ajaxcontroltoolkit.codeplex.com/Release/ProjectReleases.aspx?ReleaseId=27326": {
    "sources": [
-    "http://127.0.0.1:4000/2009/05/14/new-version-of-the-aspnet-ajax-control-toolkit.html",
-    "http://127.0.0.1:4000/2009/06/30/where-to-download-the-ajax-control-toolkit-that-targets-net-20.html"
+    "http://127.0.0.1:4000/2009/05/14/new-version-of-the-aspnet-ajax-control-toolkit.html"
    ],
    "kinds": [
     "a"
@@ -5123,7 +4032,7 @@
     "a"
    ]
   },
-  "http://cartrackr.codeplex.com/": {
+  "https://web.archive.org/web/20180126043920/http://cartrackr.codeplex.com:80/": {
    "sources": [
     "http://127.0.0.1:4000/2009/06/01/book-review-aspnet-mvc-quickly.html"
    ],
@@ -5150,6 +4059,14 @@
   "http://www.red-gate.com/products/reflector/video.htm": {
    "sources": [
     "http://127.0.0.1:4000/2009/06/07/exporting-embedded-resources-from-the-net-framework-with-net-reflector.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://ajaxcontroltoolkit.codeplex.com/Release/ProjectReleases.aspx?ReleaseId=27326": {
+   "sources": [
+    "http://127.0.0.1:4000/2009/06/30/where-to-download-the-ajax-control-toolkit-that-targets-net-20.html"
    ],
    "kinds": [
     "a"
@@ -5188,7 +4105,7 @@
     "a"
    ]
   },
-  "http://wpfslguidance.codeplex.com/": {
+  "https://web.archive.org/web/20180114213210/http://wpfslguidance.codeplex.com:80/": {
    "sources": [
     "http://127.0.0.1:4000/2009/07/14/guidance-on-differences-between-wpf-and-silverlight.html"
    ],
@@ -5228,7 +4145,7 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/scottgu/archive/2009/07/31/asp-net-mvc-v2-preview-1-released.aspx": {
+  "https://web.archive.org/web/20140225043536/http://weblogs.asp.net:80/scottgu/archive/2009/07/31/asp-net-mvc-v2-preview-1-released.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2009/07/31/aspnet-mvc-2-preview-1-is-out.html"
    ],
@@ -5244,7 +4161,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?FamilyID=1c333f06-fadb-4d93-9c80-402621c600e7&displaylang=en": {
+  "https://web.archive.org/web/20100813112125/http://www.microsoft.com:80/downloads/details.aspx?familyid=1C333F06-FADB-4D93-9C80-402621C600E7&displaylang=en": {
    "sources": [
     "http://127.0.0.1:4000/2009/08/07/windows-7-training-kit-for-developers-out.html"
    ],
@@ -5260,7 +4177,7 @@
     "a"
    ]
   },
-  "http://www.sitepoint.com/dustmeselectors/": {
+  "https://web.archive.org/web/20130915072238/http://www.sitepoint.com:80/dustmeselectors/": {
    "sources": [
     "http://127.0.0.1:4000/2009/11/16/handy-firefox-plugins-for-developers-part-2.html"
    ],
@@ -5445,7 +4362,7 @@
     "a"
    ]
   },
-  "http://download.microsoft.com/download/7/4/D/74D51112-BC02-46DA-ACDD-E6138940306A/SL4-LOB-RIA-Lab.zip": {
+  "https://web.archive.org/web/20160120224206/http://download.microsoft.com/download/7/4/D/74D51112-BC02-46DA-ACDD-E6138940306A/SL4-LOB-RIA-Lab.zip": {
    "sources": [
     "http://127.0.0.1:4000/2010/01/27/swiss-msdn-team-gives-away-a-hands-on-lab-about-silverlight-4-and-wcf-ria-services.html"
    ],
@@ -5453,7 +4370,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?FamilyID=752CB725-969B-4732-A383-ED5740F02E93&displaylang=en": {
+  "https://web.archive.org/web/20100906162851/http://www.microsoft.com:80/downloads/details.aspx?FamilyID=752cb725-969b-4732-a383-ed5740f02e93&displaylang=en": {
    "sources": [
     "http://127.0.0.1:4000/2010/02/14/visual-studio-2010-and-net-framework-4-training-kit-february-release.html"
    ],
@@ -5477,7 +4394,7 @@
     "a"
    ]
   },
-  "http://live.visitmix.com/": {
+  "https://web.archive.org/web/20200720162655/http://live.visitmix.com/": {
    "sources": [
     "http://127.0.0.1:4000/2010/03/16/windows-phone-7-book.html"
    ],
@@ -5485,7 +4402,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/nl/be/default.aspx": {
+  "https://web.archive.org/web/20110926182117/http://www.microsoft.com:80/nl/be/default.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2010/03/16/windows-phone-7-book.html"
    ],
@@ -5510,7 +4427,7 @@
     "a"
    ]
   },
-  "http://bhaidar.net/cs/default.aspx": {
+  "https://web.archive.org/web/20221006170404/http://bhaidar.net/cs/default.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2010/04/08/had-my-first-foreign-speaker-experience-in-lebanon.html"
    ],
@@ -5569,7 +4486,7 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/scottgu/archive/2010/04/12/visual-studio-2010-and-net-4-released.aspx": {
+  "https://web.archive.org/web/20140326221815/http://weblogs.asp.net/scottgu/archive/2010/04/12/visual-studio-2010-and-net-4-released.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2010/04/13/today-visual-studio-2010-and-net-40-got-released.html"
    ],
@@ -5577,7 +4494,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?displaylang=en&FamilyID=12a6de81-c633-4f2c-a35f-cea6fe772712": {
+  "https://web.archive.org/web/20100417073016/http://www.microsoft.com:80/downloads/details.aspx?familyid=12A6DE81-C633-4F2C-A35F-CEA6FE772712&displaylang=en": {
    "sources": [
     "http://127.0.0.1:4000/2010/04/13/moving-to-visual-studio-2010-ebook.html"
    ],
@@ -5594,7 +4511,7 @@
     "a"
    ]
   },
-  "http://jquerysnippets.codeplex.com/": {
+  "https://web.archive.org/web/20180102231145/http://jquerysnippets.codeplex.com:80/": {
    "sources": [
     "http://127.0.0.1:4000/2010/04/15/jquery-code-snippets-for-visual-studio-2010.html"
    ],
@@ -5637,20 +4554,9 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?displaylang=en&FamilyID=92ced922-d505-457a-8c9c-84036160639f": {
+  "https://web.archive.org/web/20100821180709/http://www.microsoft.com:80/downloads/details.aspx?familyid=92CED922-D505-457A-8C9C-84036160639F&displaylang=en": {
    "sources": [
     "http://127.0.0.1:4000/2010/05/10/visual-studio-2010-keybinding-cards.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.ordina.be": {
-   "sources": [
-    "http://127.0.0.1:4000/2010/05/18/i-took-the-certified-scrum-master-course.html",
-    "http://127.0.0.1:4000/2011/12/14/learn-windows-azure-event.html",
-    "http://127.0.0.1:4000/2012/06/22/community-day-2012-recap.html",
-    "http://127.0.0.1:4000/post/2017/11/11/I-attended-the-uNite-event-at-Ordina.html"
    ],
    "kinds": [
     "a"
@@ -5664,7 +4570,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?FamilyID=902a7539-c4b5-4e54-b4c9-1432daabe1e8&displaylang=en": {
+  "https://web.archive.org/web/20100608034727/http://www.microsoft.com:80/downloads/details.aspx?FamilyID=902A7539-C4B5-4E54-B4C9-1432DAABE1E8&displayLang=en": {
    "sources": [
     "http://127.0.0.1:4000/2010/05/22/silverlight-4-tools-and-wcf-ria-services-are-out-so-is-the-training-kit.html"
    ],
@@ -5680,7 +4586,7 @@
     "a"
    ]
   },
-  "https://www.packtpub.com/microsoft-silverlight-4-business-application-development-beginners-guide/book": {
+  "https://web.archive.org/web/20140802033708/http://www.packtpub.com/microsoft-silverlight-4-business-application-development-beginners-guide/book": {
    "sources": [
     "http://127.0.0.1:4000/2010/05/22/silverlight-4-tools-and-wcf-ria-services-are-out-so-is-the-training-kit.html"
    ],
@@ -5704,7 +4610,7 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/scottgu/archive/2010/06/28/introducing-iis-express.aspx": {
+  "https://web.archive.org/web/20140328201349/http://weblogs.asp.net/scottgu/archive/2010/06/28/introducing-iis-express.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2010/07/06/webmatrix.html"
    ],
@@ -5712,7 +4618,7 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/scottgu/archive/2010/06/30/new-embedded-database-support-with-asp-net.aspx": {
+  "https://web.archive.org/web/20140326172257/http://weblogs.asp.net/scottgu/archive/2010/06/30/new-embedded-database-support-with-asp-net.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2010/07/06/webmatrix.html"
    ],
@@ -5720,7 +4626,7 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/scottgu/archive/2010/07/02/introducing-razor.aspx": {
+  "https://web.archive.org/web/20140329065144/http://weblogs.asp.net/scottgu/archive/2010/07/02/introducing-razor.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2010/07/06/webmatrix.html"
    ],
@@ -5878,14 +4784,6 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/web/media/webx-watch-overview.jpg": {
-   "sources": [
-    "http://127.0.0.1:4000/2010/07/06/webmatrix.html"
-   ],
-   "kinds": [
-    "img"
-   ]
-  },
   "http://msdn.microsoft.com/nl-be/scriptjunkie/default(en-us).aspx": {
    "sources": [
     "http://127.0.0.1:4000/2010/07/22/scriptjunkie-on-msdn.html"
@@ -5902,7 +4800,7 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/scottgu/archive/2010/07/27/introducing-asp-net-mvc-3-preview-1.aspx": {
+  "https://web.archive.org/web/20140527125130/http://weblogs.asp.net/scottgu/archive/2010/07/27/introducing-asp-net-mvc-3-preview-1.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2010/07/27/aspnet-mvc-3-preview-1-released.html"
    ],
@@ -5934,7 +4832,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?FamilyID=cb42f741-8fb1-4f43-a5fa-812096f8d1e8&displaylang=en": {
+  "https://web.archive.org/web/20100831110929/http://www.microsoft.com:80/downloads/details.aspx?FamilyID=cb42f741-8fb1-4f43-a5fa-812096f8d1e8&displaylang=en": {
    "sources": [
     "http://127.0.0.1:4000/2010/07/27/aspnet-mvc-3-preview-1-released.html"
    ],
@@ -5966,7 +4864,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/details.aspx?displaylang=en&FamilyID=3a8636bf-185f-449a-a0ce-83502b9ec0ec": {
+  "https://web.archive.org/web/20100826185046/http://www.microsoft.com:80/downloads/details.aspx?displaylang=en&FamilyID=3a8636bf-185f-449a-a0ce-83502b9ec0ec": {
    "sources": [
     "http://127.0.0.1:4000/2010/08/21/creating-high-performance-silverlight-applications-for-windows-phone.html"
    ],
@@ -5998,7 +4896,7 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/scottgu/archive/2010/09/16/windows-phone-7-developer-tools-released.aspx": {
+  "https://web.archive.org/web/20131208110524/http://weblogs.asp.net/scottgu/archive/2010/09/16/windows-phone-7-developer-tools-released.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2010/09/16/windows-phone-7-developer-tools-released.html"
    ],
@@ -6006,7 +4904,7 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/scottgu/archive/2010/03/18/building-a-windows-phone-7-twitter-application-using-silverlight.aspx": {
+  "https://web.archive.org/web/20140527130237/http://weblogs.asp.net/scottgu/archive/2010/03/18/building-a-windows-phone-7-twitter-application-using-silverlight.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2010/09/16/windows-phone-7-developer-tools-released.html"
    ],
@@ -6054,7 +4952,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/en/details.aspx?displaylang=en&FamilyID=3a8636bf-185f-449a-a0ce-83502b9ec0ec": {
+  "https://web.archive.org/web/20101031212318/http://www.microsoft.com/downloads/en/details.aspx?displaylang=en&FamilyID=3a8636bf-185f-449a-a0ce-83502b9ec0ec": {
    "sources": [
     "http://127.0.0.1:4000/2010/09/16/windows-phone-7-developer-tools-released.html"
    ],
@@ -6120,7 +5018,7 @@
     "a"
    ]
   },
-  "http://blogs.msdn.com/b/jaimer/": {
+  "https://web.archive.org/web/20160214082302/http://blogs.msdn.com/b/jaimer/": {
    "sources": [
     "http://127.0.0.1:4000/2010/11/16/silverlight-firestarter-on-december-2nd.html"
    ],
@@ -6168,7 +5066,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/en/details.aspx?FamilyID=7a1089b6-4050-4307-86c4-9dadaa5ed018": {
+  "https://web.archive.org/web/20110610214833/http://www.microsoft.com:80/downloads/en/details.aspx?FamilyID=7a1089b6-4050-4307-86c4-9dadaa5ed018": {
    "sources": [
     "http://127.0.0.1:4000/2010/11/30/windows-azure-sdk-and-windows-azure-tools-for-microsoft-visual-studio-november-2010.html"
    ],
@@ -6206,7 +5104,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/downloads/en/details.aspx?FamilyID=413e88f8-5966-4a83-b309-53b7b77edf78&displaylang=en": {
+  "https://web.archive.org/web/20110604010531/http://www.microsoft.com:80/downloads/en/details.aspx?FamilyID=413e88f8-5966-4a83-b309-53b7b77edf78&displaylang=en": {
    "sources": [
     "http://127.0.0.1:4000/2010/12/15/windows-azure-trainings-kit-december-2010-version-is-released-for-sdk-13.html"
    ],
@@ -6238,7 +5136,7 @@
     "a"
    ]
   },
-  "http://www.webcamps.ms/": {
+  "https://web.archive.org/web/20111025055613/http://www.webcamps.ms:80/": {
    "sources": [
     "http://127.0.0.1:4000/2011/02/01/first-webcamps-in-belgium-recordings-can-be-seen-online.html"
    ],
@@ -6262,7 +5160,7 @@
     "a"
    ]
   },
-  "http://yourbusinessyourfame.cloudapp.net/": {
+  "https://web.archive.org/web/20110819064528/http://yourbusinessyourfame.cloudapp.net:80/": {
    "sources": [
     "http://127.0.0.1:4000/2011/02/26/belgian-windows-azure-contest-announced.html"
    ],
@@ -6302,7 +5200,7 @@
     "a"
    ]
   },
-  "http://automapper.codeplex.com/": {
+  "https://web.archive.org/web/20180123010501/http://automapper.codeplex.com:80/": {
    "sources": [
     "http://127.0.0.1:4000/2011/03/06/book-review-aspnet-mvc-2-cookbook.html"
    ],
@@ -6318,7 +5216,7 @@
     "a"
    ]
   },
-  "http://mvccontrib.codeplex.com/": {
+  "https://web.archive.org/web/20180108193229/http://mvccontrib.codeplex.com:80/": {
    "sources": [
     "http://127.0.0.1:4000/2011/03/06/book-review-aspnet-mvc-2-cookbook.html"
    ],
@@ -6326,7 +5224,7 @@
     "a"
    ]
   },
-  "http://mvcsitemap.codeplex.com/": {
+  "https://web.archive.org/web/20180113102227/http://mvcsitemap.codeplex.com:80/": {
    "sources": [
     "http://127.0.0.1:4000/2011/03/06/book-review-aspnet-mvc-2-cookbook.html"
    ],
@@ -6342,7 +5240,7 @@
     "a"
    ]
   },
-  "http://structuremap.net/structuremap/": {
+  "https://web.archive.org/web/20250315065719/http://structuremap.net/structuremap": {
    "sources": [
     "http://127.0.0.1:4000/2011/03/06/book-review-aspnet-mvc-2-cookbook.html"
    ],
@@ -6374,7 +5272,7 @@
     "a"
    ]
   },
-  "http://nerddinner.codeplex.com/": {
+  "https://web.archive.org/web/20180120035606/http://nerddinner.codeplex.com:80/": {
    "sources": [
     "http://127.0.0.1:4000/2011/03/06/book-review-aspnet-mvc-2-cookbook.html"
    ],
@@ -6382,7 +5280,7 @@
     "a"
    ]
   },
-  "http://mvcmusicstore.codeplex.com/": {
+  "https://web.archive.org/web/20180128230652/http://mvcmusicstore.codeplex.com:80/": {
    "sources": [
     "http://127.0.0.1:4000/2011/03/06/book-review-aspnet-mvc-2-cookbook.html"
    ],
@@ -6519,7 +5417,7 @@
     "a"
    ]
   },
-  "http://labs.adobe.com/technologies/edge/": {
+  "https://web.archive.org/web/20120918200529/http://labs.adobe.com/technologies/edge/": {
    "sources": [
     "http://127.0.0.1:4000/2011/08/02/adobe-edge-preview-or-adobes-new-html-5-tool-on-the-block.html"
    ],
@@ -6527,7 +5425,7 @@
     "a"
    ]
   },
-  "http://labs.adobe.com/technologies/edge/resources/": {
+  "https://web.archive.org/web/20120514111210/http://labs.adobe.com/technologies/edge/resources/": {
    "sources": [
     "http://127.0.0.1:4000/2011/08/02/adobe-edge-preview-or-adobes-new-html-5-tool-on-the-block.html"
    ],
@@ -6543,7 +5441,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/download/en/details.aspx?id=1787": {
+  "https://web.archive.org/web/20120418195525/http://www.microsoft.com:80/download/en/details.aspx?id=1787": {
    "sources": [
     "http://127.0.0.1:4000/2011/08/02/adobe-edge-preview-or-adobes-new-html-5-tool-on-the-block.html"
    ],
@@ -6575,7 +5473,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/download/en/details.aspx?id=15702": {
+  "https://web.archive.org/web/20120419144407/http://www.microsoft.com:80/download/en/details.aspx?id=15702": {
    "sources": [
     "http://127.0.0.1:4000/2011/08/29/microsoft-mathematics-40.html"
    ],
@@ -6583,7 +5481,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/download/en/details.aspx?id=17786": {
+  "https://web.archive.org/web/20120426080310/http://www.microsoft.com:80/download/en/details.aspx?id=17786": {
    "sources": [
     "http://127.0.0.1:4000/2011/08/29/microsoft-mathematics-40.html"
    ],
@@ -6591,7 +5489,7 @@
     "a"
    ]
   },
-  "http://bodil.github.com/coffeescript/": {
+  "https://web.archive.org/web/20120614094434/http://bodil.github.com:80/coffeescript/": {
    "sources": [
     "http://127.0.0.1:4000/2011/09/09/cool-html5-slide-deck-about-coffeescript.html"
    ],
@@ -6680,7 +5578,7 @@
     "a"
    ]
   },
-  "http://www.kinepolisbusiness.com/Images/kineb2b/complex/440x247/imagibraine_1_440x247.jpg": {
+  "https://web.archive.org/web/20150106181751/http://www.kinepolisbusiness.com/Images/kineb2b/complex/440x247/imagibraine_1_440x247.jpg": {
    "sources": [
     "http://127.0.0.1:4000/2011/11/21/techdays-2012.html"
    ],
@@ -6688,7 +5586,7 @@
     "a"
    ]
   },
-  "http://www.kinepolisbusiness.com/Images/kineb2b/complex/440x247/imagibraine_7_440x247.jpg": {
+  "https://web.archive.org/web/20150106181756/http://www.kinepolisbusiness.com/Images/kineb2b/complex/440x247/imagibraine_7_440x247.jpg": {
    "sources": [
     "http://127.0.0.1:4000/2011/11/21/techdays-2012.html"
    ],
@@ -6696,7 +5594,7 @@
     "a"
    ]
   },
-  "http://www.kinepolisbusiness.com/Images/kineb2b/complex/440x247/imagibraine_3_440x247.jpg": {
+  "https://web.archive.org/web/20150106181910/http://www.kinepolisbusiness.com/Images/kineb2b/complex/440x247/imagibraine_3_440x247.jpg": {
    "sources": [
     "http://127.0.0.1:4000/2011/11/21/techdays-2012.html"
    ],
@@ -6738,7 +5636,7 @@
     "a"
    ]
   },
-  "http://packages.orchardproject.net/FeedService.svc/": {
+  "https://web.archive.org/web/20160919174352/http://packages.orchardproject.net:80/FeedService.svc/": {
    "sources": [
     "http://127.0.0.1:4000/2011/11/27/orchard-cms-gallery-feed-has-changed-after-the-migration-to-azure.html"
    ],
@@ -6762,7 +5660,7 @@
     "a"
    ]
   },
-  "http://www.devcamps.ms/web": {
+  "https://web.archive.org/web/20240608035156/https://www.devcamps.ms/web": {
    "sources": [
     "http://127.0.0.1:4000/2011/12/05/my-webcamps-presentation-about-html5.html"
    ],
@@ -6794,7 +5692,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/download/en/details.aspx?id=28045": {
+  "https://web.archive.org/web/20120315194334/http://www.microsoft.com:80/download/en/details.aspx?id=28045": {
    "sources": [
     "http://127.0.0.1:4000/2011/12/12/windows-azure-training-kit-updatedecember-2011.html"
    ],
@@ -6802,7 +5700,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/download/en/details.aspx?displaylang=en&id=8396": {
+  "https://web.archive.org/web/20120423091846/http://www.microsoft.com:80/download/en/details.aspx?displaylang=en&id=8396": {
    "sources": [
     "http://127.0.0.1:4000/2011/12/12/windows-azure-training-kit-updatedecember-2011.html"
    ],
@@ -6989,26 +5887,6 @@
     "a"
    ]
   },
-  "http://www.krisvandermast.com/downloads.html": {
-   "sources": [
-    "http://127.0.0.1:4000/2011/12/27/first-steps-to-a-newer-site.html",
-    "http://127.0.0.1:4000/2011/12/27/orchard-cms-hands-on-lab-for-free.html",
-    "http://127.0.0.1:4000/2012/09/28/webmatrix-2-presentation-at-phl-hasselt.html",
-    "http://127.0.0.1:4000/2012/10/04/presentation-about-windows-azure-web-sites.html",
-    "http://127.0.0.1:4000/2012/10/17/nodejs-web-application-using-the-windows-azure-table-service-working-example.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.krisvandermast.com/About.html": {
-   "sources": [
-    "http://127.0.0.1:4000/2011/12/27/first-steps-to-a-newer-site.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
   "http://www.orchardproject.net/": {
    "sources": [
     "http://127.0.0.1:4000/2011/12/27/first-steps-to-a-newer-site.html",
@@ -7042,7 +5920,7 @@
     "a"
    ]
   },
-  "http://www.microsoft.com/download/en/details.aspx?id=23507": {
+  "https://web.archive.org/web/20120418160550/http://www.microsoft.com:80/download/en/details.aspx?id=23507": {
    "sources": [
     "http://127.0.0.1:4000/2012/01/04/visual-studio-2010-and-net-framework-4-training-kit-december-2011-update-and-30-free-books.html"
    ],
@@ -7058,7 +5936,7 @@
     "a"
    ]
   },
-  "http://arcturo.github.com/library/coffeescript/index.html": {
+  "https://web.archive.org/web/20130129074656/http://arcturo.github.com:80/library/coffeescript/index.html": {
    "sources": [
     "http://127.0.0.1:4000/2012/01/13/coffeescript-introduction-free-online-book.html"
    ],
@@ -7383,7 +6261,7 @@
     "a"
    ]
   },
-  "http://cloudythoughts.siadis.com/windows-azure/social-meet-up-for-meet-windows-azure-on-june-7th": {
+  "https://web.archive.org/web/20140716160457/http://cloudythoughts.siadis.com:80/windows-azure/social-meet-up-for-meet-windows-azure-on-june-7th": {
    "sources": [
     "http://127.0.0.1:4000/2012/05/28/get-ready-to-meet-windows-azure.html"
    ],
@@ -7407,7 +6285,7 @@
     "a"
    ]
   },
-  "http://blogs.shaunxu.me/archive/2012/05/16/letrsquos-meet-windows-azure.aspx": {
+  "https://web.archive.org/web/20210119215239/http://blogs.shaunxu.me/archive/2012/05/16/letrsquos-meet-windows-azure.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2012/05/28/get-ready-to-meet-windows-azure.html"
    ],
@@ -7415,7 +6293,7 @@
     "a"
    ]
   },
-  "http://blog.maartenballiauw.be/post/2012/05/17/Social-meet-up-on-Twitter-for-MEET-Windows-Azure-on-June-7th.aspx": {
+  "https://web.archive.org/web/20160330012401/http://blog.maartenballiauw.be/post/2012/05/17/Social-meet-up-on-Twitter-for-MEET-Windows-Azure-on-June-7th.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2012/05/28/get-ready-to-meet-windows-azure.html"
    ],
@@ -7471,7 +6349,7 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/shijuvarghese/archive/2012/05/28/social-meet-up-on-twitter-for-meet-windows-azure-on-june-the-7th.aspx": {
+  "https://web.archive.org/web/20140329074353/http://weblogs.asp.net/shijuvarghese/archive/2012/05/28/social-meet-up-on-twitter-for-meet-windows-azure-on-june-the-7th.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2012/05/28/get-ready-to-meet-windows-azure.html"
    ],
@@ -7495,7 +6373,7 @@
     "a"
    ]
   },
-  "http://www.magnusmartensson.com/post/2012/05/16/Social-meet-up-on-Twitter-for-MEET-Windows-Azure-on-June-7th.aspx": {
+  "https://web.archive.org/web/20120812155837/http://www.magnusmartensson.com:80/post/2012/05/16/Social-meet-up-on-Twitter-for-MEET-Windows-Azure-on-June-7th.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2012/05/28/get-ready-to-meet-windows-azure.html"
    ],
@@ -7968,7 +6846,7 @@
     "a"
    ]
   },
-  "http://www.lego.com/en-us/Default.aspx": {
+  "https://web.archive.org/web/20220630144421/https://www.lego.com/en-us/default.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2012/08/12/a-lego-story.html"
    ],
@@ -7992,7 +6870,7 @@
     "a"
    ]
   },
-  "http://madskristensen.net/post/Web-Essentials-2012-released.aspx": {
+  "https://web.archive.org/web/20130809000253/http://madskristensen.net/post/Web-Essentials-2012-released.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2012/08/15/windows-8-visual-studio-2012-entity-framework-5-and-aspnet-mvc-4-got-released.html"
    ],
@@ -8113,7 +6991,7 @@
     "a"
    ]
   },
-  "https://manage.windowsazure.com/": {
+  "https://web.archive.org/web/20201224095920/https://manage.windowsazure.com/": {
    "sources": [
     "http://127.0.0.1:4000/2012/10/02/find-out-which-version-of-nodejs-currently-runs-on-windows-azure-web-sites.html",
     "http://127.0.0.1:4000/2012/10/07/windows-azure-service-bus-arrives-in-the-new-preview-portal-plus-some-other-goodies.html",
@@ -8139,7 +7017,7 @@
     "a"
    ]
   },
-  "http://www.meetwindowsazure.com/DigitalChalkTalks": {
+  "https://web.archive.org/web/20121024020153/http://www.meetwindowsazure.com:80/DigitalChalkTalks": {
    "sources": [
     "http://127.0.0.1:4000/2012/10/02/find-out-which-version-of-nodejs-currently-runs-on-windows-azure-web-sites.html"
    ],
@@ -8171,7 +7049,7 @@
     "a"
    ]
   },
-  "http://blog.kristofrennen.be/": {
+  "https://web.archive.org/web/20140329093506/http://blog.kristofrennen.be:80/": {
    "sources": [
     "http://127.0.0.1:4000/2012/10/04/presentation-about-windows-azure-web-sites.html"
    ],
@@ -8243,7 +7121,7 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/scottgu/archive/2012/10/25/net-4-5-now-supported-with-windows-azure-web-sites.aspx": {
+  "https://web.archive.org/web/20140205043203/http://weblogs.asp.net:80/scottgu/archive/2012/10/25/net-4-5-now-supported-with-windows-azure-web-sites.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2012/10/29/net-45-is-now-supported-on-windows-azure-web-sites-and-its-now-also-visible-in-the-portal.html"
    ],
@@ -8259,7 +7137,7 @@
     "a"
    ]
   },
-  "http://wag.codeplex.com/releases/view/94988": {
+  "https://web.archive.org/web/20160802152045/http://wag.codeplex.com:80/releases/view/94988": {
    "sources": [
     "http://127.0.0.1:4000/2012/10/30/patterns-and-practices-about-multitenancy-in-windows-azure.html"
    ],
@@ -8339,7 +7217,7 @@
     "a"
    ]
   },
-  "http://orchard.codeplex.com/": {
+  "https://web.archive.org/web/20180126041037/http://orchard.codeplex.com:80/": {
    "sources": [
     "http://127.0.0.1:4000/2012/11/02/orchard-cms-videos-of-orchard-harvest-are-online.html"
    ],
@@ -8347,7 +7225,7 @@
     "a"
    ]
   },
-  "http://blogs.msdn.com/b/somasegar/archive/2012/11/26/visual-studio-2012-update-1-now-available.aspx": {
+  "https://web.archive.org/web/20160304074811/http://blogs.msdn.com/b/somasegar/archive/2012/11/26/visual-studio-2012-update-1-now-available.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2012/11/27/visual-studio-2012-update-1-is-available.html"
    ],
@@ -8373,7 +7251,7 @@
     "a"
    ]
   },
-  "https://github.com/SignalR/SignalR/blob/master/ReleaseNotes.md": {
+  "https://web.archive.org/web/20130703153943/https://github.com/SignalR/SignalR/blob/master/ReleaseNotes.md": {
    "sources": [
     "http://127.0.0.1:4000/2013/01/21/setting-up-a-chat-with-persistentconnection-in-signalr-10-rc2.html"
    ],
@@ -8390,7 +7268,7 @@
     "a"
    ]
   },
-  "http://weblogs.asp.net/scottgu/archive/2013/02/18/announcing-release-of-asp-net-and-web-tools-2012-2-update.aspx": {
+  "https://web.archive.org/web/20140108001708/http://weblogs.asp.net/scottgu/archive/2013/02/18/announcing-release-of-asp-net-and-web-tools-2012-2-update.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2013/02/19/free-signalr-ebook.html"
    ],
@@ -8406,7 +7284,7 @@
     "a"
    ]
   },
-  "http://www.campusmvp.net/signalr-ebook/": {
+  "https://web.archive.org/web/20150101021402/http://www.campusmvp.net:80/signalr-ebook": {
    "sources": [
     "http://127.0.0.1:4000/2013/02/19/free-signalr-ebook.html"
    ],
@@ -8446,7 +7324,7 @@
     "a"
    ]
   },
-  "http://www.msteched.com/": {
+  "https://web.archive.org/web/20130927235430/http://www.msteched.com:80/": {
    "sources": [
     "http://127.0.0.1:4000/2013/03/14/are-you-going-to-the-superhackathon-on-march-27th-in-belgium.html"
    ],
@@ -8606,7 +7484,7 @@
     "a"
    ]
   },
-  "http://support.microsoft.com/kb/2797912": {
+  "https://web.archive.org/web/20150215020514/http://support.microsoft.com:80/kb/2797912": {
    "sources": [
     "http://127.0.0.1:4000/2013/04/05/visual-studio-2012-update-2-got-released.html"
    ],
@@ -8638,7 +7516,7 @@
     "a"
    ]
   },
-  "http://euro2013.orchardharvest.org/": {
+  "https://web.archive.org/web/20150222081809/http://euro2013.orchardharvest.org/": {
    "sources": [
     "http://127.0.0.1:4000/2013/05/28/orchard-harvest-europe-is-around-the-corner.html"
    ],
@@ -8686,7 +7564,7 @@
     "a"
    ]
   },
-  "http://www.gva.be/regio-antwerpen-stad/deurne/7-000-lopers-trotseren-slecht-weer-op-night-run.aspx": {
+  "https://web.archive.org/web/20131124050246/http://www.gva.be:80/regio-antwerpen-stad/deurne/7-000-lopers-trotseren-slecht-weer-op-night-run.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2013/09/14/i-attended-the-antwerp-night-run-2013-edition.html"
    ],
@@ -8711,6 +7589,14 @@
    ]
   },
   "http://www.oracle.com/technetwork/topics/cloud/faq-1963009.html": {
+   "sources": [
+    "http://127.0.0.1:4000/2013/09/25/oracle-on-windows-azure.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "https://web.archive.org/web/20190502163556/https://www.oracle.com/technetwork/topics/cloud/faq-1963009.html": {
    "sources": [
     "http://127.0.0.1:4000/2013/09/25/oracle-on-windows-azure.html"
    ],
@@ -8774,7 +7660,7 @@
     "a"
    ]
   },
-  "http://henriquat.re/": {
+  "https://web.archive.org/web/20250926090930/https://henriquat.re/": {
    "sources": [
     "http://127.0.0.1:4000/2014/01/16/ng-conf-videos-available.html"
    ],
@@ -8943,7 +7829,7 @@
     "a"
    ]
   },
-  "http://i1.asp.net/media/4773381/lifecycle-of-an-aspnet-mvc-5-application.pdf?version_id=&cdn_id=2014-02-10-002": {
+  "https://web.archive.org/web/20140308022700/http://i1.asp.net:80/media/4773381/lifecycle-of-an-aspnet-mvc-5-application.pdf?version_id=&cdn_id=2014-02-10-002": {
    "sources": [
     "http://127.0.0.1:4000/2014/03/05/lifecycle-of-an-aspnet-mvc-5-application.html"
    ],
@@ -9695,7 +8581,7 @@
     "a"
    ]
   },
-  "https://help.github.com/articles/git-automation-with-oauth-tokens": {
+  "https://web.archive.org/web/20190215080647/https://help.github.com/articles/git-automation-with-oauth-tokens/": {
    "sources": [
     "http://127.0.0.1:4000/2014/07/02/github-and-visual-studio-and-two-factor-authentication.html"
    ],
@@ -9711,7 +8597,7 @@
     "a"
    ]
   },
-  "http://i3.asp.net/media/4773381/lifecycle-of-an-aspnet-mvc-5-application.pdf?version_id=&cdn_id=2014-07-01-001": {
+  "https://web.archive.org/web/20140802130713/http://i3.asp.net:80/media/4773381/lifecycle-of-an-aspnet-mvc-5-application.pdf?version_id=&cdn_id=2014-07-01-001": {
    "sources": [
     "http://127.0.0.1:4000/2014/07/23/aspnet-mvc-5-application-lifecycle.html"
    ],
@@ -9751,7 +8637,7 @@
     "a"
    ]
   },
-  "http://blogs.msdn.com/cfs-filesystemfile.ashx/__key/communityserver-blogs-components-weblogfiles/00-00-01-17-44-metablogapi/5751.9780735697256f_5F00_052E9D55.jpg": {
+  "https://web.archive.org/web/20151004113144im_/http://blogs.msdn.com/cfs-filesystemfile.ashx/__key/communityserver-blogs-components-weblogfiles/00-00-01-17-44-metablogapi/5751.9780735697256f_5F00_052E9D55.jpg": {
    "sources": [
     "http://127.0.0.1:4000/2014/10/27/get-your-free-ebook-about-xamarin-forms.html"
    ],
@@ -9799,7 +8685,7 @@
     "a"
    ]
   },
-  "http://www.microsoftvirtualacademy.com/": {
+  "https://web.archive.org/web/20250531232138/http://www.microsoftvirtualacademy.com/": {
    "sources": [
     "http://127.0.0.1:4000/2015/01/21/what-is-new-in-aspnet-5-see-it-at-microsoft-virtual-acadamy.html"
    ],
@@ -9807,7 +8693,7 @@
     "a"
    ]
   },
-  "http://www.microsoftvirtualacademy.com/training-courses/what-s-new-with-asp-net-5": {
+  "https://web.archive.org/web/20150504103620/http://www.microsoftvirtualacademy.com:80/training-courses/what-s-new-with-asp-net-5?": {
    "sources": [
     "http://127.0.0.1:4000/2015/01/21/what-is-new-in-aspnet-5-see-it-at-microsoft-virtual-acadamy.html"
    ],
@@ -9823,7 +8709,7 @@
     "a"
    ]
   },
-  "http://http://www.parallels.com/": {
+  "https://web.archive.org/web/20261217162053/https://www.parallels.com/": {
    "sources": [
     "http://127.0.0.1:4000/2015/02/05/zooming-in-and-out-on-a-mac.html"
    ],
@@ -9879,7 +8765,7 @@
     "a"
    ]
   },
-  "http://channel9.msdn.com/Shows/Azure-Friday/Azure-App-Service-Web-Apps-with-Yochay-Kiriaty": {
+  "https://web.archive.org/web/20210616222854/https://channel9.msdn.com/Shows/Azure-Friday/Azure-App-Service-Web-Apps-with-Yochay-Kiriaty": {
    "sources": [
     "http://127.0.0.1:4000/2015/04/22/azure-app-services.html"
    ],
@@ -9887,7 +8773,7 @@
     "a"
    ]
   },
-  "http://channel9.msdn.com/Shows/Azure-Friday/Azure-App-Service-Mobile-Apps-with-Kirill-Gavrylyuk": {
+  "https://web.archive.org/web/20200905070154/https://channel9.msdn.com/Shows/Azure-Friday/Azure-App-Service-Mobile-Apps-with-Kirill-Gavrylyuk": {
    "sources": [
     "http://127.0.0.1:4000/2015/04/22/azure-app-services.html"
    ],
@@ -9895,7 +8781,7 @@
     "a"
    ]
   },
-  "http://channel9.msdn.com/Shows/Azure-Friday/Azure-App-Service-Logic-Apps-with-Josh-Twist": {
+  "https://web.archive.org/web/20210928082621/https://channel9.msdn.com/Shows/Azure-Friday/Azure-App-Service-Logic-Apps-with-Josh-Twist": {
    "sources": [
     "http://127.0.0.1:4000/2015/04/22/azure-app-services.html"
    ],
@@ -9903,7 +8789,7 @@
     "a"
    ]
   },
-  "http://channel9.msdn.com/Shows/Azure-Friday/Azure-App-Service-API-Apps-with-Scott-Hunter": {
+  "https://web.archive.org/web/20210726134216/https://channel9.msdn.com/Shows/Azure-Friday/Azure-App-Service-API-Apps-with-Scott-Hunter": {
    "sources": [
     "http://127.0.0.1:4000/2015/04/22/azure-app-services.html"
    ],
@@ -10039,7 +8925,7 @@
     "a"
    ]
   },
-  "https://sec.ch9.ms/ch9/c8e2/9436163c-cfe4-4bb3-b152-528f2beac8e2/Morepersonalisedcomputing_220.jpg": {
+  "https://web.archive.org/web/20211207164032/https://sec.ch9.ms/ch9/c8e2/9436163c-cfe4-4bb3-b152-528f2beac8e2/Morepersonalisedcomputing_220.jpg": {
    "sources": [
     "http://127.0.0.1:4000/2015/11/09/windows-10-developers-day-videos-are-online.html"
    ],
@@ -10047,7 +8933,7 @@
     "img"
    ]
   },
-  "https://sec.ch9.ms/ch9/a7f3/9ec287d3-fef5-4361-b8d9-95bedb86a7f3/AdaptiveUI_220.jpg": {
+  "https://web.archive.org/web/20220220150435/https://sec.ch9.ms/ch9/a7f3/9ec287d3-fef5-4361-b8d9-95bedb86a7f3/AdaptiveUI_220.jpg": {
    "sources": [
     "http://127.0.0.1:4000/2015/11/09/windows-10-developers-day-videos-are-online.html"
    ],
@@ -10055,7 +8941,7 @@
     "img"
    ]
   },
-  "https://sec.ch9.ms/ch9/3428/eaabebfb-32db-4156-a90e-3f0850043428/LiveTiles_220.jpg": {
+  "https://web.archive.org/web/20220220153118/https://sec.ch9.ms/ch9/3428/eaabebfb-32db-4156-a90e-3f0850043428/LiveTiles_220.jpg": {
    "sources": [
     "http://127.0.0.1:4000/2015/11/09/windows-10-developers-day-videos-are-online.html"
    ],
@@ -10063,7 +8949,7 @@
     "img"
    ]
   },
-  "https://sec.ch9.ms/ch9/de6f/92a20443-fcd1-4c5b-a5f8-64a5f477de6f/Edgeandhostedapps_220.jpg": {
+  "https://web.archive.org/web/20220220145217/https://sec.ch9.ms/ch9/de6f/92a20443-fcd1-4c5b-a5f8-64a5f477de6f/Edgeandhostedapps_220.jpg": {
    "sources": [
     "http://127.0.0.1:4000/2015/11/09/windows-10-developers-day-videos-are-online.html"
    ],
@@ -10071,7 +8957,7 @@
     "img"
    ]
   },
-  "https://sec.ch9.ms/ch9/4f5b/ab6a4c34-95cc-40c1-8166-e75f674c4f5b/Cloudservices_220.jpg": {
+  "https://web.archive.org/web/20220220145401/https://sec.ch9.ms/ch9/4f5b/ab6a4c34-95cc-40c1-8166-e75f674c4f5b/Cloudservices_220.jpg": {
    "sources": [
     "http://127.0.0.1:4000/2015/11/09/windows-10-developers-day-videos-are-online.html"
    ],
@@ -10079,7 +8965,7 @@
     "img"
    ]
   },
-  "https://sec.ch9.ms/ch9/6245/4a533466-ac8d-4a0b-859f-7545dd7d6245/Storeandmonetization_220.jpg": {
+  "https://web.archive.org/web/20220220151919/https://sec.ch9.ms/ch9/6245/4a533466-ac8d-4a0b-859f-7545dd7d6245/Storeandmonetization_220.jpg": {
    "sources": [
     "http://127.0.0.1:4000/2015/11/09/windows-10-developers-day-videos-are-online.html"
    ],
@@ -10087,7 +8973,7 @@
     "img"
    ]
   },
-  "https://www.facebook.com/AZUGBelgium/": {
+  "https://web.archive.org/web/20191029070632/https://www.facebook.com/AzugBelgium": {
    "sources": [
     "http://127.0.0.1:4000/2016/04/14/azug-is-also-on-facebook.html"
    ],
@@ -10135,7 +9021,7 @@
     "a"
    ]
   },
-  "http://www.techdays.nl/": {
+  "https://web.archive.org/web/20180125081545/https://www.techdays.nl/": {
    "sources": [
     "http://127.0.0.1:4000/2016/09/14/speaking-at-microsoft-tech-days-nl-2016.html"
    ],
@@ -10159,7 +9045,7 @@
     "a"
    ]
   },
-  "http://mscloudsummit.fr/en/speakers/": {
+  "https://web.archive.org/web/20180814234942/http://mscloudsummit.fr:80/en/speakers/": {
    "sources": [
     "http://127.0.0.1:4000/2016/12/20/going-to-speak-at-ms-cloud-summit-in-paris.html"
    ],
@@ -10215,7 +9101,7 @@
     "a"
    ]
   },
-  "https://www.microsoft.com/en-us/sql-server/data-amp": {
+  "https://web.archive.org/web/20240617082111/https://www.microsoft.com/en-us/sql-server/data-amp": {
    "sources": [
     "http://127.0.0.1:4000/2017/03/16/data-amp-a-new-online-event-from-microsoft-on-april-19th.html"
    ],
@@ -10311,7 +9197,7 @@
     "a"
    ]
   },
-  "https://www.microsoft.com/en-us/learning/azure-skills-training.aspx": {
+  "https://web.archive.org/web/20170607212943/https://www.microsoft.com/en-us/learning/azure-skills-training.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2017/03/30/free-azure-training-courses.html"
    ],
@@ -10576,6 +9462,14 @@
   "https://www.pluralsight.com/courses/microsoft-azure-nodejs-secure-services-applications": {
    "sources": [
     "http://127.0.0.1:4000/post/2017/11/08/free-azure-learning-possibilities-on-pluralsight.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://www.ordina.be": {
+   "sources": [
+    "http://127.0.0.1:4000/post/2017/11/11/I-attended-the-uNite-event-at-Ordina.html"
    ],
    "kinds": [
     "a"

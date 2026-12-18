@@ -2,7 +2,7 @@
 layout: post
 title: "EnableGlobalization property on the ScriptManager"
 date: 2007-04-21T08:29:30.774000-07:00
-tags: ["ASP.NET|ASP.NET AJAX"]
+tags: ["ASP.NET", "ASP.NET AJAX"]
 author: "adminKris"
 guid: "d5cb0d97-2563-46f5-b976-7f2cb7f45905"
 redirect_from:
@@ -86,4 +86,3 @@ Testing it with my birthdate, 13/06/1975, I got the expected result in LabelDate
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/EnableGlobalizationPropertyOnTheScriptManager.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/EnableGlobalizationPropertyOnTheScriptManager.aspx)

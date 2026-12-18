@@ -26,4 +26,3 @@ This is what'll be covered:
 
 Grz, Kris.
 
-Technorati tags: [VISUG](http://technorati.com/tags/VISUG), [Silverlight](http://technorati.com/tags/Silverlight), [Presentation](http://technorati.com/tags/Presentation), [Belgium](http://technorati.com/tags/Belgium)

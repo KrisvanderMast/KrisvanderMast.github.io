@@ -20,12 +20,11 @@ Because developing with the .NET framework gives you the freedom to use multiple
 
 Well in aid of those who like to know both languages I found a couple of comparison cheat sheets:
 
-* [VB.NET and C# Comparison](http://www.harding.edu/USER/fmccown/WWW/vbnet_csharp_comparison.html)* [C# and VB.NET Comparison Cheat sheet](http://aspalliance.com/625)
+* [VB.NET and C# Comparison](https://web.archive.org/web/20081123052154/http://www.harding.edu/USER/fmccown/WWW/vbnet_csharp_comparison.html) *(archived)** [C# and VB.NET Comparison Cheat sheet](https://web.archive.org/web/20241009065620/http://aspalliance.com/625) *(archived)*
 
 And of course some conversion tools:
 
-* [C# to VB.NET convertor](http://www.developerfusion.co.uk/utilities/convertcsharptovb.aspx)* [VB.NET to C# convertor](http://www.developerfusion.co.uk/utilities/convertvbtocsharp.aspx)
+* [C# to VB.NET convertor](http://www.developerfusion.co.uk/utilities/convertcsharptovb.aspx)* [VB.NET to C# convertor](https://web.archive.org/web/20080724021633/http://www.developerfusion.co.uk/utilities/convertvbtocsharp.aspx) *(archived)*
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/VBNETCComparisonCheatSheets.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/VBNETCComparisonCheatSheets.aspx)

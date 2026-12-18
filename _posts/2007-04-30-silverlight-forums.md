@@ -20,6 +20,3 @@ The Silverlight forums, where I'll also be playing a moderation role, just went 
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/SilverlightForums.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/SilverlightForums.aspx)
-
-Technorati tags: [Silverlight](http://technorati.com/tags/Silverlight), [forum](http://technorati.com/tags/forum), [moderator](http://technorati.com/tags/moderator), [quickstart](http://technorati.com/tags/quickstart), [video](http://technorati.com/tags/video), [whitepaper](http://technorati.com/tags/whitepaper)

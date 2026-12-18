@@ -2,7 +2,7 @@
 layout: post
 title: "Atlas goes M2.2 or June CTP"
 date: 2006-06-30T11:57:28.787000-07:00
-tags: ["ASP.NET", "ASP.NET|Atlas"]
+tags: ["ASP.NET", "Atlas"]
 author: "adminKris"
 guid: "1d4dae9c-99d3-450a-874c-a805b10b4769"
 redirect_from:
@@ -18,7 +18,7 @@ last_modified_at: 2006-06-30T12:37:44.833932-07:00
 
 Dynamic updatepanels, bugfixes, ...
 
-I just read it on [Nikhil's blog](http://www.nikhilk.net/Entry.aspx?id=134) and downloaded it from the the [Atlas site](http://atlas.asp.net/default.aspx?tabid=47&subtabid=471).
+I just read it on [Nikhil's blog](https://web.archive.org/web/20121005112830/http://www.nikhilk.net/Entry.aspx?id=134) *(archived)* and downloaded it from the the [Atlas site](https://web.archive.org/web/20120726163532/http://atlas.asp.net/default.aspx?tabid=47&subtabid=471) *(archived)*.
 
 Details of the new CTP:
 

@@ -24,4 +24,3 @@ By default the maximum amount of characters is 256 but you can easily edit this 
 
 Grz, Kris.Recenet
 
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/MaximumNumberOfCharactersDisplayedInEachColumn.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/MaximumNumberOfCharactersDisplayedInEachColumn.aspx)

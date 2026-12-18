@@ -24,7 +24,7 @@ However with the migration it turns out to be that the default Gallery service u
 
 To change the Gallery url go to the Dashboard > Settings > Gallery
 
-Add a new feed and provide the following url: [http://packages.orchardproject.net/FeedService.svc/](http://packages.orchardproject.net/FeedService.svc/ "http://packages.orchardproject.net/FeedService.svc/"). So you’ll end up with the following:
+Add a new feed and provide the following url: [http://packages.orchardproject.net/FeedService.svc/](https://web.archive.org/web/20160919174352/http://packages.orchardproject.net:80/FeedService.svc/ "http://packages.orchardproject.net/FeedService.svc/") *(archived)*. So you’ll end up with the following:
 
 [![ChangeTheGalleryFeedUrl](/images/ChangeTheGalleryFeedUrl_thumb.png "ChangeTheGalleryFeedUrl")](/images/ChangeTheGalleryFeedUrl_2.png)
 

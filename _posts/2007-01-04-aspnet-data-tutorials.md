@@ -2,7 +2,7 @@
 layout: post
 title: "ASP.NET Data tutorials"
 date: 2007-01-04T05:25:38.836000-08:00
-tags: ["ASP.NET", "ASP.NET|ASP.NET AJAX", "Tutorial"]
+tags: ["ASP.NET", "ASP.NET AJAX", "Tutorial"]
 author: "adminKris"
 guid: "371f595e-ba1f-4216-94a0-77b8efba17e6"
 redirect_from:

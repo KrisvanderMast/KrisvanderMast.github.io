@@ -23,4 +23,3 @@ I just received my PopFly invitation. I hope to find some free time the next wee
 
 Grz, Kris.
 
-Technorati tags: [PopFly](http://technorati.com/tags/PopFly)

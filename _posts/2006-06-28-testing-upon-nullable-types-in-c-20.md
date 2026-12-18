@@ -83,4 +83,3 @@ I also blogged about using testing serious with nullable types in the past: [Be 
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/TestingUponNullableTypesInC20.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/TestingUponNullableTypesInC20.aspx)

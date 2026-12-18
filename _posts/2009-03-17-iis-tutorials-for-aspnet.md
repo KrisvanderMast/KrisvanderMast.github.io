@@ -20,34 +20,34 @@ Just noticed that there are several new videos under the learn section at ["\_bl
 
 #### Developing and Deploying In a Shared Hosting
 
-[![Install Silverlight](http://static.asp.net/themes/silverlight/images/mediaplayer/slplayer_disabled.png)](http://go2.microsoft.com/fwlink/?LinkID=114576&v=2.0)
+[Install Silverlight](http://go2.microsoft.com/fwlink/?LinkID=114576&v=2.0)
 
 #### Working with IIS7 Deligated Admin
 
-[![Install Silverlight](http://static.asp.net/themes/silverlight/images/mediaplayer/slplayer_disabled.png)](http://go2.microsoft.com/fwlink/?LinkID=114576&v=2.0)
+[Install Silverlight](http://go2.microsoft.com/fwlink/?LinkID=114576&v=2.0)
 
 #### Feature Specific Delegated Management
 
-[![Install Silverlight](http://static-asp-dit.neudesic.com/themes/silverlight/images/mediaplayer/slplayer_disabled.png)](http://go2.microsoft.com/fwlink/?LinkID=114576&v=2.0)
+[Install Silverlight](http://go2.microsoft.com/fwlink/?LinkID=114576&v=2.0)
 
 #### Troubleshooting Production ASP.NET Apps
 
-[![Install Silverlight](http://static-asp-dit.neudesic.com/themes/silverlight/images/mediaplayer/slplayer_disabled.png)](http://go2.microsoft.com/fwlink/?LinkID=114576&v=2.0)
+[Install Silverlight](http://go2.microsoft.com/fwlink/?LinkID=114576&v=2.0)
 
 #### Creating a Site with IIS7 Manager
 
-[![Install Silverlight](http://static-asp-dit.neudesic.com/themes/silverlight/images/mediaplayer/slplayer_disabled.png)](http://go2.microsoft.com/fwlink/?LinkID=114576&v=2.0)
+[Install Silverlight](http://go2.microsoft.com/fwlink/?LinkID=114576&v=2.0)
 
 #### Installing FTP7
 
-[![Install Silverlight](http://static-asp-dit.neudesic.com/themes/silverlight/images/mediaplayer/slplayer_disabled.png)](http://go2.microsoft.com/fwlink/?LinkID=114576&v=2.0)
+[Install Silverlight](http://go2.microsoft.com/fwlink/?LinkID=114576&v=2.0)
 
 #### Bit Rate Throttling
 
-[![Install Silverlight](http://static-asp-dit.neudesic.com/themes/silverlight/images/mediaplayer/slplayer_disabled.png)](http://go2.microsoft.com/fwlink/?LinkID=114576&v=2.0)
+[Install Silverlight](http://go2.microsoft.com/fwlink/?LinkID=114576&v=2.0)
 
 #### IIS7 Playlists
 
-[![Install Silverlight](http://static-asp-dit.neudesic.com/themes/silverlight/images/mediaplayer/slplayer_disabled.png)](http://go2.microsoft.com/fwlink/?LinkID=114576&v=2.0)
+[Install Silverlight](http://go2.microsoft.com/fwlink/?LinkID=114576&v=2.0)
 
 Grz, Kris.

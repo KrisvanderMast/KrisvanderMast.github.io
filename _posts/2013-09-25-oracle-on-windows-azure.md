@@ -27,6 +27,6 @@ Taken from <http://www.oracle.com/technetwork/topics/cloud/faq-1963009.html>.
 
 Especially the last sentence will be of interest to my friends and colleagues in the Java space.
 
-[![OracleOnWindowsAzure](/images/OracleOnWindowsAzure_1.png "OracleOnWindowsAzure")](http://www.oracle.com/technetwork/topics/cloud/faq-1963009.html "Oracle on Windows Azure")
+[![OracleOnWindowsAzure](/images/OracleOnWindowsAzure_1.png "OracleOnWindowsAzure")](https://web.archive.org/web/20190502163556/https://www.oracle.com/technetwork/topics/cloud/faq-1963009.html "Oracle on Windows Azure") *(archived)*
 
 Grz, Kris.

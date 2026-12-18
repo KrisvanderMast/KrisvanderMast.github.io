@@ -1250,7 +1250,7 @@ Post date: 2009-04-15 - file: `_posts/2009-04-15-illustrated-c-2008-as-a-free-eb
 
 ## Excluded as probable spam (please skim)
 
-If one of these is genuine, tell me and I will include it. Text is shortened.
+**How to review:** delete the rows of comments that are genuine and then run `python _maintenance\scripts\build_feedback_report.py` (or tell me). Rows that are still here stay excluded; deleted rows move to the genuine list above. Text is shortened.
 
 | Date | Author | Reason | Post | Text |
 |---|---|---|---|---|
@@ -1269,28 +1269,28 @@ If one of these is genuine, tell me and I will include it. Text is shortened.
 | 2006-11-10 | ff11 | spam keywords | Free chapter from Charles Petzold's book | Sweep the exhausted water area advertisement, the wow takes the lead.game |
 | 2006-11-12 | wow | spam keywords | Free chapter from Charles Petzold's book | The synchronously latest suit weapon+the latest FB+latest edition!Don't enter a station to |
 | 2006-11-13 | wow | spam keywords | Free chapter from Charles Petzold's book | The WOW7 area need to be recruited warriors for fighting together now....game |
-| 2006-11-14 | wowgold | spam keywords | Free chapter from Charles Petzold's book | MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price  |
-| 2006-11-14 | wowgold | spam keywords | Free chapter from Charles Petzold's book | MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price  |
+| 2006-11-14 | wowgold | spam keywords | Free chapter from Charles Petzold's book | MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price |
+| 2006-11-14 | wowgold | spam keywords | Free chapter from Charles Petzold's book | MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price |
 | 2006-11-14 | wowgold | spam keywords | Free chapter from Charles Petzold's book | Our slogan is: you can talk when you need!Thare is no problem what we can not solve.game |
 | 2006-11-15 | wowgold | spam keywords | TechEd 2006: The first day of sessions | Our slogan is: you can talk when you need!Thare is no problem what we can not solve.game |
 | 2006-11-19 | wowgold | spam keywords | TechEd 2006: The first day of sessions | See many man with heart of a brute,do you want to see monster noodles public?game |
 | 2006-11-20 | wowgold | spam keywords | Setting the correct framework version wh | Evil monster ages, open a free account number of the area VIP to rob to note lately medium |
 | 2006-11-21 | wowgold | spam keywords | TechEd 2006: The first day of sessions | Evil monster ages, open a free account number of the area VIP to rob to note lately medium |
-| 2006-11-21 | wowgold | spam keywords | MSDN got a new breadcrumb navigation bar | Do you want the cheapest gold ? Do not take your sight out here ,if you want to have it .  |
+| 2006-11-21 | wowgold | spam keywords | MSDN got a new breadcrumb navigation bar | Do you want the cheapest gold ? Do not take your sight out here ,if you want to have it . |
 | 2006-11-21 | wowgold | spam keywords | Free chapter from Charles Petzold's book | The synchronously latest suit weapon+the latest FB+latest edition!Don't enter a station to |
 | 2006-11-22 | wowgold | spam keywords | TechEd 2006: second day | -The true and evil monster second kill free exchange evil monster world to order card, nee |
-| 2006-11-22 | wowgold | spam keywords | TechEd 2006: The first day of sessions | MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price  |
+| 2006-11-22 | wowgold | spam keywords | TechEd 2006: The first day of sessions | MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price |
 | 2006-11-23 | wowgold | spam keywords | TechEd 2006: second day | See many man with heart of a brute,do you want to see monster noodles public?game |
 | 2006-11-23 | wowgold | spam keywords | Setting the correct framework version wh | Evil monster ages, open a free account number of the area VIP to rob to note lately medium |
-| 2006-11-24 | wowgold | spam keywords | TechEd 2006: second day | The MF and OF monthly card are sold with low price!!The FFXI CDKey is in wholesale by low  |
+| 2006-11-24 | wowgold | spam keywords | TechEd 2006: second day | The MF and OF monthly card are sold with low price!!The FFXI CDKey is in wholesale by low |
 | 2006-11-26 | wowgold | spam keywords | Free chapter from Charles Petzold's book | Give you the big amount gold for free!The activity starts now!Experience it together now!g |
 | 2006-11-27 | wowgold | spam keywords | Free chapter from Charles Petzold's book | Our slogan is: you can talk when you need!Thare is no problem what we can not solve.game |
 | 2006-11-27 | wowgold | spam keywords | TechEd 2006: second day | Our slogan is: you can talk when you need!Thare is no problem what we can not solve.game |
 | 2006-11-28 | wowgold | spam keywords | Free chapter from Charles Petzold's book | Our slogan is: you can talk when you need!Thare is no problem what we can not solve.game |
 | 2006-11-28 | wowgold | spam keywords | TechEd 2006: The first day of sessions | Sweep the exhausted water area advertisement, the wow takes the lead.game |
-| 2006-11-28 | wowgold | spam keywords | TechEd 2006: The first day of sessions | Do you want the cheapest gold ? Do not take your sight out here ,if you want to have it .  |
-| 2006-11-29 | wowgold | spam keywords | TechEd 2006: The first day of sessions | The MF and OF monthly card are sold with low price!!The FFXI CDKey is in wholesale by low  |
-| 2006-11-29 | wowgold | spam keywords | MSDN got a new breadcrumb navigation bar | Do you want the cheapest gold ? Do not take your sight out here ,if you want to have it .  |
+| 2006-11-28 | wowgold | spam keywords | TechEd 2006: The first day of sessions | Do you want the cheapest gold ? Do not take your sight out here ,if you want to have it . |
+| 2006-11-29 | wowgold | spam keywords | TechEd 2006: The first day of sessions | The MF and OF monthly card are sold with low price!!The FFXI CDKey is in wholesale by low |
+| 2006-11-29 | wowgold | spam keywords | MSDN got a new breadcrumb navigation bar | Do you want the cheapest gold ? Do not take your sight out here ,if you want to have it . |
 | 2006-11-29 | wowgold | spam keywords | Free chapter from Charles Petzold's book | We promise sincerely to sell the US and EU gold to you by the lowest price . Welcome to in |
 | 2006-11-29 | wowgold | spam keywords | MSDN got a new breadcrumb navigation bar | I am not a game, I am not a world, I am WOWgame |
 | 2006-11-29 | wowgold | spam keywords | Setting the correct framework version wh | The true and evil monster second kill free exchange evil monster world to order card, need |
@@ -1299,11 +1299,11 @@ If one of these is genuine, tell me and I will include it. Text is shortened.
 | 2006-11-30 | wowgold | spam keywords | TechEd 2006: The first day of sessions | The hope in the war, the seed in the old grudge, exhausted in the evil monster world!game |
 | 2006-11-30 | wowgold | spam keywords | TechEd 2006: second day | I am not a game, I am not a world, I am WOWgame |
 | 2006-11-30 | wowgold | spam keywords | Free chapter from Charles Petzold's book | The true and evil monster second kill free exchange evil monster world to order card, need |
-| 2006-11-30 | wowgold | spam keywords | TechEd 2006: The first day of sessions | Do you want the cheapest gold ? Do not take your sight out here ,if you want to have it .  |
+| 2006-11-30 | wowgold | spam keywords | TechEd 2006: The first day of sessions | Do you want the cheapest gold ? Do not take your sight out here ,if you want to have it . |
 | 2006-11-30 | wowgold | spam keywords | TechEd 2006: The first day of sessions | Special sale for nonsuch account area6 1-60 level(rabbi, warrior or magician)sell sincerel |
 | 2006-12-01 | wowgold | spam keywords | MSDN got a new breadcrumb navigation bar | The hope in the war, the seed in the old grudge, exhausted in the evil monster world!game |
 | 2006-12-01 | wowgold | spam keywords | TechEd 2006: second day | Our slogan is: you can talk when you need!Thare is no problem what we can not solve.game |
-| 2006-12-03 | wowgold | spam keywords | TechEd 2006: second day | The MF and OF monthly card are sold with low price!!The FFXI CDKey is in wholesale by low  |
+| 2006-12-03 | wowgold | spam keywords | TechEd 2006: second day | The MF and OF monthly card are sold with low price!!The FFXI CDKey is in wholesale by low |
 | 2006-12-03 | wowgold | spam keywords | Setting the correct framework version wh | I am not a game, I am not a world, I am WOWgame |
 | 2006-12-03 | wowgold | spam keywords | MSDN got a new breadcrumb navigation bar | I am not a game, I am not a world, I am WOWgame |
 | 2006-12-04 | wowgold | spam keywords | Free chapter from Charles Petzold's book | Do you want to know who are the several most famous swindlers NPCs in the CWOW ?game |
@@ -1314,19 +1314,19 @@ If one of these is genuine, tell me and I will include it. Text is shortened.
 | 2006-12-04 | wowgold | spam keywords | ZoomIt | Sweep the exhausted water area advertisement, the wow takes the lead.game |
 | 2006-12-04 | ff11 | spam keywords | Free chapter from Charles Petzold's book | The hope in the war, the seed in the old grudge, exhausted in the evil monster world!game |
 | 2006-12-04 | ff11 | spam keywords | TechEd 2006: second day | See many man with heart of a brute,do you want to see monster noodles public?game |
-| 2006-12-05 | ff11 | spam keywords | MSDN got a new breadcrumb navigation bar | MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price  |
+| 2006-12-05 | ff11 | spam keywords | MSDN got a new breadcrumb navigation bar | MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price |
 | 2006-12-05 | ff11 | spam keywords | How To: Running the built in webserver o | Our slogan is: you can talk when you need!Thare is no problem what we can not solve.game |
 | 2006-12-05 | ff11 | spam keywords | TechEd 2006: The first day of sessions | The WOW7 area need to be recruited warriors for fighting together now....game |
 | 2006-12-05 | power | spam keywords | MSDN got a new breadcrumb navigation bar | Do you want to know who are the several most famous swindlers NPCs in the CWOW ?game |
 | 2006-12-06 | power | spam keywords | TechEd 2006: second day | See many man with heart of a brute,do you want to see monster noodles public?game |
-| 2006-12-06 | power | spam keywords | Free chapter from Charles Petzold's book | MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price  |
+| 2006-12-06 | power | spam keywords | Free chapter from Charles Petzold's book | MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price |
 | 2006-12-06 | power | spam keywords | TechEd 2006: The first day of sessions | See many man with heart of a brute,do you want to see monster noodles public?game |
 | 2006-12-06 | power | spam keywords | How To: Running the built in webserver o | The WOW7 area need to be recruited warriors for fighting together now....game |
 | 2006-12-06 | power | spam keywords | TechEd 2006: The first day of sessions | The hope in the war, the seed in the old grudge, exhausted in the evil monster world!game |
 | 2006-12-06 | power | spam keywords | MSDN got a new breadcrumb navigation bar | Evil monster ages, open a free account number of the area VIP to rob to note lately medium |
 | 2006-12-06 | power | spam keywords | TechEd 2006: second day | Special sale for nonsuch account area6 1-60 level(rabbi, warrior or magician)sell sincerel |
 | 2006-12-07 | ahxhlq | spam keywords | Free chapter from Charles Petzold's book | Sweep the exhausted water area advertisement, the wow takes the lead.game |
-| 2006-12-07 | power | spam keywords | Free chapter from Charles Petzold's book | The MF and OF monthly card are sold with low price!!The FFXI CDKey is in wholesale by low  |
+| 2006-12-07 | power | spam keywords | Free chapter from Charles Petzold's book | The MF and OF monthly card are sold with low price!!The FFXI CDKey is in wholesale by low |
 | 2006-12-07 | power | spam keywords | TechEd 2006: second day | Sweep the exhausted water area advertisement, the wow takes the lead.game |
 | 2006-12-07 | power | spam keywords | MSDN got a new breadcrumb navigation bar | Our slogan is: you can talk when you need!Thare is no problem what we can not solve.game |
 | 2006-12-07 | power | spam keywords | How To: Running the built in webserver o | See many man with heart of a brute,do you want to see monster noodles public?game |
@@ -1336,11 +1336,11 @@ If one of these is genuine, tell me and I will include it. Text is shortened.
 | 2006-12-10 | lindsa | spam keywords | Free chapter from Charles Petzold's book | Hi viagra |
 | 2006-12-10 | lindsa | spam keywords | Free chapter from Charles Petzold's book | Hello all. Check out great resources related to the subject. tooth whitening online pharma |
 | 2006-12-10 | hydrocodone | spam keywords | Comparing Dreamweaver and Visual Studio | hello, nice blog! |
-| 2006-12-10 | power | spam keywords | TechEd 2006: The first day of sessions | Do you want the cheapest gold ? Do not take your sight out here ,if you want to have it .  |
+| 2006-12-10 | power | spam keywords | TechEd 2006: The first day of sessions | Do you want the cheapest gold ? Do not take your sight out here ,if you want to have it . |
 | 2006-12-10 | power | spam keywords | MSDN got a new breadcrumb navigation bar | Player friend:come here to experience the pouring , thrilling and lightsome online game, p |
-| 2006-12-10 | power | spam keywords | TechEd 2006: second day | MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price  |
+| 2006-12-10 | power | spam keywords | TechEd 2006: second day | MF WOW CDK and OF WOW CDK will be activated at a sale within 40 days! Buy more ,the price |
 | 2006-12-10 | power | spam keywords | Free chapter from Charles Petzold's book | Devil of outside, the content of the angel, return hesitant what? game |
-| 2006-12-10 | power | spam keywords | How To: Running the built in webserver o | The MF and OF monthly card are sold with low price!!The FFXI CDKey is in wholesale by low  |
+| 2006-12-10 | power | spam keywords | How To: Running the built in webserver o | The MF and OF monthly card are sold with low price!!The FFXI CDKey is in wholesale by low |
 | 2006-12-10 | power | spam keywords | TechEd 2006: The first day of sessions | Special sale for nonsuch account area6 1-60 level(rabbi, warrior or magician)sell sincerel |
 | 2006-12-12 | wowgold | spam keywords | Free chapter from Charles Petzold's book | The true and evil monster second kill free exchange evil monster world to order card, need |
 | 2006-12-13 | wowgold | spam keywords | Free chapter from Charles Petzold's book | The hope in the war, the seed in the old grudge, exhausted in the evil monster world!game |

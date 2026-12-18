@@ -56,4 +56,3 @@ After that you choose Finish and let Visual Studio 2005 import the settings.
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/ExportingAndImportingVisualStudio2005Settings.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/ExportingAndImportingVisualStudio2005Settings.aspx)

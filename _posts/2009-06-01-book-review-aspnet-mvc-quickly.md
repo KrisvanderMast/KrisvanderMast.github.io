@@ -16,7 +16,7 @@ show_on_front: true
 last_modified_at: 2009-06-01T13:06:19.129134-07:00
 ---
 
-I recently read the book ASP.NET MVC Quickly from Maarten Balliauw, published by PACKT Publishing. It’s been one of those few books that I read from cover to cover. Not only because the subject interested me but also because it shows in about 190+ pages an introduction to this new technology from Microsoft. It was clear that the person who wrote it knows quite a lot about the subject and that shows in the book. I really appreciated Appendix A and C where Maarten discusses a sample application he created: [CarTrackr](http://cartrackr.codeplex.com/ "CarTrackr ASP.NET MVC sample application on CodePlex").
+I recently read the book ASP.NET MVC Quickly from Maarten Balliauw, published by PACKT Publishing. It’s been one of those few books that I read from cover to cover. Not only because the subject interested me but also because it shows in about 190+ pages an introduction to this new technology from Microsoft. It was clear that the person who wrote it knows quite a lot about the subject and that shows in the book. I really appreciated Appendix A and C where Maarten discusses a sample application he created: [CarTrackr](https://web.archive.org/web/20180126043920/http://cartrackr.codeplex.com:80/ "CarTrackr ASP.NET MVC sample application on CodePlex") *(archived)*.
 
 [![aspnetmvcquickly](/images/aspnetmvcquickly_3.jpg "aspnetmvcquickly")](https://www.packtpub.com/asp-net-model-view-controller-1-0-quickly/book "ASP.NET MVC Quickly PACKT publishing")
 

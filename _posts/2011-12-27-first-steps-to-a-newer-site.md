@@ -19,8 +19,8 @@ last_modified_at: 2011-12-27T17:01:21.603905-05:00
 Today I’ve spent some time on getting the first pages right for a new site. Since 2006 I’ve only had a blog but no particular pages handy on my site. Due to demand by people I decided to take this part up and already crafted several pages:
 
 * [Landing page](/ "Index")
-* [About](http://www.krisvandermast.com/About.html "About page")
-* [Downloads](http://www.krisvandermast.com/downloads.html "Downloads page")
+* [About](/about-me.html "About page")
+* [Downloads](/talks-presentations.html "Downloads page")
 
 Today these are still simple html but I want to switch to a full blown CMS system soon. The one that I have in mind is [Orchard](http://www.orchardproject.net/ "Orchard CMS").
 

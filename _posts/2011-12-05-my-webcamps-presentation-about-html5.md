@@ -16,7 +16,7 @@ show_on_front: true
 last_modified_at: 2011-12-12T07:25:00.031791-05:00
 ---
 
-Today I gave my first [Webcamps](http://www.devcamps.ms/web "Webcamps") session at Microsoft Belgium. The agenda for the day was
+Today I gave my first [Webcamps](https://web.archive.org/web/20240608035156/https://www.devcamps.ms/web "Webcamps") *(archived)* session at Microsoft Belgium. The agenda for the day was
 
 *9:00 – 10:30*
 
@@ -70,4 +70,4 @@ Even though I got some great feedback in the evaluation round I also want to tak
 
 Grz, Kris.
 
-[![webcamps](/images/webcamps_3.jpg "webcamps")](http://www.devcamps.ms/web "Microsoft Webcamps")
+[![webcamps](/images/webcamps_3.jpg "webcamps")](https://web.archive.org/web/20240608035156/https://www.devcamps.ms/web "Microsoft Webcamps") *(archived)*

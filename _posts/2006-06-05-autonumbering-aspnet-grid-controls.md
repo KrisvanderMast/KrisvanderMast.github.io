@@ -2,7 +2,7 @@
 layout: post
 title: "Autonumbering ASP.NET grid controls."
 date: 2006-06-05T07:27:28.180000-07:00
-tags: ["ASP.NET", "ASP.NET|Grid controls", "Tutorial"]
+tags: ["ASP.NET", "Tutorial", "Grid controls"]
 author: "adminKris"
 guid: "62b400cf-78f7-40f0-8399-83e21e2a5b23"
 redirect_from:
@@ -16,7 +16,7 @@ show_on_front: true
 last_modified_at: 2006-10-23T03:08:21.341375-07:00
 ---
 
-I read this kind of questions multiple times on the $blank(forums.asp.net,ASP.NET forums). Most of the time it's suggested that one can use one of the events of the grid control they're using to use the FindControl method to find a Label control in one of the template columns and add the current row number to its Text property. I also used to do it like that when I started with ASP.NET.
+I read this kind of questions multiple times on the [ASP.NET forums](http://forums.asp.net). Most of the time it's suggested that one can use one of the events of the grid control they're using to use the FindControl method to find a Label control in one of the template columns and add the current row number to its Text property. I also used to do it like that when I started with ASP.NET.
 
 However it can be done easier, and in markup, without the use of events, and best of all, the grid controls(1) of ASP.NET support the technique.
 
@@ -108,8 +108,6 @@ As you can see, it's each time a very simple addition to the markup of the grid 
 Grz, Kris.
 
 (1): I tested it upon the GridView, DataGrid, DataList and Repeater controls.
-
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/AutonumberingASPNETGridControls.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/AutonumberingASPNETGridControls.aspx)
 
 <!-- dasblog-comments:start -->
 

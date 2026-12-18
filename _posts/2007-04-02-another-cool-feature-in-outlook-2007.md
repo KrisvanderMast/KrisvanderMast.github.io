@@ -20,4 +20,3 @@ I blogged about the nice feature of Conversation in a former post but I just fou
 
 Grz, Kris.
 
-Technorati tags: [Outlook 2007](http://technorati.com/tags/Outlook%202007), [Calendar](http://technorati.com/tags/Calendar)

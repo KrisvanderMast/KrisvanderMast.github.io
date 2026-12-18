@@ -21,16 +21,19 @@ RENAMES = {
     "WindowsAzureWebSites": "Windows Azure Web Sites",
     "Windows8": "Windows 8",
     "MicrosoftVirtualAcadamy": "Microsoft Virtual Academy",
+    "Javascript": "JavaScript",
 }
 TAGS_LINE = re.compile(r"^tags:\s*(\[.*\])\s*$", re.M)
 
 
 def transform(tags):
     out = []
-    for t in tags:
-        t = RENAMES.get(t, t)
-        if t not in out:
-            out.append(t)
+    for raw in tags:
+        # the old dasBlog category hierarchy 'ASP.NET|Grid controls' becomes two separate tags
+        for t in (x.strip() for x in raw.split("|")):
+            t = RENAMES.get(t, t)
+            if t and t not in out:
+                out.append(t)
     if "Azure" not in out:
         idx = next((i for i, t in enumerate(out) if t.startswith("Windows Azure")), None)
         if idx is not None:

@@ -53,6 +53,38 @@ def classify_spam(comments_by_post):
             c["spam_reason"] = reason
 
 
+def row_key(c):
+    """Identity of a row in the spam table of the report (date, author, start of the text)."""
+    text = comment_plain(c["content"]).replace("\n", " ").replace("|", "/")[:90]
+    return (c["created"][:10], c["author"][:28].replace("|", "/").strip(), text.strip())
+
+
+def apply_review(by_post):
+    """You review the spam table in feedback-report.md: DELETE the rows that are genuine comments and re-run this script.
+    A comment that was flagged as spam but is no longer in the table is treated as genuine."""
+    if not OUT_MD.exists():
+        return
+    lines = OUT_MD.read_text(encoding="utf-8").split("\n")
+    try:
+        start = next(i for i, ln in enumerate(lines) if ln.startswith("## Excluded as probable spam"))
+    except StopIteration:
+        return
+    kept = set()
+    for ln in lines[start:]:
+        if re.match(r"\| 20\d\d-", ln):
+            cells = [x.strip() for x in ln.strip().strip("|").split("|")]
+            if len(cells) >= 5:
+                kept.add((cells[0], cells[1], cells[4]))
+    released = 0
+    for items in by_post.values():
+        for c in items:
+            if c["spam"] and row_key(c) not in kept:
+                c["spam"], c["spam_reason"] = False, "reviewed: kept"
+                released += 1
+    if released:
+        print(f"{released} comments released from the spam list by your review")
+
+
 def sitemap_by_slug():
     xml = requests.get(f"{LOCAL_SITE}/sitemap.xml", timeout=30).text
     out = {}
@@ -87,6 +119,7 @@ def main():
     for c in comments:
         by_post[c["target_guid"]].append(c)
     classify_spam(by_post)
+    apply_review(by_post)
 
     posts, orphans = [], []
     for guid, items in by_post.items():
@@ -139,11 +172,12 @@ def main():
                     head, body = fmt(c, link_name=False)
                     L += [head, "", body, ""]
     L += ["## Excluded as probable spam (please skim)", "",
-          "If one of these is genuine, tell me and I will include it. Text is shortened.", "",
+          "**How to review:** delete the rows of comments that are genuine and then run `python _maintenance\\scripts\\build_feedback_report.py` "
+          "(or tell me). Rows that are still here stay excluded; deleted rows move to the genuine list above. Text is shortened.", "",
           "| Date | Author | Reason | Post | Text |", "|---|---|---|---|---|"]
     for p, c in sorted(spam, key=lambda pc: pc[1]["created"]):
-        text = comment_plain(c["content"]).replace("\n", " ").replace("|", "/")[:90]
-        L.append(f"| {c['created'][:10]} | {c['author'][:28].replace('|', '/')} | {c['spam_reason']} | {p['title'][:40].replace('|', '/')} | {text} |")
+        d, a_, t_ = row_key(c)
+        L.append(f"| {d} | {a_} | {c['spam_reason']} | {p['title'][:40].replace('|', '/')} | {t_} |")
     OUT_MD.write_text("\n".join(L) + "\n", encoding="utf-8")
     OUT_JSON.write_text(json.dumps({"posts": posts, "orphans": orphans}, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"comments={len(comments)} genuine={kept} spam={len(spam)} posts-with-genuine={len(kept_posts)}")

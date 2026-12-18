@@ -16,7 +16,7 @@ show_on_front: true
 last_modified_at: 2009-03-24T14:53:39.575750-07:00
 ---
 
-I was browsing on the new pages for [ASP.NET MVC](http://www.asp.net/MVC) on [www.asp.net](http://www.asp.net) and noticed that besides **Storefront** and **Nerddinner** there was another tutorial guide available: **Contact manager** by [Stephen Walther](http://stephenwalther.com/blog/). It has currently already 7 tutorials:
+I was browsing on the new pages for [ASP.NET MVC](http://www.asp.net/MVC) on [www.asp.net](http://www.asp.net) and noticed that besides **Storefront** and **Nerddinner** there was another tutorial guide available: **Contact manager** by [Stephen Walther](https://web.archive.org/web/20120523032848/http://stephenwalther.com:80/blog/) *(archived)*. It has currently already 7 tutorials:
 
 * [Iteration #1 - Create the application](http://www.asp.net/learn/mvc/tutorial-26-cs.aspx)
 * [Iteration #2 - Make the application look nice](http://www.asp.net/learn/mvc/tutorial-27-cs.aspx)

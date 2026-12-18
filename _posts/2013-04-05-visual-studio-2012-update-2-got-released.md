@@ -38,7 +38,7 @@ With Update 2 we continue to invest in making it easier for you to develop LOB a
 
 When you spend a lot of time developing software, you want tools that will provide an enjoyable developer experience. Update 2 includes enhancements and updates to improve the developer experience for Visual Studio 2012. Code map debugger integration gives you a visual representation of your code while debugging so you can identify issues faster. You can also create great apps for Windows Store using profiling enhancements to find issues earlier that could impact your users.
 
-[KB2797912: Description of Visual Studio 2012 Update 2](http://support.microsoft.com/kb/2797912)
+[KB2797912: Description of Visual Studio 2012 Update 2](https://web.archive.org/web/20150215020514/http://support.microsoft.com:80/kb/2797912) *(archived)*
 
 ###### Additional Updates
 

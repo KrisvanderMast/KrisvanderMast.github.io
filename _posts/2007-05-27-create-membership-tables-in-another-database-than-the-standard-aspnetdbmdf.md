@@ -56,8 +56,7 @@ Notice the second line where you call the **remove statement**. This is needed i
 
 If you're in need of a little help to get your connection string right there's a dedicated site: <http://www.connectionstrings.com/>.
 
-If you're interested in creating one dedicated database for multiple applications you can also check out Scott Guthrie's post: [Configuring ASP.NET 2.0 Application Services to use SQL Server 2000 or SQL Server 2005](http://weblogs.asp.net/scottgu/archive/2005/08/25/423703.aspx).
+If you're interested in creating one dedicated database for multiple applications you can also check out Scott Guthrie's post: [Configuring ASP.NET 2.0 Application Services to use SQL Server 2000 or SQL Server 2005](https://web.archive.org/web/20130928101931/http://weblogs.asp.net:80/scottgu/archive/2005/08/25/423703.aspx) *(archived)*.
 
 Grz, Kris.
 
-Technorati tags: [asp.NET](http://technorati.com/tags/asp.NET), [aspnetdb.mdf](http://technorati.com/tags/aspnetdb.mdf), [SQL Server](http://technorati.com/tags/SQL%20Server), [configuration](http://technorati.com/tags/configuration), [web.config](http://technorati.com/tags/web.config)

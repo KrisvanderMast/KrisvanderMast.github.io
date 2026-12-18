@@ -2,7 +2,7 @@
 layout: post
 title: "How do I videos, now also some Atlas videos available"
 date: 2006-07-28T10:30:02-07:00
-tags: ["ASP.NET", "ASP.NET|Atlas"]
+tags: ["ASP.NET", "Atlas"]
 author: "adminKris"
 guid: "937e710c-f7b4-4775-a114-975801b09b10"
 redirect_from:

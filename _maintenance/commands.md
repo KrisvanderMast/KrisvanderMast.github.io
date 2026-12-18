@@ -97,6 +97,12 @@ Order in which they were used:
 | `analyze_tags.py` | Writes `tags-report.md` (variants, typos, families, pipe tags). |
 | `normalize_tags.py` | Merges tag spelling variants and adds `Azure` before `Windows Azure...` tags. |
 | `order_tags.py` | Orders tags broad -> specific in every post. |
+| `verify_wayback.py` | (Not usable behind the corporate proxy - it blocks web.archive.org pages.) Checks that snapshots return 200. |
+| `audit_http_images.py` | Finds `http://` images in posts (mixed content) and whether they still exist. |
+| `fix_content.py` | Removes dead DotNetKicks/Technorati artefacts, fixes dead images, `$blank()` macros, hand-picked links and swaps dead links for Wayback copies. Idempotent. |
+
+**Order when rebuilding all posts from scratch:** `reconvert_posts.py` -> `fix_content.py` -> `normalize_tags.py` -> `order_tags.py` -> `add_redirects.py --all` -> `append_old_comments.py --all`.
+`reconvert_posts.py` rewrites the post bodies from the dasBlog export, so everything after it has to be re-applied.
 
 ```powershell
 $env:PYTHONDONTWRITEBYTECODE = 1

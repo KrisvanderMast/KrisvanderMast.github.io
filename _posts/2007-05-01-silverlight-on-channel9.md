@@ -24,4 +24,3 @@ This morning I noticed, probably because MIX is busy (where my buddy [Gill Cleer
 
 Grz, Kris.
 
-Technorati tags: [Silverlight](http://technorati.com/tags/Silverlight), [MIX](http://technorati.com/tags/MIX), [Microsoft](http://technorati.com/tags/Microsoft)

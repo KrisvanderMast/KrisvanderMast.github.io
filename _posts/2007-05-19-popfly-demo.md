@@ -20,4 +20,3 @@ I only blogged about Popfly yesterday and today I noticed a [link to a demo](htt
 
 Grz, Kris.
 
-Technorati tags: [Demo](http://technorati.com/tags/Demo), [PopFly](http://technorati.com/tags/PopFly), [Microsoft](http://technorati.com/tags/Microsoft)

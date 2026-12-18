@@ -20,11 +20,11 @@ Today Microsoft released a new version of their MVC project. Still in preview bu
 
 Be sure to read the following articles/announcements:
 
-* Scott Guthrie: [Introducing ASP.NET MVC 3 (Preview 1)](http://weblogs.asp.net/scottgu/archive/2010/07/27/introducing-asp-net-mvc-3-preview-1.aspx)
+* Scott Guthrie: [Introducing ASP.NET MVC 3 (Preview 1)](https://web.archive.org/web/20140527125130/http://weblogs.asp.net/scottgu/archive/2010/07/27/introducing-asp-net-mvc-3-preview-1.aspx) *(archived)*
 * Phil Haack: [ASP.NET MVC 3 Preview 1 Released](http://haacked.com/archive/2010/07/27/aspnetmvc3-preview1-released.aspx)
 * Brad Wilson: [ASP.NET MVC3](http://bradwilson.typepad.com/)
 * Scott Hanselman: [Hanselminutes on 9 - ASP.NET MVC 3 and NEW ASP.NET Futures with Phil Haack and Morgan the Intern](http://channel9.msdn.com/posts/Glucose/Hanselminutes-on-9-ASPNET-MVC-3-and-NEW-ASPNET-Futures-with-Phil-Haack-and-Morgan-the-Intern/)
 
-If you want the goods then [download it here](http://www.microsoft.com/downloads/details.aspx?FamilyID=cb42f741-8fb1-4f43-a5fa-812096f8d1e8&displaylang=en "ASP.NET MVC 3 Preview 1").
+If you want the goods then [download it here](https://web.archive.org/web/20100831110929/http://www.microsoft.com:80/downloads/details.aspx?FamilyID=cb42f741-8fb1-4f43-a5fa-812096f8d1e8&displaylang=en "ASP.NET MVC 3 Preview 1") *(archived)*.
 
 Grz, Kris.

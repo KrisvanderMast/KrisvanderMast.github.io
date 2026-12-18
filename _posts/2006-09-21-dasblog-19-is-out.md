@@ -18,4 +18,3 @@ last_modified_at: 2006-09-21T22:42:45.616875-07:00
 
 My morning just got better: [dasBlog 1.9 is out](http://www.hanselman.com/blog/DasBlog19Released.aspx). You can already guess what I'll be looking at the coming weekend :-).
 
-[![kick it on DotNetKicks.com](http://www.dotnetkicks.com/Services/Images/KickItImageGenerator.ashx?url=http://blog.krisvandermast.com/dasBlog19IsOut.aspx)](http://www.dotnetkicks.com/kick/?url=http://blog.krisvandermast.com/dasBlog19IsOut.aspx)

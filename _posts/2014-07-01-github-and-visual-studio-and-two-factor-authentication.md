@@ -98,7 +98,7 @@ And in Github we can see the changes that came through:
 
 [![image](/images/image_thumb_14.png "image")](/images/image_30.png)
 
-Another tip I got was that you might also need to fill in **x-oauth-basic** for the password part. Also read out some more documentation here: [https://help.github.com/articles/git-automation-with-oauth-tokens](https://help.github.com/articles/git-automation-with-oauth-tokens "https://help.github.com/articles/git-automation-with-oauth-tokens").
+Another tip I got was that you might also need to fill in **x-oauth-basic** for the password part. Also read out some more documentation here: [https://help.github.com/articles/git-automation-with-oauth-tokens](https://web.archive.org/web/20190215080647/https://help.github.com/articles/git-automation-with-oauth-tokens/ "https://help.github.com/articles/git-automation-with-oauth-tokens") *(archived)*.
 
 Be sure to check out Git in Visual Studio. It’s awesome and I’m sure we’ll see more effort in better tooling in the future as well. Of course TFS will stay in there as well as it’s also a great system.
 

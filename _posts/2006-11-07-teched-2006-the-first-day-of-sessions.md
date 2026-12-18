@@ -28,6 +28,6 @@ The third session, "**ASP.NET AJAX, tips & tricks**", was a very interesting ses
 
 The fourth session by Kimberly Tripp called "**SQL Server 2005 optimizing procedural code**", was also interesting. Although I'm not really into SQL Server stuff that deep I did learn some nice commands and optimization stuff that I would like to check out on books online afterwards. If you ever have the chance to see Kimberly give a presentationm just go. She's a very good speaker and really knows her stuff. She's got a dedicated site available: <http://www.sqlskills.com/>.
 
-Another opportunity for me was to speak with [Fredrik Normen](http://forums.asp.net/members/Fredrik+N.aspx), who's also a moderator on the [ASP.NET forums](http://forums.asp.net/) [like me](http://forums.asp.net/members/XIII.aspx). Nice to see some people that I've only know from the community in real life.
+Another opportunity for me was to speak with [Fredrik Normen](https://web.archive.org/web/20151102030042/http://forums.asp.net:80/members/Fredrik+N.aspx) *(archived)*, who's also a moderator on the [ASP.NET forums](http://forums.asp.net/) [like me](http://forums.asp.net/members/XIII.aspx). Nice to see some people that I've only know from the community in real life.
 
 Grz, Kris.

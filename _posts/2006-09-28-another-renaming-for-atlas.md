@@ -2,7 +2,7 @@
 layout: post
 title: "Another renaming for Atlas"
 date: 2006-09-28T23:09:46.484000-07:00
-tags: ["ASP.NET", "ASP.NET|ASP.NET AJAX"]
+tags: ["ASP.NET", "ASP.NET AJAX"]
 author: "adminKris"
 guid: "ed79c598-aedc-43dd-aa1a-669e4298352e"
 redirect_from:

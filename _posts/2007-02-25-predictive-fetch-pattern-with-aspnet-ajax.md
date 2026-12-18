@@ -2,7 +2,7 @@
 layout: post
 title: "Predictive Fetch Pattern with ASP.NET AJAX"
 date: 2007-02-25T08:08:09.341750-08:00
-tags: ["ASP.NET|ASP.NET AJAX"]
+tags: ["ASP.NET", "ASP.NET AJAX"]
 author: "adminKris"
 guid: "021b3f81-f5a2-4020-8b44-647712074318"
 redirect_from:
