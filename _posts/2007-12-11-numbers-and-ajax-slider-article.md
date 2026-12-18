@@ -23,3 +23,39 @@ I found a couple of fine links:
 
  
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (2)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong>smartcoder</strong> &middot; <time>January 24, 2008</time></p>
+<p>Do you want to Learn Sharepoint ???<br>
+<br>
+Learn Share Point freely<br>
+<br>
+http://hotsoftwareslist.blogspot.com/2007/10/learn-sharepoint-freely.html<br>
+<br>
+Download EBooks Freely in .pdf,.chm formats and ready for interview questions....<br>
+<br>
+http://hotsoftwareslist.blogspot.com/2007/08/download-ebook.html</p>
+</blockquote>
+
+<blockquote>
+<p><strong>smartcoder</strong> &middot; <time>January 24, 2008</time></p>
+<p>Download Opensource CMS Freely<br>
+<br>
+http://phpfunda.blogspot.com/<br>
+<br>
+Project management System in PHP - MySQL - http://phpfunda.blogspot.com/2007/09/project-management-system-in-php-mysql.html<br>
+<br>
+content management systems - http://phpfunda.blogspot.com/2007/08/content-management-systems.html</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

@@ -50,7 +50,7 @@ Grz, Kris.
 
 ---
 
-## Comments from the old blog (1)
+## Comments from the old blog (2)
 
 {% raw %}
 <p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
@@ -61,6 +61,11 @@ Grz, Kris.
 Thanks for the help.<br>
 <br>
 Best Regards.</p>
+</blockquote>
+
+<blockquote>
+<p><strong>Ronnel</strong> &middot; <time>August 23, 2006</time></p>
+<p>Thanks Cris for this! :)</p>
 </blockquote>
 
 {% endraw %}

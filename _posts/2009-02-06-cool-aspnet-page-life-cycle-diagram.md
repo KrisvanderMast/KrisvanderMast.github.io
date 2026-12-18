@@ -21,3 +21,20 @@ In 2006 I put on my blog a diagram about the [ASP.NET Page Life Cycle](/2006/07/
 It seems that Justin created a new diagram which you can **[download as a pdf document](https://web.archive.org/web/20111219163558/http://spazzarama.wordpress.com:80/2009/02/04/aspnet-lifecycle/) *(archived)***. Be sure to check it out.
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://spazzarama.wordpress.com" rel="nofollow ugc noopener">Justin</a></strong> &middot; <time>February 10, 2009</time></p>
+<p>Kris - I have updated that post to include the full project as requested - enjoy.</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

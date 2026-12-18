@@ -5,7 +5,7 @@ date: 2024-02-13 10:59:12 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["power bi","python"]
+tags: ["python", "Power BI"]
 author: Kris van der Mast
 ---
 In the former blog post we set up the [virtual environment][1] for [Python in Power BI][2]. In this post, I will show you how to use Python in Power BI.

@@ -10,7 +10,7 @@ from collections import Counter, defaultdict
 
 import yaml
 
-from dasblog_common import POSTS, REPO, split_post
+from dasblog_common import POSTS, REPO, post_files, split_post
 
 OUT = REPO / "_maintenance" / "tags-report.md"
 
@@ -39,7 +39,7 @@ def read_tags(path):
 
 def main():
     uses, posts = Counter(), defaultdict(list)
-    for p in sorted(POSTS.glob("*.md")):
+    for p in post_files():
         for t in read_tags(p):
             uses[t] += 1
             posts[t].append(p.name)

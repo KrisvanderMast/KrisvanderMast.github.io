@@ -2,7 +2,7 @@
 layout: post
 title: "Build 2014 videos online and I need more free time to watch all of these"
 date: 2014-04-06T17:08:05.576420-04:00
-tags: ["Microsoft", "Channel 9", "BUILD"]
+tags: ["Microsoft", "Channel 9", "Build"]
 author: "adminKris"
 guid: "3bddbb25-775a-43c3-9b4f-796a16115083"
 redirect_from:

@@ -36,3 +36,19 @@ If you want to fine grain where a certain keyboard combination is used you can s
 
 Grz, Kris.
 
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://gabriel.lozano-moran.name" rel="nofollow ugc noopener">Gabriel Lozano-Moran</a></strong> &middot; <time>April 28, 2007</time></p>
+<p>Hello Kris, it is also possible that the same shortcuts are associated to different commands, this depend on the context within they are being used. To the left of (1) on your screencap is a pulldown where you can select which editor and so on.</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

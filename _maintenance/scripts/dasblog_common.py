@@ -50,6 +50,11 @@ def front_value(front: str, key: str):
     return m.group(1) if m else None
 
 
+def post_files():
+    """All post files: the converted dasBlog posts (.md) and the newer Jekyll-era posts (.markdown)."""
+    return sorted(list(POSTS.glob("*.md")) + list(POSTS.glob("*.markdown")))
+
+
 def load_current_posts():
     """Return {guid(lowercase): path} for current posts that carry a dasBlog guid."""
     result = {}
@@ -73,9 +78,12 @@ def comment_html(content: str) -> str:
             tag.unwrap()
         elif tag.name == "a":
             href = tag.get("href", "")
+            label = tag.get_text()
             tag.attrs = {"href": href, "rel": "nofollow ugc noopener"} if href.lower().startswith(("http://", "https://")) else {}
             if not tag.attrs:
                 tag.unwrap()
+            elif label.rstrip().endswith(("...", "\u2026")):
+                tag.string = href  # Disqus shortens the visible link text; show the real address
         else:
             tag.attrs = {}
     out = str(soup).replace("\r\n", "\n")

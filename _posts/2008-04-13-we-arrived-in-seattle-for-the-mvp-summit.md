@@ -43,3 +43,32 @@ We actually couldn't finish it so we have to go out for desert, a delicious chee
 I also got to know already several MVP's from Tsuchiya, Chili, Denmark, Switzerland and I also had the pleasure to meet up with a Japanese MVP.
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (3)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://msmvps.com/blogs/vcsjones" rel="nofollow ugc noopener">Kevin Jones</a></strong> &middot; <time>April 15, 2008</time></p>
+<p>Looks like you're havinga blast there.. too bad I couldn't make it!</p>
+</blockquote>
+
+<blockquote>
+<p><strong>Jean-Christophe Gr&amp;#233;goire</strong> &middot; <time>April 17, 2008</time></p>
+<p>Have fun man ;-)<br>
+<br>
+PS: you are eating serious hamburgers ;-)</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.krisvandermast.com/" rel="nofollow ugc noopener">Kris van der Mast</a></strong> &middot; <time>April 19, 2008</time></p>
+<p>Serious hamburgers for serious men :-).</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

@@ -5,7 +5,7 @@ date: 2017-12-24 10:00:00 +0100
 comments: true
 published: true
 categories: ["post"]
-tags: ["Book", "Manning", ".NET Core", "ASP.NET Core", "Entity Framework", "Entity Framework Core"]
+tags: ["Books", "Entity Framework", "Entity Framework Core", ".NET Core", "ASP.NET Core", "Manning"]
 author: Kris van der Mast
 ---
 Due to the Christmas season and companies know that people already bought a lot of stuff for their loved ones they sometimes lower prices. Manning also does the same for their MEAP books and I bought two of them today.  

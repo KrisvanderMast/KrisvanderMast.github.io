@@ -25,3 +25,23 @@ We'll be arriving on Sunday after a flight of about 10 hours and on Monday stay 
 If you're also going: I'm staying in the Sheraton hotel. I'm a very social person that likes to meet new people so don't be shy to come to me and say hi.
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://blogs.bartdesmet.net/bart" rel="nofollow ugc noopener">Bart</a></strong> &middot; <time>April 13, 2008</time></p>
+<p>Welcome too (already read the news on Gill's blog with all the nasty travel adventures) - enjoy the week!<br>
+<br>
+Cheers,<br>
+-Bart</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

@@ -23,3 +23,54 @@ First I was more of a person that asked questions, trying to seek knowledge for 
 [![XIII](/images/XIII_thumb.png)](/images/XIII.png)
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (7)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://www.sunnynagi.com" rel="nofollow ugc noopener">Sunny Nagi</a></strong> &middot; <time>July 02, 2007</time></p>
+<p>Congrats Kris..!</p>
+</blockquote>
+
+<blockquote>
+<p><strong>Kevin Jones</strong> &middot; <time>July 02, 2007</time></p>
+<p>Kris, you certainly deserve it all!</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://aspadvice.com/blogs/garbin" rel="nofollow ugc noopener">Garbin</a></strong> &middot; <time>July 02, 2007</time></p>
+<p>Congrats Kris!</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://aspadvice.com/blogs/garbin" rel="nofollow ugc noopener">Garbin</a></strong> &middot; <time>July 02, 2007</time></p>
+<p>Congrats Kris!</p>
+</blockquote>
+
+<blockquote>
+<p><strong>Limno</strong> &middot; <time>July 05, 2007</time></p>
+<p>Congratulations! Nice to work with you for the past months at the forum.</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.msmvps.com/brianmadsen" rel="nofollow ugc noopener">Brian H. Madsen</a></strong> &middot; <time>July 13, 2007</time></p>
+<p>Hey Kris, congratulations and welcome aboard...hope you gain as much from the MVP program as you've given!!<br>
+<br>
+good to have you among us!<br>
+<br>
+note: never trust a VB programmer!</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.terrimorton.com" rel="nofollow ugc noopener">Terri Morton</a></strong> &middot; <time>July 22, 2007</time></p>
+<p>Five years?  WOW!  That's fantastic.  Thank you so much for everything you do at the ASP.NET Forums.  Your presence there makes a positive difference, and the community is so very lucky to have you as an active participant.</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

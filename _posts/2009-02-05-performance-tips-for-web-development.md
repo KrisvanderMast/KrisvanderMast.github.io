@@ -23,3 +23,20 @@ Making css and javascript files external so that they can get cached by the brow
 Other interesting articles are **[10 ASP.NET Performance and Scalability Secrets](http://www.codeproject.com/KB/aspnet/10ASPNetPerformance.aspx)** and [10 Tips for Writing High-Performance Web Applications](http://msdn.microsoft.com/en-us/magazine/cc163854.aspx).
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong>johram</strong> &middot; <time>February 25, 2009</time></p>
+<p>Great post Kris! Thanks for the Yahoo link! Gave me some tips that I have never thought of before.</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

@@ -21,3 +21,20 @@ I just noticed at home that the look & feel of live search has changed. Steve Ba
 [![newlivesearch](/images/newlivesearch_thumb.png)](/images/newlivesearch_2.png)
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://www.tagesgeld-angebote.de" rel="nofollow ugc noopener">Tagesgeld</a></strong> &middot; <time>May 19, 2008</time></p>
+<p>Hhmm - the result-page does not look that good. And the results.... hey Microsoft: please start working on the index-quality immediatly!</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

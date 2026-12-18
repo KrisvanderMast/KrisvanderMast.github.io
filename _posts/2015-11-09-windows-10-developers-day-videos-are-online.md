@@ -2,7 +2,7 @@
 layout: post
 title: "Windows 10 Developers Day videos are online"
 date: 2015-11-09T08:30:16.597000-05:00
-tags: ["Microsoft", "Channel 9", "Hasselt", "Windows 10"]
+tags: ["Microsoft", "Channel 9", "Windows 10", "Hasselt"]
 author: "adminKris"
 guid: "3e3a216b-586b-4bfd-b0d7-9e0abee68f3a"
 redirect_from:

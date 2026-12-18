@@ -5,7 +5,7 @@ date: 2022-01-04 09:17:00 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["visual studio"]
+tags: ["Visual Studio"]
 author: Kris van der Mast
 ---
 A feature in Visual Studio which I noticed already being available in VS 2019 before, likely after an update, is the ability to set a project as startup in an alternative way.  
@@ -28,3 +28,20 @@ When I have a file open in Console02 in my solution then by using the above ment
 Something that happens to me from time to time is that when I'm so focussed on the code and `F12` my way into code which is in a class library, that project then gets the focus and as you can guess: it just became the startup project. And no, that won't start :bowtie:.
 
 I noticed that this _tip_ wasn't as widespread as I thought it would be so here you go dear reader. Enjoy!
+
+<!-- disqus-comments:start -->
+
+---
+
+## Comments archived from Disqus (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted with the Disqus comment system that this blog used before and are kept here for reference.</p>
+
+<blockquote>
+<p><strong>MR Mone</strong> &middot; <time>September 11, 2022</time></p>
+<p>I cannot change the start up project in vs 2022 mac m1</p>
+</blockquote>
+
+{% endraw %}
+<!-- disqus-comments:end -->

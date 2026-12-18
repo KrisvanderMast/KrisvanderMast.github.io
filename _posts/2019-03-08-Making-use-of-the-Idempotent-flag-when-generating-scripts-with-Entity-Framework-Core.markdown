@@ -5,7 +5,7 @@ date: 2019-03-08 13:41:00 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["entity framework core", "migrations", "sql"]
+tags: ["Entity Framework Core", "migrations", "sql"]
 author: Kris van der Mast
 ---
 Today I was setting up a new project but was making use of Entity Framework Core. Seems I found an interesting flag -Idempotent to generate SQL statements from all the generated migrations.  

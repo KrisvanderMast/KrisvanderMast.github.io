@@ -61,3 +61,21 @@ Web developer or designers don’t only need to check their creations in Firefox
 There are a myriad of other plugins and addons to be found for Firefox. These are the ones I used during the last half year. Especially Firebug and YSlow have become some of my favorite tools during web development. Firebug is the allround tool in which you can debug javascript, see the box model of an element, drill down, play with css settings like disabling or changing settings. I really recommend people checking it out. YSlow gives you a good indication where and what you can improve when performance becomes a concern to you.
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://kampanyepemiludamaiindonesia.com/" rel="nofollow ugc noopener">Kampanye Damai Pemilu Indonesia</a></strong> &middot; <time>February 17, 2009</time></p>
+<p>thanks for sharing it.. that's very Useful for me..Yeah, that's amazing Post..<br>
+wanna U Visit Back my Site ?</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

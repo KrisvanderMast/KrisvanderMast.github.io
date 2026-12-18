@@ -21,3 +21,20 @@ Since a couple of weeks I changed my IDE at work from Visual Studio 2005 to Visu
 Oh yes, it's always best to backup your current setting before trying out a new one. I wrote an article on how to do this in the past: [Exporting and importing Visual Studio 2005 settings](/2006/10/22/exporting-and-importing-visual-studio-2005-settings.html). 
  
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://fdsafdsa" rel="nofollow ugc noopener">fdsafdsa</a></strong> &middot; <time>March 01, 2008</time></p>
+<p>fdsa</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

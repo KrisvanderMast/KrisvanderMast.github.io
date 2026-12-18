@@ -89,3 +89,24 @@ Just to see if things are working is quite easy. Just open the ASP.NET Configura
 In the membership configuration you notice the <clear/> tag. This clears all previous settings from a hierarchical higher configuration. If you remove that particlar line you'll see that you get another radiobutton option that lists the default AspNetSqlMembershipProvider. If you would select that option SQL Server's used again.
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong>Matan Goldschmiedt</strong> &middot; <time>October 21, 2007</time></p>
+<p>Your tutorial was very helpful, and very well written.<br>
+I was very close to buying another SQL Server when I found it.<br>
+I followed the instructions and it worked right away, in a matter of minutes.<br>
+<br>
+Thank you !!!</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

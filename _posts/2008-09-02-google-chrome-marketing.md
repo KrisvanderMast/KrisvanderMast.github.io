@@ -23,3 +23,25 @@ Well today I found out about a great way that Google made up to show Chrome, the
 Exciting times ahead with the newest release of Firefox (3) and the upcoming IE8. Since I also like to use a Mac I also use Safari nowadays. Aaah, I see a new browser war coming already like in the good old days between Netscape and Internet Explorer. 
  
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (2)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong>David Gerard</strong> &middot; <time>September 02, 2008</time></p>
+<p>"We are so, so happy with Google Chrome," mumbled Mozilla CEO John Lilly through gritted teeth. "That most of our income is from Google has no bearing on me making this statement." - &lt;a href="http://notnews.today.com/?p=57"&gt;http://notnews.today.com/?p=57&lt;/a&gt;</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.kogmedia.com" rel="nofollow ugc noopener">media kingdom</a></strong> &middot; <time>September 03, 2008</time></p>
+<p>i'm willing to try it out just to see if it works more efficiently than FireFox... if it's faster than Firefox and isn't IE, then i'll use it</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

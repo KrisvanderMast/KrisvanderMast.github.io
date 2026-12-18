@@ -18,3 +18,34 @@ last_modified_at: 2006-09-21T22:42:45.616875-07:00
 
 My morning just got better: [dasBlog 1.9 is out](http://www.hanselman.com/blog/DasBlog19Released.aspx). You can already guess what I'll be looking at the coming weekend :-).
 
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (4)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong>sfsfs</strong> &middot; <time>September 23, 2006</time></p>
+<p>This is a@http://www.krisvandermast.com/@test a b test</p>
+</blockquote>
+
+<blockquote>
+<p><strong>sfsfs</strong> &middot; <time>September 23, 2006</time></p>
+<p>&lt;a@http://www.krisvandermast.com/@test&gt;</p>
+</blockquote>
+
+<blockquote>
+<p><strong>sfsfs</strong> &middot; <time>September 23, 2006</time></p>
+<p>a@http://www.krisvandermast.com/@test</p>
+</blockquote>
+
+<blockquote>
+<p><strong>sfsfs</strong> &middot; <time>September 23, 2006</time></p>
+<p><a href="http://www.krisvandermast.com/" rel="nofollow ugc noopener">fsdf</a></p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

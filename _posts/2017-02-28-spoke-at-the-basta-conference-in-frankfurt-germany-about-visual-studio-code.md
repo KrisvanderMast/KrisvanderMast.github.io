@@ -2,7 +2,7 @@
 layout: post
 title: "Spoke at the Basta! Conference in Frankfurt Germany about Visual Studio Code"
 date: 2017-02-28T15:41:00-05:00
-tags: ["Speaker", "Basta conference", "Germany", "Visual Studio Code"]
+tags: ["Speaker", "Germany", "Visual Studio Code", "Basta conference"]
 author: "adminKris"
 guid: "3fc05132-c4e5-442e-83a1-3a959e3e092f"
 redirect_from:

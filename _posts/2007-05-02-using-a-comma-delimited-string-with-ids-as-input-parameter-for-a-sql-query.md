@@ -182,3 +182,40 @@ Have fun!
 
 Grz, Kris.
 
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (4)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://proxy.flyy.info" rel="nofollow ugc noopener">Mao</a></strong> &middot; <time>May 04, 2007</time></p>
+<p>Thanks for your share.<br>
+It's very very useful for me.</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://blog.josh420.com" rel="nofollow ugc noopener">Josh Stodola</a></strong> &middot; <time>May 17, 2007</time></p>
+<p>Thats an interesting approach, Kris.  That can be used in several various scenarios.<br>
+<br>
+Thanks alot for sharing!!</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.krisvandermast.com/" rel="nofollow ugc noopener">Kris van der Mast</a></strong> &middot; <time>May 17, 2007</time></p>
+<p>I used this technique on several occasions in my former project. I didn't want to hit the database multiple times for each line in the checkboxlist and went for this approach. It worked like a charm.</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.krisvandermast.com/" rel="nofollow ugc noopener">Kris van der Mast</a></strong> &middot; <time>May 18, 2007</time></p>
+<p>I just found out about this article: <a href="http://weblogs.asp.net/jgalloway/archive/2007/02/16/passing-lists-to-sql-server-2005-with-xml-parameters.aspx" rel="nofollow ugc noopener">Passing lists to SQL Server 2005 with XML Parameters<br>
+</a>.<br>
+<br>
+Grz, Kris.</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

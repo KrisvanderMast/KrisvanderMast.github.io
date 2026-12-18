@@ -5,7 +5,7 @@ date: 2017-11-08 06:43:03 +0100
 comments: true
 published: true
 categories: ["post"]
-tags: ["Azure", "Pluralsight", "Learn", "Recording"]
+tags: ["Azure", "Learn", "Recording", "Pluralsight"]
 author: Kris van der Mast
 ---
 

@@ -21,3 +21,20 @@ Just noticed that I just wrote my 10.000th post on the [ASP.NET forums](http://f
 ![](/images/10000posts.jpg) 
  
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong>rtpHarry</strong> &middot; <time>October 21, 2008</time></p>
+<p>Congratulations man! And also the top posted :)</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

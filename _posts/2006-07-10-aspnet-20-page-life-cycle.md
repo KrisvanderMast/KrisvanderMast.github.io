@@ -22,3 +22,26 @@ When ASP.NET 2.0 was still out of reach for most people I already found on the i
 
 Grz, Kris.
 
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (2)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong>Morok</strong> &middot; <time>July 21, 2006</time></p>
+<p>And where is "page unload" event?</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.krisvandermast.com/" rel="nofollow ugc noopener">Kris van der Mast</a></strong> &middot; <time>July 21, 2006</time></p>
+<p>Hmm, it seems you're absolutely right. I guess Léon left it out for some reason. Normally it should come after the Render event and behind the Unload the Dispose event kicks in. Actually this was the case in 1.x. It could be that there are still some other events kicking in between the Render and Unload event.<br>
+<br>
+Grz, Kris.</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

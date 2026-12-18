@@ -24,3 +24,35 @@ Update: [Gill](http://www.snowball.be) pointed out in the comments that [#Develo
 
 Grz, Kris.
 
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (3)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://www.snowball.be" rel="nofollow ugc noopener">Gill Cleeren</a></strong> &middot; <time>April 03, 2007</time></p>
+<p>For code conversion from C# --&gt; VB and the other way around, you can also use #develop (short for SharpDevelop), which has a very handy conversion function</p>
+</blockquote>
+
+<blockquote>
+<p><strong>Sean</strong> &middot; <time>April 06, 2007</time></p>
+<p>Don't forget one Carlos' Free Code Translation for .NET (C#&lt;-&gt;VB.NET) tool either -- http://www.carlosag.net/Tools/CodeTranslator</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.krisvandermast.com/" rel="nofollow ugc noopener">Kris van der Mast</a></strong> &middot; <time>April 07, 2007</time></p>
+<p>Hi Sean,<br>
+<br>
+thanks for letting me know.<br>
+<br>
+I tried it but for me it's very slow. While I was typing in some C# 2.0 code it froze on me. Probably because it directly tries to translates the code. Also I had the impresseion that it doesn't understand .NET 2.0 already.<br>
+<br>
+Grz, Kris.</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

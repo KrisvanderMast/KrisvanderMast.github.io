@@ -69,7 +69,9 @@
   },
   "http://www.terrimorton.com": {
    "sources": [
-    "http://127.0.0.1:4000/2006/05/27/hello-world.html"
+    "http://127.0.0.1:4000/2006/05/27/hello-world.html",
+    "http://127.0.0.1:4000/2007/04/01/woohoo-im-an-mvp.html",
+    "http://127.0.0.1:4000/2007/07/01/celebrating-my-lustrum-on-the-aspnet-forums.html"
    ],
    "kinds": [
     "a"
@@ -252,6 +254,17 @@
     "a"
    ]
   },
+  "http://forums.asp.net": {
+   "sources": [
+    "http://127.0.0.1:4000/2006/06/05/autonumbering-aspnet-grid-controls.html",
+    "http://127.0.0.1:4000/2009/03/31/irsquove-become-an-asp-insider.html",
+    "http://127.0.0.1:4000/2010/06/24/community-day-2010-was-a-blast.html",
+    "http://127.0.0.1:4000/2011/01/19/i-just-hit-the-150000-recognition-points-on-the-aspnet-forums.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
   "http://www.soetamrizky.net": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/05/autonumbering-aspnet-grid-controls.html"
@@ -263,7 +276,15 @@
   "http://www.krisvandermast.com/": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/05/autonumbering-aspnet-grid-controls.html",
-    "http://127.0.0.1:4000/2006/06/24/using-vbnet-and-c-in-the-same-aspnet-20-project.html"
+    "http://127.0.0.1:4000/2006/06/13/new-site-dedicated-to-net-framework-30.html",
+    "http://127.0.0.1:4000/2006/06/24/using-vbnet-and-c-in-the-same-aspnet-20-project.html",
+    "http://127.0.0.1:4000/2006/07/07/creating-custom-macros-for-dasblog.html",
+    "http://127.0.0.1:4000/2006/07/10/aspnet-20-page-life-cycle.html",
+    "http://127.0.0.1:4000/2006/07/14/some-great-resources-for-css-based-layouts.html",
+    "http://127.0.0.1:4000/2006/08/29/attributesadd.html",
+    "http://127.0.0.1:4000/2006/09/04/microsoft-pre-release-net-framework-30-release-candidate.html",
+    "http://127.0.0.1:4000/2006/09/09/css-friendly-adapters-beta-2-released.html",
+    "http://127.0.0.1:4000/2006/09/22/dasblog-19-is-out.html"
    ],
    "kinds": [
     "a"
@@ -312,6 +333,30 @@
   "https://web.archive.org/web/20110530213054/http://www.microsoft.com:80/downloads/details.aspx?FamilyID=38ca6b32-44be-4489-8526-f09c57cd13a5&displaylang=en": {
    "sources": [
     "http://127.0.0.1:4000/2006/06/06/2007-office-system-some-resources-for-developers-and-people-interested-in-taking-a-first-look-at-the-new-ui.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://www.rgc.co.il/": {
+   "sources": [
+    "http://127.0.0.1:4000/2006/06/06/2007-office-system-some-resources-for-developers-and-people-interested-in-taking-a-first-look-at-the-new-ui.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://www.microsoft.com/mspress/books/6522.asp": {
+   "sources": [
+    "http://127.0.0.1:4000/2006/06/07/bought-some-new-books-from-microsoft-press.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://www.microsoft.com/MSPress/books/8377.asp": {
+   "sources": [
+    "http://127.0.0.1:4000/2006/06/07/bought-some-new-books-from-microsoft-press.html"
    ],
    "kinds": [
     "a"
@@ -584,6 +629,30 @@
     "a"
    ]
   },
+  "http://www.dotnetkicks.com/": {
+   "sources": [
+    "http://127.0.0.1:4000/2006/07/07/creating-custom-macros-for-dasblog.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://www.dnup.dk": {
+   "sources": [
+    "http://127.0.0.1:4000/2006/07/07/creating-custom-macros-for-dasblog.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://russianbattle.5gigs.com/cellulite-out-of-the-skin.html": {
+   "sources": [
+    "http://127.0.0.1:4000/2006/07/07/creating-custom-macros-for-dasblog.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
   "http://blogs.msdn.com/petel/archive/2006/07/07/659382.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2006/07/09/by-the-community-for-the-community.html"
@@ -641,6 +710,14 @@
    ]
   },
   "http://msdn.microsoft.com/asp.net/reference/design/default.aspx?pull=/library/en-us/dnaspp/html/aspnetusstan.asp": {
+   "sources": [
+    "http://127.0.0.1:4000/2006/07/14/some-great-resources-for-css-based-layouts.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://www.onlyshare.net": {
    "sources": [
     "http://127.0.0.1:4000/2006/07/14/some-great-resources-for-css-based-layouts.html"
    ],
@@ -797,6 +874,19 @@
    "sources": [
     "http://127.0.0.1:4000/2006/08/06/vbnet-c-comparison-cheat-sheets.html",
     "http://127.0.0.1:4000/2007/04/03/code-convertors.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://www.snowball.be": {
+   "sources": [
+    "http://127.0.0.1:4000/2006/08/06/vbnet-c-comparison-cheat-sheets.html",
+    "http://127.0.0.1:4000/2006/10/02/audi-r8.html",
+    "http://127.0.0.1:4000/2007/04/03/code-convertors.html",
+    "http://127.0.0.1:4000/2007/11/01/silverlight-msdn-event.html",
+    "http://127.0.0.1:4000/2008/03/12/ask-the-expert-at-techdays-belgium-2008.html",
+    "http://127.0.0.1:4000/2008/04/01/i-got-my-mvp-renewal-for-2008.html"
    ],
    "kinds": [
     "a"
@@ -1233,6 +1323,22 @@
     "a"
    ]
   },
+  "http://vaultofthoughts.net": {
+   "sources": [
+    "http://127.0.0.1:4000/2006/09/09/css-friendly-adapters-beta-2-released.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://msdn.microsoft.com/msdnmag/issues/06/10/ExtremeASPNET/default.aspx": {
+   "sources": [
+    "http://127.0.0.1:4000/2006/09/09/css-friendly-adapters-beta-2-released.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
   "http://www.codeplex.com/Wiki/View.aspx?ProjectName=AtlasControlToolkit": {
    "sources": [
     "http://127.0.0.1:4000/2006/09/13/atlas-renamed.html",
@@ -1346,6 +1452,24 @@
     "a"
    ]
   },
+  "http://aspadvice.com/blogs/garbin": {
+   "sources": [
+    "http://127.0.0.1:4000/2006/09/29/another-renaming-for-atlas.html",
+    "http://127.0.0.1:4000/2007/06/13/woohoo-im-32.html",
+    "http://127.0.0.1:4000/2007/07/01/celebrating-my-lustrum-on-the-aspnet-forums.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://blogs.msdn.com/keiths/archive/2006/09/11/749773.aspx": {
+   "sources": [
+    "http://127.0.0.1:4000/2006/09/29/another-renaming-for-atlas.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
   "https://web.archive.org/web/20191031021451/http://microsites.audi.com:80/audir8/html/index.php?lang=en": {
    "sources": [
     "http://127.0.0.1:4000/2006/10/02/audi-r8.html"
@@ -1365,6 +1489,18 @@
   "http://www.microsoft.com/belux/msdn/nl/community/columns/kurtclaeys/wf.mspx": {
    "sources": [
     "http://127.0.0.1:4000/2006/10/02/article-about-state-machine-workflows-in-microsoft-wf.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://stefaan.wordpress.com": {
+   "sources": [
+    "http://127.0.0.1:4000/2006/10/02/article-about-state-machine-workflows-in-microsoft-wf.html",
+    "http://127.0.0.1:4000/2007/03/29/dev-amp-it-pro-days-belgium-2007-second-day.html",
+    "http://127.0.0.1:4000/2007/05/01/dynamic-datacontrols.html",
+    "http://127.0.0.1:4000/2007/06/13/woohoo-im-32.html",
+    "http://127.0.0.1:4000/2008/04/01/i-got-my-mvp-renewal-for-2008.html"
    ],
    "kinds": [
     "a"
@@ -1487,6 +1623,14 @@
    ]
   },
   "http://www.telerik.com/products/ui-components/atlas-book.aspx": {
+   "sources": [
+    "http://127.0.0.1:4000/2006/10/24/aspnet-ajax-stuff.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://stefaan.wordpress.com/": {
    "sources": [
     "http://127.0.0.1:4000/2006/10/24/aspnet-ajax-stuff.html"
    ],
@@ -1754,6 +1898,22 @@
     "a"
    ]
   },
+  "http://www.chinawholesalegift.com/Sports-Outdoor-Leisure-Gifts/B": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/02/04/ebc-badminton-championship.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://www.chinawholesalegift.com/Sports-Outdoor-Leisure-Gifts/Badminton/": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/02/04/ebc-badminton-championship.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
   "http://www.pointerx.net/": {
    "sources": [
     "http://127.0.0.1:4000/2007/02/05/keyboard-shortcuts-for-visual-studio-2005.html"
@@ -1938,6 +2098,48 @@
     "a"
    ]
   },
+  "http://www.pointerx.net": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/04/01/woohoo-im-an-mvp.html",
+    "http://127.0.0.1:4000/2007/04/09/blogenginenet.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://ikemacintosh.be": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/04/01/woohoo-im-an-mvp.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://www.devitect.net": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/04/01/woohoo-im-an-mvp.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "https://mvp.support.microsoft.com/profile=21B601F8-6CD6-449D-9CD5-0C238DAD524F": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/04/01/woohoo-im-an-mvp.html",
+    "http://127.0.0.1:4000/2011/01/01/goodbye-2010-hello-2011.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://pieter.gheysens.net/Blog": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/04/01/woohoo-im-an-mvp.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
   "http://www.visitmix.com/": {
    "sources": [
     "http://127.0.0.1:4000/2007/04/02/wpfe-games.html"
@@ -1970,6 +2172,14 @@
     "a"
    ]
   },
+  "http://www.zilverlight.com": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/04/02/wpfe-games.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
   "http://blogs.technet.com/chrisavis/archive/2007/04/01/office-2007-coolness-part-1-of-at-least-10.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/04/02/another-cool-feature-in-outlook-2007.html"
@@ -1989,15 +2199,6 @@
   "https://web.archive.org/web/20080724022036/http://www.developerfusion.co.uk/utilities/convertcsharptovb.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/04/03/code-convertors.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "http://www.snowball.be": {
-   "sources": [
-    "http://127.0.0.1:4000/2007/04/03/code-convertors.html",
-    "http://127.0.0.1:4000/2007/11/01/silverlight-msdn-event.html"
    ],
    "kinds": [
     "a"
@@ -2036,6 +2237,14 @@
    ]
   },
   "http://www.codeplex.com/blogengine": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/04/09/blogenginenet.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://www.dasblog.info/CreateMacro.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/04/09/blogenginenet.html"
    ],
@@ -2099,6 +2308,18 @@
     "a"
    ]
   },
+  "http://gabriel.lozano-moran.name": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/04/28/setting-or-looking-up-keyboard-shortcuts-in-visual-studio.html",
+    "http://127.0.0.1:4000/2007/06/13/woohoo-im-32.html",
+    "http://127.0.0.1:4000/2007/11/29/msdn-evening-visual-studio-2008.html",
+    "http://127.0.0.1:4000/2009/01/23/my-grandfather-passed-away.html",
+    "http://127.0.0.1:4000/2009/03/31/irsquove-become-an-asp-insider.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
   "http://silverlight.net/GetStarted/": {
    "sources": [
     "http://127.0.0.1:4000/2007/04/30/silverlight-forums.html"
@@ -2139,20 +2360,21 @@
     "a"
    ]
   },
-  "http://www.qframe.be/": {
+  "http://www.snowball.be/": {
    "sources": [
-    "http://127.0.0.1:4000/2007/05/01/im-going-to-work-at-another-company-qframe.html"
+    "http://127.0.0.1:4000/2007/05/01/dynamic-datacontrols.html",
+    "http://127.0.0.1:4000/2007/05/01/silverlight-on-channel9.html",
+    "http://127.0.0.1:4000/2007/10/20/silverlight-on-mac-osx.html",
+    "http://127.0.0.1:4000/2008/05/23/kaxaml.html",
+    "http://127.0.0.1:4000/2011/05/31/microsoft-belgian-techdays-2011-videos-online.html"
    ],
    "kinds": [
     "a"
    ]
   },
-  "http://www.snowball.be/": {
+  "http://www.qframe.be/": {
    "sources": [
-    "http://127.0.0.1:4000/2007/05/01/silverlight-on-channel9.html",
-    "http://127.0.0.1:4000/2007/10/20/silverlight-on-mac-osx.html",
-    "http://127.0.0.1:4000/2008/05/23/kaxaml.html",
-    "http://127.0.0.1:4000/2011/05/31/microsoft-belgian-techdays-2011-videos-online.html"
+    "http://127.0.0.1:4000/2007/05/01/im-going-to-work-at-another-company-qframe.html"
    ],
    "kinds": [
     "a"
@@ -2247,6 +2469,33 @@
    ]
   },
   "http://msdn.microsoft.com/msdnmag/code/Default.aspx?level=root&file=procs.sql&url=http%3a%2f%2fmsdn.microsoft.com%2fmsdnmag%2fissues%2f06%2f06%2fDataPoints%2fdefault.aspx": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/05/02/using-a-comma-delimited-string-with-ids-as-input-parameter-for-a-sql-query.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://proxy.flyy.info": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/05/02/using-a-comma-delimited-string-with-ids-as-input-parameter-for-a-sql-query.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://blog.josh420.com": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/05/02/using-a-comma-delimited-string-with-ids-as-input-parameter-for-a-sql-query.html",
+    "http://127.0.0.1:4000/2007/05/14/setting-up-classic-asp-on-windows-vista-and-iis7.html",
+    "http://127.0.0.1:4000/2007/05/27/creating-more-community-feeling-on-the-aspnet.html",
+    "http://127.0.0.1:4000/2007/06/13/woohoo-im-32.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://weblogs.asp.net/jgalloway/archive/2007/02/16/passing-lists-to-sql-server-2005-with-xml-parameters.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/05/02/using-a-comma-delimited-string-with-ids-as-input-parameter-for-a-sql-query.html"
    ],
@@ -2416,6 +2665,14 @@
     "a"
    ]
   },
+  "http://besind.iespana.es/estradiol/estrogen-levels.html": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/06/09/pdf-versions-of-aspnetpro-magazine-for-download.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
   "http://msdn2.microsoft.com/en-us/netframework/bb499684.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/06/15/net-stocktrader-sample-application.html"
@@ -2448,6 +2705,23 @@
     "a"
    ]
   },
+  "http://www.sunnynagi.com": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/07/01/celebrating-my-lustrum-on-the-aspnet-forums.html",
+    "http://127.0.0.1:4000/2008/04/01/i-got-my-mvp-renewal-for-2008.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://www.msmvps.com/brianmadsen": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/07/01/celebrating-my-lustrum-on-the-aspnet-forums.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
   "http://isamrad.com/dgainer/1_02-23-2006.pdf": {
    "sources": [
     "http://127.0.0.1:4000/2007/07/05/excel-keyboard-shortcuts.html"
@@ -2456,7 +2730,23 @@
     "a"
    ]
   },
+  "http://shop3461410.taobao.com": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/07/05/excel-keyboard-shortcuts.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
   "https://web.archive.org/web/20080725005539/http://www.powershellanalyzer.com/demos/psaintrowmv.html": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/07/08/powershell-analyser.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://any-expression.com/": {
    "sources": [
     "http://127.0.0.1:4000/2007/07/08/powershell-analyser.html"
    ],
@@ -2507,6 +2797,14 @@
   "http://forums.asp.net/188.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/07/27/wwwaspnet-got-a-refresh.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://wpfreeblogs.com/": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/07/27/channel-8.html"
    ],
    "kinds": [
     "a"
@@ -2625,6 +2923,15 @@
     "a"
    ]
   },
+  "http://www.vandeputte.org": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/09/15/writing-a-log-entry-from-my-new-macbook-pro.html",
+    "http://127.0.0.1:4000/2008/04/01/i-got-my-mvp-renewal-for-2008.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
   "https://web.archive.org/web/20091214092323/http://www.microsoft.com:80/downloads/details.aspx?familyid=500a33c1-5a68-4fcd-93ef-b27f053539cf&displaylang=en&tm": {
    "sources": [
     "http://127.0.0.1:4000/2007/10/10/microsoft-office-live-ebook-on-build-a-web-site-that-sells-10.html"
@@ -2689,6 +2996,14 @@
     "a"
    ]
   },
+  "http://upcoming.yahoo.com/event/349465": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/11/09/new-books-arrived-today.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
   "http://www.visug.be": {
    "sources": [
     "http://127.0.0.1:4000/2007/11/11/windows-live-writer-out-of-beta.html",
@@ -2741,6 +3056,24 @@
   "http://blogs.msdn.com/bharry/archive/2007/11/24/update-for-visual-sourcesafe-coming.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/11/27/silverlight-11-tools-for-visual-studio-2008.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://dotnetperls.com/": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/11/29/msdn-evening-visual-studio-2008.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://www.krisvandermast.com": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/11/29/msdn-evening-visual-studio-2008.html",
+    "http://127.0.0.1:4000/2009/02/19/css-color-palette.html",
+    "http://127.0.0.1:4000/2009/04/15/illustrated-c-2008-as-a-free-ebook-download-available.html"
    ],
    "kinds": [
     "a"
@@ -2843,6 +3176,14 @@
     "a"
    ]
   },
+  "http://blogs.innerworkings.com/brian-finnerty": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/12/12/some-new-video-material-on-visual-studio-2008-net-35-and-linq.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
   "http://www.aspnetpro.com/PDF/Issues/aspDEC2007.pdf": {
    "sources": [
     "http://127.0.0.1:4000/2007/12/16/aspnet-pro-magazine-december-issue-is-out.html"
@@ -2908,6 +3249,14 @@
    ]
   },
   "https://web.archive.org/web/20110228145834/http://www.radio538.nl/clublife/podcast.xml": {
+   "sources": [
+    "http://127.0.0.1:4000/2007/12/24/dj-tieumlsto-podcasts-on-radio-538.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://dotnetslackers.com/community/blogs/haissam/default.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2007/12/24/dj-tieumlsto-podcasts-on-radio-538.html"
    ],
@@ -3012,6 +3361,14 @@
    ]
   },
   "http://www.lnbogen.com/VisualStudioNet2005Colors.aspx": {
+   "sources": [
+    "http://127.0.0.1:4000/2008/02/26/visual-studio-2008-and-themes-for-better.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://fdsafdsa": {
    "sources": [
     "http://127.0.0.1:4000/2008/02/26/visual-studio-2008-and-themes-for-better.html"
    ],
@@ -3131,6 +3488,30 @@
     "a"
    ]
   },
+  "http://www.dotnetcurry.com": {
+   "sources": [
+    "http://127.0.0.1:4000/2008/04/01/i-got-my-mvp-renewal-for-2008.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://www.love2trade.com": {
+   "sources": [
+    "http://127.0.0.1:4000/2008/04/01/i-got-my-mvp-renewal-for-2008.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://blog.joggee.com": {
+   "sources": [
+    "http://127.0.0.1:4000/2008/04/01/i-got-my-mvp-renewal-for-2008.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
   "http://www.idesign.net/idesign/DesktopDefault.aspx": {
    "sources": [
     "http://127.0.0.1:4000/2008/04/05/visug-seminar-juwal-lowy-wcf-beyond-the-endpoints.html"
@@ -3150,6 +3531,30 @@
   "http://blogs.msdn.com/tims/": {
    "sources": [
     "http://127.0.0.1:4000/2008/04/11/meet-and-greet-with-tim-sneath.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://blogs.bartdesmet.net/bart": {
+   "sources": [
+    "http://127.0.0.1:4000/2008/04/12/getting-ready-for-the-mvp-summit-2008-edition.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://msmvps.com/blogs/vcsjones": {
+   "sources": [
+    "http://127.0.0.1:4000/2008/04/14/we-arrived-in-seattle-for-the-mvp-summit.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://www.tagesgeld-angebote.de": {
+   "sources": [
+    "http://127.0.0.1:4000/2008/04/29/new-version-for-live-search.html"
    ],
    "kinds": [
     "a"
@@ -3358,6 +3763,14 @@
     "a"
    ]
   },
+  "http://www.kogmedia.com": {
+   "sources": [
+    "http://127.0.0.1:4000/2008/09/02/google-chrome-marketing.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
   "http://www.codeplex.com/AjaxControlToolkit/Release/ProjectReleases.aspx?ReleaseId=16488": {
    "sources": [
     "http://127.0.0.1:4000/2008/09/04/aspnet-ajax-control-toolkit-only-for-35-anymore.html"
@@ -3370,6 +3783,14 @@
    "sources": [
     "http://127.0.0.1:4000/2008/09/04/aspnet-ajax-control-toolkit-only-for-35-anymore.html",
     "http://127.0.0.1:4000/2009/06/30/where-to-download-the-ajax-control-toolkit-that-targets-net-20.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://june-js.com/": {
+   "sources": [
+    "http://127.0.0.1:4000/2008/09/05/patrick-tisseghem-passed-away.html"
    ],
    "kinds": [
     "a"
@@ -3434,6 +3855,14 @@
   "http://tinyurl.com/DotNetFramework4PosterDeepZoom": {
    "sources": [
     "http://127.0.0.1:4000/2008/10/30/net-40-framework-poster.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://jclaes.blogspot.com": {
+   "sources": [
+    "http://127.0.0.1:4000/2009/01/23/my-grandfather-passed-away.html"
    ],
    "kinds": [
     "a"
@@ -3546,6 +3975,14 @@
    ]
   },
   "https://web.archive.org/web/20111219163558/http://spazzarama.wordpress.com:80/2009/02/04/aspnet-lifecycle/": {
+   "sources": [
+    "http://127.0.0.1:4000/2009/02/07/cool-aspnet-page-life-cycle-diagram.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://spazzarama.wordpress.com": {
    "sources": [
     "http://127.0.0.1:4000/2009/02/07/cool-aspnet-page-life-cycle-diagram.html"
    ],
@@ -3681,6 +4118,15 @@
     "a"
    ]
   },
+  "http://kampanyepemiludamaiindonesia.com/": {
+   "sources": [
+    "http://127.0.0.1:4000/2009/02/16/handy-firefox-plugins-for-web-developers.html",
+    "http://127.0.0.1:4000/2009/02/19/css-color-palette.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
   "http://www.thirteen23.com/experiences/desktop/blu/": {
    "sources": [
     "http://127.0.0.1:4000/2009/02/17/blu-ndash-a-cool-wpf-application.html"
@@ -3715,6 +4161,14 @@
    ]
   },
   "https://web.archive.org/web/20260404154828/http://www.cssdrive.com/imagepalette/index.php": {
+   "sources": [
+    "http://127.0.0.1:4000/2009/02/19/css-color-palette.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://www.noctovis.net/blog": {
    "sources": [
     "http://127.0.0.1:4000/2009/02/19/css-color-palette.html"
    ],
@@ -3886,17 +4340,23 @@
     "a"
    ]
   },
-  "http://forums.asp.net": {
+  "http://www.aspinsiders.com/": {
    "sources": [
-    "http://127.0.0.1:4000/2009/03/31/irsquove-become-an-asp-insider.html",
-    "http://127.0.0.1:4000/2010/06/24/community-day-2010-was-a-blast.html",
-    "http://127.0.0.1:4000/2011/01/19/i-just-hit-the-150000-recognition-points-on-the-aspnet-forums.html"
+    "http://127.0.0.1:4000/2009/03/31/irsquove-become-an-asp-insider.html"
    ],
    "kinds": [
     "a"
    ]
   },
-  "http://www.aspinsiders.com/": {
+  "http://blog.maartenballiauw.be": {
+   "sources": [
+    "http://127.0.0.1:4000/2009/03/31/irsquove-become-an-asp-insider.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://bhaidar.net": {
    "sources": [
     "http://127.0.0.1:4000/2009/03/31/irsquove-become-an-asp-insider.html"
    ],
@@ -3907,6 +4367,30 @@
   "http://www.nuonsoft.com/blog/": {
    "sources": [
     "http://127.0.0.1:4000/2009/04/01/i-got-my-mvp-renewal-for-2009.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://www.anasghanem.com": {
+   "sources": [
+    "http://127.0.0.1:4000/2009/04/01/i-got-my-mvp-renewal-for-2009.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://www.mikesdotnetting.com": {
+   "sources": [
+    "http://127.0.0.1:4000/2009/04/01/i-got-my-mvp-renewal-for-2009.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "http://www.gosylvester.com": {
+   "sources": [
+    "http://127.0.0.1:4000/2009/04/04/breached-the-100000-recognition-points-barrier-on-forumsaspnet.html"
    ],
    "kinds": [
     "a"
@@ -5113,14 +5597,6 @@
    ]
   },
   "http://www.stackoverflow.com/": {
-   "sources": [
-    "http://127.0.0.1:4000/2011/01/01/goodbye-2010-hello-2011.html"
-   ],
-   "kinds": [
-    "a"
-   ]
-  },
-  "https://mvp.support.microsoft.com/profile=21B601F8-6CD6-449D-9CD5-0C238DAD524F": {
    "sources": [
     "http://127.0.0.1:4000/2011/01/01/goodbye-2010-hello-2011.html"
    ],
@@ -8069,7 +8545,7 @@
     "a"
    ]
   },
-  "http://global.windowsazurebootcamp.com/": {
+  "https://web.archive.org/web/20261116101702/http://global.windowsazurebootcamp.com/": {
    "sources": [
     "http://127.0.0.1:4000/2014/03/30/what-to-do-on-a-saturday-global-windows-azure-bootcamp-presentation-and-ingress-recursion.html"
    ],
@@ -9627,6 +10103,22 @@
    ],
    "kinds": [
     "iframe"
+   ]
+  },
+  "https://twitter.com/KrisvanderMast/status/959840232890949632": {
+   "sources": [
+    "http://127.0.0.1:4000/post/2018/02/03/Use-AsNoTracking-to-speed-up-Entity-Framework-performance.html"
+   ],
+   "kinds": [
+    "a"
+   ]
+  },
+  "https://stackoverflow.com/questions/12211680/what-difference-does-asnotracking-make": {
+   "sources": [
+    "http://127.0.0.1:4000/post/2018/02/03/Use-AsNoTracking-to-speed-up-Entity-Framework-performance.html"
+   ],
+   "kinds": [
+    "a"
    ]
   },
   "https://docs.microsoft.com/en-us/visualstudio/ide/reference/safemode-devenv-exe": {

@@ -27,3 +27,36 @@ The sessions I followed:
 * Building WCF-based services with WF-enabled WF logic: Presented by Christian Weyer. Also the ...th time I see Christian present. What I got from this presentation, and that was also the thought of my collegues, is that it's still a pain at the moment to integrate both easily. I still plan on taking a look at WF when I have the time though. Especially since I heard that the next version of ASP.NET will also likely have WF integrated.
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (2)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://stefaan.wordpress.com" rel="nofollow ugc noopener">Stefaan Rillaert</a></strong> &middot; <time>March 29, 2007</time></p>
+<p>Hi Kris,<br>
+<br>
+you can already use WF for pageflow in an ASP.NET application with the 'Web Client Software Factory' (see http://www.codeplex.com/websf). But indeed, it would be nice to have it integrated with ASP.NET 'out of the box'.<br>
+<br>
+see you again on the next event !<br>
+Cheers, Stefaan</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.krisvandermast.com/" rel="nofollow ugc noopener">Kris van der Mast</a></strong> &middot; <time>March 30, 2007</time></p>
+<p>Hi Stefaan,<br>
+<br>
+thanks for the link! I knew about it but didn't had the time necessary to check it out so I was quite unaware that WF was also in it.<br>
+<br>
+Also it was nice talking to you again. That's one of the nice things that I like about those events is to meet the people that I only get to see there.<br>
+<br>
+Grz, Kris.</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

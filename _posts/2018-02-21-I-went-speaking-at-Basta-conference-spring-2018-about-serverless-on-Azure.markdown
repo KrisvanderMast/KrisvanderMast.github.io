@@ -5,7 +5,7 @@ date: 2018-02-21 18:18:00 +0100
 comments: true
 published: true
 categories: ["post"]
-tags: ["Presentation", "Azure", "Serverless", "Frankfurt", "Germany"]
+tags: ["Azure", "Presentation", "Germany", "Frankfurt", "Serverless"]
 author: Kris van der Mast
 ---
 Today I took the plane to Frankfurt, Germany to talk at Basta spring 2018 about __[Serverless on Azure][4]__.  

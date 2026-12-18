@@ -21,3 +21,24 @@ I just tried to download Firefox 3 from their official site. However that seems 
 I hope this also counts for the download marathon. 
  
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong>Vishal</strong> &middot; <time>July 27, 2008</time></p>
+<p>Hey buddy..<br>
+Thanks for that info..<br>
+I am downloading now..but that page is not opening since last 3 mins..<br>
+<br>
+maybe some technical problem or site is just too much full with contents..</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

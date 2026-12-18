@@ -21,3 +21,20 @@ Today I was one of the people that stood on the "Ask the expert" booth at Techda
 I also got the chance to help people out with their particular questions just like I would on the [ASP.NET forums](http://forums.asp.net/) but this way it's more direct of course because you're talking to the person right in front of you. I found it a bit strange though that one of the askers was creating ASP.NET applications for quite some time but didn't found out about the [ASP.NET dedicated website](http://www.asp.net/). I showed the wealth of information that can be found over there and he really enjoyed seeing that and immediately wrote down the url. The most asked question however seemed to be this one: "When is the Entity Framework shipping date?". That was also the one we couldn't answer at our booth unfortunately.
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://www.snowball.be" rel="nofollow ugc noopener">gill cleeren</a></strong> &middot; <time>March 14, 2008</time></p>
+<p>Thanks for helping out Kris!</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

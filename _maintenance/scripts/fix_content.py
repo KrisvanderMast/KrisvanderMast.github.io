@@ -29,7 +29,7 @@ MANUAL_LINKS = {
 }
 KICK_RE = re.compile(r"^[ \t]*\[!\[kick it on DotNetKicks\.com\]\([^\n]*\n(?:[ \t]*\n)?", re.M | re.I)
 TECHNORATI_RE = re.compile(r"^[ \t]*Technorati tags:[^\n]*technorati\.com[^\n]*\n(?:[ \t]*\n)?", re.M | re.I)
-COMMENTS_RE = re.compile(r"<!-- dasblog-comments:start -->.*?<!-- dasblog-comments:end -->", re.S)
+COMMENTS_RE = re.compile(r"<!-- (?:dasblog|disqus)-comments:start -->.*?<!-- (?:dasblog|disqus)-comments:end -->", re.S)
 LINK_RE = re.compile(r"\]\(([^)\s]+)((?:\s+\"[^\"]*\")?)\)")
 
 

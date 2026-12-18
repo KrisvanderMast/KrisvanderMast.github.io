@@ -5,7 +5,7 @@ date: 2017-11-01 06:43:03 +0100
 comments: true
 published: true
 categories: ["post"]
-tags: ["General", "Blog"]
+tags: ["Blog", "General"]
 author: Kris van der Mast
 ---
 

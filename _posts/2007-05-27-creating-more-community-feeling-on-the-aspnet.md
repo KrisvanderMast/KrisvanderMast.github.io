@@ -25,3 +25,45 @@ Then click the Add as friend link and go back to your public profile and voila, 
 [![](/images/forums_add_as_friend_thumb.png)](/images/forums_add_as_friend-2.png)
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (4)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://blog.josh420.com" rel="nofollow ugc noopener">Josh Stodola</a></strong> &middot; <time>June 01, 2007</time></p>
+<p>Oops!  An error has occurred.<br>
+<br>
+I'll bet the new profile feature is awesome, too bad I cant view any profiles!</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.krisvandermast.com/" rel="nofollow ugc noopener">Kris van der Mast</a></strong> &middot; <time>June 01, 2007</time></p>
+<p>Hi Josh,<br>
+<br>
+I guess this is because the ASP.NET forums are having some troubles lately. Also this weekend several hardware upgrades are going to get installed (more RAM and a dedicated server for the database).<br>
+<br>
+Grz, Kris.</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://blog.josh420.com" rel="nofollow ugc noopener">Josh Stodola</a></strong> &middot; <time>June 13, 2007</time></p>
+<p>I think this was a good addition to the community, but the new color scheme is a diff story (hehe)...</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://blog.josh420.com" rel="nofollow ugc noopener">Josh Stodola</a></strong> &middot; <time>June 19, 2007</time></p>
+<p>Hey, cool, you can avoid making an extra step.  When viewing a thread, you can click on a posts "Favorites" button, and there is an option to "Add this person as Friend" right there.<br>
+<br>
+Sweet!<br>
+<br>
+(im getting no confirmation on this comment.... wtf)</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

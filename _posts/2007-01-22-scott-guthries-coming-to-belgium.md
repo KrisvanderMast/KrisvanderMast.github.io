@@ -37,3 +37,20 @@ Attendance is free in case you're wondering.
 You can register here: [http://www.visug.be/ScottGuthrieEvent/tabid/69/Default.aspx](https://web.archive.org/web/20100107203202/http://www.visug.be:80/ScottGuthrieEvent/tabid/69/Default.aspx "http://www.visug.be/ScottGuthrieEvent/tabid/69/Default.aspx") *(archived)*.
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong>Gill Cleeren</strong> &middot; <time>January 23, 2007</time></p>
+<p>The location is now confirmed: Utopolis in Mechelen will be the place to be!</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

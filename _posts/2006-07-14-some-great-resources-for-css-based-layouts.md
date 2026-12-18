@@ -24,3 +24,29 @@ I used these myself in the past and thought it would be nice to share them:
 
 Grz, Kris.
 
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (2)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://www.onlyshare.net" rel="nofollow ugc noopener">StephenZhai</a></strong> &middot; <time>July 14, 2006</time></p>
+<p>Do you know how to add "next page" to Dasblog?<br>
+The front page must include page1,2,3,4,5...for customers to browse.</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.krisvandermast.com/" rel="nofollow ugc noopener">Kris van der Mast</a></strong> &middot; <time>July 15, 2006</time></p>
+<p>Hi,<br>
+<br>
+no not at this moment but I can take a look at it in the next couple of weeks.<br>
+<br>
+Grz, Kris.</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

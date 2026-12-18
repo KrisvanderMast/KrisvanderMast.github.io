@@ -5,7 +5,7 @@ date: 2022-06-24 15:37:53 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["power virtual agents","adaptive cards","mvpbuzz","presentation","public speaking","chatbots"]
+tags: ["Presentation", "mvpbuzz", "public speaking", "Chatbots", "Adaptive Cards", "power virtual agents"]
 author: Kris van der Mast
 ---
 Yesterday evening I had the pleasure to speak at an in person event in Belgium for the [Belgian poweraddicts community][1].  

@@ -2,8 +2,8 @@
 
 Source: `AllComments.xml` from the old dasBlog blog: **265 comments** on **89 posts**.
 
-* **156 genuine comments** on 68 posts that still exist on the site (listed below).
-* **109 probable spam comments** (gold-farming, pills, poker, SEO links ...) are *excluded* - review them at the end of this file.
+* **158 genuine comments** on 68 posts that still exist on the site (listed below).
+* **107 probable spam comments** (gold-farming, pills, poker, SEO links ...) are *excluded* - review them at the end of this file.
 * 0 commented posts no longer exist on the site.
 
 Email addresses and IP addresses are intentionally left out. Links open the locally running site (see `commands.md`).
@@ -13,7 +13,7 @@ Email addresses and IP addresses are intentionally left out. Links open the loca
 | Post | Date | Comments |
 |---|---|---|
 | [Hello, world!](http://127.0.0.1:4000/2006/05/27/hello-world.html) | 2006-05-27 | 4 |
-| [Failed to generate a user instance of SQL Server due to a failure in starting the process for the user instance. The connection will be closed.](http://127.0.0.1:4000/2006/06/03/failed-to-generate-a-user-instance-of-sql-server-due-to-a-failure-in-starting-the-process-for-the-user-instance-the-connection-will-be-closed.html) | 2006-06-03 | 1 |
+| [Failed to generate a user instance of SQL Server due to a failure in starting the process for the user instance. The connection will be closed.](http://127.0.0.1:4000/2006/06/03/failed-to-generate-a-user-instance-of-sql-server-due-to-a-failure-in-starting-the-process-for-the-user-instance-the-connection-will-be-closed.html) | 2006-06-03 | 2 |
 | [Autonumbering ASP.NET grid controls.](http://127.0.0.1:4000/2006/06/05/autonumbering-aspnet-grid-controls.html) | 2006-06-05 | 2 |
 | [2007 Office system, some resources for developers and people interested in taking a first look at the new UI.](http://127.0.0.1:4000/2006/06/06/2007-office-system-some-resources-for-developers-and-people-interested-in-taking-a-first-look-at-the-new-ui.html) | 2006-06-06 | 1 |
 | [New site dedicated to .NET Framework 3.0](http://127.0.0.1:4000/2006/06/13/new-site-dedicated-to-net-framework-30.html) | 2006-06-13 | 2 |
@@ -47,7 +47,7 @@ Email addresses and IP addresses are intentionally left out. Links open the loca
 | [Creating more community feeling on the ASP.NET](http://127.0.0.1:4000/2007/05/27/creating-more-community-feeling-on-the-aspnet.html) | 2007-05-27 | 4 |
 | [PDF versions of ASP.NETPro magazine for download](http://127.0.0.1:4000/2007/06/09/pdf-versions-of-aspnetpro-magazine-for-download.html) | 2007-06-09 | 4 |
 | [Woohoo I'm 32!!](http://127.0.0.1:4000/2007/06/13/woohoo-im-32.html) | 2007-06-12 | 6 |
-| [Celebrating my lustrum on the ASP.NET forums](http://127.0.0.1:4000/2007/07/01/celebrating-my-lustrum-on-the-aspnet-forums.html) | 2007-07-01 | 6 |
+| [Celebrating my lustrum on the ASP.NET forums](http://127.0.0.1:4000/2007/07/01/celebrating-my-lustrum-on-the-aspnet-forums.html) | 2007-07-01 | 7 |
 | [Excel keyboard shortcuts](http://127.0.0.1:4000/2007/07/05/excel-keyboard-shortcuts.html) | 2007-07-05 | 1 |
 | [Powershell analyser](http://127.0.0.1:4000/2007/07/08/powershell-analyser.html) | 2007-07-08 | 1 |
 | [Channel 8](http://127.0.0.1:4000/2007/07/27/channel-8.html) | 2007-07-27 | 1 |
@@ -118,6 +118,10 @@ Post date: 2006-06-03 - file: `_posts/2006-06-03-failed-to-generate-a-user-insta
 > Thanks for the help.
 >
 > Best Regards.
+
+**Ronnel** - 2006-08-23 10:56
+
+> Thanks Cris for this! :)
 
 ### [Autonumbering ASP.NET grid controls.](http://127.0.0.1:4000/2006/06/05/autonumbering-aspnet-grid-controls.html)
 
@@ -794,6 +798,10 @@ Post date: 2007-07-01 - file: `_posts/2007-07-01-celebrating-my-lustrum-on-the-a
 >
 > note: never trust a VB programmer!
 
+**[Terri Morton](http://www.terrimorton.com)** - 2007-07-22 07:43
+
+> Five years?  WOW!  That's fantastic.  Thank you so much for everything you do at the ASP.NET Forums.  Your presence there makes a positive difference, and the community is so very lucky to have you as an active participant.
+
 ### [Excel keyboard shortcuts](http://127.0.0.1:4000/2007/07/05/excel-keyboard-shortcuts.html)
 
 Post date: 2007-07-05 - file: `_posts/2007-07-05-excel-keyboard-shortcuts.md`
@@ -1258,7 +1266,6 @@ Post date: 2009-04-15 - file: `_posts/2009-04-15-illustrated-c-2008-as-a-free-eb
 | 2006-05-28 | sdfsfsf | test/gibberish | Hello, world! | fsdfsdfsfsf |
 | 2006-08-16 | partypoker.com bonus | spam keywords | New site dedicated to .NET Framework 3.0 | Robert Nehorayan horrify to the brownie and instantaneously rescreen  his inflow. Layne Fl |
 | 2006-08-17 | partypoker code | spam keywords | Hello, world! | pronucleus. A incompetent canning showing minimizes his pink hominy. Mikael  Westerlund re |
-| 2006-08-23 | Ronnel | test/gibberish | Failed to generate a user instance of SQ | Thanks Cris for this! :) |
 | 2006-08-31 | recombinant hormones | spam keywords | Showing line numbers in Visual Studio.NE | recombinant technology not only made hormones, enzymes and antibody product cheaper and be |
 | 2006-09-04 | test | test/gibberish | Internet Explorer 7 RC1 | test |
 | 2006-09-23 | sfsfs | test/gibberish | dasBlog 1.9 is out | test |
@@ -1354,7 +1361,6 @@ Post date: 2009-04-15 - file: `_posts/2009-04-15-illustrated-c-2008-as-a-free-eb
 | 2007-06-19 | fashionhause | spam keywords | Woohoo I'm 32!! | Original design by Paloma Picasso  <img src="http://www.tiffany-sterling-silver.com/images |
 | 2007-06-23 | carisoprodol no prescription | spam keywords | Jump around! | Looking for information and found it at this great site. There's also some on media portal |
 | 2007-07-10 | fashionhause | spam keywords | Excel keyboard shortcuts | [url=http://www.fashiontrends.cn/]fake rolex[/url]   [url=http://www.smokershops.com/]swis |
-| 2007-07-22 | Terri Morton | spam keywords | Celebrating my lustrum on the ASP.NET fo | Five years?  WOW!  That's fantastic.  Thank you so much for everything you do at the ASP.N |
 | 2007-08-03 | fashionhause | spam keywords | www.asp.net got a refresh | BALENCIAGA designer handbag  139  delivered to anywhere <img src="http://www.fashionhause. |
 | 2007-08-13 | fashionhause | spam keywords | Channel 8 | [url=http://www.fashionhause.com]replica handbags[/url]  [url=http://www.fashionhause.com/ |
 | 2007-08-20 | fashionhause | spam keywords | Very sad news for the Belgian .NET commu | [url=http://www.fashionhause.com]replica handbags[/url]  [url=http://www.fashionhause.com/ |

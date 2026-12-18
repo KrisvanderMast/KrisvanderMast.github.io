@@ -5,7 +5,7 @@ date: 2018-11-11 12:14:00 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["chatbots", "Presentation", "Romania", "Codecamp"]
+tags: ["Presentation", "Chatbots", "Codecamp", "Romania"]
 author: Kris van der Mast
 ---
 Yesterday I went to Romania for the first time ever in my life. Reason: I went speaking at the CODECAMP conference Bucharest edition (apparently the first one they ever did in that city).  

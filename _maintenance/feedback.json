@@ -101,8 +101,8 @@
      "target_title": "Failed to generate a user instance of SQL Server due to a failure in starting the process for the user instance. The connection will be closed.",
      "public": true,
      "content": "Thanks Cris for this! :)",
-     "spam": true,
-     "spam_reason": "test/gibberish"
+     "spam": false,
+     "spam_reason": "reviewed: kept"
     }
    ]
   },
@@ -2612,8 +2612,8 @@
      "target_title": "Celebrating my lustrum on the ASP.NET forums",
      "public": true,
      "content": "Five years?  WOW!  That's fantastic.  Thank you so much for everything you do at the ASP.NET Forums.  Your presence there makes a positive difference, and the community is so very lucky to have you as an active participant.",
-     "spam": true,
-     "spam_reason": "spam keywords"
+     "spam": false,
+     "spam_reason": "reviewed: kept"
     }
    ]
   },

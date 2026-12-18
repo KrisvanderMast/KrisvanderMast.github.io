@@ -5,7 +5,7 @@ date: 2017-03-29 17:12:00 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["Poster", "Visual Studio", "Visual Studio 2017"]
+tags: ["Visual Studio", "Visual Studio 2017", "Poster"]
 author: Kris van der Mast
 ---
 A couple of weeks Visual Studio 2017 was released to the public. If you want to see the announcements and keynotes be sure to navigate to https://channel9.msdn.com/Events/Visual-Studio/Visual-Studio-2017-Launch/100.  

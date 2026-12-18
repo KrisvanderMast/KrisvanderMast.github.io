@@ -5,7 +5,7 @@ date: 2017-11-29 06:43:03 +0100
 comments: true
 published: true
 categories: ["post"]
-tags: ["CloudBrew", "Azug", "Mechelen", "Lamot", "Conference"]
+tags: ["Azug", "Conference", "CloudBrew", "Lamot", "Mechelen"]
 author: Kris van der Mast
 ---
 On Saturday November 25th 2017 me and my buddies from [azug][1] organized our annual [CloudBrew event][2] at the [Lamot][3] venue in pictoresque [Mechelen][4] city.  

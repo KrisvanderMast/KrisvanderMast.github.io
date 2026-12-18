@@ -5,7 +5,7 @@ date: 2018-07-01 19:24:00 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["MVP", "Azure", "Microsoft"]
+tags: ["Microsoft", "Azure", "MVP"]
 author: Kris van der Mast
 ---
 I got reawarded as an MVP for my continued volunteering work in the Azure space.  

@@ -2,7 +2,7 @@
 layout: post
 title: "Github extensions for Visual Studio 2015 now available"
 date: 2015-05-01T01:34:25.398000-04:00
-tags: ["Visual Studio", "Visual Studio 2015", "Github", "Git", "Extensions"]
+tags: ["Visual Studio", "Visual Studio 2015", "Github", "Extensions", "Git"]
 author: "adminKris"
 guid: "4d61f682-8420-4c54-9fcd-8b6e4fa57d8b"
 redirect_from:

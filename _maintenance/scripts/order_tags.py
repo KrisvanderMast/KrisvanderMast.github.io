@@ -14,7 +14,7 @@ from collections import Counter
 
 import yaml
 
-from dasblog_common import POSTS
+from dasblog_common import post_files
 
 TAGS_LINE = re.compile(r"^tags:\s*(\[.*\])\s*$", re.M)
 
@@ -36,7 +36,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
     files, uses = {}, Counter()
-    for p in sorted(POSTS.glob("*.md")):
+    for p in post_files():
         raw = p.read_bytes().decode("utf-8")
         m = TAGS_LINE.search(raw[:4000])
         if not m:

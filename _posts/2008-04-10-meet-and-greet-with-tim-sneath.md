@@ -27,3 +27,23 @@ Here are some pictures that were taken:
 [![IMAGE_005](/images/IMAGE_005_thumb.jpg)](/images/IMAGE_005_2.jpg)
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong>shaikh</strong> &middot; <time>May 26, 2008</time></p>
+<p>Hello,<br>
+Sir I am JuniorDotNet Programer I am facing one small problem that is<br>
+i have prepair one dynamic website for my client where they enter some data<br>
+and images from fileupload controle and after uploading all images are going one folder Which i have prepair in root directory ok images names are going to store in sqlserver2000 ok all work is comleted when i am retriving this image from some other page it coming also but problem is when i host this site then they are retrving all data but not images you can also test this site name is www.dreamscreationads.com and inside this click on view Hoarding link after that one gridview come click on select then you will see related ID data is coming but images is not coming.I hope you will solve this please help Me</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

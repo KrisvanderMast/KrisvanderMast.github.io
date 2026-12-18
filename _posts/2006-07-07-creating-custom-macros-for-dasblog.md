@@ -166,3 +166,88 @@ Well that's it for this article. I hope you found it interesting and if you crea
 
 Grz, Kris.
 
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (8)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://www.dotnetkicks.com/" rel="nofollow ugc noopener">Gavin</a></strong> &middot; <time>July 09, 2006</time></p>
+<p>Nice artice.<br>
+<br>
+Where is the 'kick it' link? ;)</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.krisvandermast.com/" rel="nofollow ugc noopener">Kris van der Mast</a></strong> &middot; <time>July 09, 2006</time></p>
+<p>I was copy pasting it in the article when you commented on it. Great that you liked the article. I put some time in it and hope everything is clear to the readers.<br>
+<br>
+Grz, Kris.</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.dnup.dk" rel="nofollow ugc noopener">Peter</a></strong> &middot; <time>July 20, 2006</time></p>
+<p>well - I have always used VB - do you have any idea how to write the templatecode in VB - caus I dont understand C# :)<br>
+<br>
+Aaaaaand - how did you get the vertification bellow? (- the comments-vertification to prevent spamming...)</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://russianbattle.5gigs.com/cellulite-out-of-the-skin.html" rel="nofollow ugc noopener">Cellulite</a></strong> &middot; <time>July 20, 2006</time></p>
+<p>Its realy helpfull article! Thanks for author!</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.krisvandermast.com/" rel="nofollow ugc noopener">Kris van der Mast</a></strong> &middot; <time>July 23, 2006</time></p>
+<p>Hi Peter,<br>
+<br>
+You can always start a C# class library project, copy paste the code and build it in release mode which will give you assembly needed which you can put in the /bin folder of dasBlog in order to work. If you want to translate it you can use this conversion tool: http://www.developerfusion.co.uk/utilities/convertcsharptovb.aspx.<br>
+<br>
+To get the verification tool to work you log in as an administrator on your dasBlog and go the Configuration page. The last checkbox, for CAPTCHA, needs to be checked in order to get it.<br>
+<br>
+Grz, Kris.</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.dnup.dk" rel="nofollow ugc noopener">Peter</a></strong> &middot; <time>August 01, 2006</time></p>
+<p>Okay... i know its not your problem or anything but it seems like you someting about this compared to other :)<br>
+<br>
+Well - i have now - for three days in a row tried to do the VB-thing but still without any result.<br>
+I have created a project in VS2003 that holds the HelloWorld (Vasanth link) in both languages: VB.NET and C#. The C#-compiled dll-works fine but the same code translated without any builderror in VB dosnt work.<br>
+<br>
+I then tried to build a new project in VS2005 - same thing: a C#-version and a VB-version. None of these compilations works at all...<br>
+I am about to grab my hair, pull it out, glue it back on and then pull it off just to make a robe so i can hang myself in it...<br>
+<br>
+Do you have any, just any, idea what i am doing wrong?<br>
+<br>
+<br>
+// peter</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.krisvandermast.com/" rel="nofollow ugc noopener">Kris van der Mast</a></strong> &middot; <time>August 02, 2006</time></p>
+<p>Hi,<br>
+<br>
+I hope you still have some hair left. For the assembly created with vs.net 2005 you need to set that the dasBlog application runs under ASP.NET 2.0. I have only tested this scenario and I also know that a friend of mine did succesfully implement it as well. After my new custom macros are ready I tend to place them available for download. I hope to complete them in about 2 weeks.<br>
+<br>
+Grz, Kris.</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.dnup.dk" rel="nofollow ugc noopener">Peter</a></strong> &middot; <time>August 02, 2006</time></p>
+<p>wonderful :)<br>
+<br>
+Well i saw your guide was a VS2005 and i started to tick my eyes while thinking how-do-he-do-that(?)... Anyway i am exited about the code in the assembly-file that you mentioned... i almost know like nothing about that file execept that it does exists.<br>
+<br>
+But again: if you know somebody that succesfully implemented a VB-module/macro in dasBlog - i would be a biiiit glad if you would forward a solution or print it on your blog...<br>
+<br>
+<br>
+// peter</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

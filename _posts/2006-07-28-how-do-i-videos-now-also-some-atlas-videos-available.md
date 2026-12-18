@@ -21,3 +21,25 @@ Learning new technologies is always some part fun, some excitement but also can 
 Of course, when things get frustrating and need help you can always visit the [ASP.NET forums](http://forums.asp.net/).
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong>Stephane</strong> &middot; <time>July 31, 2006</time></p>
+<p>Hey Kris,<br>
+<br>
+in de RSS-feed staat 'Your Display Name Here!' als afzender voor uw posts :o)<br>
+<br>
+Ciao,<br>
+Stephane</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

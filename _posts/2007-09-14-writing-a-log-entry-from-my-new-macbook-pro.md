@@ -21,3 +21,29 @@ Yes, you're reading correctly, I've bought a brand new macBook pro today. It's q
 In case you're wondering, it's the 15.4" edition, 2,4GHz edition. Up until now, I like what I see. 1 thing I like in particular is the background light on the keyboard. 
  
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (2)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://www.vandeputte.org" rel="nofollow ugc noopener">Frederik</a></strong> &middot; <time>September 16, 2007</time></p>
+<p>Once you go Mac .... ;-)<br>
+<br>
+Have fun, Kris!!</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.krisvandermast.com/" rel="nofollow ugc noopener">Kris van der Mast</a></strong> &middot; <time>September 17, 2007</time></p>
+<p>You don't want to go back... It's indeed a nice machine but I found out that once I connect with another laptop to the router my macBook can't connect anymore to the network. I hope to find out the reason what's causing this soon.<br>
+<br>
+Grz, Kris.</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

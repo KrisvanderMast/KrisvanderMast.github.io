@@ -22,3 +22,20 @@ Cool! In the past Microsoft already released similar posters but this time you c
 * [The Deepzoom version](http://tinyurl.com/DotNetFramework4PosterDeepZoom)
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong>Foo Bar</strong> &middot; <time>November 12, 2008</time></p>
+<p>good thanks</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

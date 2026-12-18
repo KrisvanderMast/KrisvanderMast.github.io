@@ -22,3 +22,23 @@ Nice to see that he describes the state machine side of WF. Ingo Rammer did a gr
 
 Grz, Kris.
 
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://stefaan.wordpress.com" rel="nofollow ugc noopener">Stefaan Rillaert</a></strong> &middot; <time>October 05, 2006</time></p>
+<p>Hallo Kris,<br>
+<br>
+leuk je nog eens te ontmoeten op deze VISUG avond en nog veel succes met je blog, zit nu bij in mijn feeds ! :)<br>
+<br>
+groetjes, Stefaan</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

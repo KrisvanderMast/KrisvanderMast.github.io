@@ -27,3 +27,28 @@ A small overview of what's new in the Beta 2 release:
 
 Grz, Kris.
 
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (2)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://vaultofthoughts.net" rel="nofollow ugc noopener">Michal Talaga</a></strong> &middot; <time>October 03, 2006</time></p>
+<p>Some time ago I was looking at the implementation of some of the standard controls provided with .NET Framework. From what I have seen it is not a mystery why it takes so long to release the CSS Friendly adapters for the controls.<br>
+The problem is that adapters let you change the way the controls are rendered. The problem is however that often the original Render method has a lot of logic that should not be there and it has to be somehow replaced with what the new adapters do.<br>
+Nevertheless I'm happy that the control adapters are here :-)</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.krisvandermast.com/" rel="nofollow ugc noopener">Kris van der Mast</a></strong> &middot; <time>October 03, 2006</time></p>
+<p>Hi,<br>
+<br>
+you might also be interested in this article <a href="http://msdn.microsoft.com/msdnmag/issues/06/10/ExtremeASPNET/default.aspx" rel="nofollow ugc noopener">Extreme ASP.NET: Control Adapters</a>.</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

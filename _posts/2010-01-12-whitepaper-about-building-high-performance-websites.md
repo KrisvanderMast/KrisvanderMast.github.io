@@ -2,7 +2,7 @@
 layout: post
 title: "Whitepaper about building high performance websites"
 date: 2010-01-12T23:17:25.601375-08:00
-tags: ["Ajax", "Ajax Library", "Whitepaper", "Performance"]
+tags: ["Performance", "Ajax", "Ajax Library", "Whitepaper"]
 author: "adminKris"
 guid: "b32780ef-173b-4a69-b718-85cab53d7af2"
 redirect_from:

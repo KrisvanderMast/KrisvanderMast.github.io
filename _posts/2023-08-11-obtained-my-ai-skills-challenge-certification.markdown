@@ -5,7 +5,7 @@ date: 2023-08-11 13:57:25 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["AI","challenge","Microsoft learn"]
+tags: ["AI", "challenge", "Microsoft Learn"]
 author: Kris van der Mast
 ---
 A while ago I wrote about the upcoming [AI skills challenge][1]. I'm happy to announce that I've completed the challenge and obtained my certification.  

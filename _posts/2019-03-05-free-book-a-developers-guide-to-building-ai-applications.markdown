@@ -5,7 +5,7 @@ date: 2019-03-05 09:37:00 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["AI", "book", "chatbot"]
+tags: ["Books", "Chatbots", "AI"]
 author: Kris van der Mast
 ---
 I noticed that Microsoft hands out a free ebook about AI and chatbots. It's an easy read of about 50 pages.

@@ -24,3 +24,20 @@ A quick introduction to the new UI of 2007 Office System: [First look 2007 Offic
 extension code samples, supplemental developer white papers: [2007 Office System Starter Kit: Enterprise Content Management Starter Kit](https://web.archive.org/web/20110530213054/http://www.microsoft.com:80/downloads/details.aspx?FamilyID=38ca6b32-44be-4489-8526-f09c57cd13a5&displaylang=en) *(archived)*
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://www.rgc.co.il/" rel="nofollow ugc noopener">האוניברסיטה הפתוחה</a></strong> &middot; <time>August 31, 2006</time></p>
+<p>when you imagine good things then good things will happen to you</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

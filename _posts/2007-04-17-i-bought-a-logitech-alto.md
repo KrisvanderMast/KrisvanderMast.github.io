@@ -23,3 +23,25 @@ I like the soft keyboard and the integrated USB hub to plug my mouse in (a Logit
 [![](/images/logitech_alto_thumb-1.jpg)](/images/logitech_alto-3.jpg)
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (2)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong>vcsjones</strong> &middot; <time>April 20, 2007</time></p>
+<p>Hmm, I may investigate in something like that, as I am getting fruatrated with my dock at the moment.</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.krisvandermast.com/" rel="nofollow ugc noopener">Kris van der Mast</a></strong> &middot; <time>April 21, 2007</time></p>
+<p>For the moment I think it's pretty handy. I never had a docking station before so I can't discuss which one would be better but I like it so far. The keyboard is very silent when you type and it has some extra, handy, function keys too.</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

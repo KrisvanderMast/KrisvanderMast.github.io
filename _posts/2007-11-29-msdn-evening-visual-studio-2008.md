@@ -23,3 +23,45 @@ Most of the stuff that they showed, enhancements for web developers, great integ
 Afterwards we all had a drink and it was nice to see some familiar faces again that I haven't seen for a long time. One of the reasons why I like to go to these evenings/events is the social aspect. According to some people I'm a walking Facebook application myself.
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (4)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://gabriel.lozano-moran.name" rel="nofollow ugc noopener">Gabriel Lozano-Moran</a></strong> &middot; <time>December 01, 2007</time></p>
+<p>Too bad I could not make it in the end :'(</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://dotnetperls.com/" rel="nofollow ugc noopener">Sam</a></strong> &middot; <time>December 01, 2007</time></p>
+<p>You doubtless know a lot more about this stuff than I do, but there is always so much for all of to learn. The social aspect is important because it keeps us grounded and makes us remember that as programmers we are trying to solve practical problems for people, not just write code for the sake of writing code. Glad to see that you enjoyed the night.</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.krisvandermast.com" rel="nofollow ugc noopener">Kris van der Mast</a></strong> &middot; <time>December 02, 2007</time></p>
+<p>Hi Gabriël,<br>
+<br>
+indeed to bad you couldn't make it. But maybe next time and otherwise at the Visug dinner on december 21st.<br>
+<br>
+Grz, Kris.</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.krisvandermast.com" rel="nofollow ugc noopener">Kris van der Mast</a></strong> &middot; <time>December 02, 2007</time></p>
+<p>Hi Sam,<br>
+<br>
+you're absolutely right about that. Personally I like this quote from Mahatma Gandhi:<br>
+<br>
+"Live as you were to die tomorrow. Learn as if you were to live forever".<br>
+<br>
+Grz, Kris.</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

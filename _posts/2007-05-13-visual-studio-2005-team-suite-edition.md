@@ -21,4 +21,3 @@ Thanks to my MVP status I got a free MSDN subscription that's packed with Visual
 You can find the download here: [Visual Studio 2005 Team Edition for Database Professionals Add-on for Visual Studio 2005 Team Suite Edition](https://web.archive.org/web/20100823003119/http://www.microsoft.com:80/downloads/details.aspx?familyid=7de00386-893d-4142-a778-992b69d482ad&displaylang=en) *(archived)*.
 
 Grz, Kris.
-

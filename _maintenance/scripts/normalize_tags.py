@@ -14,14 +14,22 @@ import sys
 
 import yaml
 
-from dasblog_common import POSTS
+from dasblog_common import post_files
 
 RENAMES = {
     "WindowsAzure": "Windows Azure",
     "WindowsAzureWebSites": "Windows Azure Web Sites",
     "Windows8": "Windows 8",
     "MicrosoftVirtualAcadamy": "Microsoft Virtual Academy",
-    "Javascript": "JavaScript",
+    "Javascript": "JavaScript", "ams": "aMS",
+    # lowercase / singular variants that appear in the newer (Jekyll-era) posts
+    "visual studio": "Visual Studio", "personal": "Personal", "presentation": "Presentation", "Book": "Books", "book": "Books",
+    "community": "Community", "azug": "Azug", "chatbots": "Chatbots", "chatbot": "Chatbots", "MVP summit": "MVP Summit",
+    "adaptive cards": "Adaptive Cards", "Adaptive cards": "Adaptive Cards", "power bi": "Power BI", "PowerBI": "Power BI",
+    "BUILD": "Build", "extension": "Extensions", "visual studio code": "Visual Studio Code",
+    "azure app service": "Azure App Service", "Azure App Services": "Azure App Service", "azure day": "Azure Day",
+    "entity framework core": "Entity Framework Core", "IISExpress": "IIS Express", "poland": "Poland", "speaking": "Speaking",
+    "Microsoft learn": "Microsoft Learn", "azure devops": "Azure DevOps", "azure saturday": "Azure Saturday",
 }
 TAGS_LINE = re.compile(r"^tags:\s*(\[.*\])\s*$", re.M)
 
@@ -46,7 +54,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
     changed, skipped = [], []
-    for p in sorted(POSTS.glob("*.md")):
+    for p in post_files():
         raw = p.read_bytes().decode("utf-8")
         head = raw[:4000]
         m = TAGS_LINE.search(head)

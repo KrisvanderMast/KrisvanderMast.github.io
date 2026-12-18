@@ -2,7 +2,7 @@
 layout: post
 title: "Microsoft VIP Community Offsite 2007"
 date: 2007-06-23T06:13:15-07:00
-tags: ["Microsoft", "Personal", "Community", "MVP", "VIP"]
+tags: ["Microsoft", "Personal", "MVP", "Community", "VIP"]
 author: "adminKris"
 guid: "b7055454-c95c-484c-8b7f-cc61a8dd5f86"
 redirect_from:

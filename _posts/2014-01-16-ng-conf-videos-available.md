@@ -2,7 +2,7 @@
 layout: post
 title: "ng-conf videos available"
 date: 2014-01-16T15:11:37.790692-05:00
-tags: ["Angularjs", "Conference"]
+tags: ["Conference", "Angularjs"]
 author: "adminKris"
 guid: "fab30053-2686-4ffc-b8ea-b320c21d88e0"
 redirect_from:

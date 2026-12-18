@@ -25,3 +25,21 @@ Ok, enough babbling from my side, [get the plugin](https://web.archive.org/web/2
 * [Magnet game](http://www.simplegeek.com/mharsh/magnetgame "Magnet game")* [Sprawl game](http://channel9.msdn.com/playground/wpfe/Sprawl/default.html "Sprawl game")
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://www.zilverlight.com" rel="nofollow ugc noopener">Zilverlight</a></strong> &middot; <time>April 24, 2007</time></p>
+<p>Hi,<br>
+I've started to host links to Silverlight games on the web. If you know more please mail me.</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

@@ -21,3 +21,44 @@ Wow, it seems I’ve been busy lately. First becoming an [ASP Insider](/2009/03/
 [![Capture](/images/Capture_thumb.png "Capture")](/images/Capture.png)
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (4)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://www.gosylvester.com" rel="nofollow ugc noopener">Danny117</a></strong> &middot; <time>April 06, 2009</time></p>
+<p>Your Awesome.<br>
+<br>
+Actually I was hoping it would go back to zero like the really old video games did.  That would've been a real hoot!</p>
+</blockquote>
+
+<blockquote>
+<p><strong>Shariq Syed</strong> &middot; <time>April 08, 2009</time></p>
+<p>Kris, I was thinking after 99999 counter will start from 0 :) but --------------<br>
+<br>
+In asp.net, I always prefer your answer as final<br>
+<br>
+Congratulations for all three, one hundred thousand  recognition points, ASP Insiders and MVP</p>
+</blockquote>
+
+<blockquote>
+<p><strong>Danny Nieuwlaat</strong> &middot; <time>April 09, 2009</time></p>
+<p>Hey Kris<br>
+Congratulations are in place I think.<br>
+<br>
+Regards D (Horizon)</p>
+</blockquote>
+
+<blockquote>
+<p><strong>Ahsan Murshed</strong> &middot; <time>May 07, 2009</time></p>
+<p>Congratulations !!</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

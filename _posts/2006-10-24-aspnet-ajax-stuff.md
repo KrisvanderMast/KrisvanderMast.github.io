@@ -27,3 +27,36 @@ The TOC of the upcoming book:
  I can only hope that the final book will cover the updated Microsoft AJAX bits since last week the Beta 1 was released and I already saw on the [ASP.NET forums](http://forums.asp.net/), where [I'm a moderator and top 10 poster](http://forums.asp.net/members/XIII.aspx "XIII"), that a lot of threads are added with questions/problems about the new bits as there seems to be a lot of changes since the CTP releases.
 
  Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (3)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://stefaan.wordpress.com/" rel="nofollow ugc noopener">Stefaan Rillaert</a></strong> &middot; <time>October 25, 2006</time></p>
+<p>Yes, the biggest change is the way that classes are defined. This is now done with JavaScript prototypes instead of closures. See the blog of Bertrand Le Roy on how to migrate : http://weblogs.asp.net/bleroy/archive/2006/10/14/From-closures-to-prototypes_2C00_-part-2.aspx<br>
+<br>
+Kris, do you know whether Dino Esposito will release an updated version of his book ?</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.krisvandermast.com/" rel="nofollow ugc noopener">Kris van der Mast</a></strong> &middot; <time>October 26, 2006</time></p>
+<p>I read the article(s) last weekend and hope to get more information when I go to TechEd in a couple of weeks.<br>
+<br>
+I'm currently unaware of an updated version of the book but frankly the book wouldn't sell that good if it doesn't show the Beta/RTM version bits but only the CTP framework. It seems there are a lot of questions regarding the Beta currently on the forums. I moderated quite some related posts that things are broken since the Beta update and that's probably the reason why I haven't installed as yet. But like I said: I hope to get more information on TechEd about it.</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://stefaan.wordpress.com/" rel="nofollow ugc noopener">Stefaan Rillaert</a></strong> &middot; <time>October 27, 2006</time></p>
+<p>Thanks for the reply Kris ! Seems that Dino is not totally happy with the situation either : http://weblogs.asp.net/despos/archive/2006/10/25/Don_2700_t-call-it-Beta-1.aspx<br>
+<br>
+Have fun at TechEd ! Any information concerning (the release dates of) ASP.NET Ajax revealed during TechEd would be well appreciated. :)</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

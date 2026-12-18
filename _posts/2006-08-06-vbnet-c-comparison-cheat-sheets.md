@@ -28,3 +28,19 @@ And of course some conversion tools:
 
 Grz, Kris.
 
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://www.snowball.be" rel="nofollow ugc noopener">gill cleeren</a></strong> &middot; <time>August 06, 2006</time></p>
+<p>sharpdevelop (http://www.icsharpcode.net/OpenSource/SD) also contains a translation tool from VB.net to C# / C# to VB.net!</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

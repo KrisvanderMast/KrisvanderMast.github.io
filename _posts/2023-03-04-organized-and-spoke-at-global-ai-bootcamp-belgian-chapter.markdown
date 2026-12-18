@@ -5,7 +5,7 @@ date: 2023-03-04 19:46:28 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["presentation","public speaking"]
+tags: ["Presentation", "public speaking"]
 author: Kris van der Mast
 ---
 Today I organized and spoke at [the Belgian chapter of the Global AI bootcamp][1]. The event was held at [Spoor 18][2] offices in Mechelen. We had 4 interesting sessionss. The sessions were:

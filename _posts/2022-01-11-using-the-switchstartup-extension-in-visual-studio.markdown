@@ -5,7 +5,7 @@ date: 2022-01-11 09:17:00 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["visual studio", "switchstartup", "extension"]
+tags: ["Visual Studio", "Extensions", "switchstartup"]
 author: Kris van der Mast
 ---
 Last week I wrote about [making use of the _Current selection_ setting to quickly have the startup project set][1] when you're having the focus on that particular project.
