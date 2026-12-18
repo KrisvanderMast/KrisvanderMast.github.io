@@ -5,13 +5,18 @@ date: 2013-04-17T04:18:17.900249-04:00
 tags: []
 author: "adminKris"
 guid: "a57c5123-ff8b-4dc4-8b3e-4cdc89ef63d4"
+redirect_from:
+  - /PermaLink,guid,a57c5123-ff8b-4dc4-8b3e-4cdc89ef63d4.aspx/
+  - /CommentView,guid,a57c5123-ff8b-4dc4-8b3e-4cdc89ef63d4.aspx/
+  - /GettingTheOfflineInstallerForVisualStudio2012Update2.aspx/
+  - /2013/04/17/GettingTheOfflineInstallerForVisualStudio2012Update2.aspx/
 published: true
 comments: true
 show_on_front: true
 last_modified_at: 2013-04-17T04:18:17.900249-04:00
 ---
 
-By default [you only get to download a small file that, once executed, will gather all the needed materials and install it](/images/downloads#d-additional-software). From home this worked pretty well for me but at work, likely due to a network setting it didn’t. Making use of several search engines for an offline installer I found nothing. Hmmm, what to do.
+By default [you only get to download a small file that, once executed, will gather all the needed materials and install it](http://www.microsoft.com/visualstudio/eng/downloads#d-additional-software). From home this worked pretty well for me but at work, likely due to a network setting it didn’t. Making use of several search engines for an offline installer I found nothing. Hmmm, what to do.
 
 Well it turns out to be that one can make use of the small download to gather all the material locally.
 

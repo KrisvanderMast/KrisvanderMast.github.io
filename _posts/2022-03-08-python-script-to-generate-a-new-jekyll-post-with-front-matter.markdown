@@ -5,7 +5,7 @@ date: 2022-03-08 15:51:15 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["jekyll","python","front matter"]
+tags: ["python", "front matter", "jekyll"]
 author: Kris van der Mast
 ---
 Even though I stopped blogging for a while due to various reasons I tried to pick up the pace again since beginning of this year.  
@@ -106,3 +106,25 @@ If you want to reuse this Python script by all means do so. I placed it under th
 [2]: https://jekyllrb.com/
 [3]: https://www.python.org/
 [4]: https://github.com/KrisvanderMast/KrisvanderMast.github.io
+
+<!-- disqus-comments:start -->
+
+---
+
+## Comments archived from Disqus (2)
+
+{% raw %}
+<p class="notice--info">These comments were posted with the Disqus comment system that this blog used before and are kept here for reference.</p>
+
+<blockquote>
+<p><strong>Guilherme Theis</strong> &middot; <time>July 29, 2022</time></p>
+<p>Hey Kris,I've used this as a base for a different script for my own github pages. As I'm not a programmer I don't really know how to give you credit. I've added this to a repo in github and added you as the main inspiration. Please let me know if you wish me to better acknowledge you.</p>
+</blockquote>
+
+<blockquote>
+<p><strong>Kris van der Mast</strong> &middot; <time>August 01, 2022</time></p>
+<p>Thanks! Glad you were able to find inspiration. I think you can simply add a link to this particular article and potentially my Github repo.</p>
+</blockquote>
+
+{% endraw %}
+<!-- disqus-comments:end -->

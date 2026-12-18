@@ -5,7 +5,7 @@ date: 2023-10-03 18:15:03 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["visual studio"]
+tags: ["Visual Studio"]
 author: Kris van der Mast
 ---
 I have always been a fan of extensions that make my life easier. One of those extensions was the [Rainbow braces extension by Mads Kristensen][1]. This extension colors the braces in your code. This makes it easier to see where a block starts and ends. Especially when you have a lot of nested blocks like when writing Linq queries.  

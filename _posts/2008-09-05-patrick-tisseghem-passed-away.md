@@ -5,6 +5,11 @@ date: 2008-09-05T05:02:13.416125-07:00
 tags: ["Friends"]
 author: "adminKris"
 guid: "3d098dd2-5ffd-47c8-bfa6-d9a1f9d9f311"
+redirect_from:
+  - /PermaLink,guid,3d098dd2-5ffd-47c8-bfa6-d9a1f9d9f311.aspx/
+  - /CommentView,guid,3d098dd2-5ffd-47c8-bfa6-d9a1f9d9f311.aspx/
+  - /PatrickTisseghemPassedAway.aspx/
+  - /2008/09/05/PatrickTisseghemPassedAway.aspx/
 published: true
 comments: true
 show_on_front: true
@@ -22,3 +27,20 @@ I followed one of his courses about Sharepoint several years ago and especially 
 I'm the guy on the left, then Peter and then Patrick himself. This is truly very, very sad news for his family as well for the community.
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://june-js.com/" rel="nofollow ugc noopener">Costin</a></strong> &middot; <time>September 21, 2008</time></p>
+<p>This is really sad news... may he rest in peace</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

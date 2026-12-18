@@ -5,6 +5,11 @@ date: 2006-08-19T04:32:51.062000-07:00
 tags: ["VS.NET"]
 author: "adminKris"
 guid: "1a33ffd2-6857-4ff0-96b5-1b6255d2346b"
+redirect_from:
+  - /PermaLink,guid,1a33ffd2-6857-4ff0-96b5-1b6255d2346b.aspx/
+  - /CommentView,guid,1a33ffd2-6857-4ff0-96b5-1b6255d2346b.aspx/
+  - /AlwaysShowSolutionInVisualStudio2005.aspx/
+  - /2006/08/19/AlwaysShowSolutionInVisualStudio2005.aspx/
 published: true
 comments: true
 show_on_front: true

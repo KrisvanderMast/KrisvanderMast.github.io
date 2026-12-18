@@ -5,7 +5,7 @@ date: 2022-02-14 20:10:50 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["dotnet",".NET"]
+tags: [".NET", "dotnet"]
 author: Kris van der Mast
 ---
 ![Happy birthday .NET - 20 years][1]

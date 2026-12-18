@@ -5,6 +5,11 @@ date: 2016-04-11T16:00:00-04:00
 tags: ["MVP"]
 author: "adminKris"
 guid: "5fe947bb-0e4b-42aa-85ab-f70f72290a2b"
+redirect_from:
+  - /PermaLink,guid,5fe947bb-0e4b-42aa-85ab-f70f72290a2b.aspx/
+  - /CommentView,guid,5fe947bb-0e4b-42aa-85ab-f70f72290a2b.aspx/
+  - /SomethingChangedInTheMVPTitle.aspx/
+  - /2016/04/11/SomethingChangedInTheMVPTitle.aspx/
 published: true
 comments: true
 show_on_front: true

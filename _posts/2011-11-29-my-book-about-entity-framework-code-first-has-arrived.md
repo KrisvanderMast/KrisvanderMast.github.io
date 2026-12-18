@@ -5,13 +5,18 @@ date: 2011-11-29T12:40:00-05:00
 tags: ["Books", "Entity Framework"]
 author: "adminKris"
 guid: "1cf30112-b774-4061-9fc5-9981019849fa"
+redirect_from:
+  - /PermaLink,guid,1cf30112-b774-4061-9fc5-9981019849fa.aspx/
+  - /CommentView,guid,1cf30112-b774-4061-9fc5-9981019849fa.aspx/
+  - /MyBookAboutEntityFrameworkCodeFirstHasArrived.aspx/
+  - /2011/11/29/MyBookAboutEntityFrameworkCodeFirstHasArrived.aspx/
 published: true
 comments: true
 show_on_front: true
 last_modified_at: 2011-12-30T08:14:01.626130-05:00
 ---
 
-I got a new book to read: Entity Framework Code First by [Julie Lerman](/images/ "Julie Lerman blog").
+I got a new book to read: Entity Framework Code First by [Julie Lerman](http://thedatafarm.com/blog/ "Julie Lerman blog").
 
 It’s a rather small book but I know what I’ll be doing during the holidays soon. There are 8 chapters covered in this book:
 

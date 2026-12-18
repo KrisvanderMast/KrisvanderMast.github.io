@@ -2,16 +2,21 @@
 layout: post
 title: "How to get Intellisense back in standalone javascript files in Visual Studio"
 date: 2011-09-01T16:18:55.550917-04:00
-tags: ["Intellisense", "Javascript", "jQuery", "Visual Studio 2010"]
+tags: ["JavaScript", "jQuery", "Visual Studio 2010", "Intellisense"]
 author: "adminKris"
 guid: "a7ed40c8-5361-4dbe-a4a4-94b80070b661"
+redirect_from:
+  - /PermaLink,guid,a7ed40c8-5361-4dbe-a4a4-94b80070b661.aspx/
+  - /CommentView,guid,a7ed40c8-5361-4dbe-a4a4-94b80070b661.aspx/
+  - /HowToGetIntellisenseBackInStandaloneJavascriptFilesInVisualStudio.aspx/
+  - /2011/09/01/HowToGetIntellisenseBackInStandaloneJavascriptFilesInVisualStudio.aspx/
 published: true
 comments: true
 show_on_front: true
 last_modified_at: 2011-09-01T16:18:55.550917-04:00
 ---
 
-Visual Studio is a great tool but not all tooling is well known. I see this question still way too often on the [ASP.NET forums](/images/ "ASP.NET forums") so I thought I would blog about it.
+Visual Studio is a great tool but not all tooling is well known. I see this question still way too often on the [ASP.NET forums](http://forums.asp.net/ "ASP.NET forums") so I thought I would blog about it.
 
 ### Problem:
 
@@ -36,7 +41,7 @@ Of course there’s a solution. And luckily for us, a very easy one:
 1. Open the .js file
 2. In the Solution Explorer pick the right –vsdoc.js file
 3. Drag and drop that in the .js file like in figure 3
-4. Now try to type $(/images/ again and you’ll see like in figure 4 that Intellisense is back again.
+4. Now try to type $( again and you’ll see like in figure 4 that Intellisense is back again.
 5. Drink a beer and celebrate (this last step isn’t really necessary but can spice up the fun factor)
 
 [![dragdropjsfileonjsfile](/images/dragdropjsfileonjsfile_thumb_1.png "dragdropjsfileonjsfile")](/images/dragdropjsfileonjsfile_4.png)

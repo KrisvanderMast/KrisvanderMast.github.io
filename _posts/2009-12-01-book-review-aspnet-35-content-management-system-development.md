@@ -5,15 +5,20 @@ date: 2009-12-01T12:32:06.069750-08:00
 tags: ["Books", "Review"]
 author: "adminKris"
 guid: "d468bff2-4b6d-4431-b9f6-40171450fd32"
+redirect_from:
+  - /PermaLink,guid,d468bff2-4b6d-4431-b9f6-40171450fd32.aspx/
+  - /CommentView,guid,d468bff2-4b6d-4431-b9f6-40171450fd32.aspx/
+  - /BookReviewASPNET35ContentManagementSystemDevelopment.aspx/
+  - /2009/12/01/BookReviewASPNET35ContentManagementSystemDevelopment.aspx/
 published: true
 comments: true
 show_on_front: true
 last_modified_at: 2009-12-01T12:32:06.069750-08:00
 ---
 
-Recently I got this book for a review. The book itself is [ASP.NET 3.5 Content Management System Development by Packt publishing](/images/book).
+Recently I got this book for a review. The book itself is [ASP.NET 3.5 Content Management System Development by Packt publishing](http://www.packtpub.com/asp-net-3-5-cms-development/book).
 
-[![1847193617](/images/1847193617_3.jpg "1847193617")](/images/book)
+[![1847193617](/images/1847193617_3.jpg "1847193617")](http://www.packtpub.com/asp-net-3-5-cms-development/book)
 
 The book’s right for the right kind of people: people who started with ASP.NET, played around with it and now want to learn more of some of the concepts of ASP.NET. This is definitely not a book for developers who’ve been doing some hardcore web development with ASP.NET themselves.
 
@@ -31,9 +36,9 @@ The next chapter shows how to create an articles module. An introduction to **us
 
 Chapter 6 leads the reader into the world of themes, **master pages**, skins and menus. First it’s shown how to add items directly with a wizard to the menu and then a more common approach’s used with **sitemaps**.
 
-Chapter 7 is all about the **fileupload** control, working with files (/images/image gallery) and creating **RSS** for your content management system.
+Chapter 7 is all about the **fileupload** control, working with files (image gallery) and creating **RSS** for your content management system.
 
-The fore last chapter’s more about finishing touches and adding reporting to the application, nice little additions. Also a couple of tips about SEO are highlighted (/images/using the title and meta tags).
+The fore last chapter’s more about finishing touches and adding reporting to the application, nice little additions. Also a couple of tips about SEO are highlighted (using the title and meta tags).
 
 The last chapter goes into further possibilities: upgrading to a real full blown SQL Server edition, how to use base pages in the application and error handling.
 

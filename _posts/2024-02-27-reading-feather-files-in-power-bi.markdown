@@ -5,7 +5,7 @@ date: 2024-02-27 10:59:26 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["power bi","python"]
+tags: ["python", "Power BI"]
 author: Kris van der Mast
 ---
 Now that we know how to [set up our local virtual environment and install the required packages][1], we can start reading the feather file in Power BI.

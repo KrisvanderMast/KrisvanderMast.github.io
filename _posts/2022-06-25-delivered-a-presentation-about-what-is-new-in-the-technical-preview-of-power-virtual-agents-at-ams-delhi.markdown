@@ -5,7 +5,7 @@ date: 2022-06-25 10:01:43 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["power virtual agents","adaptive cards","mvpbuzz","presentation","public speaking","chatbots","aMS","Delhi"]
+tags: ["Presentation", "mvpbuzz", "public speaking", "Chatbots", "Adaptive Cards", "power virtual agents", "aMS", "Delhi"]
 author: Kris van der Mast
 ---
 This morning I gave an online presentation at [aMS Delhi][1] about [Power Virtual Agents - what's new][2].  

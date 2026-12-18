@@ -5,6 +5,11 @@ date: 2006-11-19T01:54:26.709125-08:00
 tags: []
 author: "adminKris"
 guid: "9a19d20e-0b78-473b-a598-cea2a2d712bd"
+redirect_from:
+  - /PermaLink,guid,9a19d20e-0b78-473b-a598-cea2a2d712bd.aspx/
+  - /CommentView,guid,9a19d20e-0b78-473b-a598-cea2a2d712bd.aspx/
+  - /MSDNGotANewBreadcrumbNavigationBar.aspx/
+  - /2006/11/19/MSDNGotANewBreadcrumbNavigationBar.aspx/
 published: true
 comments: true
 show_on_front: true

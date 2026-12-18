@@ -5,6 +5,11 @@ date: 2007-10-11T13:24:28.575500-07:00
 tags: ["Microsoft", "SOA", "LEAP"]
 author: "adminKris"
 guid: "0fb13183-32ea-4b5e-a44a-1a4b452ac47f"
+redirect_from:
+  - /PermaLink,guid,0fb13183-32ea-4b5e-a44a-1a4b452ac47f.aspx/
+  - /CommentView,guid,0fb13183-32ea-4b5e-a44a-1a4b452ac47f.aspx/
+  - /LEAPCourse.aspx/
+  - /2007/10/11/LEAPCourse.aspx/
 published: true
 comments: true
 show_on_front: true
@@ -13,7 +18,7 @@ last_modified_at: 2007-10-11T13:24:28.575500-07:00
 
 Yesterday I went to the first of 5 sessions for my LEAP course. Taken from the website: 
  
-*LEAP (/images/Lead Enterprise Architect Program) is meant at complementing the
+*LEAP (Lead Enterprise Architect Program) is meant at complementing the
 existing skills and experience of aspiring architects with specific
 architect-level information about Microsoft technology. The acquired
 knowledge will help the aspiring architect in their day-to-day

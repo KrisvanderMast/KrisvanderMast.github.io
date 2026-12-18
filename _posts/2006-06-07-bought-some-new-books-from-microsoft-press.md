@@ -5,6 +5,11 @@ date: 2006-06-07T10:11:02.203000-07:00
 tags: ["ASP.NET", "Books"]
 author: "adminKris"
 guid: "33d7046a-f17e-4135-b003-89941e038b61"
+redirect_from:
+  - /PermaLink,guid,33d7046a-f17e-4135-b003-89941e038b61.aspx/
+  - /CommentView,guid,33d7046a-f17e-4135-b003-89941e038b61.aspx/
+  - /BoughtSomeNewBooksFromMicrosoftPress.aspx/
+  - /2006/06/07/BoughtSomeNewBooksFromMicrosoftPress.aspx/
 published: true
 comments: true
 show_on_front: true
@@ -17,13 +22,13 @@ May:
 
 ![](/images/6522.png)
 
-$blank(/images/6522.asp,CLR via C# Second Edition)
+[CLR via C# Second Edition](http://www.microsoft.com/mspress/books/6522.asp)
 
 June:
 
 ![](/images/8377.png)
 
-$blank(/images/8377.asp,Programming Microsoft ASP.NET 2.0 Applications: Advanced Topics)
+[Programming Microsoft ASP.NET 2.0 Applications: Advanced Topics](http://www.microsoft.com/MSPress/books/8377.asp)
 
 The weather's finally getting better in Belgium so I can relax and read some interesting stuff the next couple of weeks.
 

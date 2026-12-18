@@ -1,0 +1,273 @@
+{
+ "by_post": {
+  "2018-02-03-Use-AsNoTracking-to-speed-up-Entity-Framework-performance.markdown": [
+   {
+    "id": "3741226681",
+    "parent": null,
+    "author": "Kris van der Mast",
+    "username": "KrisvanderMast",
+    "created": "2018-02-03T20:11:03Z",
+    "content": "<p>There's also some debate going on at <a href=\"https://twitter.com/KrisvanderMast/status/959840232890949632\" rel=\"nofollow noopener\" target=\"_blank\" title=\"https://twitter.com/KrisvanderMast/status/959840232890949632\">https://twitter.com/Krisvan...</a>.</p>",
+    "thread_link": "http://www.krisvandermast.com/post/2018/02/03/Use-AsNoTracking-to-speed-up-Entity-Framework-performance.html",
+    "thread_title": "Use AsNoTracking to speed up Entity Framework performance",
+    "file": "2018-02-03-Use-AsNoTracking-to-speed-up-Entity-Framework-performance.markdown",
+    "post_title": "Use AsNoTracking to speed up Entity Framework performance",
+    "url": "/post/2018/02/03/Use-AsNoTracking-to-speed-up-Entity-Framework-performance.html"
+   },
+   {
+    "id": "4331834968",
+    "parent": null,
+    "author": "ratheesh k shenoy",
+    "username": "ratheeshkshenoy",
+    "created": "2019-02-11T06:16:36Z",
+    "content": "<p>Hi Kris, Where do use AsNoTracking When we join with multiple tables? What effect it has when we use DefaultIfEmpty ?</p>",
+    "thread_link": "http://www.krisvandermast.com/post/2018/02/03/Use-AsNoTracking-to-speed-up-Entity-Framework-performance.html",
+    "thread_title": "Use AsNoTracking to speed up Entity Framework performance",
+    "file": "2018-02-03-Use-AsNoTracking-to-speed-up-Entity-Framework-performance.markdown",
+    "post_title": "Use AsNoTracking to speed up Entity Framework performance",
+    "url": "/post/2018/02/03/Use-AsNoTracking-to-speed-up-Entity-Framework-performance.html"
+   },
+   {
+    "id": "4332079002",
+    "parent": "4331834968",
+    "author": "Kris van der Mast",
+    "username": "KrisvanderMast",
+    "created": "2019-02-11T12:12:41Z",
+    "content": "<p>Hi,</p><p>at the same place. In EF Core it should also be possible to turn it off globally. Basically the query's still being done the same way, but it improves performance and memory consumption. Also check out <a href=\"https://stackoverflow.com/questions/12211680/what-difference-does-asnotracking-make\" rel=\"nofollow noopener\" target=\"_blank\" title=\"https://stackoverflow.com/questions/12211680/what-difference-does-asnotracking-make\">https://stackoverflow.com/q...</a> and the links in there for graphs on what people found out while using it. For my project it made huge difference.</p>",
+    "thread_link": "http://www.krisvandermast.com/post/2018/02/03/Use-AsNoTracking-to-speed-up-Entity-Framework-performance.html",
+    "thread_title": "Use AsNoTracking to speed up Entity Framework performance",
+    "file": "2018-02-03-Use-AsNoTracking-to-speed-up-Entity-Framework-performance.markdown",
+    "post_title": "Use AsNoTracking to speed up Entity Framework performance",
+    "url": "/post/2018/02/03/Use-AsNoTracking-to-speed-up-Entity-Framework-performance.html"
+   },
+   {
+    "id": "4630989522",
+    "parent": null,
+    "author": "Prashant Gupta",
+    "username": "disqus_ABY1aCGJPg",
+    "created": "2019-09-27T08:00:04Z",
+    "content": "<p>Thanks for confirming my assumption.</p>",
+    "thread_link": "http://www.krisvandermast.com/post/2018/02/03/Use-AsNoTracking-to-speed-up-Entity-Framework-performance.html",
+    "thread_title": "Use AsNoTracking to speed up Entity Framework performance",
+    "file": "2018-02-03-Use-AsNoTracking-to-speed-up-Entity-Framework-performance.markdown",
+    "post_title": "Use AsNoTracking to speed up Entity Framework performance",
+    "url": "/post/2018/02/03/Use-AsNoTracking-to-speed-up-Entity-Framework-performance.html"
+   },
+   {
+    "id": "5167208767",
+    "parent": "3741226681",
+    "author": "chsatish2832",
+    "username": "chsatish2832",
+    "created": "2020-11-26T13:36:02Z",
+    "content": "<p>What is equalent code  in entity framework 6.0 not core</p>",
+    "thread_link": "http://www.krisvandermast.com/post/2018/02/03/Use-AsNoTracking-to-speed-up-Entity-Framework-performance.html",
+    "thread_title": "Use AsNoTracking to speed up Entity Framework performance",
+    "file": "2018-02-03-Use-AsNoTracking-to-speed-up-Entity-Framework-performance.markdown",
+    "post_title": "Use AsNoTracking to speed up Entity Framework performance",
+    "url": "/post/2018/02/03/Use-AsNoTracking-to-speed-up-Entity-Framework-performance.html"
+   },
+   {
+    "id": "5167358103",
+    "parent": "5167208767",
+    "author": "Kris van der Mast",
+    "username": "KrisvanderMast",
+    "created": "2020-11-26T15:57:58Z",
+    "content": "<p>This was for the non core EF. When I wrote this article, based on real live experience, we didn't have the opportunity yet to make use of .NET Core, all was .NET Framework (I think 4.6.1 or 4.7.2).</p>",
+    "thread_link": "http://www.krisvandermast.com/post/2018/02/03/Use-AsNoTracking-to-speed-up-Entity-Framework-performance.html",
+    "thread_title": "Use AsNoTracking to speed up Entity Framework performance",
+    "file": "2018-02-03-Use-AsNoTracking-to-speed-up-Entity-Framework-performance.markdown",
+    "post_title": "Use AsNoTracking to speed up Entity Framework performance",
+    "url": "/post/2018/02/03/Use-AsNoTracking-to-speed-up-Entity-Framework-performance.html"
+   },
+   {
+    "id": "5283358425",
+    "parent": "5167358103",
+    "author": "Satish Chintapalli",
+    "username": "satishchintapalli",
+    "created": "2021-02-26T07:01:50Z",
+    "content": "<p>context.ChangeTracker.QueryTrackingBehavior = QueryTrackingBehavior.NoTracking; this part not available in EF 6</p>",
+    "thread_link": "http://www.krisvandermast.com/post/2018/02/03/Use-AsNoTracking-to-speed-up-Entity-Framework-performance.html",
+    "thread_title": "Use AsNoTracking to speed up Entity Framework performance",
+    "file": "2018-02-03-Use-AsNoTracking-to-speed-up-Entity-Framework-performance.markdown",
+    "post_title": "Use AsNoTracking to speed up Entity Framework performance",
+    "url": "/post/2018/02/03/Use-AsNoTracking-to-speed-up-Entity-Framework-performance.html"
+   },
+   {
+    "id": "5283756089",
+    "parent": "5283358425",
+    "author": "Kris van der Mast",
+    "username": "KrisvanderMast",
+    "created": "2021-02-26T15:34:45Z",
+    "content": "<p>That's correct, as I described in my article that particular way of writing it is EF Core, not 6.</p>",
+    "thread_link": "http://www.krisvandermast.com/post/2018/02/03/Use-AsNoTracking-to-speed-up-Entity-Framework-performance.html",
+    "thread_title": "Use AsNoTracking to speed up Entity Framework performance",
+    "file": "2018-02-03-Use-AsNoTracking-to-speed-up-Entity-Framework-performance.markdown",
+    "post_title": "Use AsNoTracking to speed up Entity Framework performance",
+    "url": "/post/2018/02/03/Use-AsNoTracking-to-speed-up-Entity-Framework-performance.html"
+   }
+  ],
+  "2022-03-08-python-script-to-generate-a-new-jekyll-post-with-front-matter.markdown": [
+   {
+    "id": "5932382917",
+    "parent": null,
+    "author": "Guilherme Theis",
+    "username": "guilhermetheis",
+    "created": "2022-07-29T21:10:06Z",
+    "content": "<p>Hey Kris,</p><p>I've used this as a base for a different script for my own github pages. As I'm not a programmer I don't really know how to give you credit. I've added this to a repo in github and added you as the main inspiration. Please let me know if you wish me to better acknowledge you.</p>",
+    "thread_link": "https://www.krisvandermast.com/post/2022/03/08/python-script-to-generate-a-new-jekyll-post-with-front-matter.html",
+    "thread_title": "Python script to generate a new Jekyll post with front matter",
+    "file": "2022-03-08-python-script-to-generate-a-new-jekyll-post-with-front-matter.markdown",
+    "post_title": "Python script to generate a new Jekyll post with front matter",
+    "url": "/post/2022/03/08/python-script-to-generate-a-new-jekyll-post-with-front-matter.html"
+   },
+   {
+    "id": "5934471116",
+    "parent": "5932382917",
+    "author": "Kris van der Mast",
+    "username": "KrisvanderMast",
+    "created": "2022-08-01T10:24:50Z",
+    "content": "<p>Thanks! Glad you were able to find inspiration. I think you can simply add a link to this particular article and potentially my Github repo.</p>",
+    "thread_link": "https://www.krisvandermast.com/post/2022/03/08/python-script-to-generate-a-new-jekyll-post-with-front-matter.html",
+    "thread_title": "Python script to generate a new Jekyll post with front matter",
+    "file": "2022-03-08-python-script-to-generate-a-new-jekyll-post-with-front-matter.markdown",
+    "post_title": "Python script to generate a new Jekyll post with front matter",
+    "url": "/post/2022/03/08/python-script-to-generate-a-new-jekyll-post-with-front-matter.html"
+   }
+  ],
+  "2022-01-04-current-selection-startup-project-in-visual-studio.markdown": [
+   {
+    "id": "5976703406",
+    "parent": null,
+    "author": "MR Mone",
+    "username": "mrmone",
+    "created": "2022-09-11T07:39:01Z",
+    "content": "<p>I cannot change the start up project in vs 2022 mac m1</p>",
+    "thread_link": "https://www.krisvandermast.com/post/2022/01/04/current-selection-startup-project-in-visual-studio.html",
+    "thread_title": "Using the current selected project as startup project in Visual Studio",
+    "file": "2022-01-04-current-selection-startup-project-in-visual-studio.markdown",
+    "post_title": "Using the current selected project as startup project in Visual Studio",
+    "url": "/post/2022/01/04/current-selection-startup-project-in-visual-studio.html"
+   }
+  ],
+  "2022-07-08-how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.markdown": [
+   {
+    "id": "6060345127",
+    "parent": null,
+    "author": "Pepe",
+    "username": "rizkyrigil",
+    "created": "2022-12-08T07:20:34Z",
+    "content": "<p>thank you so much mr, your simple tutorial helps a lot. im sorry in my country 5 bucks is a big money (and i dotn have cc to make payment) so i cant buy you coffee yet. appreciate though</p>",
+    "thread_link": "https://www.krisvandermast.com/post/2022/07/08/how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.html",
+    "thread_title": "How to disable all those Edge tabs while alt tabbing in Windows",
+    "file": "2022-07-08-how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.markdown",
+    "post_title": "How to disable all those Edge tabs while alt tabbing in Windows",
+    "url": "/post/2022/07/08/how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.html"
+   },
+   {
+    "id": "6061665681",
+    "parent": null,
+    "author": "Simon",
+    "username": "disqus_GwrOjuk3jj",
+    "created": "2022-12-09T18:47:21Z",
+    "content": "<p>Thank you so much! this was so annoying when using edge</p>",
+    "thread_link": "https://www.krisvandermast.com/post/2022/07/08/how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.html",
+    "thread_title": "How to disable all those Edge tabs while alt tabbing in Windows",
+    "file": "2022-07-08-how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.markdown",
+    "post_title": "How to disable all those Edge tabs while alt tabbing in Windows",
+    "url": "/post/2022/07/08/how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.html"
+   },
+   {
+    "id": "6065759371",
+    "parent": "6060345127",
+    "author": "Kris van der Mast",
+    "username": "KrisvanderMast",
+    "created": "2022-12-14T10:05:32Z",
+    "content": "<p>Glad you liked it. Please pay it forward instead of buying me a coffee in that case. Simply buy a coffee or a sandwich to someone in need in your country.</p>",
+    "thread_link": "https://www.krisvandermast.com/post/2022/07/08/how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.html",
+    "thread_title": "How to disable all those Edge tabs while alt tabbing in Windows",
+    "file": "2022-07-08-how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.markdown",
+    "post_title": "How to disable all those Edge tabs while alt tabbing in Windows",
+    "url": "/post/2022/07/08/how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.html"
+   },
+   {
+    "id": "6069564640",
+    "parent": null,
+    "author": "Sven Galee",
+    "username": "svengalee",
+    "created": "2022-12-19T06:11:42Z",
+    "content": "<p>Thank you, this is now the top result in google search, and did the job perfectly</p>",
+    "thread_link": "https://www.krisvandermast.com/post/2022/07/08/how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.html",
+    "thread_title": "How to disable all those Edge tabs while alt tabbing in Windows",
+    "file": "2022-07-08-how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.markdown",
+    "post_title": "How to disable all those Edge tabs while alt tabbing in Windows",
+    "url": "/post/2022/07/08/how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.html"
+   },
+   {
+    "id": "6075913410",
+    "parent": null,
+    "author": "juan perez",
+    "username": "disqus_29mROnCKKK",
+    "created": "2022-12-28T00:39:23Z",
+    "content": "<p>Thanks a lot, bill gates really hate windows users</p>",
+    "thread_link": "https://www.krisvandermast.com/post/2022/07/08/how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.html",
+    "thread_title": "How to disable all those Edge tabs while alt tabbing in Windows",
+    "file": "2022-07-08-how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.markdown",
+    "post_title": "How to disable all those Edge tabs while alt tabbing in Windows",
+    "url": "/post/2022/07/08/how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.html"
+   },
+   {
+    "id": "6097601805",
+    "parent": null,
+    "author": "galeren",
+    "username": "galeren",
+    "created": "2023-01-24T00:45:13Z",
+    "content": "<p>Thank you for helping me disable this oh so annoying feature. So much time wasting trying to tab to the right app when it's cluttered with the many Edge browser tabs I have open.</p>",
+    "thread_link": "https://www.krisvandermast.com/post/2022/07/08/how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.html",
+    "thread_title": "How to disable all those Edge tabs while alt tabbing in Windows",
+    "file": "2022-07-08-how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.markdown",
+    "post_title": "How to disable all those Edge tabs while alt tabbing in Windows",
+    "url": "/post/2022/07/08/how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.html"
+   },
+   {
+    "id": "6098141669",
+    "parent": "6097601805",
+    "author": "Kris van der Mast",
+    "username": "KrisvanderMast",
+    "created": "2023-01-24T17:47:52Z",
+    "content": "<p>I felt your pain as well which led me to solve it and write a blog post about it. Glad I was able to help you out with it.</p>",
+    "thread_link": "https://www.krisvandermast.com/post/2022/07/08/how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.html",
+    "thread_title": "How to disable all those Edge tabs while alt tabbing in Windows",
+    "file": "2022-07-08-how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.markdown",
+    "post_title": "How to disable all those Edge tabs while alt tabbing in Windows",
+    "url": "/post/2022/07/08/how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.html"
+   },
+   {
+    "id": "6113746160",
+    "parent": "6065759371",
+    "author": "Ray",
+    "username": "rayL147",
+    "created": "2023-02-12T19:38:31Z",
+    "content": "<p>speech by king, respect 📈</p>",
+    "thread_link": "https://www.krisvandermast.com/post/2022/07/08/how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.html",
+    "thread_title": "How to disable all those Edge tabs while alt tabbing in Windows",
+    "file": "2022-07-08-how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.markdown",
+    "post_title": "How to disable all those Edge tabs while alt tabbing in Windows",
+    "url": "/post/2022/07/08/how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.html"
+   },
+   {
+    "id": "6122140708",
+    "parent": null,
+    "author": "Kris van der Mast",
+    "username": "KrisvanderMast",
+    "created": "2023-02-23T09:20:55Z",
+    "content": "<p>Super funny: got a new laptop at the customer yesterday and was met with the same problem. Lucikly I knew I made this post and used it as a quick guideline instead of having to search again for it.</p>",
+    "thread_link": "https://www.krisvandermast.com/post/2022/07/08/how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.html",
+    "thread_title": "How to disable all those Edge tabs while alt tabbing in Windows",
+    "file": "2022-07-08-how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.markdown",
+    "post_title": "How to disable all those Edge tabs while alt tabbing in Windows",
+    "url": "/post/2022/07/08/how-to-disable-all-those-edge-tabs-while-alt-tabbing-in-windows.html"
+   }
+  ]
+ },
+ "unmatched": []
+}

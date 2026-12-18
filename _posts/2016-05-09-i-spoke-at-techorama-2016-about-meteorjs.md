@@ -2,18 +2,23 @@
 layout: post
 title: "I spoke at Techorama 2016 about Meteor.js"
 date: 2016-05-09T05:38:04.120000-04:00
-tags: ["Speaker", "Presenting", "Techorama", "Meteor.js", "Meteor"]
+tags: ["Speaker", "Meteor", "Meteor.js", "Presenting", "Techorama"]
 author: "adminKris"
 guid: "338b6ced-19ca-4856-af8e-314680837797"
+redirect_from:
+  - /PermaLink,guid,338b6ced-19ca-4856-af8e-314680837797.aspx/
+  - /CommentView,guid,338b6ced-19ca-4856-af8e-314680837797.aspx/
+  - /ISpokeAtTechorama2016AboutMeteorjs.aspx/
+  - /2016/05/09/ISpokeAtTechorama2016AboutMeteorjs.aspx/
 published: true
 comments: true
 show_on_front: true
 last_modified_at: 2016-05-08T05:44:27.059469-04:00
 ---
 
-Last week witnessed the gathering of [Microsoft](/images/www.microsoft.com) loving people in Belgium. There were 19 different nationalities at the venue in Mechelen based Kinepolis cinema center.
+Last week witnessed the gathering of [Microsoft](http://www.microsoft.com) loving people in Belgium. There were 19 different nationalities at the venue in Mechelen based Kinepolis cinema center.
 
-I was there myself as a speaker about [Meteor.js](/images/www.meteor.com).
+I was there myself as a speaker about [Meteor.js](http://www.meteor.com).
 
 ### Me presenting
 
@@ -23,6 +28,6 @@ I was there myself as a speaker about [Meteor.js](/images/www.meteor.com).
 
  
 
-**[Meteor.js](/images/meteorjs-61785262 "Meteor.js")** from **[Kris van der Mast](/images/)**
+**[Meteor.js](//www.slideshare.net/KrisvdM/meteorjs-61785262 "Meteor.js")** from **[Kris van der Mast](//www.slideshare.net/KrisvdM)**
 
 Grz, Kris

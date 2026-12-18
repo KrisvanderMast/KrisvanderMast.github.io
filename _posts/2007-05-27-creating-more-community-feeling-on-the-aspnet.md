@@ -2,9 +2,14 @@
 layout: post
 title: "Creating more community feeling on the ASP.NET"
 date: 2007-05-27T03:22:24.086000-07:00
-tags: ["Forums", "Community", "Friends"]
+tags: ["Community", "Forums", "Friends"]
 author: "adminKris"
 guid: "89ee36fc-693e-4b13-96bf-d98e8df412d3"
+redirect_from:
+  - /PermaLink,guid,89ee36fc-693e-4b13-96bf-d98e8df412d3.aspx/
+  - /CommentView,guid,89ee36fc-693e-4b13-96bf-d98e8df412d3.aspx/
+  - /CreatingMoreCommunityFeelingOnTheASPNET.aspx/
+  - /2007/05/27/CreatingMoreCommunityFeelingOnTheASPNET.aspx/
 published: true
 comments: true
 show_on_front: true
@@ -17,6 +22,48 @@ If you're a member reading this you can enable it by clicking on the **Edit Prof
 
 Then click the Add as friend link and go back to your public profile and voila, the person appears in your friends list.
 
-[![](/images/forums_add_as_friend_thumb.png)](/images/forums_add_as_friend%5B2%5D.png)
+[![](/images/forums_add_as_friend_thumb.png)](/images/forums_add_as_friend-2.png)
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (4)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong><a href="http://blog.josh420.com" rel="nofollow ugc noopener">Josh Stodola</a></strong> &middot; <time>June 01, 2007</time></p>
+<p>Oops!  An error has occurred.<br>
+<br>
+I'll bet the new profile feature is awesome, too bad I cant view any profiles!</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://www.krisvandermast.com/" rel="nofollow ugc noopener">Kris van der Mast</a></strong> &middot; <time>June 01, 2007</time></p>
+<p>Hi Josh,<br>
+<br>
+I guess this is because the ASP.NET forums are having some troubles lately. Also this weekend several hardware upgrades are going to get installed (more RAM and a dedicated server for the database).<br>
+<br>
+Grz, Kris.</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://blog.josh420.com" rel="nofollow ugc noopener">Josh Stodola</a></strong> &middot; <time>June 13, 2007</time></p>
+<p>I think this was a good addition to the community, but the new color scheme is a diff story (hehe)...</p>
+</blockquote>
+
+<blockquote>
+<p><strong><a href="http://blog.josh420.com" rel="nofollow ugc noopener">Josh Stodola</a></strong> &middot; <time>June 19, 2007</time></p>
+<p>Hey, cool, you can avoid making an extra step.  When viewing a thread, you can click on a posts "Favorites" button, and there is an option to "Add this person as Friend" right there.<br>
+<br>
+Sweet!<br>
+<br>
+(im getting no confirmation on this comment.... wtf)</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

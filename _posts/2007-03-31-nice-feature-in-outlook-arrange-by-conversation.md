@@ -5,6 +5,11 @@ date: 2007-03-31T10:09:58.899250-07:00
 tags: ["Office"]
 author: "adminKris"
 guid: "c6f65dcc-895e-4b69-b41c-ea770ef41603"
+redirect_from:
+  - /PermaLink,guid,c6f65dcc-895e-4b69-b41c-ea770ef41603.aspx/
+  - /CommentView,guid,c6f65dcc-895e-4b69-b41c-ea770ef41603.aspx/
+  - /NiceFeatureInOutlookArrangeByConversation.aspx/
+  - /2007/03/31/NiceFeatureInOutlookArrangeByConversation.aspx/
 published: true
 comments: true
 show_on_front: true

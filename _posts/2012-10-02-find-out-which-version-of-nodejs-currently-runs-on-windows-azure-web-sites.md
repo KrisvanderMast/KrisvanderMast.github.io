@@ -2,16 +2,21 @@
 layout: post
 title: "Find out which version of node.js currently runs on Windows Azure Web Sites"
 date: 2012-10-02T15:08:04.192677-04:00
-tags: ["node.js", "Windows Azure Web Sites"]
+tags: ["Azure", "Windows Azure Web Sites", "node.js"]
 author: "adminKris"
 guid: "50d60d6b-8d3f-43c4-b7a0-4ca96c92c58f"
+redirect_from:
+  - /PermaLink,guid,50d60d6b-8d3f-43c4-b7a0-4ca96c92c58f.aspx/
+  - /CommentView,guid,50d60d6b-8d3f-43c4-b7a0-4ca96c92c58f.aspx/
+  - /FindOutWhichVersionOfNodejsCurrentlyRunsOnWindowsAzureWebSites.aspx/
+  - /2012/10/02/FindOutWhichVersionOfNodejsCurrentlyRunsOnWindowsAzureWebSites.aspx/
 published: true
 comments: true
 show_on_front: true
 last_modified_at: 2012-10-02T15:08:04.192677-04:00
 ---
 
-If you’ve already opened the [new portal of Windows Azure](/images/ "Windows Azure portal") then you’ll probably have noticed that both the .NET version and PHP version installed on Windows Azure Web Sites are filled in. However there’s no such thing currently for which version of [node.js](/images/ "node.js") can be run on it. Bummer.
+If you’ve already opened the [new portal of Windows Azure](https://web.archive.org/web/20201224095920/https://manage.windowsazure.com/ "Windows Azure portal") *(archived)* then you’ll probably have noticed that both the .NET version and PHP version installed on Windows Azure Web Sites are filled in. However there’s no such thing currently for which version of [node.js](http://nodejs.org/ "node.js") can be run on it. Bummer.
 
 Of course, it’s not that difficult to find out for yourself, or find out near the end of this article. The steps involved make use of Git deployment as I just wanted to play around with that but FTP or web publishing can also be used of course.
 
@@ -43,26 +48,26 @@ After having selected the Set up Git publishing link and it’s done its behind 
 
 This is the little script part that will show which version you’re running. Either locally, always safe to test there, and on Windows Azure.
 
-Create a new folder on your hard disk and create in that folder a file named **server.js**. Open notepad or your favorite editing tool of choice and type in the following code (/images/note that it’s javascript hence case sensitive):
+Create a new folder on your hard disk and create in that folder a file named **server.js**. Open notepad or your favorite editing tool of choice and type in the following code (note that it’s javascript hence case sensitive):
 
-```
+```javascript
 var http = require('http');
-http.createServer(/images/function(req, res){
-	res.writeHead(/images/200, {'content-type': 'text/plain'})
+http.createServer(function(req, res){
+	res.writeHead(200, {'content-type': 'text/plain'})
 	res.end('Version - ' + process.version);
-}).listen(/images/process.env.port || 1337)
+}).listen(process.env.port || 1337)
 ```
 
 ### Step 4: Getting Gitted and pushing it to Windows Azure Web Sites
 
-If you haven’t installed Git yet, then do so now. If you’re on Windows I suggest you install [Github for Windows](/images/ "Github for Windows") as it also has a handy shell which hooks into Powershell.
+If you haven’t installed Git yet, then do so now. If you’re on Windows I suggest you install [Github for Windows](http://windows.github.com/ "Github for Windows") as it also has a handy shell which hooks into Powershell.
 
 If you opened the Git commandline and changed to the directory where you put the file server.js, start typing in the following commands:
 
 1. git init
 2. git add .
 3. git commit –m “Initial commit”
-4. git remote add azure GIT URL (/images/yes, that’s that url I told you to keep a hold on or keep it handy in notepad)
+4. git remote add azure GIT URL (yes, that’s that url I told you to keep a hold on or keep it handy in notepad)
 5. git push azure master
 
 That’s it. Open the portal again and if not finished already it’ll soon be and you’ll get to see your deployment:
@@ -83,8 +88,8 @@ And the lucky winner is: **v0.6.20**.
 
 This article simply showed how to create a small node.js script, make use of Git and easily deploy it to Windows Azure Web Sites and uncover the hidden version number of the running node.js version.
 
-A tip: if you want to start with node.js and have some fancy debugging capabilities and easy web publishing, or ftp, to Windows Azure Web Sites then make use of the new cool tool on the block: **[WebMatrix 2](/images/ "WebMatrix 2")**.
+A tip: if you want to start with node.js and have some fancy debugging capabilities and easy web publishing, or ftp, to Windows Azure Web Sites then make use of the new cool tool on the block: **[WebMatrix 2](http://www.microsoft.com/web/webmatrix/ "WebMatrix 2")**.
 
-For more instructional videos be sure to check out [http://www.meetwindowsazure.com/DigitalChalkTalks](/images/DigitalChalkTalks "Digital chalk talks about Windows Azure") and [http://www.youtube.com/user/windowsazure](/images/windowsazure "Windows Azure video tutorials on Youtube").
+For more instructional videos be sure to check out [http://www.meetwindowsazure.com/DigitalChalkTalks](https://web.archive.org/web/20121024020153/http://www.meetwindowsazure.com:80/DigitalChalkTalks "Digital chalk talks about Windows Azure") *(archived)* and [http://www.youtube.com/user/windowsazure](http://www.youtube.com/user/windowsazure "Windows Azure video tutorials on Youtube").
 
 Grz, Kris.

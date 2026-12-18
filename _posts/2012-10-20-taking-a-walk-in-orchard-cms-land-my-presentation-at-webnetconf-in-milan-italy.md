@@ -2,16 +2,21 @@
 layout: post
 title: "Taking a walk in Orchard CMS land: my presentation at WebNetConf in Milan Italy"
 date: 2012-10-20T19:02:00-04:00
-tags: ["Orchard", "Presentation", "Windows Azure Web Sites"]
+tags: ["Azure", "Presentation", "Orchard", "Windows Azure Web Sites"]
 author: "adminKris"
 guid: "1c0bc0ca-c100-402d-b719-346eb13ecb55"
+redirect_from:
+  - /PermaLink,guid,1c0bc0ca-c100-402d-b719-346eb13ecb55.aspx/
+  - /CommentView,guid,1c0bc0ca-c100-402d-b719-346eb13ecb55.aspx/
+  - /TakingAWalkInOrchardCMSLandMyPresentationAtWebNetConfInMilanItaly.aspx/
+  - /2012/10/20/TakingAWalkInOrchardCMSLandMyPresentationAtWebNetConfInMilanItaly.aspx/
 published: true
 comments: true
 show_on_front: true
 last_modified_at: 2012-11-03T04:33:46.986526-04:00
 ---
 
-Today I gave a presentation in Milan, Italy at [WebNetConf](/images/ "WebNetConf"). The atmosphere was great and there was a big audience and almost no no-show which is great.
+Today I gave a presentation in Milan, Italy at [WebNetConf](http://webnetconf.eu/ "WebNetConf"). The atmosphere was great and there was a big audience and almost no no-show which is great.
 
 The talk itself was the last one of the day and you can see I was very much focused:
 
@@ -25,6 +30,6 @@ Orchard CMS, distilled in the secret laboratories at Microsoft but later on open
 
 Update: I got to know that my sessions scored a 4.5 / 5. Cool!
 
-**[Taking a walk in Orchard CMS land](/images/taking-a-walk-in-orchard-cms-land "Taking a walk in Orchard CMS land")** from **[Kris van der Mast](/images/KrisvdM)**
+**[Taking a walk in Orchard CMS land](http://www.slideshare.net/KrisvdM/taking-a-walk-in-orchard-cms-land "Taking a walk in Orchard CMS land")** from **[Kris van der Mast](http://www.slideshare.net/KrisvdM)**
 
 Grz, Kris.

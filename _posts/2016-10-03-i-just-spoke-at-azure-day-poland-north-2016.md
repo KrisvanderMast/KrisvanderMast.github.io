@@ -5,6 +5,11 @@ date: 2016-10-03T14:23:00-04:00
 tags: ["Azure", "Speaker"]
 author: "adminKris"
 guid: "0944ff36-1f41-4be8-8630-25916910038a"
+redirect_from:
+  - /PermaLink,guid,0944ff36-1f41-4be8-8630-25916910038a.aspx/
+  - /CommentView,guid,0944ff36-1f41-4be8-8630-25916910038a.aspx/
+  - /IJustSpokeAtAzureDayPolandNorth2016.aspx/
+  - /2016/10/03/IJustSpokeAtAzureDayPolandNorth2016.aspx/
 published: true
 comments: true
 show_on_front: true

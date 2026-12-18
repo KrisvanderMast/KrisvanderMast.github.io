@@ -5,6 +5,11 @@ date: 2006-06-25T06:13:21.575250-07:00
 tags: ["ASP.NET", "VB.NET"]
 author: "adminKris"
 guid: "3a2c3a5f-933a-4d03-8ed6-44ca25f3afa5"
+redirect_from:
+  - /PermaLink,guid,3a2c3a5f-933a-4d03-8ed6-44ca25f3afa5.aspx/
+  - /CommentView,guid,3a2c3a5f-933a-4d03-8ed6-44ca25f3afa5.aspx/
+  - /AddingADynamicControlToAPlaceholderControlAndWireUpTheEvent.aspx/
+  - /2006/06/25/AddingADynamicControlToAPlaceholderControlAndWireUpTheEvent.aspx/
 published: true
 comments: true
 show_on_front: true
@@ -15,218 +20,121 @@ Most controls are just drag & dropped on a webform or handcoded by a developer i
 
 Listing 1: C# version:
 
-1 <%@ Page Language="C#" %>
+```html
+<%@ Page Language="C#" %>
 
- 2
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 
- 3 DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<script runat="server">
+   protected override void OnInit(EventArgs e)
+   {
+       base.OnInit(e);
 
- 4
+       // Instantiate a RadioButtonList control
+       RadioButtonList rbl = new RadioButtonList();
 
- 5 <script runat="server">
+       rbl.AutoPostBack = true;
+       rbl.ID = "rblID";
 
- 6 protected override void OnInit(/images/EventArgs e)
+       // Wire up the eventhandler
+       rbl.SelectedIndexChanged += new EventHandler(rbl_SelectedIndexChanged);
 
- 7 {
+       // Add the items
+       rbl.Items.Add(new ListItem("One", "1"));
+       rbl.Items.Add(new ListItem("Two", "2"));
+       rbl.Items.Add(new ListItem("Three", "3"));
 
- 8 base.OnInit(/images/e);
+       rbl.DataBind();
 
- 9
+       PlaceHolder1.Controls.Add(rbl);
+   }
 
- 10 // Instantiate a RadioButtonList control
+   void rbl_SelectedIndexChanged(object sender, EventArgs e)
+   {
+       // Get the control and cast it to the
+       // appropriate type. In our case a RadioButtonList.
+       RadioButtonList c = (RadioButtonList)FindControl("rblID");
+       Label1.Text = c.SelectedItem.Text;
+   }
+</script>
 
- 11 RadioButtonList rbl = new RadioButtonList();
-
- 12
-
- 13 rbl.AutoPostBack = true;
-
- 14 rbl.ID = "rblID";
-
- 15
-
- 16 // Wire up the eventhandler
-
- 17 rbl.SelectedIndexChanged += new EventHandler(/images/_SelectedIndexChanged);
-
- 18
-
- 19 // Add the items
-
- 20 rbl.Items.Add(/images/new ListItem("One", "1"));
-
- 21 rbl.Items.Add(/images/new ListItem("Two", "2"));
-
- 22 rbl.Items.Add(/images/new ListItem("Three", "3"));
-
- 23
-
- 24 rbl.DataBind();
-
- 25
-
- 26 PlaceHolder1.Controls.Add(/images/rbl);
-
- 27 }
-
- 28
-
- 29 void rbl\_SelectedIndexChanged(/images/object sender, EventArgs e)
-
- 30 {
-
- 31 // Get the control and cast it to the
-
- 32 // appropriate type. In our case a RadioButtonList.
-
- 33 RadioButtonList c = (/images/RadioButtonList)FindControl("rblID");
-
- 34 Label1.Text = c.SelectedItem.Text;
-
- 35 }
-
- 36 script>
-
- 37
-
- 38 <html xmlns="http://www.w3.org/1999/xhtml" >
-
- 39 <head runat="server">
-
- 40 <title>Untitled Pagetitle>
-
- 41 head>
-
- 42 <body>
-
- 43 <form id="form1" runat="server">
-
- 44 <div>
-
- 45 <asp:PlaceHolder ID="PlaceHolder1" runat="server" /><br />
-
- 46 <asp:Label runat="server" ID="Label1" />
-
- 47 div>
-
- 48 form>
-
- 49 body>
-
- 50 html>
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head runat="server">
+   <title>Untitled Page</title>
+</head>
+<body>
+   <form id="form1" runat="server">
+   <div>
+       <asp:PlaceHolder ID="PlaceHolder1" runat="server" /><br />
+       <asp:Label runat="server" ID="Label1" />
+   </div>
+   </form>
+</body>
+</html>
+```
 
 Listing 2: VB.NET version:
 
-1 <%@ Page Language="VB" %>
+```html
+<%@ Page Language="VB" %>
 
- 2
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 
- 3 DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<script runat="server">
 
- 4
+   Protected Sub Page_Init(ByVal sender As Object, ByVal e As System.EventArgs)
 
- 5 <script runat="server">
 
- 6
+       ' Instantiate a RadioButtonList control
+       Dim rbl As New RadioButtonList
 
- 7 Protected Sub Page\_Init(/images/ByVal sender As Object, ByVal e As System.EventArgs)
+       rbl.AutoPostBack = True
+       rbl.ID = "rblID"
 
- 8
+       ' Wire up the event handler
+       AddHandler rbl.SelectedIndexChanged, AddressOf rbl_SelectedIndexChanged
 
- 9
+       ' Add the items
+       rbl.Items.Add(New ListItem("One", "1"))
+       rbl.Items.Add(New ListItem("Two", "2"))
+       rbl.Items.Add(New ListItem("Three", "3"))
 
- 10 ' Instantiate a RadioButtonList control
+       rbl.DataBind()
 
- 11 Dim rbl As New RadioButtonList
+       PlaceHolder1.Controls.Add(rbl)
 
- 12
+   End Sub
 
- 13 rbl.AutoPostBack = True
+   Protected Sub rbl_SelectedIndexChanged(ByVal sender As Object, ByVal e As EventArgs)
 
- 14 rbl.ID = "rblID"
+       ' Get the control and cast it to the
+       ' appropriate type. In our case a RadioButtonList.
+       Dim c As RadioButtonList = DirectCast(FindControl("rblID"), RadioButtonList)
+       Label1.Text = c.SelectedItem.Text
 
- 15
+   End Sub
 
- 16 ' Wire up the event handler
+</script>
 
- 17 AddHandler rbl.SelectedIndexChanged, AddressOf rbl\_SelectedIndexChanged
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+   <title>Untitled Page</title>
+</head>
+<body>
+   <form id="form1" runat="server">
+       <div>
+           <asp:PlaceHolder ID="PlaceHolder1" runat="server" /><br />
+           <asp:Label runat="server" ID="Label1" />
+       </div>
+   </form>
+</body>
+</html>
+```
 
- 18
-
- 19 ' Add the items
-
- 20 rbl.Items.Add(/images/New ListItem("One", "1"))
-
- 21 rbl.Items.Add(/images/New ListItem("Two", "2"))
-
- 22 rbl.Items.Add(/images/New ListItem("Three", "3"))
-
- 23
-
- 24 rbl.DataBind()
-
- 25
-
- 26 PlaceHolder1.Controls.Add(/images/rbl)
-
- 27
-
- 28 End Sub
-
- 29
-
- 30 Protected Sub rbl\_SelectedIndexChanged(/images/ByVal sender As Object, ByVal e As EventArgs)
-
- 31
-
- 32 ' Get the control and cast it to the
-
- 33 ' appropriate type. In our case a RadioButtonList.
-
- 34 Dim c As RadioButtonList = DirectCast(/images/FindControl("rblID"), RadioButtonList)
-
- 35 Label1.Text = c.SelectedItem.Text
-
- 36
-
- 37 End Sub
-
- 38
-
- 39 script>
-
- 40
-
- 41 <html xmlns="http://www.w3.org/1999/xhtml">
-
- 42 <head runat="server">
-
- 43 <title>Untitled Pagetitle>
-
- 44 head>
-
- 45 <body>
-
- 46 <form id="form1" runat="server">
-
- 47 <div>
-
- 48 <asp:PlaceHolder ID="PlaceHolder1" runat="server" /><br />
-
- 49 <asp:Label runat="server" ID="Label1" />
-
- 50 div>
-
- 51 form>
-
- 52 body>
-
- 53 html>
-
-On line 11 the RadioButtonList is instantiated. After that it's given an ID and the AutoPostBack property is set to true (/images/line numbers 13 & 14). 
+On line 11 the RadioButtonList is instantiated. After that it's given an ID and the AutoPostBack property is set to true (line numbers 13 & 14). 
 Then we wire up the event that'll be handled when a certain selection is made, remember we set the AutoPostBack property to true so once another choice than the current is made an automatic postback to the server will occur. Note the different syntax for C# and VB.NET to wire event handlers on line 17.
 
-At this moment we already have a RadioButtonList instance, wired up the SelectedIndexChanged event, added 3 items to it and databound these items (/images/Lines 20 to 24) but at this moment it's still not visible to the enduser since it was not already put on the page. ASP.NET provides a dedicated control for this: the PlaceHolder control. You can place this control somewhere on your webform and later on use it to hang dynamic controls to. Another convenient control for this is the Panel control. Adding our RadioButtonList to the PlaceHolder control is done on line 26.
+At this moment we already have a RadioButtonList instance, wired up the SelectedIndexChanged event, added 3 items to it and databound these items (Lines 20 to 24) but at this moment it's still not visible to the enduser since it was not already put on the page. ASP.NET provides a dedicated control for this: the PlaceHolder control. You can place this control somewhere on your webform and later on use it to hang dynamic controls to. Another convenient control for this is the Panel control. Adding our RadioButtonList to the PlaceHolder control is done on line 26.
 
 We can now render our webform in a browser and upon checking a radiobutton in the list an automatic postback occurs, goes through the code of adding the RadioButtonList again to the page in the Page\_Init/OnInit event again, which is necessary because the page has completely forgotten about the existance of it after the previous rendering. After that the rbl\_SelectedIndexChanged event gets handled. 
 In this event we first need to obtain the correct control based upon its ID property with the FindControl method. This method returns an instance of a Control class, which is the base class of all controls in ASP.NET. Once obtained we need to cast it back to the proper class, which is in this case a RadioButtonList. Once cast the Text property of the SelectedItem is used to fill up the Text property of the Label control.

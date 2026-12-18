@@ -2,9 +2,14 @@
 layout: post
 title: "I am a MEET member"
 date: 2011-11-23T20:11:00-05:00
-tags: ["Award", "MEET", "Microsoft"]
+tags: ["Microsoft", "Award", "MEET"]
 author: "adminKris"
 guid: "0d897360-2fe1-42b3-b95e-5a15e9617b0b"
+redirect_from:
+  - /PermaLink,guid,0d897360-2fe1-42b3-b95e-5a15e9617b0b.aspx/
+  - /CommentView,guid,0d897360-2fe1-42b3-b95e-5a15e9617b0b.aspx/
+  - /IAmAMEETMember.aspx/
+  - /2011/11/23/IAmAMEETMember.aspx/
 published: true
 comments: true
 show_on_front: true
@@ -21,6 +26,6 @@ MEET gets the explicit support of Microsoft Belgium and Luxembourg.
 
 Of course I’m honored by receiving this award.
 
-[![MEET logo long](/images/MEET%20logo%20long_3.jpg "MEET logo long")](/images/hh560770?ocid=ban-n-be-loc--meetmsdnnl#krisvandermast "Kris van der Mast is a Microsoft Extended Experts Team member")
+[![MEET logo long](/images/MEET_logo_long_3.jpg "MEET logo long")](http://msdn.microsoft.com/nl-be/hh560770?ocid=ban-n-be-loc--meetmsdnnl#krisvandermast "Kris van der Mast is a Microsoft Extended Experts Team member")
 
 Grz, Kris.

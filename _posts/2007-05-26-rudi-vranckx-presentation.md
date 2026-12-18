@@ -5,6 +5,11 @@ date: 2007-05-26T02:03:58.711750-07:00
 tags: ["Personal"]
 author: "adminKris"
 guid: "4bae4776-f4fa-4ec8-8211-00b9adeb6ee5"
+redirect_from:
+  - /PermaLink,guid,4bae4776-f4fa-4ec8-8211-00b9adeb6ee5.aspx/
+  - /CommentView,guid,4bae4776-f4fa-4ec8-8211-00b9adeb6ee5.aspx/
+  - /RudiVranckxPresentation.aspx/
+  - /2007/05/26/RudiVranckxPresentation.aspx/
 published: true
 comments: true
 show_on_front: true

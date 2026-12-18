@@ -2,18 +2,23 @@
 layout: post
 title: "Visual Studio 2015 and Gulp"
 date: 2015-01-14T04:41:56.735631-05:00
-tags: ["Bower", "Gulp", "Less", "Visual Studio", "Visual Studio 2015"]
+tags: ["Visual Studio", "Visual Studio 2015", "Gulp", "Bower", "Less"]
 author: "adminKris"
 guid: "206224f2-6aa6-4cc8-8020-1ed702fe1b2f"
+redirect_from:
+  - /PermaLink,guid,206224f2-6aa6-4cc8-8020-1ed702fe1b2f.aspx/
+  - /CommentView,guid,206224f2-6aa6-4cc8-8020-1ed702fe1b2f.aspx/
+  - /VisualStudio2015AndGulp.aspx/
+  - /2015/01/14/VisualStudio2015AndGulp.aspx/
 published: true
 comments: true
 show_on_front: true
 last_modified_at: 2015-01-14T04:41:56.735631-05:00
 ---
 
-I’ve been fiddling around lately with [Gulp](/images/ "Gulp") and [Bower](/images/ "Bower"). 2 tools that go hand in hand to make compelling web applications and… also integrate nicely in the new Visual Studio.
+I’ve been fiddling around lately with [Gulp](http://gulpjs.com/ "Gulp") and [Bower](http://bower.io/ "Bower"). 2 tools that go hand in hand to make compelling web applications and… also integrate nicely in the new Visual Studio.
 
-Gulp is a javascript based task runner and Bower is “package manager for the web”. Why bother you might ask yourself? Well, that’s a good question. In the recent years we’ve been enjoying bunding and minification which can be found in the [ASP.NET](/images/www.asp.net) [System.Web.Optimization](/images/system.web.optimization%28v=vs.110%29.aspx "System.Web.Optimization") namespace. That’s going to be gone in ASP.NET 5 (/images/or vNext as we’ve known it up until recently).
+Gulp is a javascript based task runner and Bower is “package manager for the web”. Why bother you might ask yourself? Well, that’s a good question. In the recent years we’ve been enjoying bunding and minification which can be found in the [ASP.NET](http://www.asp.net) [System.Web.Optimization](http://msdn.microsoft.com/en-us/library/system.web.optimization%28v=vs.110%29.aspx "System.Web.Optimization") namespace. That’s going to be gone in ASP.NET 5 (or vNext as we’ve known it up until recently).
 
 Just follow along on how to get started with the new wave.
 
@@ -50,7 +55,7 @@ Gulp itself is not yet in the template. To get this into it take the following s
 
 1. open package.json
 2. add a new entry under devDependencies: “gulp”: “^3.8.10”. Save the file.
-3. under the NPM node in your Solution Explorer pane you’ll notice that that a new subnode has appeared suffixed with (/images/not installed): 
+3. under the NPM node in your Solution Explorer pane you’ll notice that that a new subnode has appeared suffixed with (not installed): 
  [![04](/images/04_thumb.png "04")](/images/04.png)
 4. Right click the NPM node and select **Restore Packages** from the context menu that appears.
 5. Now the package is installed: 
@@ -60,13 +65,13 @@ Gulp itself is not yet in the template. To get this into it take the following s
 
 ```
 {
- "version": "0.0.0",
- "name": "GulpTestingInVS2015",
- "devDependencies": {
- "grunt": "^0.4.5",
- "grunt-bower-task": "^0.4.0",
- "gulp": "^3.8.10"
- }
+    "version": "0.0.0",
+    "name": "GulpTestingInVS2015",
+    "devDependencies": {
+        "grunt": "^0.4.5",
+        "grunt-bower-task": "^0.4.0",
+        "gulp": "^3.8.10"
+    }
 }
 ```
 
@@ -87,19 +92,19 @@ Create a subfolder Assets under the root of the application. In there place 2 .l
 
 **Styles.less**:
 
-```
+```css
 @import "Colors.less";
 
 body {
- background-color: @backcolor;
+    background-color: @backcolor;
 }
 
 a {
- color: @color;
+    color: @color;
 
- &:hover {
- color: @color + @backcolor;
- }
+    &:hover {
+        color: @color + @backcolor;
+    }
 }
 ```
 
@@ -107,7 +112,7 @@ a {
 
 **gulpfile.js**:
 
-```
+```javascript
 "use strict";
 
 var gulp = require('gulp');
@@ -115,9 +120,9 @@ var less = require('gulp-less');
 var minifyCSS = require('gulp-minify-css');
 
 gulp.task('LessAndMinifyCSS', function () {
- gulp.src('Assets/Styles.less')
- .pipe(/images/less())
- .pipe(/images/gulp.dest('wwwroot/css'));
+    gulp.src('Assets/Styles.less')
+        .pipe(less())
+        .pipe(gulp.dest('wwwroot/css'));
 });
 ```
 
@@ -139,21 +144,21 @@ If it doesn’t show up directly then click the Refresh button, circled in red.
 
 The content of the **Styles.css** file is as expected:
 
-```
+```css
 body {
- background-color: #808080;
+  background-color: #808080;
 }
 a {
- color: #b6ff00;
+  color: #b6ff00;
 }
 a:hover {
- color: #ffff80;
+  color: #ffff80;
 }
 ```
 
 So with not too much effort we were able to transform our less file to a css file. Now lets take it one step further. We’ll easily as well add CSS minification to our process. Change the **gulpfile.js** file as follows:
 
-```
+```javascript
 "use strict";
 
 var gulp = require('gulp');
@@ -161,16 +166,16 @@ var less = require('gulp-less');
 var minifyCSS = require('gulp-minify-css');
 
 gulp.task('LessAndMinifyCSS', function () {
- gulp.src('Assets/Styles.less')
- .pipe(/images/less())
- .pipe(/images/minifyCSS({keepBreaks:false}))
- .pipe(/images/gulp.dest('wwwroot/css'));
+    gulp.src('Assets/Styles.less')
+        .pipe(less())
+        .pipe(minifyCSS({keepBreaks:false}))
+        .pipe(gulp.dest('wwwroot/css'));
 });
 ```
 
 The output of the **Styles.css** file after running the Gulp task again has now become:
 
-```
+```css
 body{background-color:grey}a{color:#b6ff00}a:hover{color:#ffff80}
 ```
 

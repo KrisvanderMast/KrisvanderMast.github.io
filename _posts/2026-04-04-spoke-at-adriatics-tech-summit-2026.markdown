@@ -5,7 +5,7 @@ date: 2026-04-04 12:00:00 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["semantic kernel", "multi-agent", "AI", "public speaking", "presentation", "mvpbuzz"]
+tags: ["Presentation", "mvpbuzz", "public speaking", "AI", "multi-agent", "semantic kernel"]
 author: Kris van der Mast
 ---
 

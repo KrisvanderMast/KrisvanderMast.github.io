@@ -5,13 +5,18 @@ date: 2008-01-08T04:31:16.297875-08:00
 tags: ["Techdays"]
 author: "adminKris"
 guid: "e2994b22-e0b7-4944-9e92-701089773287"
+redirect_from:
+  - /PermaLink,guid,e2994b22-e0b7-4944-9e92-701089773287.aspx/
+  - /CommentView,guid,e2994b22-e0b7-4944-9e92-701089773287.aspx/
+  - /AreYouAHero.aspx/
+  - /2008/01/08/AreYouAHero.aspx/
 published: true
 comments: true
 show_on_front: true
 last_modified_at: 2008-01-08T04:31:16.297875-08:00
 ---
 
-Because [Heroes happen {here}](/images/default.aspx). 
+Because [Heroes happen {here}](http://www.microsoft.com/belux/heroeshappenhere/default.aspx). 
  
 
 *March 11 sees the official launch of brand new versions of Windows Server

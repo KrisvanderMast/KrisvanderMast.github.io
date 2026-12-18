@@ -12,5 +12,8 @@ main:
   - title: "Archive"
     url: /archive/posts-by-year.html
 
+  - title: "Tags"
+    url: /tags/
+
   - title: "Disclaimer"
     url: /disclaimer.html

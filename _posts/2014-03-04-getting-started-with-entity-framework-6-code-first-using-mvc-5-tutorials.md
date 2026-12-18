@@ -2,9 +2,14 @@
 layout: post
 title: "Getting Started with Entity Framework 6 Code First using MVC 5 tutorials"
 date: 2014-03-04T07:08:00.909373-05:00
-tags: ["ASP.NET MVC", "Entity Framework", "Microsoft", "MVC", "Tutorial"]
+tags: ["Microsoft", "Tutorial", "ASP.NET MVC", "MVC", "Entity Framework"]
 author: "adminKris"
 guid: "b780be02-1c1d-4bdf-8ced-29ba1c6d2b18"
+redirect_from:
+  - /PermaLink,guid,b780be02-1c1d-4bdf-8ced-29ba1c6d2b18.aspx/
+  - /CommentView,guid,b780be02-1c1d-4bdf-8ced-29ba1c6d2b18.aspx/
+  - /GettingStartedWithEntityFramework6CodeFirstUsingMVC5Tutorials.aspx/
+  - /2014/03/04/GettingStartedWithEntityFramework6CodeFirstUsingMVC5Tutorials.aspx/
 published: true
 comments: true
 show_on_front: true
@@ -23,22 +28,22 @@ For Entity Framework the following new things in version 6 are handled:
 
 9 tutorials were refurbished:
 
-* [Creating an Entity Framework data model](/images/creating-an-entity-framework-data-model-for-an-asp-net-mvc-application)
-* [Implementing basic CRUD functionality](/images/implementing-basic-crud-functionality-with-the-entity-framework-in-asp-net-mvc-application)
-* [Sorting, filtering, and paging](/images/sorting-filtering-and-paging-with-the-entity-framework-in-an-asp-net-mvc-application)
-* [Connection resiliency and command interception](/images/connection-resiliency-and-command-interception-with-the-entity-framework-in-an-asp-net-mvc-application)
-* [Code First Migrations and deployment](/images/migrations-and-deployment-with-the-entity-framework-in-an-asp-net-mvc-application)
-* [Creating a more complex data model](/images/creating-a-more-complex-data-model-for-an-asp-net-mvc-application)
-* [Reading related data](/images/reading-related-data-with-the-entity-framework-in-an-asp-net-mvc-application)
-* [Updating related data](/images/updating-related-data-with-the-entity-framework-in-an-asp-net-mvc-application)
-* [Async and stored procedures](/images/async-and-stored-procedures-with-the-entity-framework-in-an-asp-net-mvc-application)
+* [Creating an Entity Framework data model](http://www.asp.net/mvc/tutorials/getting-started-with-ef-using-mvc/creating-an-entity-framework-data-model-for-an-asp-net-mvc-application)
+* [Implementing basic CRUD functionality](http://www.asp.net/mvc/tutorials/getting-started-with-ef-using-mvc/implementing-basic-crud-functionality-with-the-entity-framework-in-asp-net-mvc-application)
+* [Sorting, filtering, and paging](http://www.asp.net/mvc/tutorials/getting-started-with-ef-using-mvc/sorting-filtering-and-paging-with-the-entity-framework-in-an-asp-net-mvc-application)
+* [Connection resiliency and command interception](http://www.asp.net/mvc/tutorials/getting-started-with-ef-using-mvc/connection-resiliency-and-command-interception-with-the-entity-framework-in-an-asp-net-mvc-application)
+* [Code First Migrations and deployment](http://www.asp.net/mvc/tutorials/getting-started-with-ef-using-mvc/migrations-and-deployment-with-the-entity-framework-in-an-asp-net-mvc-application)
+* [Creating a more complex data model](http://www.asp.net/mvc/tutorials/getting-started-with-ef-using-mvc/creating-a-more-complex-data-model-for-an-asp-net-mvc-application)
+* [Reading related data](http://www.asp.net/mvc/tutorials/getting-started-with-ef-using-mvc/reading-related-data-with-the-entity-framework-in-an-asp-net-mvc-application)
+* [Updating related data](http://www.asp.net/mvc/tutorials/getting-started-with-ef-using-mvc/updating-related-data-with-the-entity-framework-in-an-asp-net-mvc-application)
+* [Async and stored procedures](http://www.asp.net/mvc/tutorials/getting-started-with-ef-using-mvc/async-and-stored-procedures-with-the-entity-framework-in-an-asp-net-mvc-application)
 
 And 3 new tutorials were created:
 
-* [Handling concurrency](/images/handling-concurrency-with-the-entity-framework-in-an-asp-net-mvc-application)
-* [Implementing inheritance](/images/implementing-inheritance-with-the-entity-framework-in-an-asp-net-mvc-application)
-* [Advanced scenarios](/images/advanced-entity-framework-scenarios-for-an-mvc-web-application)
+* [Handling concurrency](http://www.asp.net/mvc/tutorials/getting-started-with-ef-using-mvc/handling-concurrency-with-the-entity-framework-in-an-asp-net-mvc-application)
+* [Implementing inheritance](http://www.asp.net/mvc/tutorials/getting-started-with-ef-using-mvc/implementing-inheritance-with-the-entity-framework-in-an-asp-net-mvc-application)
+* [Advanced scenarios](http://www.asp.net/mvc/tutorials/getting-started-with-ef-using-mvc/advanced-entity-framework-scenarios-for-an-mvc-web-application)
 
-For people who’re still on older versions don’t despair, they’re still available under [http://www.asp.net/mvc/tutorials/getting-started-with-ef-5-using-mvc-4](/images/getting-started-with-ef-5-using-mvc-4 "Getting started with Entity Framework 5 and ASP.NET MVC 4")
+For people who’re still on older versions don’t despair, they’re still available under [http://www.asp.net/mvc/tutorials/getting-started-with-ef-5-using-mvc-4](http://www.asp.net/mvc/tutorials/getting-started-with-ef-5-using-mvc-4 "Getting started with Entity Framework 5 and ASP.NET MVC 4")
 
 Grz, Kris.

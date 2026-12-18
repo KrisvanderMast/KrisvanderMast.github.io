@@ -2,9 +2,14 @@
 layout: post
 title: "Visual Studio 2008 SP1 is out"
 date: 2008-08-11T13:27:43.504043-07:00
-tags: ["MSDN", "Service pack", "Visual Studio"]
+tags: ["Visual Studio", "MSDN", "Service pack"]
 author: "adminKris"
 guid: "7a3abedd-d480-4068-928d-16f1de494a60"
+redirect_from:
+  - /PermaLink,guid,7a3abedd-d480-4068-928d-16f1de494a60.aspx/
+  - /CommentView,guid,7a3abedd-d480-4068-928d-16f1de494a60.aspx/
+  - /VisualStudio2008SP1IsOut.aspx/
+  - /2008/08/11/VisualStudio2008SP1IsOut.aspx/
 published: true
 comments: true
 show_on_front: true
@@ -20,8 +25,8 @@ Well, just after last week SQL Server 2008 was released, SP1 for Visual Studio 2
 * ASP.NET Dynamic Data
 * ...
 
-I noticed the links on the MSDN subscription pages and you can also [download the goods here](/images/cc533448.aspx). 
+I noticed the links on the MSDN subscription pages and you can also [download the goods here](http://msdn.microsoft.com/en-us/vstudio/cc533448.aspx). 
  
-[Here](/images/cc533447.aspx) you can read more about what's inside. 
+[Here](http://msdn.microsoft.com/en-us/vstudio/products/cc533447.aspx) you can read more about what's inside. 
  
 Grz, Kris.

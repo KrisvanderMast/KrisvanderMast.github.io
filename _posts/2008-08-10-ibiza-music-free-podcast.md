@@ -5,6 +5,11 @@ date: 2008-08-10T11:10:15.868125-07:00
 tags: ["Music", "Podcast"]
 author: "adminKris"
 guid: "0cc4120f-3380-4aaa-adc1-ff7f9dbb3255"
+redirect_from:
+  - /PermaLink,guid,0cc4120f-3380-4aaa-adc1-ff7f9dbb3255.aspx/
+  - /CommentView,guid,0cc4120f-3380-4aaa-adc1-ff7f9dbb3255.aspx/
+  - /IbizaMusicFreePodcast.aspx/
+  - /2008/08/10/IbizaMusicFreePodcast.aspx/
 published: true
 comments: true
 show_on_front: true

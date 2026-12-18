@@ -5,6 +5,11 @@ date: 2007-04-30T22:37:11.618000-07:00
 tags: ["Personal"]
 author: "adminKris"
 guid: "7eac1972-6de3-4b09-be61-f7b48e270e7d"
+redirect_from:
+  - /PermaLink,guid,7eac1972-6de3-4b09-be61-f7b48e270e7d.aspx/
+  - /CommentView,guid,7eac1972-6de3-4b09-be61-f7b48e270e7d.aspx/
+  - /ImGoingToWorkAtAnotherCompanyQFrame.aspx/
+  - /2007/04/30/ImGoingToWorkAtAnotherCompanyQFrame.aspx/
 published: true
 comments: true
 show_on_front: true
@@ -18,6 +23,6 @@ We're still a Microsoft Gold Certified Partner and the quality we deliver hasn't
 
 Check out the site and the new logo:
 
-[![](/images/QFrameLogo11.png)](/images/www.qframe.be)
+[![](/images/QFrameLogo11.png)](http://www.qframe.be/)
 
 Grz, Kris.

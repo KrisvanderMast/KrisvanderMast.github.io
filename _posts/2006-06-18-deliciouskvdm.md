@@ -2,16 +2,21 @@
 layout: post
 title: "del.icio.us/KvdM"
 date: 2006-06-18T02:43:06.958250-07:00
-tags: ["Links", "Personal", "Blogosphere", "Web 2.0"]
+tags: ["Personal", "Links", "Web 2.0", "Blogosphere"]
 author: "adminKris"
 guid: "7191a9cf-9450-4256-b4bb-fccc1749f842"
+redirect_from:
+  - /PermaLink,guid,7191a9cf-9450-4256-b4bb-fccc1749f842.aspx/
+  - /CommentView,guid,7191a9cf-9450-4256-b4bb-fccc1749f842.aspx/
+  - /deliciousKvdM.aspx/
+  - /2006/06/18/deliciousKvdM.aspx/
 published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-06-18T02:43:06.958250-07:00
 ---
 
-I'm probably very late with this but finally decided to join [**del.icio.us**](/images/KvdM) so finally people can also see what I like to read or am interested in.
+I'm probably very late with this but finally decided to join [**del.icio.us**](http://del.icio.us/KvdM) so finally people can also see what I like to read or am interested in.
 
 For people who don't know this service:
 

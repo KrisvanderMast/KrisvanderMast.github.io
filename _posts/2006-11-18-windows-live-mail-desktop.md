@@ -5,6 +5,11 @@ date: 2006-11-18T03:33:59.008042-08:00
 tags: ["Tools", "Windows"]
 author: "adminKris"
 guid: "5cdaadc9-dd16-4dda-a9a4-6303837e9aee"
+redirect_from:
+  - /PermaLink,guid,5cdaadc9-dd16-4dda-a9a4-6303837e9aee.aspx/
+  - /CommentView,guid,5cdaadc9-dd16-4dda-a9a4-6303837e9aee.aspx/
+  - /WindowsLiveMailDesktop.aspx/
+  - /2006/11/18/WindowsLiveMailDesktop.aspx/
 published: true
 comments: true
 show_on_front: true
@@ -18,3 +23,26 @@ At first glance I can quickly connect to my live mail/hotmail account and see th
 One thing I noticed is that i doesn't nicely integrate with my gmail account. Apparently it can't connect to the pop server of gmail. I hope to see this one fixed in the update of this version.
 
 Grz, Kris.
+
+<!-- dasblog-comments:start -->
+
+---
+
+## Comments from the old blog (1)
+
+{% raw %}
+<p class="notice--info">These comments were posted on the original dasBlog version of this blog and are kept here for reference.</p>
+
+<blockquote>
+<p><strong>Eduardo Scoz</strong> &middot; <time>November 18, 2006</time></p>
+<p>Hey Kris!<br>
+<br>
+Can you send one of those invites to me?<br>
+<br>
+Keep blogging!<br>
+<br>
+Eduardo</p>
+</blockquote>
+
+{% endraw %}
+<!-- dasblog-comments:end -->

@@ -5,7 +5,7 @@ date: 2022-01-01 07:48:00 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["personal"]
+tags: ["Personal"]
 author: Kris van der Mast
 ---
 Another year has gone and what a year it has been. Covid-19 still ruled the major headlines, people got vaccinated (or not) and all around the globe people tried to find their way.  

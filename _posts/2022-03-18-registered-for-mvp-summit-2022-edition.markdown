@@ -5,7 +5,7 @@ date: 2022-03-18 11:24:43 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["MVP","mvpbuzz","community"]
+tags: ["MVP", "Community", "mvpbuzz"]
 author: Kris van der Mast
 ---
 That time of year again... the MVP summit. Due to Covid-19 unfortunately again virtual but still great to look forward to. Seeing new technology being presented by the teams that actually make the goods, to give feedback, to _hang out_ with buddies from all over the world.

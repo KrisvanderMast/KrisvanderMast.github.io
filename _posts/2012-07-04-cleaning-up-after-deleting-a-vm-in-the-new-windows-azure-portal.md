@@ -2,9 +2,14 @@
 layout: post
 title: "Cleaning up after deleting a VM in the new Windows Azure portal"
 date: 2012-07-04T14:28:37.735797-04:00
-tags: ["Errormessages", "Storage", "WindowsAzure"]
+tags: ["Azure", "Windows Azure", "Errormessages", "Storage"]
 author: "adminKris"
 guid: "373fddd4-fa1c-4943-b2aa-bf9dcb215d47"
+redirect_from:
+  - /PermaLink,guid,373fddd4-fa1c-4943-b2aa-bf9dcb215d47.aspx/
+  - /CommentView,guid,373fddd4-fa1c-4943-b2aa-bf9dcb215d47.aspx/
+  - /CleaningUpAfterDeletingAVMInTheNewWindowsAzurePortal.aspx/
+  - /2012/07/04/CleaningUpAfterDeletingAVMInTheNewWindowsAzurePortal.aspx/
 published: true
 comments: true
 show_on_front: true
@@ -23,7 +28,7 @@ However when I tried to do so I got the following:
 
 Clicking the i for more information it gave me the following error message:
 
-**Storage account portalvhds0xgvcb5chg1gf has 1 container(/images/s) which have an active image and/or disk artifacts. Ensure those artifacts are removed from the image repository before deleting this storage account.**
+**Storage account portalvhds0xgvcb5chg1gf has 1 container(s) which have an active image and/or disk artifacts. Ensure those artifacts are removed from the image repository before deleting this storage account.**
 
 Descriptive, but not really showing what I needed. It turned out to be that there’s also still a disk attached to the VM, but there was no indication in the portal that there was still something lying around. Simply navigating to **Virtual Machines** > **Disks** showed the associated disk:
 

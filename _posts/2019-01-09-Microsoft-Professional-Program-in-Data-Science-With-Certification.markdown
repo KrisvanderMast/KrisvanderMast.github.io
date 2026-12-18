@@ -5,7 +5,7 @@ date: 2019-01-09 20:12:00 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["Data Science", "Course", "Certification"]
+tags: ["Course", "Certification", "Data Science"]
 author: Kris van der Mast
 ---
 Besides my usual day to day work including Azure, C#, ASP.NET Core, (chat)bots, Cognitive Services, ... I'm currently becoming more and more interested in Data Science and AI.  

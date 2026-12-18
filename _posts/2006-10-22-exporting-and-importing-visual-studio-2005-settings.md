@@ -5,6 +5,11 @@ date: 2006-10-22T07:05:16.732000-07:00
 tags: ["VS.NET"]
 author: "adminKris"
 guid: "b9b9c9a5-99a8-4be2-a61b-e373fa30cab6"
+redirect_from:
+  - /PermaLink,guid,b9b9c9a5-99a8-4be2-a61b-e373fa30cab6.aspx/
+  - /CommentView,guid,b9b9c9a5-99a8-4be2-a61b-e373fa30cab6.aspx/
+  - /ExportingAndImportingVisualStudio2005Settings.aspx/
+  - /2006/10/22/ExportingAndImportingVisualStudio2005Settings.aspx/
 published: true
 comments: true
 show_on_front: true
@@ -15,7 +20,7 @@ I develop on several different pc's like the one that's provided by the customer
 
 **Exporting**:
 
-Go to Tools | Import and Export Settings... and the following screen will appear (/images/Figure 1):
+Go to Tools | Import and Export Settings... and the following screen will appear (Figure 1):
 
 [![](/images/ImportExportSettingsWizard_thumb6.png)](/images/ImportExportSettingsWizard10.png) 
 **Figure 1**: Import and Export Settings Wizard
@@ -51,4 +56,3 @@ After that you choose Finish and let Visual Studio 2005 import the settings.
 
 Grz, Kris.
 
-[![kick it on DotNetKicks.com](/images/ExportingAndImportingVisualStudio2005Settings.aspx)](/images/ExportingAndImportingVisualStudio2005Settings.aspx)

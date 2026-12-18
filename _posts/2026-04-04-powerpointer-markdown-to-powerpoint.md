@@ -2,7 +2,7 @@
 layout: post
 title: "Powerpointer: Write Presentations in Markdown, Export to PowerPoint"
 date: 2026-04-04
-tags: [markdown, powerpoint, python, automation, mermaid]
+tags: ["python", "markdown", "mermaid", "automation", "powerpoint"]
 mermaid: true
 comments: true
 published: true

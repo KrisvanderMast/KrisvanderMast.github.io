@@ -5,13 +5,18 @@ date: 2009-08-07T14:55:54.171875-07:00
 tags: ["Training kit", "Windows7"]
 author: "adminKris"
 guid: "f6f10c58-76f9-46f7-bb0e-09d40949446d"
+redirect_from:
+  - /PermaLink,guid,f6f10c58-76f9-46f7-bb0e-09d40949446d.aspx/
+  - /CommentView,guid,f6f10c58-76f9-46f7-bb0e-09d40949446d.aspx/
+  - /Windows7TrainingKitForDevelopersOut.aspx/
+  - /2009/08/07/Windows7TrainingKitForDevelopersOut.aspx/
 published: true
 comments: true
 show_on_front: true
 last_modified_at: 2009-08-07T14:55:54.171875-07:00
 ---
 
-You can [grab the good stuff here](/images/details.aspx?FamilyID=1c333f06-fadb-4d93-9c80-402621c600e7&displaylang=en "Windows 7 Training kit for developers").
+You can [grab the good stuff here](https://web.archive.org/web/20100813112125/http://www.microsoft.com:80/downloads/details.aspx?familyid=1C333F06-FADB-4D93-9C80-402621C600E7&displaylang=en "Windows 7 Training kit for developers") *(archived)*.
 
 Included is:
 

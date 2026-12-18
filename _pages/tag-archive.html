@@ -8,9 +8,24 @@ author_profile: true
 {% include base_path %}
 {% include group-by-array collection=site.posts field="tags" %}
 
+{% comment %} Tag cloud: built by Jekyll on every build from site.tags. Font size grows with the number of posts; tags with fewer posts than min_count are left out of the cloud (they are still listed below). {% endcomment %}
+{% assign min_count = 3 %}
+<div id="tag-cloud" class="tag-cloud" style="line-height: 2; margin-bottom: 2em;">
+{% assign cloud_tags = site.tags | sort %}
+{% for tag in cloud_tags %}
+  {% assign tag_name = tag[0] %}
+  {% assign tag_count = tag[1].size %}
+  {% if tag_count >= min_count %}
+    {% assign tag_size = tag_count | times: 3 | plus: 85 | at_most: 240 %}
+    <a href="#{{ tag_name | slugify }}" style="font-size: {{ tag_size }}%; margin-right: 0.4em; white-space: nowrap;" title="{{ tag_count }} posts">{{ tag_name }}</a>
+  {% endif %}
+{% endfor %}
+</div>
+<hr>
+
 {% for tag in group_names %}
   {% assign posts = group_items[forloop.index0] %}
-  <h2 id="{{ tag | slugify }}" class="archive__subtitle">{{ tag }}</h2>
+  <h2 id="{{ tag | slugify }}" class="archive__subtitle">{{ tag }} <a href="#tag-cloud" style="font-size: 0.6em; font-weight: normal; margin-left: 0.8em;" title="Back to the tag cloud">&uarr; back to top</a></h2>
   {% for post in posts %}
     {% include archive-single.html %}
   {% endfor %}

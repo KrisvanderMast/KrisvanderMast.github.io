@@ -5,7 +5,7 @@ date: 2019-02-18 07:49:00 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["DevOps", "Bug severity"]
+tags: ["Bug severity", "DevOps"]
 author: Kris van der Mast
 ---
 Recently I was in a discussion about (Azure) DevOps, bugs and their severity. Besides being an interesting discussion we came up with the following list:  

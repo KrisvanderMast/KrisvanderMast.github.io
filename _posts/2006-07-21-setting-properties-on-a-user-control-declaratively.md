@@ -2,9 +2,14 @@
 layout: post
 title: "Setting properties on a User Control declaratively"
 date: 2006-07-21T11:39:14.865000-07:00
-tags: ["ASP.NET", "ASP.NET|User Controls", "Tutorial"]
+tags: ["ASP.NET", "Tutorial", "User Controls"]
 author: "adminKris"
 guid: "783e984c-f19b-45f1-975a-6230dfce1458"
+redirect_from:
+  - /PermaLink,guid,783e984c-f19b-45f1-975a-6230dfce1458.aspx/
+  - /CommentView,guid,783e984c-f19b-45f1-975a-6230dfce1458.aspx/
+  - /SettingPropertiesOnAUserControlDeclaratively.aspx/
+  - /2006/07/21/SettingPropertiesOnAUserControlDeclaratively.aspx/
 published: true
 comments: true
 show_on_front: true
@@ -20,81 +25,51 @@ A small example is in place here:
 
 First I have my user control:
 
-1 <%@ Control Language="C#" ClassName="PropertySetDeclaratively" %>
+```html
+<%@ Control Language="C#" ClassName="PropertySetDeclaratively" %>
 
- 2
+<script runat="server">
 
- 3 <script runat="server">
+   public string ShowValue
+   {
+       set { Label1.Text = value; }
+   }
 
- 4
+</script>
 
- 5 public string ShowValue
-
- 6 {
-
- 7 set { Label1.Text = value; }
-
- 8 }
-
- 9
-
- 10 script>
-
- 11
-
- 12 <asp:Label ID="Label1" runat="server" Text="Label">asp:Label>
+<asp:Label ID="Label1" runat="server" Text="Label"></asp:Label>
+```
 
 As you can see, I created a public property ShowValue in which the Text of the Label control, Label1, will be set to the value that's passed to it.
 
 And the webform which hosts the user control:
 
-1 <%@ Page Language="C#" %>
+```html
+<%@ Page Language="C#" %>
 
- 2
+<%@ Register Src="PropertySetDeclaratively.ascx" TagName="PropertySetDeclaratively"
+   TagPrefix="uc1" %>
 
- 3 <%@ Register Src="PropertySetDeclaratively.ascx" TagName="PropertySetDeclaratively"
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+   "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 
- 4 TagPrefix="uc1" %>
+<script runat="server">
 
- 5
+</script>
 
- 6 DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
-
- 7 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-
- 8
-
- 9 <script runat="server">
-
- 10
-
- 11 script>
-
- 12
-
- 13 <html xmlns="http://www.w3.org/1999/xhtml" >
-
- 14 <head runat="server">
-
- 15 <title>Untitled Pagetitle>
-
- 16 head>
-
- 17 <body>
-
- 18 <form id="form1" runat="server">
-
- 19 <div>
-
- 20 <uc1:PropertySetDeclaratively ID="PropertySetDeclaratively1" runat="server" ShowValue="13" />
-
- 21 div>
-
- 22 form>
-
- 23 body>
-
- 24 html>
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head runat="server">
+   <title>Untitled Page</title>
+</head>
+<body>
+   <form id="form1" runat="server">
+   <div>
+       <uc1:PropertySetDeclaratively ID="PropertySetDeclaratively1" runat="server" ShowValue="13" />
+   </div>
+   </form>
+</body>
+</html>
+```
 
 In the syntax on line 20 you see that the ShowValue, the public property on the user control, is set to 13. Once rendered the Label will be filled up with the passed content. Also be aware that the declaratively set property is filled up even before the OnInit event of the user control gets handled.
 

@@ -5,6 +5,11 @@ date: 2010-04-01T17:13:00-04:00
 tags: ["MVP"]
 author: "adminKris"
 guid: "e25d4e6d-619b-4a69-b453-8e20dacbaed4"
+redirect_from:
+  - /PermaLink,guid,e25d4e6d-619b-4a69-b453-8e20dacbaed4.aspx/
+  - /CommentView,guid,e25d4e6d-619b-4a69-b453-8e20dacbaed4.aspx/
+  - /IGotRenewedAsAnMVPFor2010.aspx/
+  - /2010/04/01/IGotRenewedAsAnMVPFor2010.aspx/
 published: true
 comments: true
 show_on_front: true

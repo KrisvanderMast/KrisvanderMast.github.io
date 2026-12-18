@@ -5,7 +5,7 @@ date: 2017-11-06 06:43:03 +0100
 comments: true
 published: true
 categories: ["post"]
-tags: ["Presentation", "Visual Studio Code", "Microsoft Tech Days", "Recording"]
+tags: ["Presentation", "Recording", "Visual Studio Code", "Microsoft Tech Days"]
 author: Kris van der Mast
 ---
 

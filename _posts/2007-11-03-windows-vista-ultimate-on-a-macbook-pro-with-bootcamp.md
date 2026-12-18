@@ -2,9 +2,14 @@
 layout: post
 title: "Windows Vista Ultimate on a MacBook Pro with bootcamp"
 date: 2007-11-03T04:24:41.329472-07:00
-tags: ["Leopard", "Mac OSX", "Vista", "Windows", "MacBook Pro"]
+tags: ["Vista", "Windows", "Mac OSX", "Leopard", "MacBook Pro"]
 author: "adminKris"
 guid: "7b59fba4-b891-435b-be82-3ffd166a4c60"
+redirect_from:
+  - /PermaLink,guid,7b59fba4-b891-435b-be82-3ffd166a4c60.aspx/
+  - /CommentView,guid,7b59fba4-b891-435b-be82-3ffd166a4c60.aspx/
+  - /WindowsVistaUltimateOnAMacBookProWithBootcamp.aspx/
+  - /2007/11/03/WindowsVistaUltimateOnAMacBookProWithBootcamp.aspx/
 published: true
 comments: true
 show_on_front: true

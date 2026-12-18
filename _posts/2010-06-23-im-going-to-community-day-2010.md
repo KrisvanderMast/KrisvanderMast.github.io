@@ -5,6 +5,11 @@ date: 2010-06-23T15:49:11.421972-04:00
 tags: ["Community Day"]
 author: "adminKris"
 guid: "135f7102-66c4-40a5-be33-846981b7cfda"
+redirect_from:
+  - /PermaLink,guid,135f7102-66c4-40a5-be33-846981b7cfda.aspx/
+  - /CommentView,guid,135f7102-66c4-40a5-be33-846981b7cfda.aspx/
+  - /ImGoingToCommunityDay2010.aspx/
+  - /2010/06/23/ImGoingToCommunityDay2010.aspx/
 published: true
 comments: true
 show_on_front: true
@@ -21,6 +26,6 @@ Tomorrow’s Community day in Belgium. Meaning: a day full of great content prov
 * Building an enterprise application with Silverlight and NHibernate
 * Developing Windows Phone applications with Silverlight
 
-[![blogblinglarge](/images/blogblinglarge_3.png "blogblinglarge")](/images/Default.aspx "Community Day 2010")
+[![blogblinglarge](/images/blogblinglarge_3.png "blogblinglarge")](http://www.communityday.be/cd/tabid/36/Default.aspx "Community Day 2010")
 
 Grz, Kris.

@@ -5,6 +5,11 @@ date: 2015-05-03T04:12:16.625595-04:00
 tags: ["Azure"]
 author: "adminKris"
 guid: "a1c3b01e-d7f7-438b-9829-d869d2b700b2"
+redirect_from:
+  - /PermaLink,guid,a1c3b01e-d7f7-438b-9829-d869d2b700b2.aspx/
+  - /CommentView,guid,a1c3b01e-d7f7-438b-9829-d869d2b700b2.aspx/
+  - /MyFirstPullRequestGotAcceptedForTheMicrosoftAzureDocumentation.aspx/
+  - /2015/05/03/MyFirstPullRequestGotAcceptedForTheMicrosoftAzureDocumentation.aspx/
 published: true
 comments: true
 show_on_front: true
