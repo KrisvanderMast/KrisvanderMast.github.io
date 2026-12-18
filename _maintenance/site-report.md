@@ -321,7 +321,8 @@ The old posts used inline-styled HTML (`<pre>`, Visual Studio *Copy as HTML* `di
 ### 6.2 Analytics
 
 * Done: the Google Universal Analytics tag (`UA-11685861-1`, `ga.js`) was removed in `_config.yml` (`analytics.provider: false`). Universal Analytics stopped processing data in July 2023.
-* GDPR-friendly options (no cookies, no consent banner needed):
+* Done: GoatCounter (site code `krisvandermast`) is added in `_includes/scripts.html`, only for production builds, so local testing is not counted. The dashboard is at https://krisvandermast.goatcounter.com. Consider mentioning it on the Disclaimer page.
+* Options that were considered (GDPR-friendly, no cookies, no consent banner needed):
 
 | Option | Hosting | Cost | Notes |
 |---|---|---|---|
