@@ -64,10 +64,7 @@ social:
 # Analytics
 analytics:
   provider               : false # Google Universal Analytics (UA-11685861-1) removed: UA stopped processing data in July 2023. See _maintenance/site-report.md for replacement options.
-
-# Google AdSense
-google_ad_client         :
-google_ad_slot           :
+  # Visitor counting is done by GoatCounter (cookie-free), see _includes/scripts.html
 
 
 # Site Author

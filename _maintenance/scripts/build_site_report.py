@@ -166,7 +166,7 @@ def main():
     a("### 6.1 Ads (DeveloperMedia)")
     a("")
     a("* Done: removed. `cdn1.developermedia.com` / `cdn2.developermedia.com` no longer exist (NXDOMAIN on Google DNS), `developermedia.com` redirects to a `/lander` parking page, and the ad `data-publisher` host `lqm.krisvandermast.site` does not exist either.")
-    a("* `ads.txt` still lists an AdSense publisher id - keep it only if you intend to use AdSense again.")
+    a("* Done: AdSense is gone as well (both `ads.txt` files and the empty `google_ad_*` settings were deleted).")
     a("")
     a("### 6.2 Analytics")
     a("")

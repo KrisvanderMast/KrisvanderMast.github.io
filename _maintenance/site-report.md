@@ -345,7 +345,7 @@ The old posts used inline-styled HTML (`<pre>`, Visual Studio *Copy as HTML* `di
 ### 6.1 Ads (DeveloperMedia)
 
 * Done: removed. `cdn1.developermedia.com` / `cdn2.developermedia.com` no longer exist (NXDOMAIN on Google DNS), `developermedia.com` redirects to a `/lander` parking page, and the ad `data-publisher` host `lqm.krisvandermast.site` does not exist either.
-* `ads.txt` still lists an AdSense publisher id - keep it only if you intend to use AdSense again.
+* Done: AdSense is gone as well (both `ads.txt` files and the empty `google_ad_*` settings were deleted).
 
 ### 6.2 Analytics
 

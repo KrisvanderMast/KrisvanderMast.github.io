@@ -55,20 +55,29 @@ The site already contains the giscus code (`_includes/comments-providers/giscus.
 ## 3. Push the branch / pull request (needs the right GitHub account)
 
 The CLI on this machine is logged in as **KrisAtSD**, which has **no write access** to `KrisvanderMast/KrisvanderMast.github.io`.
-Commits are authored as `Kris van der Mast <kris.vandermast@gmail.com>` (repo-local git config), but pushing needs credentials of the **KrisvanderMast** account:
+Commits are authored as `Kris van der Mast <kris.vandermast@gmail.com>` (repo-local git config), but pushing needs credentials of the **KrisvanderMast** account.
+
+`gh` is a private copy that ships with the Copilot app and is **not on your PATH**, so call it by its full path. Run in the terminal in the worktree:
 ```powershell
-gh auth login            # choose GitHub.com > HTTPS > login with a browser, sign in as KrisvanderMast
-gh auth status           # check that KrisvanderMast is the active account
+$gh = 'C:\Users\SD883979\AppData\Local\copilot-desktop-gh-2.103.3\gh.exe'
+Remove-Item Env:GH_TOKEN -ErrorAction SilentlyContinue      # a GH_TOKEN would override the login below
+& $gh auth login -h github.com -p https -w                  # browser/device code: sign in as KrisvanderMast
+& $gh auth status                                            # KrisvanderMast must be the active account
+
+# let git use that login for THIS repository only (does not touch your SD Worx setup)
+git config --local credential.helper ""
+git config --local --add credential.helper ("!'" + $gh.Replace('\','/') + "' auth git-credential")
+
 git push -u origin us_restore-jekyll-site
 ```
-(If `GH_TOKEN` is set in your environment, `gh` keeps using that token; clear it for this shell with `Remove-Item Env:GH_TOKEN`.)
-Then open a pull request from `us_restore-jekyll-site` to `master`. After merging, GitHub Pages rebuilds the live site (a few minutes).
-Check <https://krisvandermast.goatcounter.com> for the first visits.
+Then open a pull request from `us_restore-jekyll-site` to `master` (<https://github.com/KrisvanderMast/KrisvanderMast.github.io/pulls>), or tell me and I do it.
+After merging, GitHub Pages rebuilds the live site (a few minutes). Check <https://krisvandermast.goatcounter.com> for the first visits.
+To undo the repo-local credential setting later: `git config --local --unset-all credential.helper`.
 
 ## 4. Decide / check
 
-- [ ] **Visual Studio 2017 launch poster** (post *Visual Studio 2017 launch poster*, 2017-03-29): the link `$VisualStudio2017_ProductLaunchPoster.pdf` pointed to a PDF attached to the old blog entry that is not in the export. Find the PDF again (or remove the sentence).
-- [ ] **`ads.txt`** (AdSense publisher `pub-8472437385854639`): delete the file if you are not going to use AdSense again.
+- [ ] **Visual Studio 2017 launch poster**: done (PDF restored in `images/`).
+- [x] **AdSense / `ads.txt`**: removed (both `ads.txt` copies and the empty `google_ad_*` settings).
 - [ ] **Unreferenced images** (63 unique files, ~7 MB; list in `unused-images.tsv`): delete what you do not want to keep.
 - [ ] **Disclaimer page**: reword the *Blog comments* section (no more registration) and mention GoatCounter.
 - [ ] Skim the **dead external links** (section 3 in `site-report.md`) for ones you want to fix by hand.
