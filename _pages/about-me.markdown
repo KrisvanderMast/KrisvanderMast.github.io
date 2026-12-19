@@ -4,9 +4,11 @@ title: "About me"
 comments: false
 author: Kris van der Mast
 sitemap: false
-permalink: /about-me.html
+permalink: /about-me/
 redirect_from:
+ - /about-me.html
  - /contact-me.html
+ - /contact-me/
 ---
 
 ## Quick overview
@@ -37,7 +39,7 @@ As a freelance Microsoft technologies expert Kris helps his clients to reach the
 
 In the Belgian community Kris is active as a board member of the [Belgian Azure User Group AZUG](https://www.azug.be/) and is chairman of the Belgian User Group Initiative (BUG). Since he started with .NET back in 2002 he’s also been active on the ASP.NET forums where is also a moderator. For his professional profile you can check out his LinkedIn. His personal site can be found at www.krisvandermast.com. Kris is a public (inter)national speaker and is a lead co-organizer of the [CloudBrew conference](https://www.cloudbrew.be).
 
-* Previous and upcoming talks and presentations can be found at [full list of talks](/talks-presentations.html).
+* Previous and upcoming talks and presentations can be found at [full list of talks](/talks-presentations/).
 
 ## More information
 
@@ -46,4 +48,4 @@ In 2022 I graduated at the University of Leuven (KUL) with a post graduate Big d
 
 ## Disclaimer
 
-Please refer to the [disclaimer web page](/disclaimer.html).
+Please refer to the [disclaimer web page](/disclaimer/).

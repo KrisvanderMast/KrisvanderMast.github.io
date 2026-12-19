@@ -5,17 +5,18 @@ date: 2023-04-21 01:36:00 +0200
 comments: false
 author: Kris van der Mast
 sitemap: false
-permalink: /talks-presentations.html
+permalink: /talks-presentations/
 redirect_from:
+ - /talks-presentations.html
  - /talks-presentations.aspx.html
 ---
 # Presentations
 
 This page contains links and short information on the talks that I have presented. If available, a link to slides and recording is also provided.
 
-Attended a talk and looking for demo material or thought of a question? Don't hesitate and ping me on [Twitter](https://twitter.com/KrisvanderMast) or [reach out via another channel](/about-me.html).
+Attended a talk and looking for demo material or thought of a question? Don't hesitate and ping me on [Twitter](https://twitter.com/KrisvanderMast) or [reach out via another channel](/about-me/#contact-details).
 
-If you want me to deliver a talk at your user group or conference, feel free to [reach out](/about-me.html). I'll be happy to provide you with session proposals.
+If you want me to deliver a talk at your user group or conference, feel free to [reach out](/about-me/#contact-details). I'll be happy to provide you with session proposals.
 
 ## Past talks (Need to update it with past talks)
 

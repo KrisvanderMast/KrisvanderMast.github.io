@@ -30,6 +30,11 @@ div.highlighter-rouge, figure.highlight {
     font-family: $monospace;
     font-size: $type-size-7;
     line-height: 1.8;
+
+    // newer Jekyll nests <pre class="highlight"> inside .highlight; don't shrink twice
+    .highlight {
+      font-size: inherit;
+    }
   }
 }
 
