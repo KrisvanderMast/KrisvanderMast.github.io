@@ -18,7 +18,7 @@ So when opening a CMD box in Windows you can navigate to a particular folder of 
 
 The output of that for the subfolder of this website would be like:
 
-![Tree command](/images/tree.png)
+![Tree command](/images/tree.PNG)
 
 It'll show you exactly that, a tree of all the subfolders. If you also want to see the filenames in those folders you can add the extra parameter like this:
 
@@ -26,7 +26,7 @@ It'll show you exactly that, a tree of all the subfolders. If you also want to s
 
 This would generate the following for the same subfolder as above:
 
-![Tree /f command](/images/tree-f.png)
+![Tree /f command](/images/tree-f.PNG)
 
 Now if you want to save this to a file for later use, or to search for something specific you can do that via the following command:
 
@@ -34,7 +34,7 @@ Now if you want to save this to a file for later use, or to search for something
 
 With as output:
 
-![Tree /f command and save to treedata.txt file](/images/tree-f-file.png)
+![Tree /f command and save to treedata.txt file](/images/tree-f-file.PNG)
 
 That looks rather odd so if you want to beautify that you can also add the /a parameter like:
 
@@ -42,6 +42,6 @@ That looks rather odd so if you want to beautify that you can also add the /a pa
 
 And now it becomes
 
-![Tree /f /a command and save to treedata.txt file](/images/tree-f-a-file.png)
+![Tree /f /a command and save to treedata.txt file](/images/tree-f-a-file.PNG)
 
 Kris.

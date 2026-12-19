@@ -17,10 +17,10 @@ Well this could be due to the project settings. Know however that you can change
 3. scroll down to the bottom to find the __Advanced...__ button and click it
 4. select the appropriate __Language version__ in the dropdownlist according to your preferred C# version
 
-![Advanced settings - Language version](/images/build-advanced-7-1.png)
+![Advanced settings - Language version](/images/build-advanced-7-1.PNG)
 
 You can also select to use the latest minor version for your project. Making sure that if you would obtain C# 7.4 if that woul become available your project makes use of that the next time you open it:
 
-![Advanced settings - Language version - default to minor version](/images/build-advanced-latest-minor-version.png)
+![Advanced settings - Language version - default to minor version](/images/build-advanced-latest-minor-version.PNG)
 
 Kris.
