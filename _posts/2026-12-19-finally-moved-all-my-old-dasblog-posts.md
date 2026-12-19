@@ -13,6 +13,12 @@ In my post about [20 years of blogging][1] I mentioned that one day I would take
 
 All the old posts, including the comments people left on them, came along, and I tried to keep old links working. It was quite the cleanup job, but it's great to see all those posts from two decades ago still live on the same site as my most recent ones.
 
+## A new look: Chirpy
+
+While I was at it, I also switched themes today. The blog ran for years on a heavily patched, ten-year-old version of [Minimal Mistakes][4]. It's now powered by [Chirpy][5], a modern Jekyll theme made for technical writing. It comes with a proper mobile layout, a table of contents on longer posts, search, line numbers and a copy button on code blocks. I kept my own wide beach banner at the top and my own favicon, so it still feels like my blog.
+
+All existing URLs keep working, including the old dasBlog ones, so links to my posts from the past 20 years should still land in the right place.
+
 ## The hard part: Live Writer posts
 
 All the old comments are now part of the posts themselves. The posts were either written in the dasBlog text editor or, for a good chunk of them, with [Windows Live Writer][2] from Microsoft. Those Live Writer posts needed the most love. Their HTML, and especially the code snippets, had to be converted to proper markdown so Jekyll could compile it and the posts would look decent in the blog pages.
@@ -43,24 +49,23 @@ This compiles the site and serves it with auto-rebuild:
 $repo = (Get-Location).Path
 podman run -d --name jekyll-site -p 4000:4000 `
   -v "${repo}:/srv/jekyll" -v jekyll-gems33:/usr/local/bundle -w /srv/jekyll `
-  -e BUNDLE_GEMFILE=/tmp/gems/Gemfile -e JEKYLL_ENV=local `
   docker.io/library/ruby:3.3 `
-  bash -c "mkdir -p /tmp/gems && cp Gemfile /tmp/gems/Gemfile && echo 'url: http://127.0.0.1:4000' > /tmp/local.yml && bundle install && bundle exec jekyll serve --config _config.yml,/tmp/local.yml --host 0.0.0.0 --port 4000 --force_polling"
+  bash -c "echo 'url: http://127.0.0.1:4000' > /tmp/local.yml && bundle install && bundle exec jekyll serve --config _config.yml,/tmp/local.yml --host 0.0.0.0 --port 4000 --force_polling"
 ```
 
 A few notes on what this does:
 
-* The container works on a copy of your `Gemfile`, so your `Gemfile.lock` stays untouched.
-* `JEKYLL_ENV=local` together with the small `local.yml` override makes all links use `http://127.0.0.1:4000`. Without it Jekyll uses `http://0.0.0.0:4000`, which Windows can't open and your site shows up without CSS.
+* `bundle install` installs the gems from your `Gemfile` inside the container. The gems end up in the `jekyll-gems33` volume, so the next start is much faster.
+* The small `local.yml` override makes all links use `http://127.0.0.1:4000` instead of your production URL.
 * `--force_polling` is needed because file watching doesn't work through the Windows to VM mount. Polling does.
 
 ### Follow the progress
 
 ```powershell
-podman logs jekyll-site 2>&1 | Select-String -NotMatch 'Liquid Warning' | Select -Last 5
+podman logs jekyll-site 2>&1 | Select -Last 5
 ```
 
-The first build can take about 4-5 minutes for a site with a lot of posts. It's ready when you see `done in ... seconds` followed by `Server running...`. Some `Liquid Warning` lines can show up depending on your theme; those are noise.
+The first build can take about 4-5 minutes for a site with a lot of posts. It's ready when you see `done in ... seconds` followed by `Server running...`. Some `fatal: not a git repository` lines can show up when your folder is a git worktree; those are harmless.
 
 ### View it
 
@@ -84,3 +89,5 @@ Grz, Kris.
 [1]: /post/2026/05/27/20-years-of-blogging.html "20 years of blogging"
 [2]: https://en.wikipedia.org/wiki/Windows_Live_Writer "Windows Live Writer"
 [3]: https://podman.io/ "Podman"
+[4]: https://github.com/mmistakes/minimal-mistakes "Minimal Mistakes"
+[5]: https://github.com/cotes2020/jekyll-theme-chirpy "Chirpy"

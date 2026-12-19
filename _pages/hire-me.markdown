@@ -1,9 +1,6 @@
 ---
-layout: post
+layout: page
 title: "Hire me"
-comments: false
-author: Kris van der Mast
-sitemap: false
 permalink: /hire-me.html
 ---
 

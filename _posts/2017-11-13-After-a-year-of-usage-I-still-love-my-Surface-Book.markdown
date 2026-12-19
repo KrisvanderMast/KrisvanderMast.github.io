@@ -16,7 +16,7 @@ Still after a year I can say I love this machine, the keyboard's very nice and s
 
 Being an engineer by education (electronics with a specialization in ICT) I also like videos that explain the process on how machines are being built. Microsoft Mechanics has a nice video about the Surface Book and you can watch it here: [Youtube][1]
 
-{% include video id="3t6aWCsFqV0" provider="youtube" %}   
+{% include embed/youtube.html id="3t6aWCsFqV0" %}   
   
 
 Kris.

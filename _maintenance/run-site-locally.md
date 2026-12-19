@@ -20,19 +20,21 @@ This compiles the site and serves it with auto-rebuild.
 $repo = (Get-Location).Path
 podman run -d --name jekyll-site -p 4000:4000 `
   -v "${repo}:/srv/jekyll" -v jekyll-gems33:/usr/local/bundle -w /srv/jekyll `
-  -e BUNDLE_GEMFILE=/tmp/gems/Gemfile -e JEKYLL_ENV=local `
   docker.io/library/ruby:3.3 `
-  bash -c "mkdir -p /tmp/gems && cp Gemfile /tmp/gems/Gemfile && echo 'url: http://127.0.0.1:4000' > /tmp/local.yml && bundle install && bundle exec jekyll serve --config _config.yml,/tmp/local.yml --host 0.0.0.0 --port 4000 --force_polling"
+  bash -c "echo 'url: http://127.0.0.1:4000' > /tmp/local.yml && bundle install && bundle exec jekyll serve --config _config.yml,/tmp/local.yml --host 0.0.0.0 --port 4000 --force_polling"
 ```
+
+The `local.yml` override makes the site use `http://127.0.0.1:4000` instead of the production URL, and `--force_polling`
+is needed because file watching doesn't work through the Windows to VM mount.
 
 ## Follow progress
 
 ```powershell
-podman logs jekyll-site 2>&1 | Select-String -NotMatch 'Liquid Warning' | Select -Last 5
+podman logs jekyll-site 2>&1 | Select -Last 5
 ```
 
 The first build takes about 4-5 minutes. It is ready when you see `done in ... seconds` followed by `Server running...`.
-The `Liquid Warning` lines about `_layouts/post.html` are harmless noise.
+Messages like `fatal: not a git repository` are harmless (the last-modified hook can't see the git folder of a worktree).
 
 ## View it
 

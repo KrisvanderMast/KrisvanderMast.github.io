@@ -1,9 +1,0 @@
-<script src="{{ base_path }}/assets/js/main.min.js"></script>
-
-{% include analytics.html %}
-{% comment %} GoatCounter (cookie-free analytics). Only counted on the live site (GitHub Pages builds in production), not while testing locally. {% endcomment %}
-{% if jekyll.environment == "production" %}
-<script data-goatcounter="https://krisvandermast.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
-{% endif %}
-{% include /comments-providers/scripts.html %}
