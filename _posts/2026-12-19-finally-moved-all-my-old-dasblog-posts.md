@@ -7,6 +7,10 @@ published: true
 categories: ["post"]
 tags: ["Personal"]
 author: Kris van der Mast
+banner: /images/dasblog-to-jekyll-banner.png
+image:
+  path: /images/dasblog-to-jekyll-card.png
+  alt: The dasBlog logo on the left, with a Jekyll logo on the right
 ---
 
 In my post about [20 years of blogging][1] I mentioned that one day I would take the time to move all the posts from my good old dasBlog over to Jekyll. Well, that day has come. It's done!
