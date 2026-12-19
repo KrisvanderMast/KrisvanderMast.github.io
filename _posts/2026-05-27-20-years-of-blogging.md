@@ -15,7 +15,7 @@ Twenty years ago today, on May 27, 2006, I published my [very first blog post][1
 
 The blog started its life on [dasBlog][2], a .NET-based blog engine that stored everything in XML files and ran nicely on a simple ASP.NET host. It served me well for many years. But platforms come and go, hosting changes and what felt modern in 2006 slowly turned into something I no longer wanted to maintain.
 
-So along the way I moved to [Jekyll][3] and GitHub Pages. All the old posts, including the comments people left on them, came along, and I tried to keep old links working. It was quite the cleanup job, but it's great to see all those posts from two decades ago still live on the same site as my most recent ones.
+So along the way I moved to [Jekyll][3] and GitHub Pages. One day I'll take the time to migrate all posts from my goold old dasBlog to Jekyll as well.
 
 ## A lot has changed
 
