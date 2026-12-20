@@ -2,7 +2,7 @@
 layout: post
 title: "Presentation about WebMatrix in evening school"
 date: 2011-11-30T10:12:00-05:00
-tags: ["Presentation", "Webmatrix", "Evening school"]
+tags: ["Presentation", "Webmatrix", "Evening school", "public speaking"]
 author: "adminKris"
 guid: "ba879121-9d7b-4cdd-9d4b-98606278153c"
 redirect_from:
@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-12-12T05:37:23.637693-05:00
 image:
-  path: /images/posts/2011-11-30-presentation-about-webmatrix-in-evening-school.png
-  alt: "Presentation about WebMatrix in evening school"
+  path: /images/webmatrix-evening-school-2011-card.png
+  alt: "WebMatrix Evening School - My first talk for adult students, Evening school for adults"
 ---
 
 Yesterday evening I gave my first presentation in evening school for adults. The topic of the session was an introduction to [WebMatrix](http://www.microsoft.com/web/webmatrix/ "WebMatrix"). The reactions were great and it turned out to be that their regular teacher himself was a big fan of it for creating PHP based websites. It was the first encounter for the students with this technology stack but it clearly appealed to them.

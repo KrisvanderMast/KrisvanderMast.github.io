@@ -23,7 +23,7 @@ BLACK = (0, 0, 0)
 
 # cards that also get the "Speaking" badge next to the place pill
 BADGE = {"codecamp-romania-2018", "azure-day-poland-2018", "azure-day-poland-2019", "azure-low-lands-2019",
-         "tech-summit-frankfurt-2018", "basta-spring-2018", "basta-spring-2017", "techdays-nl-2017", "azure-day-poland-north-2016", "gwab-genk-2014", "webmatrix-2-hasselt-2012", "webcamps-brussels-2012", "webcamps-brussels-2011"}
+         "tech-summit-frankfurt-2018", "basta-spring-2018", "basta-spring-2017", "techdays-nl-2017", "azure-day-poland-north-2016", "gwab-genk-2014", "webmatrix-2-hasselt-2012", "webcamps-brussels-2012", "webcamps-brussels-2011", "webmatrix-evening-school-2011", "microsoft-live-meeting-orchard-2011"}
 
 # (post date prefixes, output name, scene | None, [(logo, panel colour)], title lines, subtitle, place, fallback colour for scene=None)
 EVENTS = [
@@ -72,6 +72,8 @@ EVENTS = [
     (["2013-09-14"], "antwerp-night-run-2013", "rivierenhof", [], ["Antwerp", "Night Run 2013"], "9 km in the dark with headlights", "Rivierenhof, Antwerp", None),
     (["2012-09-28"], "webmatrix-2-hasselt-2012", "hasselt", [], ["WebMatrix 2", "Microsoft WebCafe"], "PHL Hasselt, 10 minute sessions", "Hasselt, Belgium", None),
     (["2012-09-19"], "dublin-datacenter-2012", "dublin", [("azug.png", WHITE)], ["Dublin", "Datacenter"], "A visit with the azug posse", "Dublin, Ireland", None),
+    (["2011-11-10"], "microsoft-live-meeting-orchard-2011", None, [], ["Orchard CMS", "Live Meeting"], "The new CMS in town", "Microsoft, online", (45, 45, 45)),
+    (["2011-11-30"], "webmatrix-evening-school-2011", None, [], ["WebMatrix", "Evening School"], "My first talk for adult students", "Evening school for adults", (101, 54, 213)),
     (["2012-02-06"], "webcamps-brussels-2012", "brussels", [("microsoft-webcamps-2012.png", (45, 45, 45))], ["Microsoft", "WebCamps 2012"], "Goodbye Internet Explorer 6", "Brussels, Belgium", None),
     (["2011-12-05"], "webcamps-brussels-2011", "brussels", [("microsoft-webcamps-2012.png", (45, 45, 45))], ["Microsoft", "WebCamps 2011"], "Practical HTML5", "Brussels, Belgium", None),
     (["2017-11-06"], "techdays-nl-2017", "amsterdam", [], ["Tech Days NL", "2017"], "Visual Studio Code, now on YouTube", "Amsterdam, Netherlands", None),
