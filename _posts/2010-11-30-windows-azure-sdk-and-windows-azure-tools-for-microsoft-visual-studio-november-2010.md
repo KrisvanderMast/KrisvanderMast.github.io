@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2010-11-30T15:11:45.025209-05:00
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2010-11-30-windows-azure-sdk-and-windows-azure-tools-for-microsoft-visual-studio-november-2010.png
+  alt: "Windows Azure SDK and Windows Azure Tools for Microsoft Visual Studio (November 2010)"
 ---
 
 Microsoft released a new SDK and toolset for Windows Azure, currently version 1.3. [Be sure to check it out](https://web.archive.org/web/20110610214833/http://www.microsoft.com:80/downloads/en/details.aspx?FamilyID=7a1089b6-4050-4307-86c4-9dadaa5ed018 "Windows Azure SDK and Windows Azure Tools for Microsoft Visual Studio November 2010") *(archived)*:

@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Bug severity", "DevOps"]
 author: Kris van der Mast
 image:
-  path: /images/topics/tools.png
-  alt: "Tools & Tips"
+  path: /images/posts/2019-02-18-4-stages-of-production-pain.png
+  alt: "4 stages of production pain"
 ---
 Recently I was in a discussion about (Azure) DevOps, bugs and their severity. Besides being an interesting discussion we came up with the following list:  
 

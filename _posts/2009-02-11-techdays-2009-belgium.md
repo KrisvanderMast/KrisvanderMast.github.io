@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2009-02-11T22:49:18.843750-08:00
 image:
-  path: /images/topics/community.png
-  alt: "Community & Events"
+  path: /images/techdays-belgium-2009-card.png
+  alt: "Techdays Belgium 2009 - Coming to Antwerp, Antwerp, Belgium"
 ---
 
 Aaaah, something to look forward to. The yearly Microsoft local techdays will be in Antwerp this year. Good for me as that city’s way nearer than all the other locations where they did it during the last year (Ghent & Louvain laneuve). If you should attend it I’ll be there too so just come over and say hi.

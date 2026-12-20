@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2013-01-22T01:28:11.498628-05:00
 image:
-  path: /images/topics/aspnetweb.png
-  alt: "ASP.NET MVC & Web"
+  path: /images/posts/2013-01-21-setting-up-a-chat-with-persistentconnection-in-signalr-10-rc2.png
+  alt: "Setting up a chat with PersistentConnection in SignalR 1.0 rc2"
 ---
 
 Today I was going through a [video from BUILD 2012 where Damian Edwards and David Fowler are talking about SignalR](http://channel9.msdn.com/Events/Build/2012/3-034 "Building Real-time Web Apps with ASP.NET SignalR"). Normally people tend to make use of the Hub abstraction as it’s pretty easy to set up. In the video the technique of making use of a PersistentConnection class approach is shown and as I wanted to try that one out I found out that the the rc2 version got some [breaking changes](https://web.archive.org/web/20130703153943/https://github.com/SignalR/SignalR/blob/master/ReleaseNotes.md "SignalR changes") *(archived)* and I had to find a way around it.

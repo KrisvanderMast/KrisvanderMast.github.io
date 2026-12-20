@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-12-24T01:05:35.841611-08:00
 image:
-  path: /images/topics/presentation.png
-  alt: "Presentation"
+  path: /images/posts/2007-12-24-dj-tieumlsto-podcasts-on-radio-538.png
+  alt: "DJ Tiësto podcasts on Radio 538"
 ---
 
 If you like DJ Tiësto and the type of music he presents you can grab [free podcasts at Radio 538](https://web.archive.org/web/20110228145834/http://www.radio538.nl/clublife/podcast.xml) *(archived)*. If you have iTunes installed on your computer you can open it, navigate to Advanced | Subscribe to podcast and then [fill in the url](https://web.archive.org/web/20110228145834/http://www.radio538.nl/clublife/podcast.xml) *(archived)* and get downloading.

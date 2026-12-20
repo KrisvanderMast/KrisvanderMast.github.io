@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-08-07T09:38:24.002809-04:00
 image:
-  path: /images/topics/orchard.png
-  alt: "Orchard CMS"
+  path: /images/posts/2012-08-07-harvest-the-orchard-conference.png
+  alt: "Harvest, the Orchard conference"
 ---
 
 If you like [Orchard CMS](http://www.orchardproject.net/ "Orchard Project") and are free on September 8th and 9th then you might want to go and check out all the sessions being shown at the first [Orchard conference Harvest](http://harvest.orchardproject.net/ "Harvest Orchard Conference").

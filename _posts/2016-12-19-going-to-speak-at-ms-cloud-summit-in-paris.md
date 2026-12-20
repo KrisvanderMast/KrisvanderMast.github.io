@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2017-02-10T14:29:42.260406-05:00
 image:
-  path: /images/topics/presentation.png
-  alt: "Presentation"
+  path: /images/ms-cloud-summit-2017-card.png
+  alt: "MS Cloud Summit Paris 2017 - Speaking about Azure Functions, Paris, France"
 ---
 
 Do you like [Azure Functions](https://azure.microsoft.com/en-us/services/functions/ "Azure Functions") or just want to know what all the fuzz is about? Then be sure to check me out speaking about it in Paris during the Microsoft Cloud Summit in January 2017. I hope to see you there.

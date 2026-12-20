@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-05-01T00:13:04.118000-07:00
 image:
-  path: /images/topics/silverlight.png
-  alt: "Silverlight"
+  path: /images/posts/2007-05-01-silverlight-on-channel9.png
+  alt: "Silverlight on Channel9"
 ---
 
 One of my personal favorite channels, besides those on tv of course, is Channel 9: a dedicated media platform that developers that work with Microsoft technology just must have in their favorites.

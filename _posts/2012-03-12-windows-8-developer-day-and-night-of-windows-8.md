@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-03-11T14:26:02.308934-04:00
 image:
-  path: /images/topics/windows.png
-  alt: "Windows"
+  path: /images/posts/2012-03-12-windows-8-developer-day-and-night-of-windows-8.png
+  alt: "Windows 8 Developer Day and Night of Windows 8"
 ---
 
 [![banner385x201](/images/banner385x201_3.jpg "banner385x201")](http://www.microsoft.com/belux/msdn/win8devday/index.html "Windows 8 Developer Day and Night of Windows 8")

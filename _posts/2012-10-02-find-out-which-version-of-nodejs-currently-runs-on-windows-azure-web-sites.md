@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-10-02T15:08:04.192677-04:00
 image:
-  path: /images/topics/javascript.png
-  alt: "JavaScript"
+  path: /images/posts/2012-10-02-find-out-which-version-of-nodejs-currently-runs-on-windows-azure-web-sites.png
+  alt: "Find out which version of node.js currently runs on Windows Azure Web Sites"
 ---
 
 If you’ve already opened the [new portal of Windows Azure](https://web.archive.org/web/20201224095920/https://manage.windowsazure.com/ "Windows Azure portal") *(archived)* then you’ll probably have noticed that both the .NET version and PHP version installed on Windows Azure Web Sites are filled in. However there’s no such thing currently for which version of [node.js](http://nodejs.org/ "node.js") can be run on it. Bummer.

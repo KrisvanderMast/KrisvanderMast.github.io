@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-04-26T23:24:09.289875-07:00
 image:
-  path: /images/topics/windows.png
-  alt: "Windows"
+  path: /images/posts/2007-04-26-windows-live-gallery-update.png
+  alt: "Windows Live Gallery update"
 ---
 
 I just read this news: [Windows Live Gallery goes 2.0](http://on10.net/Blogs/larry/windows-live-gallery-goes-20/ "Permalink").

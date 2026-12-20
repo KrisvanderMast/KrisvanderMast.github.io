@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-08-18T03:22:50.937000-07:00
 image:
-  path: /images/topics/tools.png
-  alt: "Tools & Tips"
+  path: /images/posts/2006-08-17-windows-live-writer.png
+  alt: "Windows Live Writer"
 ---
 
 Hi,

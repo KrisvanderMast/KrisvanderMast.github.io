@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-03-10T07:58:02.965125-08:00
 image:
-  path: /images/topics/blog.png
-  alt: "Personal"
+  path: /images/posts/2007-03-10-buck-rogers-in-the-25th-century.png
+  alt: "Buck Rogers in the 25th century"
 ---
 
 Aah, pure youth sentiment. I bought a couple of weeks ago the first season, and watched it of course, of Buck Rogers in the 25th century. The graphics look pretty old to nowadays standards of course, like most of those old sci-fi series, but I still like the concept: an American astronaut that gets frozen while in deep space and awakens after 500 years and find his home planet Earth changed quite a bit after the holocaust.

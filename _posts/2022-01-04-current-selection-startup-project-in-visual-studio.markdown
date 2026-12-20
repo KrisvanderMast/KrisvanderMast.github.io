@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Visual Studio"]
 author: Kris van der Mast
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2022-01-04-current-selection-startup-project-in-visual-studio.png
+  alt: "Using the current selected project as startup project in Visual Studio"
 ---
 A feature in Visual Studio which I noticed already being available in VS 2019 before, likely after an update, is the ability to set a project as startup in an alternative way.  
 

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-06-29T14:24:42.891762-04:00
 image:
-  path: /images/topics/windows.png
-  alt: "Windows"
+  path: /images/posts/2012-06-29-windows-8-summer-app-a-thons-in-belgium.png
+  alt: "Windows 8 Summer App-a-thons in Belgium"
 ---
 
 If you like Windows 8, coding or UX and want to either show off what you created or learn new tricks then be sure to come to the [Microsoft Windows 8 Summer App-a-thons](http://www.microsoft.com/belux/msdn/metromap/metromap.html) in the coming months. There’s going to be one in Blankenberge and one in Antwerp (where I’m also going to). The concept is easy: come over, bring your laptop and friends and have fun while being creative. Oh yeah, there will also be prizes.

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2009-03-24T10:05:19.044500-07:00
 image:
-  path: /images/topics/browsers.png
-  alt: "Internet Explorer & Edge"
+  path: /images/posts/2009-03-24-discovering-internet-explorer-developer-tools.png
+  alt: "Discovering Internet Explorer Developer Tools"
 ---
 
 In case you didn’t know it yet, Microsoft released version 8 of their browser. It ships now with some handy built in developer tools. I found out about this little overview: [Discovering Internet Explorer Developer Tools](http://msdn.microsoft.com/en-us/library/dd565628(VS.85).aspx).

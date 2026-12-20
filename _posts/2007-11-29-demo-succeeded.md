@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-12-01T04:26:23.231375-08:00
 image:
-  path: /images/topics/blog.png
-  alt: "Personal"
+  path: /images/posts/2007-11-29-demo-succeeded.png
+  alt: "Demo succeeded"
 ---
 
 This day we had a successful demo of our ongoing effort to create a great application for our current client [BICS](http://www.belgacom-ics.com/ "BICS"). No crashes at all (is that a good demo?) so we were quite happy afterwards. The client itself was very content about the results we already achieved during the last iteration (we're using SCRUM like methodology for this particular project).

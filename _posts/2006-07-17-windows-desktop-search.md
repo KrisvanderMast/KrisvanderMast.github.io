@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-07-17T09:50:14.945625-07:00
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2006-07-17-windows-desktop-search.png
+  alt: "Windows Desktop Search"
 ---
 
 I finally gave Windows Desktop Search a try. It still needs to index quite some files but I already like it a lot. Since I have a lot of documents containing code on my development PC I can use the tool to quickly search in all files at once.

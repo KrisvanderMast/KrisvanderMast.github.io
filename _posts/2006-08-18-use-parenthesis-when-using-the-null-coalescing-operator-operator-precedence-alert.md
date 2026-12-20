@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-08-18T05:41:24.343250-07:00
 image:
-  path: /images/topics/dotnet.png
-  alt: ".NET Framework"
+  path: /images/posts/2006-08-18-use-parenthesis-when-using-the-null-coalescing-operator-operator-precedence-alert.png
+  alt: "Use parenthesis when using the null coalescing operator, operator precedence alert..."
 ---
 
 I've written already some articles in the past about the null coalescing operator (1) but recently my colleague found some "strange" behavior when using this operator. First of all the guilty code:

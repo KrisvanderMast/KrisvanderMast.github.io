@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2010-05-04T05:21:32.068200-04:00
 image:
-  path: /images/topics/jquery.png
-  alt: "jQuery"
+  path: /images/posts/2010-05-04-being-a-pimp-without-silverlight-presentation.png
+  alt: "Being a pimp without Silverlight presentation"
 ---
 
 Yesterday evening I did my first presentation for the Belgian user group [Visug](http://www.visug.be "Visug") together with [Maarten Balliauw](http://www.maartenballiauw.be "Maarten Balliauw"). The session was about [ASP.NET MVC 2](http://www.asp.net/mvc "Microsoft ASP.NET MVC") and [jQuery](http://www.jquery.com "jQuery") and some of the cool plugins and also [Bing maps integration](http://maps.bing.com "Bing maps"). The slides can be seen here:

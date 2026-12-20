@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-10-10T00:48:25.372375-07:00
 image:
-  path: /images/topics/books.png
-  alt: "Books & Reading"
+  path: /images/posts/2007-10-10-microsoft-office-live-ebook-on-build-a-web-site-that-sells-10.png
+  alt: "Microsoft Office Live eBook on Build a Web site That Sells 1.0"
 ---
 
 Yep, a free eBook to download. I have yet to read it myself but already took a quick glance at it. [You can download it here](https://web.archive.org/web/20091214092323/http://www.microsoft.com:80/downloads/details.aspx?familyid=500a33c1-5a68-4fcd-93ef-b27f053539cf&displaylang=en&tm) *(archived)*.

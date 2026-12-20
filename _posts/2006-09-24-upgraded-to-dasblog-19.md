@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-09-24T01:27:05.335625-07:00
 image:
-  path: /images/topics/htmlcss.png
-  alt: "HTML & CSS"
+  path: /images/posts/2006-09-24-upgraded-to-dasblog-19.png
+  alt: "Upgraded to dasBlog 1.9"
 ---
 
 Yesterday evening I [upgraded my blog from 1.8 to 1.9](http://sourceforge.net/projects/dasblogce).

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2009-07-27T01:16:03.550798-07:00
 image:
-  path: /images/topics/javascript.png
-  alt: "JavaScript"
+  path: /images/posts/2009-07-27-some-handy-tools-when-working-with-javascript.png
+  alt: "Some handy tools when working with javascript"
 ---
 
 Since more and more people are using ajax and as such javascript/ecmascript, you as a developer/designer need tools to make it through the day. Here are some that I like to use:

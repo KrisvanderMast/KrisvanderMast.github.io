@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2008-06-29T10:32:31.563000-07:00
 image:
-  path: /images/topics/community.png
-  alt: "Community & Events"
+  path: /images/community-day-2008-card.png
+  alt: "Community Day 2008 - Was a blast, Keerbergen, Belgium"
 ---
 
 On June 26th, [community day 2008](http://www.communityday.be/) was held in Keerbergen. Last year I couldn't make it so I really wanted to go this year. It was all thanks to the sponsors that this event could be held in the first place and it was fun to see so many familiar faces. Old colleagues, other MVPs, ... 

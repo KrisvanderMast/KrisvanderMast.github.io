@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2008-03-27T02:04:21.691375-07:00
 image:
-  path: /images/topics/silverlight.png
-  alt: "Silverlight"
+  path: /images/posts/2008-03-27-a-couple-of-new-sites-from-microsoft-taskmarket-and-expression.png
+  alt: "A couple of new sites from Microsoft: TaskMarket and Expression"
 ---
 
 It seems Microsoft recently put up a couple of new sites that might be of interest to you: 

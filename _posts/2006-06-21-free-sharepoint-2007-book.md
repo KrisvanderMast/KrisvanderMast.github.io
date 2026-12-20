@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-06-21T07:51:36.328125-07:00
 image:
-  path: /images/topics/office.png
-  alt: "Office & SharePoint"
+  path: /images/posts/2006-06-21-free-sharepoint-2007-book.png
+  alt: "Free Sharepoint 2007 book"
 ---
 
 Hi,

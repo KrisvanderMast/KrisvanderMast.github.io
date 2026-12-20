@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2013-10-28T13:42:09.753625-04:00
 image:
-  path: /images/topics/azure.png
-  alt: "Azure"
+  path: /images/posts/2013-10-28-windows-azure-microsoft-gfs-datacenter-tour.png
+  alt: "Windows Azure Microsoft GFS DataCenter tour"
 ---
 
 An interesting tour through the Microsoft data centers.

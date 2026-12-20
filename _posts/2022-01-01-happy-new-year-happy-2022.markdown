@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Personal"]
 author: Kris van der Mast
 image:
-  path: /images/topics/blog.png
-  alt: "Personal"
+  path: /images/posts/2022-01-01-happy-new-year-happy-2022.png
+  alt: "Happy New Year, Happy 2022"
 ---
 Another year has gone and what a year it has been. Covid-19 still ruled the major headlines, people got vaccinated (or not) and all around the globe people tried to find their way.  
 

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-06-25T14:04:23.542026-04:00
 image:
-  path: /images/topics/azure.png
-  alt: "Azure"
+  path: /images/posts/2011-06-25-the-belgian-community-day-2011-was-a-blast.png
+  alt: "The Belgian Community day 2011 was a blast"
 ---
 
 Well organized and in a great location last Thursday the fifth edition of Community day was held. I gave a presentation myself about giving applications a second life in the cloud. It was a lot of fun to do so and I already got some great feedback from people in the audience. For the people who couldn’t make it, here are my slides:

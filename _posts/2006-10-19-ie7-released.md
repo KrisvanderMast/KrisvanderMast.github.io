@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-10-19T00:36:09.279684-07:00
 image:
-  path: /images/topics/browsers.png
-  alt: "Internet Explorer & Edge"
+  path: /images/posts/2006-10-19-ie7-released.png
+  alt: "IE7 Released"
 ---
 
 I've been using IE7 since the betas and really liked the new version. Especially the tabbed pages and the overview that you can take of all open windows on 1 page is a great experience. I don't really use the built in RSS capabilities at the moment as I use [GreatNews](/2006/09/24/a-new-feedreader.html "GreatNews") to read my subscribed feeds. The integrated search and the possibility to select a different search engine is something I was fond of when using FireFox. Now it's also integrated in IE.

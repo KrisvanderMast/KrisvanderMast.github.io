@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["python", "Power BI"]
 author: Kris van der Mast
 image:
-  path: /images/topics/python-powerbi.png
-  alt: "Python & Power BI"
+  path: /images/posts/2024-02-27-reading-feather-files-in-power-bi.png
+  alt: "Reading feather files in Power BI"
 ---
 Now that we know how to [set up our local virtual environment and install the required packages][1], we can start reading the feather file in Power BI.
 

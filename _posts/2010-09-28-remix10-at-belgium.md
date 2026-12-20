@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2010-10-01T16:11:50.403100-04:00
 image:
-  path: /images/topics/community.png
-  alt: "Community & Events"
+  path: /images/posts/2010-09-28-remix10-at-belgium.png
+  alt: "Remix10 at Belgium"
 ---
 
 Today I went to Remix10 in Affligem. Due to some crazy traffic jams I missed a part of the keynote but was in time to see Katrien De Graeve jump in front of the new Kinect ![Smile](/images/wlEmoticon-smile_2.png).

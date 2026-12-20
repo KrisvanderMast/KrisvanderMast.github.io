@@ -9,8 +9,8 @@ published: true
 categories: ["post"]
 author: Kris van der Mast 
 image:
-  path: /images/topics/python.png
-  alt: "Python"
+  path: /images/posts/2026-04-04-powerpointer-markdown-to-powerpoint.png
+  alt: "Powerpointer: Write Presentations in Markdown, Export to PowerPoint"
 ---
 
 Have you ever spent more time fighting PowerPoint formatting than actually writing your slides?

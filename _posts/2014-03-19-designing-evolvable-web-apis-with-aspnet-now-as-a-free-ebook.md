@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2014-03-19T04:17:43.456266-04:00
 image:
-  path: /images/topics/books.png
-  alt: "Books & Reading"
+  path: /images/posts/2014-03-19-designing-evolvable-web-apis-with-aspnet-now-as-a-free-ebook.png
+  alt: "Designing Evolvable Web APIs with ASP.NET now as a free ebook"
 ---
 
 If you’re interested to update your knowledge of simply get started with Web API then there are a bunch of decent books already out there. I noticed however that Glenn Block and others at Microsoft released a book as well and, at the moment, provide for free over at [http://chimera.labs.oreilly.com/books/1234000001708](http://chimera.labs.oreilly.com/books/1234000001708 "Designing Evolvable Web APIs with ASP.NET").

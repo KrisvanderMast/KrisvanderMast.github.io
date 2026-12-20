@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-08-10T05:48:38.021679-04:00
 image:
-  path: /images/topics/azure.png
-  alt: "Azure"
+  path: /images/posts/2011-08-10-summer-course-in-the-cloud.png
+  alt: "Summer course in the cloud"
 ---
 
 When I look outside I see quite some clouds passing by. Not what you want during summer, especially when rain starts. However there are also fun clouds. They are colored in Azure. Microsoft Belgium provides a new summer course for us: [Dive into the Windows Azure platform this summer](http://msdn.microsoft.com/nl-BE/ff872149 "Dive into the Windows Azure platform this summer").

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2008-01-28T06:40:03.207249-08:00
 image:
-  path: /images/topics/htmlcss.png
-  alt: "HTML & CSS"
+  path: /images/posts/2008-01-28-nice-point-of-view-on-corporate-it-spending-and-its-impact-on-web-20.png
+  alt: "Nice point of view on corporate IT spending and its impact on Web 2.0"
 ---
 
 Just noticed this article: [Belt-Tightening In Corporate IT Spending Will be Good For Web

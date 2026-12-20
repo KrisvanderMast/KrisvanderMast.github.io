@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2009-04-17T01:55:48.567625-07:00
 image:
-  path: /images/topics/community.png
-  alt: "Community & Events"
+  path: /images/community-day-2009-card.png
+  alt: "Community Day 2009 - A full blown day, Belgium"
 ---
 
 Last year it was only a half day but apparently this year it’s going to be a full blown day of content by several of Belgian user groups. Keep June 25th reserved for this day.

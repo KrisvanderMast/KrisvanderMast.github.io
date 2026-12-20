@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-06-13T07:55:06.074250-07:00
 image:
-  path: /images/topics/dotnet.png
-  alt: ".NET Framework"
+  path: /images/posts/2006-06-13-new-site-dedicated-to-net-framework-30.png
+  alt: "New site dedicated to .NET Framework 3.0"
 ---
 
 I just found out about the existence of this newly dedicated site: [netfx3](http://www.netfx3.com/). After blogging already about the [renamed WinFX to .NET 3.0 framework](/2006/06/10/hear-ye-hear-ye-net-30-framework-coming-out.html) name it seems Microsoft's dedicated to the new naming.

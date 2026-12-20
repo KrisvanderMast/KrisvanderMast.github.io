@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-07-16T23:24:14.148750-07:00
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2006-07-16-team-system-widgets.png
+  alt: "Team System Widgets"
 ---
 
 I just found out about this site. It's an overview of free/payware widgets/addins: [Team System Widgets](https://web.archive.org/web/20200919104531/http://teamsystemexperts.com/widgets.aspx) *(archived)*.

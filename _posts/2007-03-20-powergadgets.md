@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-03-20T00:31:37.246750-07:00
 image:
-  path: /images/topics/powershell.png
-  alt: "PowerShell"
+  path: /images/posts/2007-03-20-powergadgets.png
+  alt: "Powergadgets"
 ---
 
 A couple of weeks ago I was looking at creating Windows Vista Sidebar Gadgets based upon the tutorial at [MIX university](/2007/02/18/study-at-the-university.html). If you're interested in that and Powershell you might be interested in [Powergadgets](http://www.powergadgets.com/ "Powergadgets") as well. I just found out about the site but hope to find some free time to explore the goods.

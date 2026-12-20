@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Course", "Certification", "Data Science"]
 author: Kris van der Mast
 image:
-  path: /images/topics/microsoft.png
-  alt: "Microsoft"
+  path: /images/posts/2019-01-09-Microsoft-Professional-Program-in-Data-Science-With-Certification.png
+  alt: "Microsoft Professional Program in Data Science with certification"
 ---
 Besides my usual day to day work including Azure, C#, ASP.NET Core, (chat)bots, Cognitive Services, ... I'm currently becoming more and more interested in Data Science and AI.  
 

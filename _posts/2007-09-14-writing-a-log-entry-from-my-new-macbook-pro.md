@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-09-14T15:43:57.091125-07:00
 image:
-  path: /images/topics/mac.png
-  alt: "Mac"
+  path: /images/posts/2007-09-14-writing-a-log-entry-from-my-new-macbook-pro.png
+  alt: "Writing a log entry from my new macBook pro"
 ---
 
 Yes, you're reading correctly, I've bought a brand new macBook pro today. It's quite a new experience for me as I grew up with MS-DOS and Windows. But so far, I like it. I'll probably dual boot it with Windows Vista but I'm also interested in learning Mac OS X. Something I already found out is that it's a very silent notebook and that it doesn't warm up that much like my Dell Latitude D505 does. On the other hand it's still strange to only have 1 mouse button available and so far I haven't found the "End" key to jump to the last place on a line while typing. 

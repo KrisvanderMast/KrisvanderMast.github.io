@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2014-03-30T12:52:48.992524-04:00
 image:
-  path: /images/topics/blog.png
-  alt: "Personal"
+  path: /images/posts/2014-03-30-what-to-do-on-a-saturday-global-windows-azure-bootcamp-presentation-and-ingress-recursion.png
+  alt: "What to do on a Saturday: Global Windows Azure Bootcamp presentation and Ingress Recursion"
 ---
 
 Well, yesterday’s Saturday was different from others. I got up at 5:30 and after breakfast, cleaning up and a shower I drove 120 km to Genk at the Microsoft Innovation Center to deliver a presentation for GWAB, also known as the **[Global Windows Azure Bootcamp](https://web.archive.org/web/20261116101702/http://global.windowsazurebootcamp.com/ "Global Windows Azure Bootcamp") *(archived)***.

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-12-19T01:01:35.221375-08:00
 image:
-  path: /images/topics/efcore.png
-  alt: "Entity Framework & LINQ"
+  path: /images/posts/2007-12-19-hooked-on-linq-wiki.png
+  alt: "Hooked on LINQ wiki"
 ---
 
 Just received this by email from my collegue [Jean-Christophe](http://www.linkedin.com/in/jcgregoire) at my current client [BICS](http://www.belgacom-ics.com/). Apparently one of my MVP colleagues set up a wiki for LINQ related technology. If you want to take a look at it you can navigate to [Hooked on LINQ](http://www.hookedonlinq.com/MainPage.ashx). 

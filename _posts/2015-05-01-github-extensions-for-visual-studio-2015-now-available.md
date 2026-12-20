@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2015-05-01T01:35:48.985075-04:00
 image:
-  path: /images/topics/github.png
-  alt: "GitHub & Git"
+  path: /images/posts/2015-05-01-github-extensions-for-visual-studio-2015-now-available.png
+  alt: "Github extensions for Visual Studio 2015 now available"
 ---
 
 It's great to see that one of [your own workarounds](/2014/07/02/github-and-visual-studio-and-two-factor-authentication.html) is getting obsolete. This morning I checked social media and noticed that Github put a new extension on the market that integrates nicely with Visual Studio 2015.

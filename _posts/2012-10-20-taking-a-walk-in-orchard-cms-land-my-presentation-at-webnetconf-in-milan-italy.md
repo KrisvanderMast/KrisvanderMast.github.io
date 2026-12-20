@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-11-03T04:33:46.986526-04:00
 image:
-  path: /images/topics/aspnetweb.png
-  alt: "ASP.NET MVC & Web"
+  path: /images/posts/2012-10-20-taking-a-walk-in-orchard-cms-land-my-presentation-at-webnetconf-in-milan-italy.png
+  alt: "Taking a walk in Orchard CMS land: my presentation at WebNetConf in Milan Italy"
 ---
 
 Today I gave a presentation in Milan, Italy at [WebNetConf](http://webnetconf.eu/ "WebNetConf"). The atmosphere was great and there was a big audience and almost no no-show which is great.

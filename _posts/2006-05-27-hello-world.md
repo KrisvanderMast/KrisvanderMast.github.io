@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-05-27T04:53:06.265625-07:00
 image:
-  path: /images/topics/blog.png
-  alt: "Personal"
+  path: /images/posts/2006-05-27-hello-world.png
+  alt: "Hello, world!"
 ---
 
 Hi,

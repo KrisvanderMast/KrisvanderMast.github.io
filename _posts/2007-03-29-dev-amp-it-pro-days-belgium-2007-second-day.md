@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-03-29T13:04:31.731671-07:00
 image:
-  path: /images/topics/community.png
-  alt: "Community & Events"
+  path: /images/posts/2007-03-29-dev-amp-it-pro-days-belgium-2007-second-day.png
+  alt: "Dev & IT pro days Belgium 2007 second day"
 ---
 
 Today I attended the second, actually [third day if you include the pre-conference](/2007/03/27/dev-amp-it-pro-day-pre-conference-with-jeff-prosise.html), and it was fun to see so many people I haven't seen in a long time.

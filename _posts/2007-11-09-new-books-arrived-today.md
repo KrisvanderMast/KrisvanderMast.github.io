@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-11-09T08:11:30.663250-08:00
 image:
-  path: /images/topics/books.png
-  alt: "Books & Reading"
+  path: /images/posts/2007-11-09-new-books-arrived-today.png
+  alt: "New books arrived today"
 ---
 
 A couple of weeks ago I decided to buy these 2 books at Amazon. They arrived today by mail though the initial mail from Amazon stated that the expected date of arrival would probably be December 4th. Luckily for me they came sooner.

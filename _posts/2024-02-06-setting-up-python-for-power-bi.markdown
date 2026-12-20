@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["python", "Power BI"]
 author: Kris van der Mast
 image:
-  path: /images/topics/python-powerbi.png
-  alt: "Python & Power BI"
+  path: /images/posts/2024-02-06-setting-up-python-for-power-bi.png
+  alt: "Setting up Python for Power BI"
 ---
 It is possible to use Python in Power BI. This is a great feature because it allows you to use Python scripts to manipulate your data. In this post, I will show you how to set up Python for Power BI.  
 

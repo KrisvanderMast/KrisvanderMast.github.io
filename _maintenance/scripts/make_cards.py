@@ -119,6 +119,51 @@ def aspnet_card(name, with_mvp=False):
     save(card, name)
 
 
+def pill(text, glyph="E707", color=PURPLE, size=34):
+    """White rounded 'info' pill with a Segoe icon glyph (default: map pin) and text, at SS x resolution."""
+    f = font("segoeuib.ttf", size)
+    gf = ImageFont.truetype(r"C:\Windows\Fonts\SegoeIcons.ttf", int(size * 1.15 * SS))
+    pad, gap = 28 * SS, 14 * SS
+    tw = int(f.getlength(text))
+    gw = int(gf.getlength(chr(int(glyph, 16))))
+    h = int(size * 2.1 * SS)
+    img = Image.new("RGBA", (pad * 2 + gw + gap + tw, h), (255, 255, 255, 0))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle([0, 0, img.width - 1, h - 1], radius=h // 2, fill=WHITE + (255,))
+    d.text((pad, h // 2), chr(int(glyph, 16)), font=gf, fill=color, anchor="lm")
+    d.text((pad + gw + gap, h // 2), text, font=f, fill=color, anchor="lm")
+    return img
+
+
+def scene_card(name, scene, crop_y, logos, lines, subtitle, place, color=(40, 50, 140)):
+    """Illustrated-scene card: location artwork as backdrop, event logos on a white panel (left), title and place pill."""
+    src = Image.open(os.path.join(IMAGES, "scenes", scene)).convert("RGB")
+    ch = round(src.width * H / W)
+    card = src.crop((0, crop_y, src.width, crop_y + ch)).resize((W * SS, H * SS), Image.LANCZOS).convert("RGBA")
+    # darken the left side for text legibility
+    shade = Image.new("RGBA", card.size, (0, 0, 0, 0))
+    sd = ImageDraw.Draw(shade)
+    for x in range(0, 780 * SS, 4):
+        sd.rectangle([x, 0, x + 4, H * SS], fill=(8, 12, 40, int(150 * (1 - x / (780 * SS)))))
+    card.alpha_composite(shade)
+    d = ImageDraw.Draw(card)
+    y = 56
+    for lg in logos:
+        im = fit(load(lg), 360, 90, max_up=4)
+        pw, ph = im.width // SS + 48, im.height // SS + 36
+        d.rounded_rectangle([60 * SS, y * SS, (60 + pw) * SS, (y + ph) * SS], radius=22 * SS, fill=WHITE + (255,))
+        card.alpha_composite(im, (60 * SS + 24 * SS, y * SS + 18 * SS))
+        y += ph + 14
+    y = max(y + 28, 250)
+    for line in lines:
+        d.text((60 * SS, y * SS), line, font=font("segoeuib.ttf", 70), fill=WHITE)
+        y += 84
+    d.text((62 * SS, (y + 6) * SS), subtitle, font=font("segoeui.ttf", 30), fill=SOFT)
+    p = pill(place, color=color)
+    card.alpha_composite(p, (60 * SS, (H - 60) * SS - p.height))
+    save(card, name)
+
+
 def save_badge():
     b = badge_image()
     out = b.resize((b.width * 2 // SS, b.height * 2 // SS), Image.LANCZOS)
@@ -159,6 +204,8 @@ def main():
               logo_w=620, logo_h=260, accent=(0, 120, 212))
     aspnet_card("aspnet-card.png")
     aspnet_card("aspnet-mvp-card.png", with_mvp=True)
+    scene_card("build-netherlands-2023-card.png", "utrecht.jpg", 20, ["global-ai-community.png"],
+               ["Microsoft Build", "Netherlands 2023"], "Booth duty at the Global AI booth", "Utrecht, Netherlands")
 
 
 if __name__ == "__main__":

@@ -14,8 +14,8 @@ published: true
 comments: true
 show_on_front: true
 image:
-  path: /images/topics/jquery.png
-  alt: "jQuery"
+  path: /images/posts/2010-04-19-using-jquery-ajax-to-load-a-partial-view-in-asp-net-mvc-2-an.png
+  alt: "Using jQuery ajax to load a partial view in ASP.NET MVC 2 and then retrieve the input on the server again"
 ---
 
 jQuery is a powerful javascript library which ships by default when you create an application based on the template of [ASP.NET MVC 2](http://www.asp.net/mvc/ "ASP.NET MVC").

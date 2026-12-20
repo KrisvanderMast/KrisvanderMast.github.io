@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2015-11-09T10:19:53.030028-05:00
 image:
-  path: /images/topics/windows.png
-  alt: "Windows"
+  path: /images/posts/2015-11-09-windows-10-developers-day-videos-are-online.png
+  alt: "Windows 10 Developers Day videos are online"
 ---
 
 Last October Microsoft held its [Windows 10](http://www.microsoft.com/en-us/windows/windows-10-upgrade?Wt.mc_id=DX_38656) Developer Day. Hosted in several cities around the world Russia and Belgium had the chance to kick off these global events. In Belgium they were held at 3 different places during the same day: Kortrijk, Hasselt and Brussels. The Hasselt presentations were recorded and put on [Channel 9](https://channel9.msdn.com/Events/Windows/Windows-10-Dev-Day-Belgium?Wt.mc_id=DX_38656).

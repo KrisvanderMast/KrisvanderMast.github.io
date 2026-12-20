@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2009-12-07T12:39:45.012614-08:00
 image:
-  path: /images/topics/community.png
-  alt: "Community & Events"
+  path: /images/scott-guthrie-belgium-card.png
+  alt: "Scott Guthrie in Belgium - An afternoon at Kinepolis, Brussels, Belgium"
 ---
 
 Yesterda I went to Kinepolis in Brussels for what was going to be a great afternoon. [Scott Guthrie](http://weblogs.asp.net/scottgu "Scott Guthrie") doesn’t come every year to Belgium, actually it was its second time, so when he does you better be there to hear what he’s talking about.

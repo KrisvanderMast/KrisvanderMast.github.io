@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2009-02-04T15:19:01.773375-08:00
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2009-02-04-compressing-and-obfuscating-javascript-and-css-files-with-yuicompressor-in-visual-studio.png
+  alt: "Compressing and obfuscating javascript and css files with YUICompressor in Visual Studio"
 ---
 
 Though external javascript and css files can be cached by a browser the initial download can still be quite large. For example the minified [jQuery](http://www.jquery.com/) library compared with the uncompressed one, or even the visual studio documented one is considerable. A while ago, for my current project, I also faced the problem of lots of script files in the project either created by the team or provided by a design company. This however hurt performance so I took some time to dig into the matter and try out several compression tools. The best one I found so far is **[YUICompressor](https://web.archive.org/web/20170129074056/https://developer.yahoo.com/yui/compressor/) *(archived)*** from Yahoo!. It’s written in java but that shouldn’t stop you from giving it a try. The nice thing about it is that one can provide arguments to the command line tool to get a different outcome like for example the switch --nomunge which tells the tool to only minify the javascript and not to obfuscate local symbols. According to Wikipedia obfuscation means:

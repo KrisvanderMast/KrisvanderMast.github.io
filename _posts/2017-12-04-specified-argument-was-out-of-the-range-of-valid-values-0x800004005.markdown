@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["IIS Express", "Windows 10", "0x800004005"]
 author: Kris van der Mast
 image:
-  path: /images/topics/aspnetweb.png
-  alt: "ASP.NET MVC & Web"
+  path: /images/posts/2017-12-04-specified-argument-was-out-of-the-range-of-valid-values-0x800004005.png
+  alt: "Specified argument was out of the range of valid values 0x800004005"
 ---
 A couple of weeks ago I was going through my preparations and demos about the Microsoft Bot Framework to [talk at SharePoint Saturday in Lisbon][1]. As I didn't use Visual Studio lately on this machine but mostly [Visual Studio Code][2] for some of [my recent talks][3] I was rather surprised to see the following error:  
 

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-06-19T13:07:37.880125-07:00
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2006-06-19-tracking-items-in-solution-explorer.png
+  alt: "Tracking items in solution explorer"
 ---
 
 I like it when I'm in very large solutions with a lot of projects that my Solution Explorer of vs.net highlights the currently opened file instead of searching/scrolling around. In the previous versions this was enabled by default but for some reason Microsoft decided to don't have it as a default in vs.net 2005.

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2010-03-16T09:23:55.804395-04:00
 image:
-  path: /images/topics/silverlight.png
-  alt: "Silverlight"
+  path: /images/posts/2010-03-16-new-online-silverlight-and-expression-learning-studio-toolbox.png
+  alt: "New online Silverlight and Expression learning studio: Toolbox"
 ---
 
 Microsoft launched [.toolbox](http://www.microsoft.com/design/toolbox/default.aspx "Toolbox"), a new site dedicated on learning Silverlight and Expression.

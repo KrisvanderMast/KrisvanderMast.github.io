@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2014-01-16T15:11:37.790692-05:00
 image:
-  path: /images/topics/javascript.png
-  alt: "JavaScript"
+  path: /images/posts/2014-01-16-ng-conf-videos-available.png
+  alt: "ng-conf videos available"
 ---
 
 [Angular.js](http://angularjs.org/), a powerful javascript based framework, is not only becoming increasingly more popular but now also has its own conference: ng-conf. If you, like myself, couldn’t go in person there’s nothing to worry about. The videos are being posted on Youtube. You can watch them here: [https://www.youtube.com/user/ngconfvideos?feature=watch](https://www.youtube.com/user/ngconfvideos?feature=watch "https://www.youtube.com/user/ngconfvideos?feature=watch").

@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Visual Studio", "Visual Studio 2017", "Poster"]
 author: Kris van der Mast
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2017-03-9-Visual-Studio-2017-launch-poster.png
+  alt: "Visual Studio 2017 launch poster"
 ---
 A couple of weeks Visual Studio 2017 was released to the public. If you want to see the announcements and keynotes be sure to navigate to https://channel9.msdn.com/Events/Visual-Studio/Visual-Studio-2017-Launch/100.  
 

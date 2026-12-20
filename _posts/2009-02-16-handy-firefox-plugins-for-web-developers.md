@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2009-02-16T14:05:20.376524-08:00
 image:
-  path: /images/topics/htmlcss.png
-  alt: "HTML & CSS"
+  path: /images/posts/2009-02-16-handy-firefox-plugins-for-web-developers.png
+  alt: "Handy Firefox plugins for web developers"
 ---
 
 Web developer or designers don’t only need to check their creations in Firefox but they mostly also love the browser for the simple fact that there are a ton of handy plugins available for that particular browser that makes their effort easier. The last half year I also discovered quite some interesting plugins so I thought it would be nice to share those.

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-03-06T09:27:55.654247-05:00
 image:
-  path: /images/topics/aspnetweb.png
-  alt: "ASP.NET MVC & Web"
+  path: /images/posts/2011-03-06-book-review-aspnet-mvc-2-cookbook.png
+  alt: "Book review: ASP.NET MVC 2 Cookbook"
 ---
 
 A couple of weeks ago I found a new shiny book in my mailbox: **[ASP.NET MVC2 Cookbook](https://www.packtpub.com/asp-net-mvc-2-cookbook/book "ASP.NET MVC2 Cookbook")** by Andrew Siemer and Richard Kimber. Due to a very busy schedule at work and the 2011 MVP summit in Seattle it took me a bit of time to go through it completely.

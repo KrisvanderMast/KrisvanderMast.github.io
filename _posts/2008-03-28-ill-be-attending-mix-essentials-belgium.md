@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2008-03-28T06:13:57.316375-07:00
 image:
-  path: /images/topics/silverlight.png
-  alt: "Silverlight"
+  path: /images/posts/2008-03-28-ill-be-attending-mix-essentials-belgium.png
+  alt: "I'll be attending MIX Essentials Belgium"
 ---
 
 *Join the conversation and explore how you can create next-generation Web

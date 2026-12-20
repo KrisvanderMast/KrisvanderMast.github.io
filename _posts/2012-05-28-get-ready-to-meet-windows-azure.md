@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-05-30T15:37:06.796745-04:00
 image:
-  path: /images/topics/azure.png
-  alt: "Azure"
+  path: /images/posts/2012-05-28-get-ready-to-meet-windows-azure.png
+  alt: "Get ready to meet Windows Azure"
 ---
 
 Do you like to know what’s going on at Microsoft concerning [Windows Azure](http://www.windowsazure.com/ "Microsoft Windows Azure")? Even better, would you like to see [Scott Guthrie](http://weblogs.asp.net/scottgu/ "Scott Guthrie") presenting and breathing [Windows Azure](http://www.windowsazure.com "Microsoft Windows Azure")? If so then be sure to go sit in your comfy chair on June 7th and tune in for the streaming event or be there yourself in San Fransisco at [Meet Windows Azure](http://www.meetwindowsazure.com/ "Meet Windows Azure").

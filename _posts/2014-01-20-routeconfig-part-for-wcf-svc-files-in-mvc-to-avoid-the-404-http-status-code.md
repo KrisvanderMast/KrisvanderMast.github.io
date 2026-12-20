@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2014-01-20T13:52:16.753778-05:00
 image:
-  path: /images/topics/aspnetweb.png
-  alt: "ASP.NET MVC & Web"
+  path: /images/posts/2014-01-20-routeconfig-part-for-wcf-svc-files-in-mvc-to-avoid-the-404-http-status-code.png
+  alt: "RouteConfig part for WCF svc files in MVC to avoid the 404 http status code"
 ---
 
 Recently we upgraded to Visual Studio 2013 at my client. This morning my colleague came over and had a small problem. Some of the .svc services gave 404 errors. As I had another solution open of which I knew the in project .svc services simply worked I sat down with him. Some searching on the internet, trying out http activation, reregistering WCF, … it didn’t work out.

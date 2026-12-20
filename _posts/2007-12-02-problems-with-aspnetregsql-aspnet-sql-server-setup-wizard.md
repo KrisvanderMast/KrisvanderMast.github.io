@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-12-02T06:39:06.153250-08:00
 image:
-  path: /images/topics/sqlserver.png
-  alt: "SQL Server"
+  path: /images/posts/2007-12-02-problems-with-aspnetregsql-aspnet-sql-server-setup-wizard.png
+  alt: "Problems with aspnet_regsql (ASP.NET SQL Server Setup Wizard)"
 ---
 
 Setting up a new environment sometimes gets you into troubles. On my new laptop I didn't want to install SQL Server Express but only the developer edition of SQL Server 2005. Since I know there's a tool that ships with the .NET framework called aspnet\_regsql, with which you can install the needed database for membership etc, I wanted to create such a database. Running the tool however I got this error message:

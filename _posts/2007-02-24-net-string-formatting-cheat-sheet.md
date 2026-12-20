@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-02-24T09:24:59.656931-08:00
 image:
-  path: /images/topics/books.png
-  alt: "Books & Reading"
+  path: /images/posts/2007-02-24-net-string-formatting-cheat-sheet.png
+  alt: ".NET String formatting cheat sheet"
 ---
 
 I found out about the existance of this cheat sheet. [.NET String format cheat sheet](http://john-sheehan.com/blog/wp-content/uploads/msnet-formatting-strings.pdf "String Format cheat sheet").

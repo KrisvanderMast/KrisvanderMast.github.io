@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2008-06-17T11:50:25.487875-07:00
 image:
-  path: /images/topics/firefox.png
-  alt: "Firefox"
+  path: /images/posts/2008-06-17-firefox-3-download-day.png
+  alt: "Firefox 3 download day"
 ---
 
 I just tried to download Firefox 3 from their official site. However that seems to be down. Luckily one of my US buddies, Kevin Jones, knew another site where you can download the goods: <http://mozilla.isohunt.com/firefox/releases/3.0/win32/>. 

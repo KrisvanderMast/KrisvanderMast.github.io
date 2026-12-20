@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2014-06-12T03:27:48.974012-04:00
 image:
-  path: /images/topics/microsoft.png
-  alt: "Microsoft"
+  path: /images/posts/2014-06-12-dotnetconf-2014-is-coming.png
+  alt: "dotnetconf 2014 is coming"
 ---
 
 On June 25th and 26th there’s going to be another [dotnetconf](http://www.dotnetconf.net/ "dotnetconf"). It’s a virtual conference so you can watch it online and get a good overview of what’s hot right now and in the future.

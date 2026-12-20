@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["cmd", "dos", "tree"]
 author: Kris van der Mast
 image:
-  path: /images/topics/tools.png
-  alt: "Tools & Tips"
+  path: /images/posts/2019-03-14-making-use-of-the-tree-command-in-dos.png
+  alt: "Making use of the tree command in DOS"
 ---
 A couple of weeks ago I was playing around with [NServicebus](https://particular.net/nservicebus) on localhost. The nice thing about it is that it'll make use of files in different subfolders if the handling part was turned down so it couldn't receive the messages.
 

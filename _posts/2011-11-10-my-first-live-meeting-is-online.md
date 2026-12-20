@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-11-10T08:40:02.673001-05:00
 image:
-  path: /images/topics/aspnetweb.png
-  alt: "ASP.NET MVC & Web"
+  path: /images/posts/2011-11-10-my-first-live-meeting-is-online.png
+  alt: "My first live meeting is online"
 ---
 
 Last Tuesday I performed my first live meeting for Microsoft. Topic: [Orchard the new CMS in town](http://channel9.msdn.com/Blogs/adebruyn/Orchard-Open-Source-CMS-the-new-CMS-in-town "Orchard the new CMS in town").

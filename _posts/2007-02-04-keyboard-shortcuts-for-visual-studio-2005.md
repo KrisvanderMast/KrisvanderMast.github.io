@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-10-15T11:47:15.789000-07:00
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2007-02-04-keyboard-shortcuts-for-visual-studio-2005.png
+  alt: "Keyboard shortcuts for Visual Studio 2005"
 ---
 
 I found out about these thanks to [Gabriel](http://www.pointerx.net/).

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-10-17T13:21:20.415857-04:00
 image:
-  path: /images/topics/javascript.png
-  alt: "JavaScript"
+  path: /images/posts/2012-10-17-nodejs-web-application-using-the-windows-azure-table-service-working-example.png
+  alt: "Node.js Web Application using the Windows Azure Table Service working example"
 ---
 
 Lately I’ve been fiddling around with node.js and like it a lot. Since I also like Windows Azure a lot I decided to try some of the [samples from the site](https://www.windowsazure.com/en-us/develop/nodejs/ "NODE.JS DEVELOPER CENTER").

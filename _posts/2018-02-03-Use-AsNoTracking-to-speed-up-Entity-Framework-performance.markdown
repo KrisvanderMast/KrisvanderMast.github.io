@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Entity Framework", "Performance", "Tips and tricks"]
 author: Kris van der Mast
 image:
-  path: /images/topics/efcore.png
-  alt: "Entity Framework & LINQ"
+  path: /images/posts/2018-02-03-Use-AsNoTracking-to-speed-up-Entity-Framework-performance.png
+  alt: "Use AsNoTracking to speed up Entity Framework performance"
 ---
 I'm curently busy at a large project in the insurance sector. The original architecture implemented the onion architecture and took from the database a lot of data and the mangling it through a bunch of `foreach` loops in C#.  
 

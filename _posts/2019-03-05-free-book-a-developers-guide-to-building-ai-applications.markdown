@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Books", "Chatbots", "AI"]
 author: Kris van der Mast
 image:
-  path: /images/topics/ai.png
-  alt: "AI & Bots"
+  path: /images/posts/2019-03-05-free-book-a-developers-guide-to-building-ai-applications.png
+  alt: "Free book a developers guide to building AI applications"
 ---
 I noticed that Microsoft hands out a free ebook about AI and chatbots. It's an easy read of about 50 pages.
 

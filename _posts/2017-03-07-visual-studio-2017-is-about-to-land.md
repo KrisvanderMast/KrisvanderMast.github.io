@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2017-03-07T08:57:24.289305-05:00
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2017-03-07-visual-studio-2017-is-about-to-land.png
+  alt: "Visual Studio 2017 is about to land"
 ---
 
 Are you ready for it?

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-12-10T00:48:44.356750-08:00
 image:
-  path: /images/topics/community.png
-  alt: "Community & Events"
+  path: /images/posts/2006-12-03-flemish-championship-badminton.png
+  alt: "Flemish championship badminton"
 ---
 
 Today I went to see the A & B ranked badminton competitors in the Flemish Badminton Championship with my badminton partner Guy, who's also a friend of mine for more than 26 years now. Since I play the sport myself it was nice to see the people who are far better than me at work. I just like to play it recreational, although we also go for the win of course :-). Nothing as good as playing a couple of sets against equals after a day of sitting in front of a computer screen.

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-08-28T13:57:24.545375-07:00
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2007-08-28-starter-kits-and-visual-studio-2008-beta-2.png
+  alt: "Starter kits and Visual Studio 2008 Beta 2"
 ---
 
 You just got to love this, when you [download a starter kit](http://www.asp.net/downloads/starter-kits/), and run the .vsi file it doesn't only get into the available templates of Visual Studio 2005 but also in the templates of Visual Studio 2008 Beta 2, which I have installed side by side at the moment. When creating a new website, based on such a starter kit, I got to see this dialog:

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2008-03-05T13:54:25.442125-08:00
 image:
-  path: /images/topics/windows.png
-  alt: "Windows"
+  path: /images/posts/2008-03-05-problem-opening-chm-file-under-windows-vista.png
+  alt: "Problem opening chm file under Windows Vista"
 ---
 
 I downloaded the documentation of the new [Silverlight 2 Beta 1](http://download.microsoft.com/download/d/f/1/df16cc9d-83c4-45b4-8595-e759e8ff455c/Silverlight.chm). When I tried to open it, after a successful download was this:

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-11-02T14:09:01.972737-04:00
 image:
-  path: /images/topics/aspnetweb.png
-  alt: "ASP.NET MVC & Web"
+  path: /images/posts/2012-11-02-orchard-cms-videos-of-orchard-harvest-are-online.png
+  alt: "Orchard CMS videos of Orchard Harvest are online"
 ---
 
 I couldn’t attend [Orchard Harvest](http://harvest.orchardproject.net/agenda "Orchard Harvest") myself unfortunately however more and more of the recordings are coming online for us to watch:

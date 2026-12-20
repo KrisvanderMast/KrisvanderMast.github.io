@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-04-30T22:37:11.618000-07:00
 image:
-  path: /images/topics/blog.png
-  alt: "Personal"
+  path: /images/posts/2007-04-30-im-going-to-work-at-another-company-qframe.png
+  alt: "I'm going to work at another company: QFrame"
 ---
 
 Well, another company is actually lying a bit. I got the same boss, the same collegues, ...

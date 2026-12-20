@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-07-06T11:07:56.797175-04:00
 image:
-  path: /images/topics/azure.png
-  alt: "Azure"
+  path: /images/posts/2012-06-08-meet-windows-azure.png
+  alt: "Meet Windows Azure"
 ---
 
 Yesterday evening, after giving a course about HTML 5 myself at Ordina, I drove to Microsoft Belgium to watch the announcements about Windows Azure. Scott Guthrie did a cool recap of all the new features and demoed these in all clarity. There’s a great load of new stuff shipping into Azure. Most notably the new IaaS and Windows Azure Web Sites. Besides that it became clear that the old Silverlight portal, which was pretty slow, has been put into the background and replaced by a great fresh and modern looking HTML 5 portal. Kudos to the design team behind it!

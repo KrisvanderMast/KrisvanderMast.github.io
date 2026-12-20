@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-08-31T10:01:16.420375-07:00
 image:
-  path: /images/topics/efcore.png
-  alt: "Entity Framework & LINQ"
+  path: /images/posts/2007-08-31-c-30-and-linq-hands-on-labs.png
+  alt: "C# 3.0 and LINQ Hands On Labs"
 ---
 
 C#3.0 and LINQ offer new and compelling features to developers. You can get to know both better by taking a look at these hands on labs provided by Microsoft:

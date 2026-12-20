@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2014-07-23T03:14:38.292466-04:00
 image:
-  path: /images/topics/javascript.png
-  alt: "JavaScript"
+  path: /images/posts/2014-07-23-human-javascript-free-ebook.png
+  alt: "Human javascript free eBook"
 ---
 
 Thanks to a colleague I got to know about this free eBook: [http://read.humanjavascript.com/ch00-foreword.html](http://read.humanjavascript.com/ch00-foreword.html "http://read.humanjavascript.com/ch00-foreword.html").

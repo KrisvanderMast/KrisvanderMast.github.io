@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2010-09-15T23:56:39.347269-04:00
 image:
-  path: /images/topics/microsoft.png
-  alt: "Microsoft"
+  path: /images/posts/2010-09-15-internet-explorer-9-beta-got-released.png
+  alt: "Internet Explorer 9 Beta got released"
 ---
 
 Play in a more beautiful web, explore [Internet explorer 9 Beta](http://windows.microsoft.com/en-us/internet-explorer/products/ie-9/home?os=win7&arch=a&browser=ie). It’s great to see that Microsoft reveals its newest browser to the world.

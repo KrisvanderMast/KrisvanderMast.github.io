@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-08-03T10:54:45.643559-04:00
 image:
-  path: /images/topics/htmlcss.png
-  alt: "HTML & CSS"
+  path: /images/posts/2011-08-02-adobe-edge-preview-or-adobes-new-html-5-tool-on-the-block.png
+  alt: "Adobe Edge preview or Adobes new HTML 5 tool on the block"
 ---
 
 Today Adobe released it’s latest tool in preview mode: Edge.

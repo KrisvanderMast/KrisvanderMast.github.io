@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-03-11T14:15:32.366901-04:00
 image:
-  path: /images/topics/community.png
-  alt: "Community & Events"
+  path: /images/techdays-belgium-2012-online-card.png
+  alt: "Techdays Belgium 2012 - All sessions online, Antwerp, Belgium"
 ---
 
 Tech days Belgium 2012 was a jam packed load of interesting sessions. For those who couldn’t attend or, like myself, couldn’t follow the sessions due to having to choose between several sessions at the same time slot, we can now watch the recorded sessions online: <http://www.microsoft.com/belux/techdays/2012/Home.aspx>.

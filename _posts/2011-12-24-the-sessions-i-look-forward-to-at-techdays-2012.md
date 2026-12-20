@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-12-24T17:01:05.255470-05:00
 image:
-  path: /images/topics/community.png
-  alt: "Community & Events"
+  path: /images/techdays-belgium-2012-sessions-card.png
+  alt: "Techdays Belgium 2012 - The sessions I look forward to, Antwerp, Belgium"
 ---
 
 The list of sessions of Techdays 2012 is practically at 100% so that makes it easy to start choosing the ones I would like to attend up front ![Smile](/images/wlEmoticon-smile_2.png).

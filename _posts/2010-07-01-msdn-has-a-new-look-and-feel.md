@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2010-07-01T17:20:55.449046-04:00
 image:
-  path: /images/topics/microsoft.png
-  alt: "Microsoft"
+  path: /images/posts/2010-07-01-msdn-has-a-new-look-and-feel.png
+  alt: "MSDN has a new look and feel"
 ---
 
 Just noticed on the US version of the MSDN site that it had a great new look and feel:

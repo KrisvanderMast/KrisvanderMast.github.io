@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Personal", "Marketing", "Twitter"]
 author: Kris van der Mast
 image:
-  path: /images/topics/blog.png
-  alt: "Personal"
+  path: /images/posts/2018-01-29-I-changed-my-twitter-handle.png
+  alt: "I changed my Twitter handle"
 ---
 For years I've been using @KvdM for most things, Twitter, Github, ... Due to some 2 factor authentication problems and as Github wasn't really providing the necessary means to nudge people that they might loose their backup keys in the past I lost my KvdM alias on Github. So I made a new one on [https://github.com/krisvandermast](https://github.com/krisvandermast).  
 

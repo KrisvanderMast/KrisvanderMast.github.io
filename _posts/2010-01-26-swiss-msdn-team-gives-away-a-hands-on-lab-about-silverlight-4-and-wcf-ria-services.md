@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2010-01-26T23:33:33.697500-08:00
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2010-01-26-swiss-msdn-team-gives-away-a-hands-on-lab-about-silverlight-4-and-wcf-ria-services.png
+  alt: "Swiss MSDN team gives away a hands-on lab about Silverlight 4 and WCF RIA Services"
 ---
 
 From the Swiss MSDN blog:

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-06-09T12:07:20.134875-07:00
 image:
-  path: /images/topics/books.png
-  alt: "Books & Reading"
+  path: /images/posts/2007-06-09-pdf-versions-of-aspnetpro-magazine-for-download.png
+  alt: "PDF versions of ASP.NETPro magazine for download"
 ---
 
 Find the latest 3 issues here as a pdf document: [http://www.aspnetpro.com/PDF/asp\_PDF\_3Mags.asp](http://www.aspnetpro.com/PDF/asp_PDF_3Mags.asp "http://www.aspnetpro.com/PDF/asp_PDF_3Mags.asp").

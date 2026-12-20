@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Books", "Entity Framework", "Entity Framework Core", ".NET Core", "ASP.NET Core", "Manning"]
 author: Kris van der Mast
 image:
-  path: /images/topics/efcore.png
-  alt: "Entity Framework & LINQ"
+  path: /images/posts/2017-12-24-I-just-bought-several-books-about-.NET-Core-via-the-MEAP-program-with-a-discount.png
+  alt: "I just bought several books about .NET Core via the MEAP program with a discount"
 ---
 Due to the Christmas season and companies know that people already bought a lot of stuff for their loved ones they sometimes lower prices. Manning also does the same for their MEAP books and I bought two of them today.  
 

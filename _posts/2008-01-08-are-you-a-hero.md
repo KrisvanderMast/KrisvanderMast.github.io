@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2008-01-08T04:31:16.297875-08:00
 image:
-  path: /images/topics/community.png
-  alt: "Community & Events"
+  path: /images/posts/2008-01-08-are-you-a-hero.png
+  alt: "Are you a hero?"
 ---
 
 Because [Heroes happen {here}](http://www.microsoft.com/belux/heroeshappenhere/default.aspx). 

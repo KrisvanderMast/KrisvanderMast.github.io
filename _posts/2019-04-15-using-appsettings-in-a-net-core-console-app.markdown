@@ -8,8 +8,8 @@ categories: ["post"]
 tags: [".NET Core"]
 author: Kris van der Mast
 image:
-  path: /images/topics/dotnet.png
-  alt: ".NET Framework"
+  path: /images/posts/2019-04-15-using-appsettings-in-a-net-core-console-app.png
+  alt: "Using appsettings.json in a .NET Core console application"
 ---
 Most samples one sees about using settings in .NET Core is about setting up an ASP.NET Core application. Very handy but sometimes I simply want to make use of a console application and have that run on some server.  
 

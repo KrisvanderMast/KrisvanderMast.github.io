@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Surface book"]
 author: Kris van der Mast
 image:
-  path: /images/topics/blog.png
-  alt: "Personal"
+  path: /images/posts/2017-11-13-After-a-year-of-usage-I-still-love-my-Surface-Book.png
+  alt: "After a year of usage I still love my Surface Book"
 ---
 A year ago I was at the MVP summit gathering with a bunch of international people which I can call friends and likeminded people. Not only a great trip to finally see each other again in real but also a place to exchange ideas, network, get to know new people.  
 

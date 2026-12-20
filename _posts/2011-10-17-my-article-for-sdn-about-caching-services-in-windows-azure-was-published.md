@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-10-17T15:43:05.464596-04:00
 image:
-  path: /images/topics/azure.png
-  alt: "Azure"
+  path: /images/posts/2011-10-17-my-article-for-sdn-about-caching-services-in-windows-azure-was-published.png
+  alt: "My article for SDN about Caching services in Windows Azure was published"
 ---
 
 Last summer I was asked if I could write an article for SDN, a Dutch organization for IT enthusiasts. First time that I wrote for the magazine they offer but I was very pleased with the interaction between myself and the editor.

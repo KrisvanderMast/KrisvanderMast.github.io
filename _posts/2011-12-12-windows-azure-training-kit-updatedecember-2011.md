@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-12-12T15:15:22.514361-05:00
 image:
-  path: /images/topics/azure.png
-  alt: "Azure"
+  path: /images/posts/2011-12-12-windows-azure-training-kit-updatedecember-2011.png
+  alt: "Windows Azure training kit update–December 2011"
 ---
 
 Recently the [1.6 version of the SDK](https://web.archive.org/web/20120315194334/http://www.microsoft.com:80/download/en/details.aspx?id=28045) *(archived)* came out and that usually is followed up by a new version of the training toolkit. You can [grab the latest version here](https://web.archive.org/web/20120423091846/http://www.microsoft.com:80/download/en/details.aspx?displaylang=en&id=8396 "Windows Azure Training Toolkit - December 2011") *(archived)*.

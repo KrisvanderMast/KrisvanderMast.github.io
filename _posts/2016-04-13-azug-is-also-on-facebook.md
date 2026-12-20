@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2016-04-08T15:37:51.775192-04:00
 image:
-  path: /images/topics/community.png
-  alt: "Community & Events"
+  path: /images/azug-facebook-card.png
+  alt: "azug is also on Facebook - Belgian Azure User Group, Belgium"
 ---
 
 Hi,

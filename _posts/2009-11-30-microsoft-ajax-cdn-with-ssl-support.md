@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2009-11-30T01:01:06.912831-08:00
 image:
-  path: /images/topics/aspnetweb.png
-  alt: "ASP.NET MVC & Web"
+  path: /images/posts/2009-11-30-microsoft-ajax-cdn-with-ssl-support.png
+  alt: "Microsoft Ajax CDN with SSL support"
 ---
 
 Microsoft’s investing in CDN for a lot of their ajax scripts and also jQuery, we already knew that for a while. Now they also added support for SSL so when you use your site with http**s** it shouldn’t give an enduser the warning anymore about mixed content. The very well known “This page contains both secure and nonsecure items” message.

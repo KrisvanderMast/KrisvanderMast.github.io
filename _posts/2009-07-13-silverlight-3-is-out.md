@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2009-07-13T10:02:28.665466-07:00
 image:
-  path: /images/topics/silverlight.png
-  alt: "Silverlight"
+  path: /images/posts/2009-07-13-silverlight-3-is-out.png
+  alt: "Silverlight 3 is out"
 ---
 
 Going on vacation to Greece without pc or internet connection (but in very good company) is nice but you always find when coming home that new cool things have arrived. This time it turned out to be the long awaited [Silverlight 3](http://www.silverlight.net).

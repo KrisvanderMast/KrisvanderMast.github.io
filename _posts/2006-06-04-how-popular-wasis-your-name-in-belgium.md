@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-06-04T01:57:02.727125-07:00
 image:
-  path: /images/topics/blog.png
-  alt: "Personal"
+  path: /images/posts/2006-06-04-how-popular-wasis-your-name-in-belgium.png
+  alt: "How popular was/is your name in Belgium?"
 ---
 
 While reading through the blogs I'm subscribed to, for the ones interested I use RSSBandit, I found these interesting links(1) on the blog of [Smetty's Soapbox](http://www.smetty.be/).

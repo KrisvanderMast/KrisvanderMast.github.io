@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2009-04-28T12:15:34.437500-07:00
 image:
-  path: /images/topics/jquery.png
-  alt: "jQuery"
+  path: /images/posts/2009-04-28-glimmer-got-out.png
+  alt: "Glimmer got out"
 ---
 
 Just read on twitter that [Glimmer](http://visitmix.com/Articles/Glimmer-a-jQuery-Interactive-Design-Tool) got out today.

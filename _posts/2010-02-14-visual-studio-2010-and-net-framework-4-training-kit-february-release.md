@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2010-02-14T04:45:39.425125-08:00
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2010-02-14-visual-studio-2010-and-net-framework-4-training-kit-february-release.png
+  alt: "Visual Studio 2010 and .NET Framework 4 Training Kit - February Release"
 ---
 
 The Visual Studio 2010 and .NET Framework 4 Training Kit includes presentations, hands-on labs, and demos. This content is designed to help you learn how to utilize the Visual Studio 2010 features and a variety of framework technologies including:

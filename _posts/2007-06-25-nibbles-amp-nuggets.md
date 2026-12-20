@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-06-25T07:50:18.889875-07:00
 image:
-  path: /images/topics/silverlight.png
-  alt: "Silverlight"
+  path: /images/posts/2007-06-25-nibbles-amp-nuggets.png
+  alt: "Nibbles & Nuggets"
 ---
 
 One of the nice things when you gather with a bunch of tech minded people like yourself ([Microsoft VIP Community Offsite 2007](/2007/06/23/microsoft-vip-community-offsite-2007.html)) is that you get to know urls to interesting tech stuff. Apparently already very known, except by me are the [MSDN UK nuggets](http://www.microsoft.com/uk/msdn/nuggets/default.aspx). Some small, interesting videos that highlight a specific topic in 10-15 minutes. I sure do like the idea as most webcasts are too long or they want to cover as much as possible in an as short as possible time span with as endresult that nobody gets the message.

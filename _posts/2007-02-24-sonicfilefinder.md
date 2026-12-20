@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-02-24T10:51:07.483404-08:00
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2007-02-24-sonicfilefinder.png
+  alt: "SonicFileFinder"
 ---
 
 Wow, the news just keeps coming today. I found out about this little tool [SonicFileFinder](https://web.archive.org/web/20150321014811/http://www.jens-schaller.de/sonictools/sonicfilefinder/index.htm "SonicFileFinder") *(archived)*.

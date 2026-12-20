@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["drawing"]
 author: Kris van der Mast
 image:
-  path: /images/topics/blog.png
-  alt: "Personal"
+  path: /images/posts/2019-03-20-got-my-picture-drawn-by-reverentgeek.png
+  alt: "Got my picture drawn by Reverentgeek"
 ---
 At the MVP summit currently and there's a talented person which takes your picture and uses his iPad pro and pencil to make a nice looking drawing out of it. Here's mine:
 

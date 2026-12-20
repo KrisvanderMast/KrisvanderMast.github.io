@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Visual Studio", "Extensions"]
 author: Kris van der Mast
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2019-02-21-must-have-extensions-for-visual-studio.png
+  alt: "Must have extensions for Visual Studio"
 ---
 I started a new job at a new client recently and of course I had to install a new laptop provided by the client.  
 

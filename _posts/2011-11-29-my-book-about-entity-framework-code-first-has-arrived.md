@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-12-30T08:14:01.626130-05:00
 image:
-  path: /images/topics/efcore.png
-  alt: "Entity Framework & LINQ"
+  path: /images/posts/2011-11-29-my-book-about-entity-framework-code-first-has-arrived.png
+  alt: "My book about Entity Framework Code First has arrived"
 ---
 
 I got a new book to read: Entity Framework Code First by [Julie Lerman](http://thedatafarm.com/blog/ "Julie Lerman blog").

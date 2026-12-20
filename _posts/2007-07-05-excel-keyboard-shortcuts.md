@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-07-05T02:22:10.389875-07:00
 image:
-  path: /images/topics/tools.png
-  alt: "Tools & Tips"
+  path: /images/posts/2007-07-05-excel-keyboard-shortcuts.png
+  alt: "Excel keyboard shortcuts"
 ---
 
 Since I was doing a lot of work with Excel this day and got tired of using my mouse constantly I looked up, and found, a nice keyboard shortcut overview: <http://isamrad.com/dgainer/1_02-23-2006.pdf>.

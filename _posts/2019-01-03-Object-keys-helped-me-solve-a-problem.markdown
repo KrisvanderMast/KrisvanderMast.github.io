@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["JavaScript", "Debugging"]
 author: Kris van der Mast
 image:
-  path: /images/topics/javascript.png
-  alt: "JavaScript"
+  path: /images/posts/2019-01-03-Object-keys-helped-me-solve-a-problem.png
+  alt: "Object.keys helped me solve a problem"
 ---
 Last week I took a day out of my holiday to help out a colleague. I basically already left the client but didn't want to leave my follow up in the cold.  
 

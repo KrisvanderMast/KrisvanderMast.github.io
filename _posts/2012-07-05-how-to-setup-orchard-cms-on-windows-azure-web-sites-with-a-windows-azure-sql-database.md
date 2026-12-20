@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-07-05T07:40:36.820692-04:00
 image:
-  path: /images/topics/aspnetweb.png
-  alt: "ASP.NET MVC & Web"
+  path: /images/posts/2012-07-05-how-to-setup-orchard-cms-on-windows-azure-web-sites-with-a-windows-azure-sql-database.png
+  alt: "How to setup Orchard CMS on Windows Azure Web Sites with a Windows Azure SQL Database"
 ---
 
 I noticed on Twitter several people asking for this. However if you know the steps it’s pretty easy. So simply follow along and get the Orchard party started.

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-07-12T13:23:12.687500-07:00
 image:
-  path: /images/topics/dotnet.png
-  alt: ".NET Framework"
+  path: /images/posts/2006-06-18-be-sure-to-put-in-some-default-value-when-testing-with-nullable-types-in-net-20.png
+  alt: "Be sure to put in some default value when testing with Nullable types in .NET 2.0"
 ---
 
 Nullable types in .NET 2.0 are a great asset for many developers. I use them all the time in my current project. However there are some things that you should be aware of. Because they can be filled in or can be null you should perform some extra checks in order to get your code to behave like you would expect it.

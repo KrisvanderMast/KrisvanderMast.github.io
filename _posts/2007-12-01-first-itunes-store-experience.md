@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-12-03T01:06:47.951426-08:00
 image:
-  path: /images/topics/music.png
-  alt: "Music"
+  path: /images/posts/2007-12-01-first-itunes-store-experience.png
+  alt: "First iTunes store experience"
 ---
 
 Well, I've got an iPod and thanks to my ADSL provider I also got 10 free songs to download on iTunes. Good combination right? Well, in the overwhelming screen of iTunes store it took me some time to find out where to put my code in. Most of the time you just have to enter the code when checking out. Not so with iTunes. I had to locate the Redeem screen first, which is in the right upper corner, and caused a bit of confusion in the beginning for the aforementioned reason that I'm used to enter the code in at last stage.

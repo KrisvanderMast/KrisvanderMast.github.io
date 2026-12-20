@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2015-04-22T15:11:40.014978-04:00
 image:
-  path: /images/topics/azure.png
-  alt: "Azure"
+  path: /images/posts/2015-04-22-azure-app-services.png
+  alt: "Azure App Services"
 ---
 
 Recently Microsoft showed us something new to the world which I think is very interesting: **Azure App Service**.

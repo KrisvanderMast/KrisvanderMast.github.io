@@ -1,0 +1,146 @@
+"""Event cards: city-scene backdrop (images\\scenes), event logos on panels, title, subtitle and a place pill.
+
+  python _maintenance\\scripts\\event_cards.py          render the cards and point the matching posts at them
+
+Posts are matched on the date prefix of their file name. Only posts that still use a generic
+images\\topics card are touched. Needs the helpers of make_cards.py (same folder).
+"""
+import glob
+import os
+import re
+import sys
+
+from PIL import Image, ImageDraw
+
+sys.path.insert(0, os.path.dirname(__file__))
+import make_cards as mc  # noqa: E402
+
+W, H, SS, WHITE, SOFT = mc.W, mc.H, mc.SS, mc.WHITE, mc.SOFT
+REPO = mc.REPO
+DARK = (30, 30, 36)
+NAVY = (9, 27, 104)
+BLACK = (0, 0, 0)
+
+# (post date prefixes, output name, scene | None, [(logo, panel colour)], title lines, subtitle, place, fallback colour for scene=None)
+EVENTS = [
+    (["2006-11-06"], "teched-2006-arrival", "barcelona", [("teched-2006.png", BLACK)], ["TechEd 2006"], "Arrival", "Barcelona, Spain", None),
+    (["2006-11-07"], "teched-2006-day1", "barcelona", [("teched-2006.png", BLACK)], ["TechEd 2006"], "The first day of sessions", "Barcelona, Spain", None),
+    (["2006-11-09"], "teched-2006-day2", "barcelona", [("teched-2006.png", BLACK)], ["TechEd 2006"], "Second day", "Barcelona, Spain", None),
+    (["2008-04-12"], "mvp-summit-2008-prep", "seattle", [("MVP_Logo_Horizontal_Preferred_Cyan300_CMYK_72ppi.png", WHITE)], ["MVP Summit", "2008"], "Getting ready", "Seattle, USA", None),
+    (["2008-04-13"], "mvp-summit-2008-arrival", "seattle", [("MVP_Logo_Horizontal_Preferred_Cyan300_CMYK_72ppi.png", WHITE)], ["MVP Summit", "2008"], "We arrived in Seattle", "Seattle, USA", None),
+    (["2011-03-04"], "mvp-summit-2011", "seattle", [("MVP_Logo_Horizontal_Preferred_Cyan300_CMYK_72ppi.png", WHITE)], ["MVP Summit", "2011"], "Back from the summit", "Seattle, USA", None),
+    (["2018-03-13"], "mvp-summit-2018", "seattle", [("MVP_Logo_Horizontal_Preferred_Cyan300_CMYK_72ppi.png", WHITE)], ["MVP Summit", "2018"], "Back from the summit", "Washington, USA", None),
+    (["2009-02-11"], "techdays-belgium-2009", "antwerp", [], ["Techdays", "Belgium 2009"], "Coming to Antwerp", "Antwerp, Belgium", None),
+    (["2011-05-31"], "techdays-belgium-2011", "antwerp", [], ["Techdays", "Belgium 2011"], "Videos online", "Antwerp, Belgium", None),
+    (["2011-11-21"], "techdays-belgium-2012-save", "antwerp", [("techdays-belgium.png", WHITE)], ["Techdays", "Belgium 2012"], "Save the date", "Antwerp, Belgium", None),
+    (["2011-12-24"], "techdays-belgium-2012-sessions", "antwerp", [("techdays-belgium.png", WHITE)], ["Techdays", "Belgium 2012"], "The sessions I look forward to", "Antwerp, Belgium", None),
+    (["2012-03-09"], "techdays-belgium-2012-online", "antwerp", [("techdays-belgium.png", WHITE)], ["Techdays", "Belgium 2012"], "All sessions online", "Antwerp, Belgium", None),
+    (["2009-12-04"], "scott-guthrie-belgium", "brussels", [], ["Scott Guthrie", "in Belgium"], "An afternoon at Kinepolis", "Brussels, Belgium", None),
+    (["2013-05-27"], "community-day-2013", "brussels", [("community-day-belgium.png", WHITE)], ["Community Day", "2013"], "Coming up", "Belgium", None),
+    (["2007-06-11"], "community-day-2007", None, [], ["Community Day", "2007"], "Belgian user groups together", "Belgium", (0, 128, 117)),
+    (["2008-05-20"], "community-day-2008-announce", None, [], ["Community Day", "2008"], "June 26th", "Belgium", (0, 128, 117)),
+    (["2008-06-29"], "community-day-2008", None, [], ["Community Day", "2008"], "Was a blast", "Keerbergen, Belgium", (0, 128, 117)),
+    (["2009-04-17"], "community-day-2009", None, [], ["Community Day", "2009"], "A full blown day", "Belgium", (0, 128, 117)),
+    (["2010-06-23"], "community-day-2010-prep", None, [], ["Community Day", "2010"], "I'm going", "Belgium", (0, 128, 117)),
+    (["2010-06-24"], "community-day-2010", None, [], ["Community Day", "2010"], "Was a blast", "Belgium", (0, 128, 117)),
+    (["2011-06-16"], "community-day-2011", None, [], ["Community Day", "2011"], "The fifth edition", "Belgium", (0, 128, 117)),
+    (["2012-05-09"], "community-day-2012-prep", None, [], ["Community Day", "2012"], "I just registered", "Belgium", (0, 128, 117)),
+    (["2012-06-22"], "community-day-2012", None, [], ["Community Day", "2012"], "Recap", "Belgium", (0, 128, 117)),
+    (["2015-09-20"], "webnextconf-2015", "milan", [("webnextconf.png", WHITE)], ["WebNextConf", "2015"], "Talking about gulp.js", "Milan, Italy", None),
+    (["2016-05-09"], "techorama-2016", "mechelen", [("techorama.png", WHITE)], ["Techorama", "2016"], "Speaking about Meteor.js", "Mechelen, Belgium", None),
+    (["2016-09-14"], "techdays-nl-2016-announce", "amsterdam", [("techdays-nl.png", WHITE)], ["Tech Days NL", "2016"], "Speaking about Azure Web Jobs", "Amsterdam, Netherlands", None),
+    (["2016-10-04"], "techdays-nl-2016", "amsterdam", [("techdays-nl.png", WHITE)], ["Tech Days NL", "2016"], "Speaking about Azure Web Jobs", "Amsterdam, Netherlands", None),
+    (["2016-12-19"], "ms-cloud-summit-2017", "paris", [("ms-cloud-summit-paris.png", WHITE)], ["MS Cloud Summit", "Paris 2017"], "Speaking about Azure Functions", "Paris, France", None),
+    (["2017-01-02"], "basta-2017", "frankfurt", [("basta.png", WHITE)], ["Basta!", "Spring 2017"], "Speaking about Visual Studio Code", "Frankfurt, Germany", None),
+    (["2017-11-29"], "cloudbrew-2017", "mechelen", [("cloudbrew.png", NAVY)], ["CloudBrew", "2017"], "Our fifth edition", "Mechelen, Belgium", None),
+    (["2018-01-30"], "iglooconf-2018", "helsinki", [("iglooconf.png", BLACK)], ["Iglooconf", "2018"], "Microsoft Bot Framework", "Helsinki, Finland", None),
+    (["2018-04-24"], "global-azure-bootcamp-2018", None, [("global-azure-bootcamp.png", WHITE), ("azug.png", WHITE)], ["Global Azure", "Bootcamp 2018"], "Belgian edition", "Belgium", (0, 84, 150)),
+    (["2022-05-10"], "azug-in-person-2022", None, [("azug.png", WHITE)], ["First in-person", "azug event"], "After a long time of virtual events", "Belgium", (22, 40, 100)),
+    (["2016-04-13"], "azug-facebook", None, [("azug.png", WHITE)], ["azug is also", "on Facebook"], "Belgian Azure User Group", "Belgium", (22, 40, 100)),
+    (["2006-12-11"], "visug-exceptions-logging", None, [("visug.png", WHITE)], ["Visug meeting", "Exceptions & logging"], "An open discussion", "Belgium", (30, 120, 190)),
+    (["2006-12-22"], "visug-geek-dinner", None, [("visug.png", WHITE)], ["Visug", "Geek Dinner"], "Twelve geeks, one dinner", "Belgium", (30, 120, 190)),
+    (["2007-01-22"], "scott-guthrie-visug", None, [("visug.png", WHITE)], ["Scott Guthrie", "comes to Belgium"], "Visug and Microsoft Belux", "Belgium", (30, 120, 190)),
+    (["2012-10-16"], "build-2012-live", None, [("build.png", DARK)], ["BUILD 2012", "Live stream"], "Watching together", "Zaventem, Belgium", (40, 40, 52)),
+    (["2014-04-06"], "build-2014-videos", None, [("build.png", DARK)], ["Build 2014", "Videos online"], "Plenty to watch", "", (40, 40, 52)),
+]
+
+
+def render(name, scene, logos, lines, subtitle, place, fallback):
+    if scene:
+        src = Image.open(os.path.join(mc.IMAGES, "scenes", scene + ".jpg")).convert("RGB")
+        ch = round(src.width * H / W)
+        y0 = min(src.height - ch, 90)
+        card = src.crop((0, y0, src.width, y0 + ch)).resize((W * SS, H * SS), Image.LANCZOS).convert("RGBA")
+        shade = Image.new("RGBA", card.size, (0, 0, 0, 0))
+        sd = ImageDraw.Draw(shade)
+        for x in range(0, 780 * SS, 4):
+            sd.rectangle([x, 0, x + 4, H * SS], fill=(8, 12, 40, int(150 * (1 - x / (780 * SS)))))
+        card.alpha_composite(shade)
+        pill_color = (40, 50, 140)
+    else:
+        card = mc.Image.new("RGBA", (W * SS, H * SS), fallback + (255,))
+        top = mc.Image.new("RGBA", card.size, (255, 255, 255, 0))
+        ImageDraw.Draw(top).ellipse([760 * SS, -260 * SS, 1460 * SS, 440 * SS], fill=(255, 255, 255, 22))
+        ImageDraw.Draw(top).ellipse([880 * SS, 300 * SS, 1380 * SS, 800 * SS], fill=(255, 255, 255, 16))
+        card.alpha_composite(top)
+        pill_color = tuple(int(c * 0.8) for c in fallback)
+    d = ImageDraw.Draw(card)
+    y = 50
+    x = 60
+    many = len(logos) > 1
+    row_h = 0
+    for lg, panel in logos:
+        im = mc.fit(mc.load(lg), 230 if many else 400, 110 if many else 130, max_up=5)
+        pw, ph = im.width // SS + 48, im.height // SS + 36
+        d.rounded_rectangle([x * SS, y * SS, (x + pw) * SS, (y + ph) * SS], radius=22 * SS, fill=panel + (255,))
+        card.alpha_composite(im, (x * SS + 24 * SS, y * SS + 18 * SS))
+        if many:
+            x += pw + 16
+            row_h = max(row_h, ph)
+        else:
+            y += ph + 14
+    if many:
+        y += row_h + 14
+    size = 70
+    while max(mc.font("segoeuib.ttf", size).getlength(l) for l in lines) > 700 * SS:
+        size -= 4
+    y = max(y + 24, 250 if logos else 190)
+    for line in lines:
+        d.text((60 * SS, y * SS), line, font=mc.font("segoeuib.ttf", size), fill=WHITE)
+        y += int(size * 1.2)
+    sub_size = 30
+    while mc.font("segoeui.ttf", sub_size).getlength(subtitle) > 700 * SS:
+        sub_size -= 2
+    d.text((62 * SS, (y + 6) * SS), subtitle, font=mc.font("segoeui.ttf", sub_size), fill=SOFT)
+    if place:
+        p = mc.pill(place, color=pill_color)
+        card.alpha_composite(p, (60 * SS, (H - 60) * SS - p.height))
+    mc.save(card, name + "-card.png")
+
+
+def retarget(prefixes, name, alt):
+    n = 0
+    for pre in prefixes:
+        for p in glob.glob(os.path.join(REPO, "_posts", pre + "-*")):
+            t = open(p, encoding="utf-8", newline="").read()
+            new, c = re.subn(r"(image:\r?\n  path: )/images/topics/[^\r\n]+(\r?\n  alt: )\"[^\"]*\"",
+                             lambda m: m.group(1) + "/images/" + name + "-card.png" + m.group(2) + '"' + alt + '"', t, count=1)
+            if c:
+                open(p, "w", encoding="utf-8", newline="").write(new)
+                n += 1
+            else:
+                print("  skipped (no generic topic image):", os.path.basename(p))
+    return n
+
+
+def main():
+    total = 0
+    for prefixes, name, scene, logos, lines, subtitle, place, fallback in EVENTS:
+        render(name, scene, logos, lines, subtitle, place, fallback)
+        alt = " ".join(lines) + " - " + subtitle + (", " + place if place else "")
+        total += retarget(prefixes, name, alt)
+    print("posts updated:", total)
+
+
+if __name__ == "__main__":
+    main()

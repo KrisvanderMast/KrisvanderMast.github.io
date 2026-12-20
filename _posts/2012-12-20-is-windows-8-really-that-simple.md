@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-12-20T05:23:15.852131-05:00
 image:
-  path: /images/topics/windows.png
-  alt: "Windows"
+  path: /images/posts/2012-12-20-is-windows-8-really-that-simple.png
+  alt: "Is Windows 8 really that simple?"
 ---
 
 Yes it is. I’ve been using it since August last year and whenever I see Windows 7 or Vista again I go like: huh?

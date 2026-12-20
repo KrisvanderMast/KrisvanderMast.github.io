@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-12-24T07:08:38.873000-08:00
 image:
-  path: /images/topics/community.png
-  alt: "Community & Events"
+  path: /images/visug-geek-dinner-card.png
+  alt: "Visug Geek Dinner - Twelve geeks, one dinner, Belgium"
 ---
 
 Yesterday evening [VISUG](http://www.visug.be/ "VISUG"), a .NET related Belgian user group in which I participate, organised a geek dinner in [Antwerp](http://en.wikipedia.org/wiki/Antwerp "Antwerp"). 12 participants showed up and we had a blast. Talking about work, tech stuff, .NET (of course), comics, movies, ... There were some people I haven't met before so it was also great to socialize with those as well. The food, spare ribs à volonté, was also delicious and if you visit Antwerp on an occasion I can recommend the Amadeus restaurant.

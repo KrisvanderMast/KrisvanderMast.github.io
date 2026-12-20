@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2014-03-05T02:49:54.291132-05:00
 image:
-  path: /images/topics/aspnetweb.png
-  alt: "ASP.NET MVC & Web"
+  path: /images/posts/2014-03-05-lifecycle-of-an-aspnet-mvc-5-application.png
+  alt: "Lifecycle of an ASP.NET MVC 5 application"
 ---
 
 [This handy pdf document](https://web.archive.org/web/20140308022700/http://i1.asp.net:80/media/4773381/lifecycle-of-an-aspnet-mvc-5-application.pdf?version_id=&cdn_id=2014-02-10-002 "ASP.NET MVC 5 lifecycle") *(archived)* will show an overview of the lifecycle of an ASP.NET MVC 5 application. Created by Cephas Lin (Microsoft).

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-10-13T16:39:32.104088-04:00
 image:
-  path: /images/topics/sqlserver.png
-  alt: "SQL Server"
+  path: /images/posts/2011-10-13-sql-azure-and-reporting-updates-and-as-a-bonus-databases-can-be-150-gb-instead-of-50.png
+  alt: "SQL Azure and Reporting updates and as a bonus databases can be 150 Gb instead of 50"
 ---
 
 Great to see that Azure gets better each time. Today I noticed [an interesting blog post](http://blogs.msdn.com/b/avkashchauhan/archive/2011/10/13/sql-azure-databases-will-be-expanded-3x-from-50-gb-to-150-gb-and-sql-azure-reporting-amp-sql-azure-data-sync-ctp.aspx?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+AvkashChauhansBlog+%28Avkash+Chauhan%27s+Blog%29) which stated that SQL Azure databases can become 150Gb in size instead of the limitation of 50Gb nowadays.

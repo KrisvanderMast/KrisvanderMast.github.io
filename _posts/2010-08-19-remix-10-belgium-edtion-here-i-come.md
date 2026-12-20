@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2010-08-19T14:00:06.186630-04:00
 image:
-  path: /images/topics/community.png
-  alt: "Community & Events"
+  path: /images/posts/2010-08-19-remix-10-belgium-edtion-here-i-come.png
+  alt: "Remix 10 Belgium edtion here I come"
 ---
 
 I subscribed today to attend [Remix10 on September 28th](http://msdn.microsoft.com/nl-be/ff923221.aspx "Remix10 Belgium"). Last editions were always very interesting and when I take a look at the overview of what’s already known about the agenda, still some dev sessions need to be confirmed, it’s going to be great again this year as well.

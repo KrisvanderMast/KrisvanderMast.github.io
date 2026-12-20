@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-03-05T16:01:53.625984-05:00
 image:
-  path: /images/topics/aspnetweb.png
-  alt: "ASP.NET MVC & Web"
+  path: /images/posts/2012-03-05-just-installed-the-update-of-webmatrix-2-beta.png
+  alt: "Just installed the update of Webmatrix 2 beta"
 ---
 
 Just as of today there’s a new update of [WebMatrix 2 Beta for download](http://www.microsoft.com/web/webmatrix/betafeatures.aspx "WebMatrix 2 Beta for download"). One of the direct changes that one can see is that WebPages 2 coolness dripped into it too.

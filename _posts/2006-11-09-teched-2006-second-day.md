@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-11-09T06:24:00.147375-08:00
 image:
-  path: /images/topics/community.png
-  alt: "Community & Events"
+  path: /images/teched-2006-day2-card.png
+  alt: "TechEd 2006 - Second day, Barcelona, Spain"
 ---
 
 Well, after a couple of hours a sleep, I went out with some of the collegues (but didn't make it as late as some others ;-)), I decided to attend the following courses:

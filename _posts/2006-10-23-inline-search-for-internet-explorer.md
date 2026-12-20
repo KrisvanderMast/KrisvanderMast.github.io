@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-10-23T01:40:02.669500-07:00
 image:
-  path: /images/topics/browsers.png
-  alt: "Internet Explorer & Edge"
+  path: /images/posts/2006-10-23-inline-search-for-internet-explorer.png
+  alt: "Inline Search for Internet Explorer"
 ---
 
 [I installed IE7 last week](/2006/10/19/ie7-released.html "IE7 released") and really enjoy it. This morning I took a look at the [on10](http://www.on10.net/ "On 10") site of Microsoft and [saw the video about addons for IE](http://on10.net/Blogs/duncan/internet-explorer-addons/ "Enhance Internet Explorer with Add-ons from IEAddons.com"). I like the inline search capability of FireFox and when I saw there's an addon for IE available I immediately installed it. It's a bit of a shame that it isn't the default search functionality in IE but the addon does the work :-).

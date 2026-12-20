@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2014-01-29T02:07:56.391988-05:00
 image:
-  path: /images/topics/microsoft.png
-  alt: "Microsoft"
+  path: /images/posts/2014-01-29-are-you-interested-in-an-aspiring-technology-career.png
+  alt: "Are you interested in an aspiring technology career?"
 ---
 
 If yes then by all means take a look at the following site: [Start your career in technology with Microsoft](http://borntolearn.mslearn.net/startyourcareer/#fbid=A6pUf_YWj_f "http://borntolearn.mslearn.net/startyourcareer/#fbid=A6pUf_YWj_f"). It gives a starting point on where to begin a career in tech. Perhaps you might thing: uh oh that’s boring and it’s not for me, well think again. It’s a really exciting environment, it makes you think, work on real tools that helps to support the business of your company so that others can get their jobs done in a better, faster and more satisfying way. It for sure still gives me a good feeling whenever something I helped work on goes into production and people give (positive) feedback on.

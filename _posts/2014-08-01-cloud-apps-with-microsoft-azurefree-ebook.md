@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2014-08-01T06:28:13.197413-04:00
 image:
-  path: /images/topics/azure.png
-  alt: "Azure"
+  path: /images/posts/2014-08-01-cloud-apps-with-microsoft-azurefree-ebook.png
+  alt: "Cloud apps with Microsoft Azure–free ebook"
 ---
 
 When you look outside of the window and you notice the weather’s not making you feel to go and sit outside to enjoy it you might as well read a good book. Microsoft released an ebook that’ll go well with the cloudy weather but will at least make you fee more happy than the actual weather does.

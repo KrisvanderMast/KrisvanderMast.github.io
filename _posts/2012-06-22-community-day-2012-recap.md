@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-06-22T16:05:44.741530-04:00
 image:
-  path: /images/topics/community.png
-  alt: "Community & Events"
+  path: /images/community-day-2012-card.png
+  alt: "Community Day 2012 - Recap, Belgium"
 ---
 
 It’s becoming a bit of a tradition in Belgium. No I’m not talking about the great beer or the weather this time but about [Community day](http://www.communityday.be "Communiyt day"), again like last years a fest for community minded people like myself.

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2010-05-22T05:11:41.568163-04:00
 image:
-  path: /images/topics/silverlight.png
-  alt: "Silverlight"
+  path: /images/posts/2010-05-22-silverlight-4-tools-and-wcf-ria-services-are-out-so-is-the-training-kit.png
+  alt: "Silverlight 4 tools and WCF RIA Services are out, so is the training kit"
 ---
 
 This week the long awaited [Silverlight 4 tools for Visual Studio 2010 got released](https://web.archive.org/web/20100608034727/http://www.microsoft.com:80/downloads/details.aspx?FamilyID=902A7539-C4B5-4E54-B4C9-1432DAABE1E8&displayLang=en "Silverlight 4 tools for Visual Studio 2010") *(archived)*. With it ships version 1 of WCF RIA Services.

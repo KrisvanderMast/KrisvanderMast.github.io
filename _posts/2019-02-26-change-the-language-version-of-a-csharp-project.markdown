@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Visual Studio", "C"]
 author: Kris van der Mast
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2019-02-26-change-the-language-version-of-a-csharp-project.png
+  alt: "Change the language version of a C# project"
 ---
 The C# team brings out new features in small releases like C# 7.1, 7.2 or 7.3 for example. Now you might notice that when you create a new project that not all of these little additions to the language appear, just like they're not there on your machine yet even though you're 200% sure you got them.  
 

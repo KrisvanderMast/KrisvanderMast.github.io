@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-06-16T14:31:41.659520-04:00
 image:
-  path: /images/topics/azure.png
-  alt: "Azure"
+  path: /images/posts/2012-05-15-windows-azure-insider.png
+  alt: "Windows Azure Insider"
 ---
 
 Today I got the news that I became a Windows Azure Insider. For me that was great news as now I can collaborate with [Microsoft](http://www.microsoft.com/ "Microsoft") and other Insiders about my findings when experimenting and working with the [Windows Azure platform](https://www.windowsazure.com/en-us/ "Windows Azure"). As I’m now, besides being an ASP.NET MVP / ASP Insider, also close to the Windows Azure teams at Microsoft I’m able to get more information/feedback up close and personal. I’m convinced this will help me to help out the community and clients I work for.

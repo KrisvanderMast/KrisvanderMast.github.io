@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-09-30T05:49:11.817546-04:00
 image:
-  path: /images/topics/azure.png
-  alt: "Azure"
+  path: /images/posts/2012-09-26-azug-event-with-brady-gaster-about-windows-azure-web-sites.png
+  alt: "AZUG event with Brady Gaster about Windows Azure Web Sites"
 ---
 
 On Monday we already had the pleasure of having Brady over for a nerd dinner in Mechelen and yesterday Brady delivered a great presentation about [Windows Azure Web Sites](https://www.windowsazure.com/en-us/home/scenarios/web-sites/ "Windows Azure Web Sites"). The talk was mainly about the architecture behind the screens, deployment and pricing. Brady was warned up front that a Belgian audience is usually very quiet, extremely attentive but lacks interaction. Well, not so at AZUG! We were indeed all very attentive but definitely not quiet and without interaction. Quite some laughs / jokes flew back and forth and both the audience and Brady had a great time during the evening.

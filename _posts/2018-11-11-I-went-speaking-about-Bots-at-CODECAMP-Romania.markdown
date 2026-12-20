@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Presentation", "Chatbots", "Codecamp", "Romania"]
 author: Kris van der Mast
 image:
-  path: /images/topics/ai.png
-  alt: "AI & Bots"
+  path: /images/posts/2018-11-11-I-went-speaking-about-Bots-at-CODECAMP-Romania.png
+  alt: "I went speaking about Bots at CODECAMP Romania"
 ---
 Yesterday I went to Romania for the first time ever in my life. Reason: I went speaking at the CODECAMP conference Bucharest edition (apparently the first one they ever did in that city).  
 

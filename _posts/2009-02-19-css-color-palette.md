@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2009-02-19T05:04:26.876500-08:00
 image:
-  path: /images/topics/htmlcss.png
-  alt: "HTML & CSS"
+  path: /images/posts/2009-02-19-css-color-palette.png
+  alt: "CSS Color palette"
 ---
 
 Following people on [Twitter](http://www.twitter.com/KvdM) can not only be fun but also rewarding. [Dana Coffey](http://crazeegeekchick.com/) recently twitted about a tool that can be very handy: [Color Palette Generator](https://web.archive.org/web/20260404154828/http://www.cssdrive.com/imagepalette/index.php) *(archived)*. Just upload a picture and it’ll grab the palette. You can also let it generate a css file with the colors in it.

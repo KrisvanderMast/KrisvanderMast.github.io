@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-10-28T11:25:27.263875-07:00
 image:
-  path: /images/topics/silverlight.png
-  alt: "Silverlight"
+  path: /images/posts/2007-10-20-silverlight-on-mac-osx.png
+  alt: "Silverlight on MAC OSX"
 ---
 
 I was just working on my new macBook pro reading my blog news when I stumbled upon this news: [Popfly beta by Somasegar](http://blogs.msdn.com/somasegar/archive/2007/10/18/popfly-beta.aspx). I had the Silverlight plugin already installed on my Windows Vista/IE7 but wanted to try it out on Mac OSX too. I tested with both Safari and Firefox and both worked very smoothly. Nice to see that Microsoft also provides their plugins for other OS.

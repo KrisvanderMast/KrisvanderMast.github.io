@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-08-03T08:57:40.222098-04:00
 image:
-  path: /images/topics/htmlcss.png
-  alt: "HTML & CSS"
+  path: /images/posts/2011-08-03-another-msdn-summer-course.png
+  alt: "Another MSDN summer course"
 ---
 
 A couple of weeks ago you could already find yourself getting knowledge about [Windows Phone 7 Mango and Visual Studio 2010 ALM](/2011/07/22/new-summer-new-msdn-summer-courses.html).

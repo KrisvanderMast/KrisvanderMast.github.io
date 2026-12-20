@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2014-03-25T16:30:47.088582-04:00
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2014-03-25-visual-studio-2013-launch-demo-applications.png
+  alt: "Visual Studio 2013 launch demo applications"
 ---
 
 If you’re interested in the [Visual Studio 2013 launch demo apps then be sure to take a look here](http://code.msdn.microsoft.com/windowsazure/MyCompany-demo-applications-eedab900 "Visual Studio 2013 launch demo apps"). There are six as we speak and each comes with an interesting showcase and quick architecture overview like this one for example:

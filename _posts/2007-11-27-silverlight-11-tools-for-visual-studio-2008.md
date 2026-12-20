@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-11-27T01:07:29.825125-08:00
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2007-11-27-silverlight-11-tools-for-visual-studio-2008.png
+  alt: "Silverlight 1.1 tools for Visual Studio 2008"
 ---
 
 Actually I wasn't expecting this one for a couple of weeks but I just read on the blog of [Scott Guthrie](http://weblogs.asp.net/scottgu) that they [just released it](https://web.archive.org/web/20100620110920/http://www.microsoft.com:80/downloads/details.aspx?FamilyID=25144c27-6514-4ad4-8bcb-e2e051416e03&DisplayLang=en) *(archived)*.

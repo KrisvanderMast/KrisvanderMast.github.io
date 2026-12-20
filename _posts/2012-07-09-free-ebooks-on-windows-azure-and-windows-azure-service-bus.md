@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-07-09T07:12:14.038145-04:00
 image:
-  path: /images/topics/azure.png
-  alt: "Azure"
+  path: /images/posts/2012-07-09-free-ebooks-on-windows-azure-and-windows-azure-service-bus.png
+  alt: "Free ebooks on Windows Azure and Windows Azure Service Bus"
 ---
 
 The cloud is everywhere and now also in book format. I just noticed that Microsoft has put a couple of free books available about:

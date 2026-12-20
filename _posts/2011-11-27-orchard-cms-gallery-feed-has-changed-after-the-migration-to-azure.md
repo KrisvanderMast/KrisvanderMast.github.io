@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-11-27T13:17:07.126266-05:00
 image:
-  path: /images/topics/aspnetweb.png
-  alt: "ASP.NET MVC & Web"
+  path: /images/posts/2011-11-27-orchard-cms-gallery-feed-has-changed-after-the-migration-to-azure.png
+  alt: "Orchard CMS Gallery feed has changed after the migration to Azure"
 ---
 
 Last week [Orchard](http://orchardproject.net/ "Orchard CMS"), the new cool CMS system from the Microsoft stables, was migrated to the cloud. More precisely to [Windows Azure](http://www.microsoft.com/windowsazure/ "Windows Azure"). That’s of course great news as it shows that this puppy is growing up fast as [I stated in my live meeting a couple of weeks ago](/2011/11/10/my-first-live-meeting-is-online.html "My first live meeting for Microsoft is online").

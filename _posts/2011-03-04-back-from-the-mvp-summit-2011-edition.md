@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-03-13T10:44:07.996974-04:00
 image:
-  path: /images/topics/community.png
-  alt: "Community & Events"
+  path: /images/mvp-summit-2011-card.png
+  alt: "MVP Summit 2011 - Back from the summit, Seattle, USA"
 ---
 
 Wow, I can’t believe how fast the days went after getting from Brussels to Seattle and now being back again. This year it was again a warm welcome by Microsoft’s employees, interesting keynotes and new stuff to see for what’ll be brought to the big audience in the future. I’ve seen some interesting things, some very interesting things and some very very interesting things during the last couple of days. However due to my NDA disclosure I’m not allowed to talk about it all so you’ll just have to stay put and see what cool stuff’s coming out. It’s going to be interesting for sure.

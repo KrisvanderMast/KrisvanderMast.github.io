@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2013-04-05T15:22:13.881387-04:00
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2013-04-05-visual-studio-2012-update-2-got-released.png
+  alt: "Visual Studio 2012 update 2 got released"
 ---
 
 [Grab it while it’s still hot at this place](http://www.microsoft.com/visualstudio/eng/downloads#d-visual-studio-2012-update "Visual Studio 2012 Update 2").

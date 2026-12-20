@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-06-06T12:35:00.296875-07:00
 image:
-  path: /images/topics/blog.png
-  alt: "Personal"
+  path: /images/posts/2006-06-06-store-wars.png
+  alt: "Store wars"
 ---
 
 Anyone who knows me, knows that I like Star Wars. I was quite amused when I found out about this little flash movie: [Store Wars](http://www.storewars.com/flash/index.html).

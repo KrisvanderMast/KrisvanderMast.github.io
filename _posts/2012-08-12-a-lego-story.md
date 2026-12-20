@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-08-12T14:45:22.736367-04:00
 image:
-  path: /images/topics/blog.png
-  alt: "Personal"
+  path: /images/posts/2012-08-12-a-lego-story.png
+  alt: "A LEGO story"
 ---
 
 A couple of days ago [LEGO](https://web.archive.org/web/20220630144421/https://www.lego.com/en-us/default.aspx "LEGO") *(archived)* turned 80 years old. Watch this short movie, a great one I assure you, on how it all started out.

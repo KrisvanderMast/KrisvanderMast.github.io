@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-12-24T07:10:18.763625-08:00
 image:
-  path: /images/topics/community.png
-  alt: "Community & Events"
+  path: /images/visug-exceptions-logging-card.png
+  alt: "Visug meeting Exceptions & logging - An open discussion, Belgium"
 ---
 
 Yesterday I attended the meeting of Visug, a Belgian user group of which I'm a member, with as meetings subject Exception handling and logging. It wasn't a traditional way of presenting but was more like an open discussion which became quite lively at moments. Especially when we reached the stage of discussing the differences between logging and auditing.

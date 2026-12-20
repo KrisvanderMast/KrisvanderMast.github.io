@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-01-08T23:07:36.242625-08:00
 image:
-  path: /images/topics/blog.png
-  alt: "Personal"
+  path: /images/posts/2006-10-23-paper-glue-origami-fun.png
+  alt: "Paper, glue, origami, fun"
 ---
 
 When I was still a kid I enjoyed creating stuff from paper or carton. A bit of glue and scissors and lots of fun. Also origami was something I enjoyed and it wouldn't be the first time I folded a [Crane](http://cp.c-ij.com/english/3D-papercraft/origami/crane_e.html "Origami crane").

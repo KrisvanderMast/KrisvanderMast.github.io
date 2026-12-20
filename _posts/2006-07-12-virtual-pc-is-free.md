@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-07-12T13:08:06.421875-07:00
 image:
-  path: /images/topics/windows.png
-  alt: "Windows"
+  path: /images/posts/2006-07-12-virtual-pc-is-free.png
+  alt: "Virtual PC is free"
 ---
 
 You read that right: it's free. Take a look at <http://www.microsoft.com/windows/virtualpc/>. You'll find on this page the great news, whitepapers, ... 

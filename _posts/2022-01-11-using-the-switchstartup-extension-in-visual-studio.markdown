@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Visual Studio", "Extensions", "switchstartup"]
 author: Kris van der Mast
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2022-01-11-using-the-switchstartup-extension-in-visual-studio.png
+  alt: "Using the switchstartup extension in Visual Studio"
 ---
 Last week I wrote about [making use of the _Current selection_ setting to quickly have the startup project set][1] when you're having the focus on that particular project.
 

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-06-29T01:28:26.941838-04:00
 image:
-  path: /images/topics/azure.png
-  alt: "Azure"
+  path: /images/posts/2012-06-29-windows-azure-videos-shown-at-tech-ed-north-america-2012-are-all-online.png
+  alt: "Windows Azure videos shown at Tech Ed North America 2012 are all online"
 ---
 
 As many of you out there I wasn’t able to attend Tech Ed North America 2012 either so I couldn’t go to all the cool sessions showing off about the newly released features of [Windows Azure](http://www.windowsazure.com/en-us/ "Windows Azure"). Luckily for you and me Channel 9 has put all the recordings available for watching and/or downloading: [http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012?sort=status&direction=asc&t%5B0%5D=windows%2Bazure#tab\_sortBy\_status](http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012?sort=status&direction=asc&t%5B0%5D=windows%2Bazure#tab_sortBy_status "http://channel9.msdn.com/Events/TechEd/NorthAmerica/2012?sort=status&direction=asc&t%5B0%5D=windows%2Bazure#tab_sortBy_status").

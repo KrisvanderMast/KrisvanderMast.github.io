@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2008-06-18T04:23:38.206625-07:00
 image:
-  path: /images/topics/browsers.png
-  alt: "Internet Explorer & Edge"
+  path: /images/posts/2008-06-18-downloaded-firefox-3-for-windows-and-internet-explorer-8-beta.png
+  alt: "Downloaded FireFox 3 for Windows and Internet Explorer 8 Beta"
 ---
 
 [Yesterday](/2008/06/17/firefox-3-download-day.html) I already downloaded FireFox 3 on my MacBook Pro and today on my PC. In the meantime I also downloaded and installed IE8 Beta. Both are working just fine for me. 

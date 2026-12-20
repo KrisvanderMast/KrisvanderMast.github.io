@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-08-01T13:10:07.311750-07:00
 image:
-  path: /images/topics/microsoft.png
-  alt: "Microsoft"
+  path: /images/posts/2006-08-01-photosynth.png
+  alt: "Photosynth"
 ---
 
 Sometimes you can still get amazed by new programs although we're used of seeing a lot of wow applications already. Microsoft research lab recently introduced a new product of theirs: Photosynth. In this case seeing is believing so here goes:

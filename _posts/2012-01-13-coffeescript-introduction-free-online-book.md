@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-01-13T07:53:35.854034-05:00
 image:
-  path: /images/topics/javascript.png
-  alt: "JavaScript"
+  path: /images/posts/2012-01-13-coffeescript-introduction-free-online-book.png
+  alt: "Coffeescript introduction free online book"
 ---
 
 Today I found out about a [freely available online book about Coffeescript](https://web.archive.org/web/20130129074656/http://arcturo.github.com:80/library/coffeescript/index.html "The Little Book on CoffeeScript") *(archived)*.

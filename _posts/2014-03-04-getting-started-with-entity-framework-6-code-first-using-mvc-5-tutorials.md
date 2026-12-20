@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2014-03-05T01:38:06.335532-05:00
 image:
-  path: /images/topics/efcore.png
-  alt: "Entity Framework & LINQ"
+  path: /images/posts/2014-03-04-getting-started-with-entity-framework-6-code-first-using-mvc-5-tutorials.png
+  alt: "Getting Started with Entity Framework 6 Code First using MVC 5 tutorials"
 ---
 
 On a regular basis Microsoft brings out cool and easy to follow tutorials. I just noticed that the ones about Entity Framework and ASP.NET MVC got updated.

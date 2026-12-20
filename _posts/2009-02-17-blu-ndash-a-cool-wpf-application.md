@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2009-02-17T12:04:19.642125-08:00
 image:
-  path: /images/topics/dotnet.png
-  alt: ".NET Framework"
+  path: /images/posts/2009-02-17-blu-ndash-a-cool-wpf-application.png
+  alt: "Blu – a cool WPF application"
 ---
 
 During the last year I’ve seen several really cool looking WPF applications. But actually mostly demo material. Well today I installed **[blu](http://www.thirteen23.com/experiences/desktop/blu/)**. It’s a fancy little tool that connects to your twitter account. You can send direct messages, update your status, tiny url integration. I love it!!

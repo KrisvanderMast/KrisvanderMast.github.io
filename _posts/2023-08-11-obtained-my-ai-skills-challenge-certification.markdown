@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["AI", "challenge", "Microsoft Learn"]
 author: Kris van der Mast
 image:
-  path: /images/topics/ai.png
-  alt: "AI & Bots"
+  path: /images/posts/2023-08-11-obtained-my-ai-skills-challenge-certification.png
+  alt: "Obtained my AI Skills challenge certification"
 ---
 A while ago I wrote about the upcoming [AI skills challenge][1]. I'm happy to announce that I've completed the challenge and obtained my certification.  
 

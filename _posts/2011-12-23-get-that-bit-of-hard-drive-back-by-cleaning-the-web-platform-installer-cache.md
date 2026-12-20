@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-12-23T16:06:13.975459-05:00
 image:
-  path: /images/topics/tools.png
-  alt: "Tools & Tips"
+  path: /images/posts/2011-12-23-get-that-bit-of-hard-drive-back-by-cleaning-the-web-platform-installer-cache.png
+  alt: "Get that bit of hard drive back by cleaning the Web Platform Installer cache"
 ---
 
 With prices of hard drives going up at the moment you might want to reclaim some valuable space on it.

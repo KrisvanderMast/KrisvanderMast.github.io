@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-12-17T02:31:11.661042-08:00
 image:
-  path: /images/topics/efcore.png
-  alt: "Entity Framework & LINQ"
+  path: /images/posts/2007-12-17-101-linq-to-sql-samples.png
+  alt: "101 LINQ to SQL samples"
 ---
 
 I just found out about these samples: 

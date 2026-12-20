@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-05-26T02:19:59.039875-07:00
 image:
-  path: /images/topics/silverlight.png
-  alt: "Silverlight"
+  path: /images/posts/2007-05-26-popfly-invitation.png
+  alt: "PopFly invitation"
 ---
 
 I just received my PopFly invitation. I hope to find some free time the next weeks to play around with it. In case you don't know what PopFly is, check out my previous posts about the subject:

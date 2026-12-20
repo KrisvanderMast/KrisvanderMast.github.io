@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-07-21T03:48:56.530500-07:00
 image:
-  path: /images/topics/aspnetweb.png
-  alt: "ASP.NET MVC & Web"
+  path: /images/posts/2007-07-21-windows-server-2008-developer-training-kit-beta-3.png
+  alt: "Windows Server 2008 Developer Training Kit (Beta 3)"
 ---
 
 Taken from the download site:

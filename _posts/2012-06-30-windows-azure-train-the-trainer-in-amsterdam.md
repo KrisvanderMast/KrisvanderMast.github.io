@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-06-30T09:35:43.322690-04:00
 image:
-  path: /images/topics/azure.png
-  alt: "Azure"
+  path: /images/posts/2012-06-30-windows-azure-train-the-trainer-in-amsterdam.png
+  alt: "Windows Azure Train The Trainer in Amsterdam"
 ---
 
 Today, and also tomorrow, I’m attending the Windows Azure Train The Trainer in Amsterdam. This is a Microsoft led gathering of Windows Azure enthusiasts getting together to get information directly from the Evangelists team, do hands on labs and interact.

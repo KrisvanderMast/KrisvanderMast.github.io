@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["dotnet"]
 author: Kris van der Mast
 image:
-  path: /images/topics/dotnet.png
-  alt: ".NET Framework"
+  path: /images/posts/2023-11-18-dot-net-conf-2023-sessions-online.png
+  alt: "Dot NET Conf 2023 sessions online"
 ---
 This week .NET 8 was released and just like last year accompanied by 3 days of conference filled with great sessions and new announcements. The sessions are now available online on the [Dot NET Conf 2023 website](https://www.dotnetconf.net/). Enjoy watching them!
 

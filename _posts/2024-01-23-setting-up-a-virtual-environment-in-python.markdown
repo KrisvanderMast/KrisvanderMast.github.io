@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["python"]
 author: Kris van der Mast
 image:
-  path: /images/topics/python.png
-  alt: "Python"
+  path: /images/posts/2024-01-23-setting-up-a-virtual-environment-in-python.png
+  alt: "Setting up a virtual environment in Python"
 ---
 ### Intro
 

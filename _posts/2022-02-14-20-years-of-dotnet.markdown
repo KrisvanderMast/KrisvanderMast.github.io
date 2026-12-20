@@ -8,8 +8,8 @@ categories: ["post"]
 tags: [".NET", "dotnet"]
 author: Kris van der Mast
 image:
-  path: /images/topics/dotnet.png
-  alt: ".NET Framework"
+  path: /images/posts/2022-02-14-20-years-of-dotnet.png
+  alt: "20 years of dotnet"
 ---
 ![Happy birthday .NET - 20 years][1]
 

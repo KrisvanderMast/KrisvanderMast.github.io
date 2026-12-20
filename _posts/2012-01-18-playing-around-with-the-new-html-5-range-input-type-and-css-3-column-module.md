@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-01-18T07:45:07.555203-05:00
 image:
-  path: /images/topics/htmlcss.png
-  alt: "HTML & CSS"
+  path: /images/posts/2012-01-18-playing-around-with-the-new-html-5-range-input-type-and-css-3-column-module.png
+  alt: "Playing around with the new HTML 5 range input type and CSS 3 column module"
 ---
 
 In a [former post](/2012/01/17/css-3-new-column-module.html "CSS 3 column module") I already presented the new [CSS 3 column module](/2012/01/17/css-3-new-column-module.html "CSS 3 column module") and some funky stuff one can do with it.

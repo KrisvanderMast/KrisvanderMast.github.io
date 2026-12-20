@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2009-02-07T06:52:41.351500-08:00
 image:
-  path: /images/topics/tools.png
-  alt: "Tools & Tips"
+  path: /images/posts/2009-02-07-making-mockups-for-your-analysis.png
+  alt: "Making mockups for your analysis"
 ---
 
 During my years as a software engineer I encountered on several occasions during a presentation of mockups that the client thought it was the real deal already even if it only consists of something created with Visio. Try to explain afterwards, especially when you have slides on which you can click to get another slide that shows a follow up screen of something that’s expected, that this isn’t the real application, not even a demo.

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2009-04-12T11:05:17.266500-07:00
 image:
-  path: /images/topics/sqlserver.png
-  alt: "SQL Server"
+  path: /images/posts/2009-04-12-sql-server-2008-service-pack-1-available-for-download.png
+  alt: "SQL Server 2008 Service pack 1 available for download"
 ---
 
 Taken from the download site:

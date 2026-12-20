@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Blog", "General"]
 author: Kris van der Mast
 image:
-  path: /images/topics/blog.png
-  alt: "Personal"
+  path: /images/posts/2017-11-01-moving-my-blog-to-Jekyll.png
+  alt: "Moving my blog to Jekyll"
 ---
 
 Since around 2006 I've been using [dasBlog][1] as my main engine to keep my posts up and running. Since then a lot has changed in the world and I noticed that it was running on its last legs. Over the years I also switched from providers and things went awry concerning configuration and I had to jump around to keep things working. Luckily [Windows Live Writer][2] helped out to overcome these things but still.  

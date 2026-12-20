@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2014-07-01T19:00:24.315140-04:00
 image:
-  path: /images/topics/github.png
-  alt: "GitHub & Git"
+  path: /images/posts/2014-07-01-github-and-visual-studio-and-two-factor-authentication.png
+  alt: "Github and Visual Studio and two factor authentication"
 ---
 
 At work I mostly make use of the combination of TFS and Visual Studio. I also fiddle around with Git from time to time. As with the latest Visual Studio there’ also Git integration.

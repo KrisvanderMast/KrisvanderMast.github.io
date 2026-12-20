@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2015-02-03T18:02:45.804501-05:00
 image:
-  path: /images/topics/mac.png
-  alt: "Mac"
+  path: /images/posts/2015-02-04-zooming-in-and-out-on-a-mac.png
+  alt: "Zooming in and out on a Mac"
 ---
 
 Recently I was at a user group meeting about [Xamarin](http://www.xamarin.com "Xamarin"). During the session several Macbooks were used. One of presenters wanted to zoom in on something on screen just like he would on Windows with the built in tooling. Turned out to be nobody in the room actually knew how to do it. To add a little disclaimer: we were all heavily Microsoft .NET users who usually spend 90% of their day in Visual Studio, on Windows.

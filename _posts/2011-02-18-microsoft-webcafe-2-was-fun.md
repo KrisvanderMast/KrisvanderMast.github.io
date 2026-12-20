@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-02-19T12:57:48.262197-05:00
 image:
-  path: /images/topics/community.png
-  alt: "Community & Events"
+  path: /images/posts/2011-02-18-microsoft-webcafe-2-was-fun.png
+  alt: "Microsoft Webcafe 2 was fun"
 ---
 
 Yesterday I attended the second edition of Microsoft WebCafe. A social get together with tech people hosted by Microsoft and each time at a different location. This time it was at the offices of Combell, an important player in the hosting market.

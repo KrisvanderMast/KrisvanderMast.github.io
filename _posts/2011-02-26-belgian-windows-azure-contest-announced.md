@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-02-26T04:34:53.089152-05:00
 image:
-  path: /images/topics/azure.png
-  alt: "Azure"
+  path: /images/posts/2011-02-26-belgian-windows-azure-contest-announced.png
+  alt: "Belgian Windows Azure contest announced"
 ---
 
 Your business, your fame. That’s the title of the new Belgian Microsoft contest. It’s a great opportunity for you to learn to work with Azure, put your company in the spotlights and win! There are some cool prizes, besides eternal fame, to win.

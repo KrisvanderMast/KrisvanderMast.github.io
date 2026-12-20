@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-08-31T09:46:51.154750-07:00
 image:
-  path: /images/topics/silverlight.png
-  alt: "Silverlight"
+  path: /images/posts/2007-08-31-silverlight-presentation-on-september-20th.png
+  alt: "Silverlight presentation on September 20th"
 ---
 
 VISUG offers a presentation, given by my buddy Gill Cleeren, on Silverlight. I'll be attending it and I hope to see several of my other friends there as well. If you're in the neighbourhood and have interest in this new technology be sure to be there. You can still register but hurry up as places are being filled up rapidly.

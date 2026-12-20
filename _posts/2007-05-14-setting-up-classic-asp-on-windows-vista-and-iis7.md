@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-05-14T06:42:40.039875-07:00
 image:
-  path: /images/topics/aspnetweb.png
-  alt: "ASP.NET MVC & Web"
+  path: /images/posts/2007-05-14-setting-up-classic-asp-on-windows-vista-and-iis7.png
+  alt: "Setting up classic ASP on Windows Vista and IIS7"
 ---
 
 Since I'm going to be doing some months of development with classic ASP on my Windows Vista Enterprise machine I had to set it up specifically. So this is not only a post for others but also one for myself in case I have to do it again in the future.

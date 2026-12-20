@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2009-03-31T04:14:36.561000-07:00
 image:
-  path: /images/topics/microsoft.png
-  alt: "Microsoft"
+  path: /images/posts/2009-03-31-irsquove-become-an-asp-insider.png
+  alt: "I’ve become an ASP Insider"
 ---
 
 I got the message from Microsoft that I’ve been added to the [ASP Insiders crew](http://aspinsiders.com/Insiders.aspx). This is a great reward from Microsoft towards certain people. Like Scott Guthrie described it:

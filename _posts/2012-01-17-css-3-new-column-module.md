@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-01-17T17:32:50.394069-05:00
 image:
-  path: /images/topics/htmlcss.png
-  alt: "HTML & CSS"
+  path: /images/posts/2012-01-17-css-3-new-column-module.png
+  alt: "CSS 3 new column module"
 ---
 
 More and more CSS 3 technology starts to come natively to modern browsers. One of these that I like is the new column module. This post will highlight some of the nice features.

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-09-30T05:09:38.028713-04:00
 image:
-  path: /images/topics/azure.png
-  alt: "Azure"
+  path: /images/posts/2012-09-19-dublin-datacenter.png
+  alt: "Dublin datacenter"
 ---
 
 Last Monday I went to see the Microsoft Dublin datacenter together with the the [azug posse](http://www.azug.be "azug") and the two winners of our Windows Azure Saturday. We all signed an NDA so we’re not allowed to talk of what we saw but I can tell you this: if you have the chance someday to visit it yourself and you’re interested in technical stuff, simply go. It’s cool to see and you get a good guidance by a Microsoft representative who’s knowledgeable and friendly. Besides that, it’s in Dublin and they have some very nice restaurants over there.

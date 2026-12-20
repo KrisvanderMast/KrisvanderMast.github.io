@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-05-27T04:44:41.121432-04:00
 image:
-  path: /images/topics/tools.png
-  alt: "Tools & Tips"
+  path: /images/posts/2012-05-27-i-moved-to-orcsweb-for-my-hosting.png
+  alt: "I moved to Orcsweb for my hosting"
 ---
 
 Since 2006 [my blog](/ "Kris van der Mast blog") was running on the servers of webhost4life and for years I’ve been a happy camper over there. During the last year I started noticing and hearing from friends and visitors that there were errors being spawned which were related due to some application pool being too busy or perhaps some other process that took everything down. It only took a short notification to the helpful support team to get it back on track.

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2008-08-11T13:27:43.504043-07:00
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2008-08-11-visual-studio-2008-sp1-is-out.png
+  alt: "Visual Studio 2008 SP1 is out"
 ---
 
 Well, just after last week SQL Server 2008 was released, SP1 for Visual Studio 2008 came out today. Normally a service pack only contains some patches but this time there's a lot of extra added features inside the package. The things I'm most looking forward to are these: 

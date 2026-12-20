@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2009-08-07T14:55:54.171875-07:00
 image:
-  path: /images/topics/microsoft.png
-  alt: "Microsoft"
+  path: /images/posts/2009-08-07-windows-7-training-kit-for-developers-out.png
+  alt: "Windows 7 Training kit for developer’s out"
 ---
 
 You can [grab the good stuff here](https://web.archive.org/web/20100813112125/http://www.microsoft.com:80/downloads/details.aspx?familyid=1C333F06-FADB-4D93-9C80-402621C600E7&displaylang=en "Windows 7 Training kit for developers") *(archived)*.

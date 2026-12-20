@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2009-11-15T12:30:18.807875-08:00
 image:
-  path: /images/topics/htmlcss.png
-  alt: "HTML & CSS"
+  path: /images/posts/2009-11-16-handy-firefox-plugins-for-developers-part-2.png
+  alt: "Handy firefox plugins for developers part 2"
 ---
 
 [A while ago I already showed several handy plugins I like to use](/2009/02/16/handy-firefox-plugins-for-web-developers.html). Of course the world keeps on turning and new plugins are created or I just happen to stumble on little gems by accident. Here are some other plugins that I like to use:

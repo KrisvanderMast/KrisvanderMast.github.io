@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-09-01T16:18:55.550917-04:00
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2011-09-01-how-to-get-intellisense-back-in-standalone-javascript-files-in-visual-studio.png
+  alt: "How to get Intellisense back in standalone javascript files in Visual Studio"
 ---
 
 Visual Studio is a great tool but not all tooling is well known. I see this question still way too often on the [ASP.NET forums](http://forums.asp.net/ "ASP.NET forums") so I thought I would blog about it.

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-04-16T11:18:40.914875-07:00
 image:
-  path: /images/topics/silverlight.png
-  alt: "Silverlight"
+  path: /images/posts/2007-04-16-wpfe-becomes-silverlight.png
+  alt: "WPF/e becomes Silverlight"
 ---
 
 [Somasegar blogged about it](http://blogs.msdn.com/somasegar/archive/2007/04/15/silverlight-the-next-generation-web-media-experiences.aspx "Somasegar Silverlight"). Finally the new name of WPF/e is known and it's Silverlight. I still have to get used to the new name but think it's better this way because it makes it easier to understand for less technical people that it was little to do with WPF. Microsofts hope is of course that it'll be a Flash killer but they have quite some downloads to go. But on the other hand I hope more games will be coming out soon like these: [WPF/e games](/2007/04/02/wpfe-games.html). Of course it'll be Silverlight games then.

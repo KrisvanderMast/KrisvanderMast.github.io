@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-09-04T00:27:12.075250-07:00
 image:
-  path: /images/topics/dotnet.png
-  alt: ".NET Framework"
+  path: /images/posts/2006-09-04-microsoft-pre-release-net-framework-30-release-candidate.png
+  alt: "Microsoft pre-release .NET framework 3.0 Release Candidate"
 ---
 
 [You can find the downloadmanager here](https://web.archive.org/web/20070204040023/http://www.microsoft.com:80/downloads/details.aspx?FamilyId=19E21845-F5E3-4387-95FF-66788825C1AF&displaylang=en) *(archived)*.

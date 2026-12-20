@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-02-24T09:26:59.830586-08:00
 image:
-  path: /images/topics/windows.png
-  alt: "Windows"
+  path: /images/posts/2007-02-24-some-handy-short-cuts-for-windows-vista.png
+  alt: "Some handy short cuts for Windows Vista"
 ---
 
 I like keyboard shortcuts a lot and use them wherever I can, especially while developing with Visual Studio 2005, so here are some handy shortcuts for Windows Vista:

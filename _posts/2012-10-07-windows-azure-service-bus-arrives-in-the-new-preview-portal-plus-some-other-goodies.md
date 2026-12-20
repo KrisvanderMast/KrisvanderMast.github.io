@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-10-07T09:18:31.653544-04:00
 image:
-  path: /images/topics/azure.png
-  alt: "Azure"
+  path: /images/posts/2012-10-07-windows-azure-service-bus-arrives-in-the-new-preview-portal-plus-some-other-goodies.png
+  alt: "Windows Azure Service Bus arrives in the new preview portal plus some other goodies"
 ---
 
 ### 

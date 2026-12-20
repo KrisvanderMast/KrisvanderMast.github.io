@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-09-24T01:30:43.460625-07:00
 image:
-  path: /images/topics/tools.png
-  alt: "Tools & Tips"
+  path: /images/posts/2006-09-24-a-new-feedreader.png
+  alt: "A new feedreader"
 ---
 
 I guess I'm one of those people who like to experiment with new tools. For my feedreading I used google feedreader, RSS bandit, omea reader and yesterday evening I found out about this new feedreader called [Greatnews](https://web.archive.org/web/20260212125242/https://www.curiostudio.com/) *(archived)*. I didn't have a lot of time to experiment with it but it looks promissing. It supports labelling, of which I'm a fan, and it also stores the downloaded content on the hard drive so you can reread it even when you're offline.

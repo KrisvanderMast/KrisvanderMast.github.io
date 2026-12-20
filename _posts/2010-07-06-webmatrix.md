@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2010-07-06T16:07:33.071520-04:00
 image:
-  path: /images/topics/aspnetweb.png
-  alt: "ASP.NET MVC & Web"
+  path: /images/posts/2010-07-06-webmatrix.png
+  alt: "Webmatrix"
 ---
 
 Scott Guthrie has been blogging several days since last week about new cool things coming out soon: [IIS Express](https://web.archive.org/web/20140328201349/http://weblogs.asp.net/scottgu/archive/2010/06/28/introducing-iis-express.aspx "IIS Express") *(archived)*, [SQL Server Compact Edition](https://web.archive.org/web/20140326172257/http://weblogs.asp.net/scottgu/archive/2010/06/30/new-embedded-database-support-with-asp-net.aspx "SQL Server Compact Edition") *(archived)* & [Razor](https://web.archive.org/web/20140329065144/http://weblogs.asp.net/scottgu/archive/2010/07/02/introducing-razor.aspx "Razor") *(archived)*. That means in that order: a follow up for Cassini, an equivalent for SQL Lite and a new cool viewengine which can be used in [ASP.NET MVC](http://www.asp.net/mvc "ASP.NET MVC").

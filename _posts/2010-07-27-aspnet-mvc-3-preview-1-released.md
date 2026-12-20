@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2010-07-27T14:30:21.434070-04:00
 image:
-  path: /images/topics/aspnetweb.png
-  alt: "ASP.NET MVC & Web"
+  path: /images/posts/2010-07-27-aspnet-mvc-3-preview-1-released.png
+  alt: "ASP.NET MVC 3 Preview 1 released"
 ---
 
 Today Microsoft released a new version of their MVC project. Still in preview but it looks promising, especially because the new view engine Razor got in it. Razor you say? That sounds familiar. And it should because it’s also a part which shipped with the [WebMatrix stack](/2010/07/06/webmatrix.html "WebMatrix"). This’ll make it easier for people starting with WebMatrix to get on track with MVC 3 as well.

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2008-09-04T05:51:08.166125-07:00
 image:
-  path: /images/topics/aspnetweb.png
-  alt: "ASP.NET MVC & Web"
+  path: /images/posts/2008-09-04-aspnet-ajax-control-toolkit-only-for-35-anymore.png
+  alt: "ASP.NET AJAX Control Toolkit only for 3.5 anymore?"
 ---
 
 Last week I had to help someone out on the ASP.NET that was asking the question that he couldn't find the 2.0 bits anymore of the [ASP.NET AJAX Control Toolkit](http://www.codeplex.com/AjaxControlToolkit/Release/ProjectReleases.aspx?ReleaseId=16488). Indeed, when you navigate to the Releases tab of the project on Codeplex you'll only see this list:

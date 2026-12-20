@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-05-13T05:57:42.008625-07:00
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2007-05-13-visual-studio-2005-team-suite-edition.png
+  alt: "Visual Studio 2005 Team Suite Edition"
 ---
 
 Thanks to my MVP status I got a free MSDN subscription that's packed with Visual Studio 2005 Team Suite. The installation however still lacked the Database Professional part. After some msn-ing with [Gabriël](https://web.archive.org/web/20131129031320/http://gabriel.lozano-moran.name:80/blog/) *(archived)* I could also download the extra addon for that as well.

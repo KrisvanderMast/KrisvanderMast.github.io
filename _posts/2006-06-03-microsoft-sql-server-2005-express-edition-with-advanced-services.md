@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-06-03T07:48:45.102125-07:00
 image:
-  path: /images/topics/sqlserver.png
-  alt: "SQL Server"
+  path: /images/posts/2006-06-03-microsoft-sql-server-2005-express-edition-with-advanced-services.png
+  alt: "Microsoft SQL Server 2005 Express Edition with Advanced Services"
 ---
 
 Microsoft launched the download site for [SQL Express with advanced services](https://web.archive.org/web/20100821164145/http://www.microsoft.com:80/downloads/details.aspx?FamilyId=4C6BA9FD-319A-4887-BC75-3B02B5E48A40&displaylang=en) *(archived)*.

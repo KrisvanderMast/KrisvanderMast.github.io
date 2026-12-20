@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2013-09-27T08:11:23.287173-04:00
 image:
-  path: /images/topics/dotnet.png
-  alt: ".NET Framework"
+  path: /images/posts/2013-09-27-net-framework-sdks-and-targeting-packs-as-well-as-microsoft-nuget-packages.png
+  alt: ".NET framework SDKs and Targeting packs as well as Microsoft Nuget packages"
 ---
 
 Did you ever get lost in the myriad of SDKs and Microsoft Nuget packages? If you did then let me tell you a secret: you’re not alone. Luckily Microsoft listens very carefully to feedback from their users and community and has put a couple of pages together with some handy overviews:

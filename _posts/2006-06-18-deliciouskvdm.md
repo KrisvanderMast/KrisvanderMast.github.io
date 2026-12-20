@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-06-18T02:43:06.958250-07:00
 image:
-  path: /images/topics/htmlcss.png
-  alt: "HTML & CSS"
+  path: /images/posts/2006-06-18-deliciouskvdm.png
+  alt: "del.icio.us/KvdM"
 ---
 
 I'm probably very late with this but finally decided to join [**del.icio.us**](http://del.icio.us/KvdM) so finally people can also see what I like to read or am interested in.

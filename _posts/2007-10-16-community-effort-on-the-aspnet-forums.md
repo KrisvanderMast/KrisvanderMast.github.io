@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-10-16T12:25:45.210875-07:00
 image:
-  path: /images/topics/community.png
-  alt: "Community & Events"
+  path: /images/posts/2007-10-16-community-effort-on-the-aspnet-forums.png
+  alt: "Community effort on the ASP.NET forums"
 ---
 
 Well, it seems I just hit the "magic" border of moderating 10.000 posts since December 18th 2006. A nice achievement but the most important part of it is that it helps out people that are looking for an answer to their question.

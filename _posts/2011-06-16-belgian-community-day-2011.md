@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-06-16T05:01:05.863943-04:00
 image:
-  path: /images/topics/presentation.png
-  alt: "Presentation"
+  path: /images/community-day-2011-card.png
+  alt: "Community Day 2011 - The fifth edition, Belgium"
 ---
 
 Next week, on June 23rd, there’s not only a new edition of the Belgian Community day. It’s also the fifth time it’s being held. A lot of Belgian, and this year also a Dutch, user groups are having several sessions. The agenda can be found here: [http://www.communityday.be/cd/tabid/130/Default.aspx](http://www.communityday.be/cd/tabid/130/Default.aspx "http://www.communityday.be/cd/tabid/130/Default.aspx"). And yes that’s right, my name’s also on the list ![Smile](/images/wlEmoticon-smile_2.png).

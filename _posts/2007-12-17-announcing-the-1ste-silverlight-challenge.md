@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-12-17T13:46:08.315573-08:00
 image:
-  path: /images/topics/silverlight.png
-  alt: "Silverlight"
+  path: /images/posts/2007-12-17-announcing-the-1ste-silverlight-challenge.png
+  alt: "Announcing the 1ste Silverlight challenge"
 ---
 
 I noticed on Gill's blog that there's an [interesting contest](http://www.snowball.be/Announcing+The+1st+Silverlight+Challenge.aspx).

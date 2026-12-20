@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2014-07-23T09:46:37.950771-04:00
 image:
-  path: /images/topics/aspnetweb.png
-  alt: "ASP.NET MVC & Web"
+  path: /images/posts/2014-07-23-aspnet-mvc-5-application-lifecycle.png
+  alt: "ASP.NET MVC 5 application lifecycle"
 ---
 
 I just came across a good looking overview of the [ASP.NET MVC 5 application lifecycle](https://web.archive.org/web/20140802130713/http://i3.asp.net:80/media/4773381/lifecycle-of-an-aspnet-mvc-5-application.pdf?version_id=&cdn_id=2014-07-01-001 "ASP.NET MVC 5 application lifecycle") *(archived)*. I thought I’d share it so here you go.

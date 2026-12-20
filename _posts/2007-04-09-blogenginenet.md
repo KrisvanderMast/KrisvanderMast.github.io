@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-04-09T01:46:35.430500-07:00
 image:
-  path: /images/topics/tools.png
-  alt: "Tools & Tips"
+  path: /images/posts/2007-04-09-blogenginenet.png
+  alt: "BlogEngine.NET"
 ---
 
 I'm using dasBlog for nearly a year now and am quite pleased with it. Since recently [Mads Kristensen](http://feeds.feedburner.com/netslave) decided to get his hands dirty and create a new blogengine that he likes to share with the rest of the community by making it open source on [CodePlex](http://www.codeplex.com/). Way to go!!

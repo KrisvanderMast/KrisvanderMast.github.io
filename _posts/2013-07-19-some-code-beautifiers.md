@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2013-07-19T03:54:34.339472-04:00
 image:
-  path: /images/topics/tools.png
-  alt: "Tools & Tips"
+  path: /images/posts/2013-07-19-some-code-beautifiers.png
+  alt: "Some code beautifiers"
 ---
 
 As a moderator on [forums.asp.net](http://forums.asp.net/ "Microsoft ASP.NET forums") I sometimes see quite unreadable copy pasted code in all shapes and ranges.

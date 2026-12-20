@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-07-31T12:01:56.577375-07:00
 image:
-  path: /images/topics/dotnet.png
-  alt: ".NET Framework"
+  path: /images/posts/2006-07-31-some-interesting-links-for-the-net-30-framework.png
+  alt: "Some interesting links for the .NET 3.0 framework"
 ---
 
 I got these via [Tom Mertens' blog](http://www.vsdotnet.be/blogs/tommer/2006/07/29/MSDNsShowtimeNETFramework30.aspx):

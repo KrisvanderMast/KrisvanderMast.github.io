@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2010-04-15T14:52:07.207267-04:00
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2010-04-15-jquery-code-snippets-for-visual-studio-2010.png
+  alt: "jQuery code snippets for Visual Studio 2010"
 ---
 
 [Codeplex](http://www.codeplex.com/ "Codeplex") is a great resource to find all kinds of things developer related. One of the things I found recently were a bunch of snippets for [jQuery](http://www.jquery.com "jQuery") to make life easier for developers using Visual Studio 2010. You can [download them here](https://web.archive.org/web/20180102231145/http://jquerysnippets.codeplex.com:80/ "jQuery code snippets for Visual Studio 2010") *(archived)*.

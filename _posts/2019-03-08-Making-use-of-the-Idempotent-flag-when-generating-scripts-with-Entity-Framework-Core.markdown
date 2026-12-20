@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Entity Framework Core", "migrations", "sql"]
 author: Kris van der Mast
 image:
-  path: /images/topics/efcore.png
-  alt: "Entity Framework & LINQ"
+  path: /images/posts/2019-03-08-Making-use-of-the-Idempotent-flag-when-generating-scripts-with-Entity-Framework-Core.png
+  alt: "Making use of the Idempotent flag when generating scripts with Entity Framework Core"
 ---
 Today I was setting up a new project but was making use of Entity Framework Core. Seems I found an interesting flag -Idempotent to generate SQL statements from all the generated migrations.  
 The command itself to be used in Visual Studio Package Manager Console goes as follows:

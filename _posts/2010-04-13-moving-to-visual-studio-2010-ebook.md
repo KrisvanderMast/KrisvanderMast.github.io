@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2010-04-13T04:52:12.317835-04:00
 image:
-  path: /images/topics/visualstudio.png
-  alt: "Visual Studio"
+  path: /images/posts/2010-04-13-moving-to-visual-studio-2010-ebook.png
+  alt: "Moving to Visual Studio 2010 eBook"
 ---
 
 I just found out about this free eBook which can be found for [download here](https://web.archive.org/web/20100417073016/http://www.microsoft.com:80/downloads/details.aspx?familyid=12A6DE81-C633-4F2C-A35F-CEA6FE772712&displaylang=en "Moving to Visual Studio 2010 e-book") *(archived)*.

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-06-07T11:55:42.156250-07:00
 image:
-  path: /images/topics/office.png
-  alt: "Office & SharePoint"
+  path: /images/posts/2006-06-06-2007-office-system-some-resources-for-developers-and-people-interested-in-taking-a-first-look-at-th.png
+  alt: "2007 Office system, some resources for developers and people interested in taking a first look at the new UI."
 ---
 
 Most people are getting aware of the new upcoming version of Office. There are already several resources available and I thought I'd list some:

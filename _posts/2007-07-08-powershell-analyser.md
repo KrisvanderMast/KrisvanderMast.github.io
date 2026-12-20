@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-07-08T01:02:30.452375-07:00
 image:
-  path: /images/topics/powershell.png
-  alt: "PowerShell"
+  path: /images/posts/2007-07-08-powershell-analyser.png
+  alt: "Powershell analyser"
 ---
 
 Currently it's still in Beta phase but it sure does look promising to me after seeing this demo video: [http://www.powershellanalyzer.com/demos/psaintrowmv.html](https://web.archive.org/web/20080725005539/http://www.powershellanalyzer.com/demos/psaintrowmv.html "http://www.powershellanalyzer.com/demos/psaintrowmv.html") *(archived)*.

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-10-29T15:06:32.441452-04:00
 image:
-  path: /images/topics/azure.png
-  alt: "Azure"
+  path: /images/posts/2012-10-30-patterns-and-practices-about-multitenancy-in-windows-azure.png
+  alt: "Patterns and Practices about multitenancy in Windows Azure"
 ---
 
 The following document in the Microsoft Patterns & Practices about Windows Azure deals with multitenancy. It ships with a book explaining several important things like:

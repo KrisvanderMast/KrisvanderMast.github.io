@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-01-22T00:33:36.328750-08:00
 image:
-  path: /images/topics/community.png
-  alt: "Community & Events"
+  path: /images/scott-guthrie-visug-card.png
+  alt: "Scott Guthrie comes to Belgium - Visug and Microsoft Belux, Belgium"
 ---
 
 VISUG and Microsoft Belux collaborated to get the "father of ASP.NET" to our fine country. He'll be giving 2 presentation:

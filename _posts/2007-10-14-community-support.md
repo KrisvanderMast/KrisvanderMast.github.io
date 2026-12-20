@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-10-28T11:26:55.951375-07:00
 image:
-  path: /images/topics/community.png
-  alt: "Community & Events"
+  path: /images/posts/2007-10-14-community-support.png
+  alt: "Community support"
 ---
 
 Since I see a lot of questions in the ASP.NET forums that make me believe that people don't always seem to find the information they're after I thought I pointed out to this page: [Community support](http://www.asp.net/community/support/). It lists links to quickstart tutorials, videos, documentation, ...

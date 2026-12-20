@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2016-05-08T05:44:27.059469-04:00
 image:
-  path: /images/topics/presentation.png
-  alt: "Presentation"
+  path: /images/techorama-2016-card.png
+  alt: "Techorama 2016 - Speaking about Meteor.js, Mechelen, Belgium"
 ---
 
 Last week witnessed the gathering of [Microsoft](http://www.microsoft.com) loving people in Belgium. There were 19 different nationalities at the venue in Mechelen based Kinepolis cinema center.

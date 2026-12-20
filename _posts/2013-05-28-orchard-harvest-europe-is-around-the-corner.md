@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2013-05-27T11:17:05.924748-04:00
 image:
-  path: /images/topics/aspnetweb.png
-  alt: "ASP.NET MVC & Web"
+  path: /images/posts/2013-05-28-orchard-harvest-europe-is-around-the-corner.png
+  alt: "Orchard harvest Europe is around the corner"
 ---
 
 [![orchardharvest](/images/orchardharvest_3.png "orchardharvest")](https://web.archive.org/web/20150222081809/http://euro2013.orchardharvest.org/ "Orchard harvest 2013 - Europe") *(archived)*

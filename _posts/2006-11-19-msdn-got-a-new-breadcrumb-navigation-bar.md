@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-11-19T01:55:02.881000-08:00
 image:
-  path: /images/topics/htmlcss.png
-  alt: "HTML & CSS"
+  path: /images/posts/2006-11-19-msdn-got-a-new-breadcrumb-navigation-bar.png
+  alt: "MSDN got a new breadcrumb navigation bar"
 ---
 
 I noticed yesterday that MSDN has got a new breadcrumb navigation bar. What I like about it is that one can hover over a previous "crumb" and get related information to navigate to. I like it!

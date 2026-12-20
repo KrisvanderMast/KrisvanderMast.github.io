@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-07-04T14:28:37.735797-04:00
 image:
-  path: /images/topics/azure.png
-  alt: "Azure"
+  path: /images/posts/2012-07-04-cleaning-up-after-deleting-a-vm-in-the-new-windows-azure-portal.png
+  alt: "Cleaning up after deleting a VM in the new Windows Azure portal"
 ---
 
 When deleting a VM from your Windows Azure account as you might not need it anymore and you want to cut down on costs you can simply navigate to the portal, select the VM and press the Delete icon at the bottom:

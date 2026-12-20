@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2007-02-18T11:17:28.305750-08:00
 image:
-  path: /images/topics/htmlcss.png
-  alt: "HTML & CSS"
+  path: /images/posts/2007-02-18-web-20-is-using-us.png
+  alt: "Web 2.0 is Us/ing Us"
 ---
 
 Nice movie I just found.
