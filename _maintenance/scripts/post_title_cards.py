@@ -32,9 +32,9 @@ def render(topic, title, year, out_path):
     card = tc.gradient(bg)
     d = ImageDraw.Draw(card)
     icons = ic if isinstance(ic, list) else [(ic, fg)] if ic else []
-    x0 = 70
+    x0 = 100
     if icons:
-        cx, cy, r = 70 + 150, H // 2, 150
+        cx, cy, r = 100 + 150, H // 2, 150
         overlay = Image.new("RGBA", card.size, (0, 0, 0, 0))
         solid = any(s.startswith("img:") for s, _ in icons)
         ImageDraw.Draw(overlay).ellipse([(cx - r) * SS, (cy - r) * SS, (cx + r) * SS, (cy + r) * SS],
@@ -47,8 +47,8 @@ def render(topic, title, year, out_path):
             im = icon(spec, col, isz)
             ox = cx - isz // 2 if len(icons) == 1 else cx - isz - 4 + i * (isz + 8)
             card.alpha_composite(im, (ox * SS, (cy - im.height // (2 * SS)) * SS))
-        x0 = 70 + 300 + 60
-    maxw = (W - x0 - 60) * SS
+        x0 = 100 + 300 + 50
+    maxw = (W - x0 - 100) * SS
     size = 66
     while True:
         f = tc.font("segoeuib.ttf", size)
@@ -74,9 +74,12 @@ def main():
     for p, txt, m, fm, tags in tc.posts():
         img = fm.get("image") or {}
         path = img.get("path", "") if isinstance(img, dict) else ""
-        if not path.startswith("/images/topics/"):
+        if path.startswith("/images/topics/"):
+            t = next((x for x in tc.TOPICS if x[0] == os.path.basename(path)[:-4]), None)
+        elif path.startswith("/images/posts/"):  # already a title card: re-render with the current layout
+            t = tc.topic_for(tags)
+        else:
             continue
-        t = next((x for x in tc.TOPICS if x[0] == os.path.basename(path)[:-4]), None)
         if not t:
             continue
         title = html.unescape(str(fm.get("title"))).strip()

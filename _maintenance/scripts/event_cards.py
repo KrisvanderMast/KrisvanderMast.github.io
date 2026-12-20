@@ -86,7 +86,7 @@ def render(name, scene, logos, lines, subtitle, place, fallback):
         pill_color = tuple(int(c * 0.8) for c in fallback)
     d = ImageDraw.Draw(card)
     y = 50
-    x = 60
+    x = 100
     many = len(logos) > 1
     row_h = 0
     for lg, panel in logos:
@@ -102,19 +102,19 @@ def render(name, scene, logos, lines, subtitle, place, fallback):
     if many:
         y += row_h + 14
     size = 70
-    while max(mc.font("segoeuib.ttf", size).getlength(l) for l in lines) > 700 * SS:
+    while max(mc.font("segoeuib.ttf", size).getlength(l) for l in lines) > 640 * SS:
         size -= 4
     y = max(y + 24, 250 if logos else 190)
     for line in lines:
-        d.text((60 * SS, y * SS), line, font=mc.font("segoeuib.ttf", size), fill=WHITE)
+        d.text((100 * SS, y * SS), line, font=mc.font("segoeuib.ttf", size), fill=WHITE)
         y += int(size * 1.2)
     sub_size = 30
-    while mc.font("segoeui.ttf", sub_size).getlength(subtitle) > 700 * SS:
+    while mc.font("segoeui.ttf", sub_size).getlength(subtitle) > 640 * SS:
         sub_size -= 2
-    d.text((62 * SS, (y + 6) * SS), subtitle, font=mc.font("segoeui.ttf", sub_size), fill=SOFT)
+    d.text((102 * SS, (y + 6) * SS), subtitle, font=mc.font("segoeui.ttf", sub_size), fill=SOFT)
     if place:
         p = mc.pill(place, color=pill_color)
-        card.alpha_composite(p, (60 * SS, (H - 60) * SS - p.height))
+        card.alpha_composite(p, (100 * SS, (H - 70) * SS - p.height))
     mc.save(card, name + "-card.png")
 
 

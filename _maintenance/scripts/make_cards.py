@@ -69,7 +69,7 @@ def speaking_card(name, logo, lines, subtitle, bg=PURPLE, logo_style="panel", lo
     card = Image.new("RGBA", (W * SS, H * SS), bg + (255,))
     d = ImageDraw.Draw(card)
     lg = load(logo)
-    cx, cy = 60 + 250, H // 2
+    cx, cy = 100 + 250, H // 2
     if logo_style == "panel":
         fl = fit(lg, 430, 400)
         ph = min(500, fl.height // SS + 90)
@@ -80,9 +80,9 @@ def speaking_card(name, logo, lines, subtitle, bg=PURPLE, logo_style="panel", lo
         fl = fit(lg, 520, 520)
     card.alpha_composite(fl, (cx * SS - fl.width // 2, cy * SS - fl.height // 2))
 
-    x = 620
+    x = 660
     big = 74
-    while max(font("segoeuib.ttf", big).getlength(l) for l in lines) > (W - x - 40) * SS:
+    while max(font("segoeuib.ttf", big).getlength(l) for l in lines) > (W - x - 90) * SS:
         big -= 2
     y = 150 if len(lines) == 3 else 190
     for line in lines:
@@ -151,16 +151,16 @@ def scene_card(name, scene, crop_y, logos, lines, subtitle, place, color=(40, 50
     for lg in logos:
         im = fit(load(lg), 360, 90, max_up=4)
         pw, ph = im.width // SS + 48, im.height // SS + 36
-        d.rounded_rectangle([60 * SS, y * SS, (60 + pw) * SS, (y + ph) * SS], radius=22 * SS, fill=WHITE + (255,))
-        card.alpha_composite(im, (60 * SS + 24 * SS, y * SS + 18 * SS))
+        d.rounded_rectangle([100 * SS, y * SS, (100 + pw) * SS, (y + ph) * SS], radius=22 * SS, fill=WHITE + (255,))
+        card.alpha_composite(im, (100 * SS + 24 * SS, y * SS + 18 * SS))
         y += ph + 14
     y = max(y + 28, 250)
     for line in lines:
-        d.text((60 * SS, y * SS), line, font=font("segoeuib.ttf", 70), fill=WHITE)
+        d.text((100 * SS, y * SS), line, font=font("segoeuib.ttf", 70), fill=WHITE)
         y += 84
-    d.text((62 * SS, (y + 6) * SS), subtitle, font=font("segoeui.ttf", 30), fill=SOFT)
+    d.text((102 * SS, (y + 6) * SS), subtitle, font=font("segoeui.ttf", 30), fill=SOFT)
     p = pill(place, color=color)
-    card.alpha_composite(p, (60 * SS, (H - 60) * SS - p.height))
+    card.alpha_composite(p, (100 * SS, (H - 70) * SS - p.height))
     save(card, name)
 
 
