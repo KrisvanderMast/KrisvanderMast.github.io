@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2009-03-18T05:02:18.363250-07:00
+image:
+  path: /images/topics/aspnetweb.png
+  alt: "ASP.NET MVC & Web"
 ---
 
 Noticed it a couple of hours ago on the [forums](http://forums.asp.net/) that someone was able to download the bits and just noticed that the download link itself was available: [http://www.microsoft.com/downloads/details.aspx?FamilyID=53289097-73ce-43bf-b6a6-35e00103cb4b&displaylang=en](https://web.archive.org/web/20100902092025/http://www.microsoft.com:80/downloads/details.aspx?displaylang=en&FamilyID=53289097-73ce-43bf-b6a6-35e00103cb4b "http://www.microsoft.com/downloads/details.aspx?FamilyID=53289097-73ce-43bf-b6a6-35e00103cb4b&displaylang=en") *(archived)*.

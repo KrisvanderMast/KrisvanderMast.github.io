@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-05-31T13:37:26.250000-07:00
+image:
+  path: /images/topics/tools.png
+  alt: "Tools & Tips"
 ---
 
 I've read some good feedback on this tool before and also installed it at work where I use SQL Server 2005 Management studio on a daily basis. 

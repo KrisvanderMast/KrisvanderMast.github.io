@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2011-05-31T15:28:43.943615-04:00
+image:
+  path: /images/topics/presentation.png
+  alt: "Presentation"
 ---
 
 It was a great event in Antwerp again and now the sessions can be viewed by everyone:

@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-11-01T11:41:35.701375-07:00
+image:
+  path: /images/topics/silverlight.png
+  alt: "Silverlight"
 ---
 
 Yesterday evening I attended an MSDN event in Utopolis Mechelen dedicated to Silverlight. Not a really deep dive technical session and you could tell by seeing quite a lot of designer in the audience as well. [Tom Mertens](https://web.archive.org/web/20251007080521/http://www.vsdotnet.be/blogs/tommer) *(archived)* did a little keynote about the different versions of Expression Studio and where to locate and [Gill Cleeren](http://www.snowball.be) presented the session. It was very interesting though not very technical but a nice showcase of what's possible with it and which products one can use to visually create stunning RIAs (Rich Interactive Applications).

@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2012-10-04T15:36:10.712190-04:00
+image:
+  path: /images/topics/azure.png
+  alt: "Azure"
 ---
 
 Yesterday Microsoft celebrated the launch of Windows Server 2012 at a dedicated event. Besides the WS2012 track there was also a great Windows Azure tracks, [http://www.microsoft.com/belux/technet/demo-azure/](http://www.microsoft.com/belux/technet/demo-azure/ "Windows Azure Track"), where I was one of the speakers. The presentation I talked about was Windows Azure Web Sites. One of the new features on the Windows Azure platform that I like a lot as it makes it super easy to deploy all kinds of web related technologies onto like classic ASP, ASP.NET based sites, PHP and node.js. I created professional websites with the first three environments and am now looking into node.js as well.

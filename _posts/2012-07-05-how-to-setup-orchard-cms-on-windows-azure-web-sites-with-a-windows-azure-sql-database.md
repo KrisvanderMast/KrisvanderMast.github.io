@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2012-07-05T07:40:36.820692-04:00
+image:
+  path: /images/topics/aspnetweb.png
+  alt: "ASP.NET MVC & Web"
 ---
 
 I noticed on Twitter several people asking for this. However if you know the steps it’s pretty easy. So simply follow along and get the Orchard party started.

@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["Community", "Azug", "mvpbuzz"]
 author: Kris van der Mast
+image:
+  path: /images/topics/community.png
+  alt: "Community & Events"
 ---
 This felt so great!  
 

@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["Visual Studio"]
 author: Kris van der Mast
+image:
+  path: /images/topics/visualstudio.png
+  alt: "Visual Studio"
 ---
 A feature in Visual Studio which I noticed already being available in VS 2019 before, likely after an update, is the ability to set a project as startup in an alternative way.  
 

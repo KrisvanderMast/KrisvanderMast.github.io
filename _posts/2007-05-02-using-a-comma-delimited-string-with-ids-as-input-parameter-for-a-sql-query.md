@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-05-02T11:29:43.758625-07:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 I just recently found out about a custom Split function for SQL Server 2000/2005 while I was reading this article: [Designing Reports with SQL Server Reporting Services 2005](http://msdn.microsoft.com/msdnmag/issues/06/06/DataPoints/default.aspx "Reporting Services"). It mentioned a custom Split function made in T-SQL that could take in a delimited string with id's.

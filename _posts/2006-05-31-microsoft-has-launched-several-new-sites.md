@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-05-31T13:36:59.125000-07:00
+image:
+  path: /images/topics/links.png
+  alt: "Links"
 ---
 
 Just found out about this one: <http://www.seewindowsvista.com/>. It has some smooth looking videos available organised into 4 categories:

@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["Edge"]
 author: Kris van der Mast
+image:
+  path: /images/topics/browsers.png
+  alt: "Internet Explorer & Edge"
 ---
 Today I got a new laptop at my current client and unlike former PC's it now comes with Windows 10 installed. Note that this is a large enterprise hence they're usually reluctant to directly upgrade to the latest versions of software and especially an OS for compatibility reasons.  
 

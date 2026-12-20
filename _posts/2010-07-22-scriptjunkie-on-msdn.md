@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2010-07-22T13:58:58.220667-04:00
+image:
+  path: /images/topics/javascript.png
+  alt: "JavaScript"
 ---
 
 Sometimes you just stumble upon something new that looks interesting. After a short vacation, too short, I was surfing the web, following twitter, … and ended up at a new page at MSDN: [scriptjunkie{} Serious web development](http://msdn.microsoft.com/nl-be/scriptjunkie/default(en-us).aspx "scriptjunkie").

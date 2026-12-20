@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-06-09T12:07:20.134875-07:00
+image:
+  path: /images/topics/books.png
+  alt: "Books & Reading"
 ---
 
 Find the latest 3 issues here as a pdf document: [http://www.aspnetpro.com/PDF/asp\_PDF\_3Mags.asp](http://www.aspnetpro.com/PDF/asp_PDF_3Mags.asp "http://www.aspnetpro.com/PDF/asp_PDF_3Mags.asp").

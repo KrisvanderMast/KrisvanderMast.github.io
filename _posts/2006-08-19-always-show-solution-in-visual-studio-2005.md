@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-08-19T04:35:04.858875-07:00
+image:
+  path: /images/topics/visualstudio.png
+  alt: "Visual Studio"
 ---
 
 For some projects I like to start with a blank solution and add several projects to it like a class library, web project, ... Since I installed Visual Studio 2005 Team System for Developers a while ago I wanted to go for this approach for a test project. Unfortunately the solution itself dissapeared after adding the first project.

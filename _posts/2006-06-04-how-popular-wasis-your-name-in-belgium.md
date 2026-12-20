@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-06-04T01:57:02.727125-07:00
+image:
+  path: /images/topics/blog.png
+  alt: "Personal"
 ---
 
 While reading through the blogs I'm subscribed to, for the ones interested I use RSSBandit, I found these interesting links(1) on the blog of [Smetty's Soapbox](http://www.smetty.be/).

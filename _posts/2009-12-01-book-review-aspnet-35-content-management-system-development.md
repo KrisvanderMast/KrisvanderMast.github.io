@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2009-12-01T12:32:06.069750-08:00
+image:
+  path: /images/topics/books.png
+  alt: "Books & Reading"
 ---
 
 Recently I got this book for a review. The book itself is [ASP.NET 3.5 Content Management System Development by Packt publishing](http://www.packtpub.com/asp-net-3-5-cms-development/book).

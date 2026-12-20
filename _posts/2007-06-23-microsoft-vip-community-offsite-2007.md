@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-06-25T07:41:17.405500-07:00
+image:
+  path: /images/mvp-card.png
+  alt: "Microsoft Most Valuable Professional (MVP) logo"
 ---
 
 Since I became an MVP I also got into the VIP pool of people. This was my first time but it was nice to see some other Belgian MVP's but also others that made it to the VIP pool thanks to their outstanding community awareness. First we had an informal meeting as to what direction Microsoft sees the community going and where the VIPs see it going. Not all people were developers but also IT pro's were there. Some of them I already knew but most of these people were strangers to me. After we had introduced ourselves there was an IT pro that came to me and said: "thanks for the help on the forums". Apparently he had asked a question on the ASP.NET forums and I helped him out (and actually gave a correct answer too).

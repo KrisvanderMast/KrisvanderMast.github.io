@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["Presentation", "Community", "mvpbuzz", "public speaking", "Chatbots", "Adaptive Cards", "power virtual agents", "aMS", "berlin", "bot composer", "bots"]
 author: Kris van der Mast
+image:
+  path: /images/ams-berlin-2022-card.png
+  alt: "aMS Berlin 2022 logo with a Speaking badge"
 ---
 Today I had the pleasure to talk about [Power Virtual Agents][1] at [aMS Berlin 2022][2]. I got some very nice feedback at the end of the session from the audience who were clearly interested in my experiences making chatbots. I didn't only talk about bot lifecycles and best practices but also demoed a working bot in PVA which makes also use of Power Automate (flow) and [adaptive cards][3].  
 

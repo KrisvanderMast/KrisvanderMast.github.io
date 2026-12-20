@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2014-03-05T01:38:06.335532-05:00
+image:
+  path: /images/topics/efcore.png
+  alt: "Entity Framework & LINQ"
 ---
 
 On a regular basis Microsoft brings out cool and easy to follow tutorials. I just noticed that the ones about Entity Framework and ASP.NET MVC got updated.

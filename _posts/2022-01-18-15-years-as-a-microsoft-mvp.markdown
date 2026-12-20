@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["Microsoft", "Personal", "MVP"]
 author: Kris van der Mast
+image:
+  path: /images/mvp-card.png
+  alt: "Microsoft Most Valuable Professional (MVP) logo"
 ---
 I got my blue ring which marks 15 years of being a [Microsoft MVP][1]. I'm quite proud of that particular achievement to be honest. I started out as an ASP.NET MVP, which was later remapped to Development MVP once all different development style MVP's were put together (like VB.NET, C++, ...). In 2016 I became an Azure MVP which I've been up until this very moment for my contributions in the Azure space via [azug][2] and organizing [CloudBrew][3] and speaking at conferences among others.
 

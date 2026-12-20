@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2010-11-20T15:20:25.511162-05:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 ASP.NET provides developers with some very handy controls like a [Treeview](http://msdn.microsoft.com/en-us/library/system.web.ui.webcontrols.treeview.aspx "Treeview control") or a [Menu](http://msdn.microsoft.com/en-us/library/system.web.ui.webcontrols.menu.aspx "Menu control") control for displaying data coming from a sitemap file. Though a very common scenario sometimes these are simply too heavy weight to be used and on the ASP.NET forums I simply suggest an alternative by using a simple [DataList](http://msdn.microsoft.com/en-us/library/system.web.ui.webcontrols.datalist.aspx "DataList control") control. For future reference to point out on the forums I decided to write this little code snippet:

@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2010-03-16T09:23:55.804395-04:00
+image:
+  path: /images/topics/silverlight.png
+  alt: "Silverlight"
 ---
 
 Microsoft launched [.toolbox](http://www.microsoft.com/design/toolbox/default.aspx "Toolbox"), a new site dedicated on learning Silverlight and Expression.

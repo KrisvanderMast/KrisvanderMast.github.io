@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-09-28T23:12:35.563000-07:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 Unfortunately I don't understand Portugese. The reason why? There are a [bunch of video downloads available right here](https://web.archive.org/web/20080225102020/http://curtas.pontonetpt.com:80/default.aspx) *(archived)*.

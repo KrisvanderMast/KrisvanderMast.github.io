@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2017-03-07T08:57:24.289305-05:00
+image:
+  path: /images/topics/visualstudio.png
+  alt: "Visual Studio"
 ---
 
 Are you ready for it?

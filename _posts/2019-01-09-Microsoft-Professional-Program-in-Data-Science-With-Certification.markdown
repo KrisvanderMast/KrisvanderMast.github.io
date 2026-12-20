@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["Course", "Certification", "Data Science"]
 author: Kris van der Mast
+image:
+  path: /images/topics/microsoft.png
+  alt: "Microsoft"
 ---
 Besides my usual day to day work including Azure, C#, ASP.NET Core, (chat)bots, Cognitive Services, ... I'm currently becoming more and more interested in Data Science and AI.  
 

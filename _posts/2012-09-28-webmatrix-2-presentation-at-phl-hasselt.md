@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2012-09-30T06:15:38.872692-04:00
+image:
+  path: /images/topics/aspnetweb.png
+  alt: "ASP.NET MVC & Web"
 ---
 
 Yesterday evening I gave a presentation at [Microsoft WebCafe in front of around 120 attendees](http://www.mswebcafe.be/en/Archive/9_webcafe-phl). The topic I had was WebMatrix 2. Microsoft WebCafe meetings are of a different concept than traditional presentations. It’s fast paced, 10 minutes time boxed sessions with which they try to get the attention of a group of people which usually don’t come to regular sessions or Tech Days.

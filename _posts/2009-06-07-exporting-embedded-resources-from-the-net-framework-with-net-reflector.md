@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2009-06-07T10:38:44.707375-07:00
+image:
+  path: /images/topics/dotnet.png
+  alt: ".NET Framework"
 ---
 
 The first time I encountered .NET Reflector was at Techdays Belgium in 2003 during a session. I got interested in this valuable tool and used it ever since for disassembling .NET assemblies to code and take a look at the inner workings. If you haven’t downloaded it already then you can [grab it here](http://www.red-gate.com/products/reflector/index.htm "Download .NET Reflector").

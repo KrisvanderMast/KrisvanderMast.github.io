@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-04-03T22:42:08.977375-07:00
+image:
+  path: /images/topics/tools.png
+  alt: "Tools & Tips"
 ---
 
 I just found out that Telerik's creating a code conversion tool: [http://converter.telerik.com/](http://converter.telerik.com/ "http://converter.telerik.com/"). It looks pretty slick with AJAX integration. No wonder because Telerik's been very busy on that part.

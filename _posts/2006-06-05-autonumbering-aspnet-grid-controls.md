@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-10-23T03:08:21.341375-07:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 I read this kind of questions multiple times on the [ASP.NET forums](http://forums.asp.net). Most of the time it's suggested that one can use one of the events of the grid control they're using to use the FindControl method to find a Label control in one of the template columns and add the current row number to its Text property. I also used to do it like that when I started with ASP.NET.

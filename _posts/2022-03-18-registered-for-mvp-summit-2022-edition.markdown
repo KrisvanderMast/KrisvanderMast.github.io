@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["MVP", "Community", "mvpbuzz"]
 author: Kris van der Mast
+image:
+  path: /images/mvp-card.png
+  alt: "Microsoft Most Valuable Professional (MVP) logo"
 ---
 That time of year again... the MVP summit. Due to Covid-19 unfortunately again virtual but still great to look forward to. Seeing new technology being presented by the teams that actually make the goods, to give feedback, to _hang out_ with buddies from all over the world.
 

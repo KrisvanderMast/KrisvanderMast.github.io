@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2013-06-05T07:11:42.421010-04:00
+image:
+  path: /images/topics/azure.png
+  alt: "Azure"
 ---
 
 Grab it while it’s hot at <http://www.microsoft.com/en-us/download/details.aspx?id=8396>.

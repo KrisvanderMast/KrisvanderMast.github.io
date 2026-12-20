@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2008-04-01T12:05:21.867250-07:00
+image:
+  path: /images/mvp-card.png
+  alt: "Microsoft Most Valuable Professional (MVP) logo"
 ---
 
 I just noticed this message in my inbox:

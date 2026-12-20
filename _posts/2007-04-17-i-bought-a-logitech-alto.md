@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-04-17T11:13:28.102375-07:00
+image:
+  path: /images/topics/blog.png
+  alt: "Personal"
 ---
 
 Since I shifted to another project/client I'm constantly using my laptop so I decided to "upgrade" my user experience while developing by making it easier to type on a normal keyboard and to have my screen in a decent position instead of constantly looking down. So I decided to buy a [Logitech Alto](http://www.logitech.com/index.cfm?CRID=2166&PAGE=products/details&CONTENTID=12343&countryid=19&languageid=1 "Logitech Alto").

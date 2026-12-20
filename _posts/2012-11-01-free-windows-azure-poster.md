@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2012-11-01T04:36:45.920481-04:00
+image:
+  path: /images/topics/azure.png
+  alt: "Azure"
 ---
 
 You like posters? You like Windows Azure? Then this one is for you: <http://www.microsoft.com/en-us/download/confirmation.aspx?id=35473>.

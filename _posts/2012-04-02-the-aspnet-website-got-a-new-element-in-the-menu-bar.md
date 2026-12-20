@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2012-04-02T14:44:51.294779-04:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 I just noticed that the ASP.NET website has gotten a small but very interesting upgrade. Until recently it was somewhat hard to find the information about Web API and Single Page Applications (SPA). As the menu was already pretty crowded the site now has an extra menu called **Solutions**. From there on one can easily find all the major technology stacks with references to tutorials, videos, samples, …

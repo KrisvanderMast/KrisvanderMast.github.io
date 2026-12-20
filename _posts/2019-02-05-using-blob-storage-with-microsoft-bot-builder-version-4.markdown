@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["Azure", "blob storage", "Bot builder"]
 author: Kris van der Mast
+image:
+  path: /images/topics/azure.png
+  alt: "Azure"
 ---
 Even though the documentation of [Microsoft bot builder version 4]() is really good I noticed I couldn't find a decent explanation on how to replace the default that comes with the BOT templates in Visual Studio.
 

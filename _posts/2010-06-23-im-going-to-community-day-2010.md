@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2010-06-23T15:49:11.421972-04:00
+image:
+  path: /images/topics/community.png
+  alt: "Community & Events"
 ---
 
 Tomorrow’s Community day in Belgium. Meaning: a day full of great content provided by all Belgian user groups. I plan on following these courses:

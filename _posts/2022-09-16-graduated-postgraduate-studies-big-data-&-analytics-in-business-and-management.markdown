@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["Personal", "KUL", "post graduate", "university"]
 author: Kris van der Mast
+image:
+  path: /images/topics/blog.png
+  alt: "Personal"
 ---
 Today was a great day. I graduated _cum laude_ my [postgraduate studies in Big Data & Analytics in Business and Management at KUL university][1]. I'm really happy with the result. I got a 15/20 for my thesis.  
 

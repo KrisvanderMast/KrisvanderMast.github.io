@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2009-11-24T01:07:02.615750-08:00
+image:
+  path: /images/topics/sqlserver.png
+  alt: "SQL Server"
 ---
 
 Sometimes you need to find out in which tables a certain column name exists. For example when you want to find out where it’s being used as a foreign key. Here’s a handy script to use in T-SQL.

@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2015-09-20T01:32:04.154457-04:00
+image:
+  path: /images/topics/presentation.png
+  alt: "Presentation"
 ---
 
 Next Saturday I’ll be speaking at WebNextConf during its second edition. I spoke there in the past about [Orchard CMS](http://orchardproject.net) in 2012 as well.

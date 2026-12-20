@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["MVP", "Community", "mvpbuzz"]
 author: Kris van der Mast
+image:
+  path: /images/mvp-card.png
+  alt: "Microsoft Most Valuable Professional (MVP) logo"
 ---
 Today I got notified that I didn't make it for another year as an MVP... That left me with a pretty hollow feeling at first as I've been an MVP for 16 years now. But after a while I realized that I'm not going to stop being active in the community. I'm still going to blog, speak at events, help people out on StackOverflow, ... I'm still going to be active in the community, just not as an MVP anymore.  
 

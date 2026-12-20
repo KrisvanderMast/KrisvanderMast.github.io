@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2014-02-12T09:21:10.438911-05:00
+image:
+  path: /images/topics/azure.png
+  alt: "Azure"
 ---
 
 If you’re busy with cloud architecture it’s always great if you can rely on proven practices. Microsoft releases on a regular basis guidelines and best practices. [In January this year Microsoft released such patterns for Cloud. The guide itself](http://msdn.microsoft.com/en-us/library/dn568099.aspx "Cloud Design Patterns"):

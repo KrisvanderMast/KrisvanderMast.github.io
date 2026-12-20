@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-09-28T23:12:06.516125-07:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 I'm probably one of the last blogging about this but Atlas, the AJAX framework by Microsft, is going to be renamed. Also other good news: they'll do their best to ship a version 1.0, which will be supported, this year. Now we only get to get used to the new names:

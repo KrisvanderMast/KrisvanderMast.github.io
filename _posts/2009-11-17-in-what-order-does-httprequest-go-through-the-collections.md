@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2009-11-16T13:02:14.369679-08:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 I found this question on the [ASP.NET forums](http://forums.asp.net/ "ASP.NET forums"). The member asking this question already knew that the collections were Cookies, Form, Servervariables and Querystring but wanted to know the exact order. Well I got curious but instead of making a dedicated test project I opened up [Reflector](http://www.red-gate.com/products/reflector/ ".NET Reflector"). Looking up the HttpRequest class’ indexer gave me this code:

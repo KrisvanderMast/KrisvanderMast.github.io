@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2009-10-19T12:41:41.068625-07:00
+image:
+  path: /images/topics/visualstudio.png
+  alt: "Visual Studio"
 ---
 
 I noticed that Visual Studio 2010 Beta 2 got out for MSDN subscribers today. It’ll be available for the rest of the world on October 23rd. Also good news: [next year on March 22 it’ll be there in RTW status](http://blogs.msdn.com/somasegar/archive/2009/10/19/announcing-visual-studio-2010-and-net-fx-4-beta-2.aspx).

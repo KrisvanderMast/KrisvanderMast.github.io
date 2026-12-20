@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-05-04T02:00:40.243000-07:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 One of my fellow MVPs created a nice article on how to make a **[Mash-it Up with ASP.NET AJAX: Using a proxy to access remote APIs](http://dotnetslackers.com/columns/ajax/MashitUpwithASPNETAJAX.aspx)**. Enjoy the read!

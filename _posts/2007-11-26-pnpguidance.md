@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-11-26T01:34:07.372724-08:00
+image:
+  path: /images/topics/tools.png
+  alt: "Tools & Tips"
 ---
 
 Just found out about this site, <http://www.pnpguidance.net/>. Seemed interesting and I justed wanted to share the goods.

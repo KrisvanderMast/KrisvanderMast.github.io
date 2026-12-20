@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-11-20T05:25:39.760000-08:00
+image:
+  path: /images/topics/dotnet.png
+  alt: ".NET Framework"
 ---
 
 Another nice give away from Microsoft: [Visual Studio 2008 and .NET Framework 3.5 Training Kit](https://web.archive.org/web/20100906222258/http://www.microsoft.com:80/downloads/details.aspx?FamilyID=8BDAA836-0BBA-4393-94DB-6C3C4A0C98A1&displaylang=en) *(archived)*.

@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2009-03-25T12:31:48.763250-07:00
+image:
+  path: /images/topics/silverlight.png
+  alt: "Silverlight"
 ---
 
 What can you do to compete with something that’s already established for years like Adobe Flash? Deliver something decent yourself but most importantly have content for it. Good content that can interest people. Microsoft created during the past years some great technology that can compete with Flash: Silverlight. Used during the last Olympics gave it already a great boost but that was last year. Continuous delivering good content is important to reach new people. Here comes marketing into play. Well it seems there’s some good content for Silverlight and Deepzoom:

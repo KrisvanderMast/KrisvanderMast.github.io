@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-10-28T11:24:49.482625-07:00
+image:
+  path: /images/topics/mac.png
+  alt: "Mac"
 ---
 
 Like the title says, I bought Leopard and installed it on my MacBook Pro. Works like a charm. 1 thing I already like is the new stack possibility. I'm eager to see how Windows 7, as it's codenamed for the moment, will also provide this feature in 2010 when it ships.

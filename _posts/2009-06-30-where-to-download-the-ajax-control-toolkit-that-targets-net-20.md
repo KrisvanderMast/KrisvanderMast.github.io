@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2009-06-30T12:18:57.412000-07:00
+image:
+  path: /images/topics/aspnetweb.png
+  alt: "ASP.NET MVC & Web"
 ---
 
 Strange but true but this is a question that I notice a lot on [forums.asp.net](http://forums.asp.net/). Normally the latest and most up to date version can be found at <http://ajaxcontroltoolkit.codeplex.com/Release/ProjectReleases.aspx?ReleaseId=27326> like I described in one of my [former blog posts](/2009/05/14/new-version-of-the-aspnet-ajax-control-toolkit.html).

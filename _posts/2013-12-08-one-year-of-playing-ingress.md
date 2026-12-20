@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2013-12-08T06:45:55.444176-05:00
+image:
+  path: /images/topics/blog.png
+  alt: "Personal"
 ---
 
 A bit more than a year ago I watched some short Youtube movie. I remember I was for a short vacation at the Belgian coast and reading some things online and my eye caught an announcement of something new. A GPS enabled strategy game that needed to be played with a smartphone. Curious I went to the website mentioned and the mentioned video was the following:

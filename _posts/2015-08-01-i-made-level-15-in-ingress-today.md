@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2015-08-01T15:12:02.317298-04:00
+image:
+  path: /images/topics/blog.png
+  alt: "Personal"
 ---
 
 Since a couple of years I like to play the game Ingress. It's been a great ride so far, I got to know many new and interesting people, got to visit a lot of new places and (re)discovering places in my own little town. It's been awesome!

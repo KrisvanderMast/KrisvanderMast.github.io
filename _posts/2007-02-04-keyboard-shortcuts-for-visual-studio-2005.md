@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-10-15T11:47:15.789000-07:00
+image:
+  path: /images/topics/visualstudio.png
+  alt: "Visual Studio"
 ---
 
 I found out about these thanks to [Gabriel](http://www.pointerx.net/).

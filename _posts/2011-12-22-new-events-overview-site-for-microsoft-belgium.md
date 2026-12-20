@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2011-12-22T17:24:58.533601-05:00
+image:
+  path: /images/topics/community.png
+  alt: "Community & Events"
 ---
 
 Recently Microsoft released a new web site where you can see what will be covered by

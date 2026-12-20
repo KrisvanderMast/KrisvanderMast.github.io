@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2009-05-14T00:59:24.424875-07:00
+image:
+  path: /images/topics/aspnetweb.png
+  alt: "ASP.NET MVC & Web"
 ---
 
 Just saw on [Twitter](http://www.twitter.com/) that there’s a new version of the [ASP.NET AJAX Control toolkit](https://web.archive.org/web/20131025182457/http://ajaxcontroltoolkit.codeplex.com/Release/ProjectReleases.aspx?ReleaseId=27326) *(archived)* available on [codeplex](http://www.codeplex.com/). There are 3 new controls available:

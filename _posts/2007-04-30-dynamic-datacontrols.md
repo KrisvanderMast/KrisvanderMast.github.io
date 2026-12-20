@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-04-30T15:10:24.914875-07:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 If you're an ASP.NET developer like me you're going to love this one: Dynamic Datacontrols.

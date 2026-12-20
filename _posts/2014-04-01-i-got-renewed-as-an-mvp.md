@@ -13,6 +13,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2014-04-01T14:24:39.640999-04:00
+image:
+  path: /images/mvp-card.png
+  alt: "Microsoft Most Valuable Professional (MVP) logo"
 ---
 
 That time of the year again where you hope you get that email that states yes you made it again. This year it was earlier than usual so it made my day ![Smile](/images/wlEmoticon-smile_2-7624c757.png).

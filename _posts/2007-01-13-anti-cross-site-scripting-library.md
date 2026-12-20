@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-01-13T03:11:24.670450-08:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 Microsoft recently release the new version of their Anti-Cross Site Scripting (XSS) Library, currently at version 1.5. [You can download and find more information about it here](http://www.asp.net/downloads/teamprojects/default.aspx?tabid=62#antixss "Anti-Cross Site Scripting Library"). If you're concerned about security in ASP.NET give this library a try.

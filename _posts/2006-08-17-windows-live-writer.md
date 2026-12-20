@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-08-18T03:22:50.937000-07:00
+image:
+  path: /images/topics/tools.png
+  alt: "Tools & Tips"
 ---
 
 Hi,

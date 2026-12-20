@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2010-09-11T14:42:47.265894-04:00
+image:
+  path: /images/topics/aspnetweb.png
+  alt: "ASP.NET MVC & Web"
 ---
 
 On Wednesday I performed a presentation about WebMatrix and its components: Razor syntax, the WebMatrix IDE, SQL CE and IIS Express. All great products created by Microsoft.

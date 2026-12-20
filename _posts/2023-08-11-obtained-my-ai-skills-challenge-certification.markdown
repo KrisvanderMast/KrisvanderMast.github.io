@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["AI", "challenge", "Microsoft Learn"]
 author: Kris van der Mast
+image:
+  path: /images/topics/ai.png
+  alt: "AI & Bots"
 ---
 A while ago I wrote about the upcoming [AI skills challenge][1]. I'm happy to announce that I've completed the challenge and obtained my certification.  
 

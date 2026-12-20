@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2012-10-16T04:21:26.577748-04:00
+image:
+  path: /images/topics/community.png
+  alt: "Community & Events"
 ---
 
 Hi,

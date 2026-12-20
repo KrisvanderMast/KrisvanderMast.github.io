@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2010-01-12T23:19:21.210750-08:00
+image:
+  path: /images/topics/aspnetweb.png
+  alt: "ASP.NET MVC & Web"
 ---
 
 While taking a look at the new Ajax library Microsoft put online I noticed at the bottom of a certain page a link to an interesting whitepaper: [Building high performance websites](http://www.asp.net/ajaxlibrary/GetFile.aspx?Page=Building-High-Performance-Websites&File=Building%20High%20Performance%20Web%20Applications.pdf "Building high performance websites"). It’s an interesting read by [James Senior](http://www.jamessenior.com/ "James Senior - Microsoft's social web guy") and [Dan Wahlin](http://weblogs.asp.net/dwahlin/ "Dan Wahlin's weblog").

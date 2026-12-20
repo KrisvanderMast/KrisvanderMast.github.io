@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["AI", "challenge", "Microsoft Learn"]
 author: Kris van der Mast
+image:
+  path: /images/topics/ai.png
+  alt: "AI & Bots"
 ---
 In the past AI was a bit of a strange thing for most people and companies. But today AI is everywhere and it is here to stay. Nowadays most people have heard about Chat GPT or Google Bard or any of all the other cool AI stuff out there. More and more software engineers I know are actively using Github Copilot to help them write code.  
 

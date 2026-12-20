@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2008-09-02T14:16:07.556750-07:00
+image:
+  path: /images/topics/browsers.png
+  alt: "Internet Explorer & Edge"
 ---
 
 During my studies of becoming an engineer I found marketing one of my most interesting side courses. During the last years I tried to follow blogs like the one of Seth Godin and was greatly amused by the Apple commercials. 

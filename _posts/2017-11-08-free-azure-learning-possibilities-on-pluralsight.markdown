@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["Azure", "Learn", "Recording", "Pluralsight"]
 author: Kris van der Mast
+image:
+  path: /images/topics/azure.png
+  alt: "Azure"
 ---
 
 Cloud computing has been around for quite some years now and is gaining more and more traction. More and more enterprises are also jumping on the bandwagon as well as financial institutes. That's great but it also means that one being a developer or architect needs to keep up with the technology. Sometimes it feels like a snowball that rolls down a mountain gaining more speed and becoming bigger and bigger.  

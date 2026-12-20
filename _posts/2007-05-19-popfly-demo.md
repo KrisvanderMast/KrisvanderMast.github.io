@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-05-19T06:03:48.774250-07:00
+image:
+  path: /images/topics/silverlight.png
+  alt: "Silverlight"
 ---
 
 I only blogged about Popfly yesterday and today I noticed a [link to a demo](http://go.microsoft.com/fwlink/?LinkID=91175). This stuff rocks!! Honestly I hope to get an invitation from Microsoft soon that I can also start experimenting with this.

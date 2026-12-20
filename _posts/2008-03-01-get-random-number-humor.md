@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2008-03-01T12:30:36.716750-08:00
+image:
+  path: /images/topics/blog.png
+  alt: "Personal"
 ---
 
 This is something that can make me laugh:

@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2008-01-28T06:40:03.207249-08:00
+image:
+  path: /images/topics/htmlcss.png
+  alt: "HTML & CSS"
 ---
 
 Just noticed this article: [Belt-Tightening In Corporate IT Spending Will be Good For Web

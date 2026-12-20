@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2008-03-14T01:52:33.789250-07:00
+image:
+  path: /images/mvp-card.png
+  alt: "Microsoft Most Valuable Professional (MVP) logo"
 ---
 
 Today I was one of the people that stood on the "Ask the expert" booth at Techdays Belgium 2008. It was the first time I did this and I really enjoyed it. If Microsoft would ask me again I would be happy to help them out again on the next occasion. The fun thing was that I got to know a lot of new people, even at the booth itself. This is something I really enjoy, talk to people, get to know new people, interact and share ideas/views with them on technology.

@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2017-02-26T10:17:00.894991-05:00
+image:
+  path: /images/topics/github.png
+  alt: "GitHub & Git"
 ---
 
 Years ago I started [github.com/KvdM](http://www.github.com/KvdM) as a place to fiddle around with code and to try to make pull requests from. For reasons I got sidetracked by work a lot and I didn’t participate much in it. Lately I got more interest, and time, again but I found myself locked out of my github. I turned on 2FA (two factor authentication years ago and noted down the recovery codes. Due to a change a couple of years after that, simply signing in and changing my password, apparently also the backup codes were changed and I didn’t notice (or got notified).

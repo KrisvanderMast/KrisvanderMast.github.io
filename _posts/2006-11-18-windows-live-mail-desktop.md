@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-11-18T03:33:59.008042-08:00
+image:
+  path: /images/topics/windows.png
+  alt: "Windows"
 ---
 
 I just installed the latest tool from the Live division on my laptop: Windows Live Mail Desktop. I got 10 invitations at the moment so anyone interested of getting one, just leave a comment to this post.

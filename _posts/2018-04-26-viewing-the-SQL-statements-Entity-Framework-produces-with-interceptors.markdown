@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["Entity Framework", "Performance", "Interceptors"]
 author: Kris van der Mast
+image:
+  path: /images/topics/efcore.png
+  alt: "Entity Framework & LINQ"
 ---
 Recently I was involved in improving the performance and stability of a new, important, application at a client. The usage of Kendo MVC Grid was a great addition to the application but became notecable slower when the amount of data increased in turn of records in the database. In a later blog post I'll explain more of the circumstances and the remedies that were put in place.  
 

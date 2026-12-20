@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2011-01-03T16:42:53.995217-05:00
+image:
+  path: /images/topics/tools.png
+  alt: "Tools & Tips"
 ---
 
 As (web)developer mainly living inside Visual Studio during the day at work I usually make use of the built in webserver of this IDE, namely [Cassini](/2006/10/29/how-to-running-the-built-in-webserver-of-visual-studio-2005-yourself.html "Cassini web server"). However when I close the debugging session one or more instances, especially more when I’m inside one of my test projects, keep on running. I don’t like to stop them all one by one so I created a simple file with notepad and saved it as **KillAllRunningCassinis.bat**. For people old enough to remember, .bat files were much used in MS-DOS but still can be used in Windows.

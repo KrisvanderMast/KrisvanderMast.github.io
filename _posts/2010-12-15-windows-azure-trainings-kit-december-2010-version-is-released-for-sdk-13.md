@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2010-12-27T04:50:03.056668-05:00
+image:
+  path: /images/topics/azure.png
+  alt: "Azure"
 ---
 
 With lots of goodies in it. Feels like Santa’s early this year ![Smile](/images/wlEmoticon-smile_2.png).

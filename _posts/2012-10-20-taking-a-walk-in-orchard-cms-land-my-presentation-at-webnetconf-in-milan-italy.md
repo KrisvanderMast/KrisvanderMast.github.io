@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2012-11-03T04:33:46.986526-04:00
+image:
+  path: /images/topics/aspnetweb.png
+  alt: "ASP.NET MVC & Web"
 ---
 
 Today I gave a presentation in Milan, Italy at [WebNetConf](http://webnetconf.eu/ "WebNetConf"). The atmosphere was great and there was a big audience and almost no no-show which is great.

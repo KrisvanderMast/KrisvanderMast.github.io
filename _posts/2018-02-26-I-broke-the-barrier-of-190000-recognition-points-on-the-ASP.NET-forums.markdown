@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["ASP.NET", "Community", "Forums"]
 author: Kris van der Mast
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 When I started my professional career in the magical .NET world on July 1st 2002, I joined the [ASP.NET forums](https://forums.asp.net) as a member. In the beginning lurking for information, asking questions. After a while I noticed I started to provide answers and I was amazed that they were helping people out solving their real world problems they faced. I kept on doing so and after a couple of years I was asked if I wanted to become a moderator and I did.  
 

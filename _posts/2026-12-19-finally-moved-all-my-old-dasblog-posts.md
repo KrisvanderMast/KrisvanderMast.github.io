@@ -7,7 +7,6 @@ published: true
 categories: ["post"]
 tags: ["Personal"]
 author: Kris van der Mast
-banner: /images/dasblog-to-jekyll-banner.png
 image:
   path: /images/dasblog-to-jekyll-card.png
   alt: Last posts migrated from dasBlog to Jekyll

@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2014-04-06T17:08:05.576420-04:00
+image:
+  path: /images/topics/community.png
+  alt: "Community & Events"
 ---
 
 Last week was Microsoft’s //Build/ 2014 edition. I couldn’t be there in person but luckily for most of us around the globe the sessions got recorded and put online on [Channel 9](http://channel9.msdn.com/ "Microsoft Channel 9"). There’s more than these but this is some handpicking done by me, and to keep a nice (short)list for myself to keep track of what I want to see from it.

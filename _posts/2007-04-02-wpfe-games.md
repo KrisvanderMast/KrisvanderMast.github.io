@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-04-02T10:40:55.633625-07:00
+image:
+  path: /images/topics/silverlight.png
+  alt: "Silverlight"
 ---
 
 Soon, at [MIX 07](http://www.visitmix.com/ "MIX 07"), WPF/e will be renamed as we were told last week by [Jeff Prosise at Dev Days Belgium](/2007/03/27/dev-amp-it-pro-day-pre-conference-with-jeff-prosise.html "Jeff Prosise Dev Days Belgium 2007"). Would be great because all too often people think it's the same as WPF, which it's not. WPF/e is a browser plugin, and Microsoft plans to have it available for different browsers and different OS'es. I've even heard/read somewhere that it'll also become available on mobile phones, pda's, ...

@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-06-24T10:30:22.075250-07:00
+image:
+  path: /images/topics/office.png
+  alt: "Office & SharePoint"
 ---
 
 Last thursday I attended a session presented by [Jan Tielens](https://web.archive.org/web/20140518053825/http://weblogs.asp.net:80/jan/default.aspx) *(archived)* in Mechelen on the subject of Office 2007. 

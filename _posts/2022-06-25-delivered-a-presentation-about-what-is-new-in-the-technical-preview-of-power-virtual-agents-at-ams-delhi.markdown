@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["Presentation", "mvpbuzz", "public speaking", "Chatbots", "Adaptive Cards", "power virtual agents", "aMS", "Delhi"]
 author: Kris van der Mast
+image:
+  path: /images/ams-delhi-2022-card.png
+  alt: "aMS Delhi 2022 logo with a Speaking badge"
 ---
 This morning I gave an online presentation at [aMS Delhi][1] about [Power Virtual Agents - what's new][2].  
 

@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2013-09-15T07:34:26.566427-04:00
+image:
+  path: /images/topics/blog.png
+  alt: "Personal"
 ---
 
 Last evening 5 colleagues from [ae](http://www.ae.be "application engineers") and me went out for an adventure: to run 9 km in het Rivierenhof without the comfort of lights except the headlights all 5700 runners were wearing. It was raining, muddy, slippery from time to time but it was awesome fun! As I only started training somewhere in August after having not been running for a couple of years I was glad that I was able to tackle this run down in 54:40 ![Smile](/images/wlEmoticon-smile_2-bf0e5ffc.png).

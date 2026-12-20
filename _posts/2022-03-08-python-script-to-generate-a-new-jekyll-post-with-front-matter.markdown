@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["python", "front matter", "jekyll"]
 author: Kris van der Mast
+image:
+  path: /images/topics/python-jekyll.png
+  alt: "Python & Jekyll"
 ---
 Even though I stopped blogging for a while due to various reasons I tried to pick up the pace again since beginning of this year.  
 The old blog was hosted on a shared server by a third party vendor and made use of dasBlog.

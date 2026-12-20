@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-09-21T22:42:45.616875-07:00
+image:
+  path: /images/topics/blog.png
+  alt: "Personal"
 ---
 
 My morning just got better: [dasBlog 1.9 is out](http://www.hanselman.com/blog/DasBlog19Released.aspx). You can already guess what I'll be looking at the coming weekend :-).

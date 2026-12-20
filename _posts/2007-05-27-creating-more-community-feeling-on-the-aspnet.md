@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-05-27T03:23:29.118000-07:00
+image:
+  path: /images/topics/community.png
+  alt: "Community & Events"
 ---
 
 Since recently the ASP.NET forums got an upgrade to the new Community Server 2007 there's also the possibility to show your Fans and Friends. Not really much at the moment since the feature's a little unknown by most members at this moment and you have to enable some parts in your Profile.

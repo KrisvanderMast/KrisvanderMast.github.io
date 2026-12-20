@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-10-02T22:17:11.531750-07:00
+image:
+  path: /images/topics/dotnet.png
+  alt: ".NET Framework"
 ---
 
 Just saw on the Belgian MSDN site that Kurt Claeys, a member of [VISUG](http://www.visug.be/ "VISUG") like me, wrote an article about [State machine workflows in Windows Workflow Foundation](http://www.microsoft.com/belux/msdn/nl/community/columns/kurtclaeys/wf.mspx "State machine workflows in Windows Workflow Foundation"). Last week we both attended the [.NET 3.0 Framework Development event](/2006/09/26/net-framework-30-development-msdn-event.html).

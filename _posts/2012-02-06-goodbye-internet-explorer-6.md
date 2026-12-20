@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2012-02-19T15:07:59.336209-05:00
+image:
+  path: /images/topics/aspnetweb.png
+  alt: "ASP.NET MVC & Web"
 ---
 
 Today I gave another Webcamps session at Microsoft HQ in Brussels Belgium. A nice bunch of people and I had a small surprise for them later on the day… Microsoft chose this day to celebrate the fact that Internet explorer 6, the quite old browser, had gotten under 1% usage in Belgium. Something to celebrate! So we were presented a very, very tasty pie with a nice message on it:

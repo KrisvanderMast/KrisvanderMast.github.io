@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-06-07T11:55:42.156250-07:00
+image:
+  path: /images/topics/office.png
+  alt: "Office & SharePoint"
 ---
 
 Most people are getting aware of the new upcoming version of Office. There are already several resources available and I thought I'd list some:

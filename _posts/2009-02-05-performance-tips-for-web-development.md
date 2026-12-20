@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2009-02-07T02:47:01.210875-08:00
+image:
+  path: /images/topics/javascript.png
+  alt: "JavaScript"
 ---
 
 With all the web 2.0 buzz that started a couple of years ago javascript gets used more and more in modern websites and –applications. Most of the time everyone wants to plug in some cool flashy effect but forgets completely about performance or download size of all that goodness. Also correct placement of certain file types can make your application more performing. I recently found a very interesting article: **[Best Practices for Speeding Up Your Web Site](http://developer.yahoo.com/performance/rules.html)**.

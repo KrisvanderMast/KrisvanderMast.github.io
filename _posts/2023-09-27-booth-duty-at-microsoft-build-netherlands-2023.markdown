@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["Microsoft", "Conference", "Build", "Global AI", "Utrecht"]
 author: Kris van der Mast
+image:
+  path: /images/topics/community.png
+  alt: "Community & Events"
 ---
 Just came back from Utrecht Netherlands where I helped out at the [Global AI][1] booth at [Microsoft Build Netherlands 2023][2]. It was a great experience to talk to people about AI and how it can help them in their daily lives. I also got to meet some of the other Global AI ambassadors and it was great to see how they are helping to spread the word about AI.  
 

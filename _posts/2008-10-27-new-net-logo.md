@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2009-01-19T14:24:10.972426-08:00
+image:
+  path: /images/topics/microsoft.png
+  alt: "Microsoft"
 ---
 
 At the PDC a new logo for .NET was introduced:

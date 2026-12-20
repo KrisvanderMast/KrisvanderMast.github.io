@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2011-12-14T09:25:54.522873-05:00
+image:
+  path: /images/topics/azure.png
+  alt: "Azure"
 ---
 
 The last months were pretty quiet around [ScottGu](http://weblogs.asp.net/scottgu/ "Scott Guthrie") but yesterday evening, for us Belgian people, there was a [great and lengthy streamed event](http://channel9.msdn.com/events/windowsazure/learn "Windows Azure Learn") about [Windows Azure](http://www.windowsazure.com/ "Windows Azure"). As I’m the competence center leader of the Azure Cloud Computing team at [Ordina Belgium](https://web.archive.org/web/20230130073518/https://www.ordina.be/ "Ordina") *(archived)* I took the opportunity to gather up with colleagues, ordered pizza and made a great evening.

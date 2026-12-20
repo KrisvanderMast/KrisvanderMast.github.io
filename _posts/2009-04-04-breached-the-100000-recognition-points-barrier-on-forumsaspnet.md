@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2009-04-04T07:03:52.170375-07:00
+image:
+  path: /images/topics/community.png
+  alt: "Community & Events"
 ---
 
 Wow, it seems I’ve been busy lately. First becoming an [ASP Insider](/2009/03/31/irsquove-become-an-asp-insider.html), then got my [MVP renewed](/2009/04/01/i-got-my-mvp-renewal-for-2009.html) and today I breached as the first person ever the mythical barrier of 100.000 recognition points on the ASP.NET forums.

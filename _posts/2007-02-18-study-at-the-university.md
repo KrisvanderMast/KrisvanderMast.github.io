@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-02-18T02:00:49.446375-08:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 No, this isn't some spam about getting your degree from university for $... This blog post is about the [MIX university](http://www.visitmix.com/university/ "http://www.visitmix.com/university/") where you can get handson labs about WPF, Virtual Earth, ASP.NET AJAX or Vista Sidebar Gadgets. Check it out: [http://www.visitmix.com/university/](http://www.visitmix.com/university/ "http://www.visitmix.com/university/")

@@ -13,6 +13,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2017-07-03T15:26:45.161022-04:00
+image:
+  path: /images/mvp-card.png
+  alt: "Microsoft Most Valuable Professional (MVP) logo"
 ---
 
 I’m happy and honored to announce I got awarded as an Azure MVP for the coming year.

@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2009-03-17T04:52:52.878875-07:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 Just noticed that there are several new videos under the learn section at ["\_blank">www.asp.net](http://www.asp.net). This time about [IIS for ASP.NET](http://www.asp.net/learn/iis-videos/). Be sure to check them out. At the moment there are 8 tutorials already.

@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2016-04-01T15:38:59.178104-04:00
+image:
+  path: /images/mvp-card.png
+  alt: "Microsoft Most Valuable Professional (MVP) logo"
 ---
 
 April 1st is always an exciting day, did I make it again as an MVP for the annual renewal or not? Well, I’m very happy to announce that I made it again. Due to the changes in the program I’m not an ASP.NET MVP as such anymore. The title has changed to Visual Studio and Development Technologies MVP.

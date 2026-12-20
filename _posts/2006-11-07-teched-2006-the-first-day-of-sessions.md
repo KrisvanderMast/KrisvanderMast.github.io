@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-11-07T10:44:04.881750-08:00
+image:
+  path: /images/topics/community.png
+  alt: "Community & Events"
 ---
 
 Our first day is over so I guess it's about time to write something about it.

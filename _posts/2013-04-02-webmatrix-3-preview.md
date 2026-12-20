@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2013-04-02T05:23:47.456437-04:00
+image:
+  path: /images/topics/aspnetweb.png
+  alt: "ASP.NET MVC & Web"
 ---
 
 I’ve been giving presentations myself about this little handy tool from Microsoft and I’m happy to see that version 3 saw daylight and that I can finally speak about it as well. There are some very nice new features to it so be sure to check it out.

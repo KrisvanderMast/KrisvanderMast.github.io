@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: [".NET", "dotnet"]
 author: Kris van der Mast
+image:
+  path: /images/topics/dotnet.png
+  alt: ".NET Framework"
 ---
 ![Happy birthday .NET - 20 years][1]
 

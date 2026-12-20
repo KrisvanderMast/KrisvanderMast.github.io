@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-07-09T07:47:29.757375-07:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 I found out about this new page on [ASP.NET](http://www.asp.net/), thanks to [PeteL](http://blogs.msdn.com/petel/archive/2006/07/07/659382.aspx) and [Brian Goldfarb](http://blogs.msdn.com/bgold/archive/2006/07/07/659477.aspx): [**By the Community, For the Community**](http://www.asp.net/Default.aspx?tabindex=6&tabid=50).

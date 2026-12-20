@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-04-30T22:37:11.618000-07:00
+image:
+  path: /images/topics/blog.png
+  alt: "Personal"
 ---
 
 Well, another company is actually lying a bit. I got the same boss, the same collegues, ...

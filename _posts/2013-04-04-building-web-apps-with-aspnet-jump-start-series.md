@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2013-04-04T08:59:34.084747-04:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 Actually I didn’t see at first that there was newly created content on the ASP.NET website hence the reason why I write this post. The series needs a bit more love to be detected.

@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-07-26T14:01:11.874250-07:00
+image:
+  path: /images/topics/visualstudio.png
+  alt: "Visual Studio"
 ---
 
 Just saw it on the download pages: [http://msdn2.microsoft.com/en-us/vstudio/aa700831.aspx](http://msdn2.microsoft.com/en-us/vstudio/aa700831.aspx "http://msdn2.microsoft.com/en-us/vstudio/aa700831.aspx").

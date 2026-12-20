@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2008-06-16T11:47:24.698388-07:00
+image:
+  path: /images/topics/presentation.png
+  alt: "Presentation"
 ---
 
 Last week I attended an interesting presentation about version control with Team Foundation Server. [Yves Goeleven](http://www.goeleven.com/) presented about the different patterns when it comes down to branching and merging. 

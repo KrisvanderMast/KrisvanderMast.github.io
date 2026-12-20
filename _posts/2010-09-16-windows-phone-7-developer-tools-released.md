@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2010-09-16T15:44:43.191217-04:00
+image:
+  path: /images/topics/visualstudio.png
+  alt: "Visual Studio"
 ---
 
 Just read on the Gu’s blog that the [developer tools for Windows Phone 7 got released](https://web.archive.org/web/20131208110524/http://weblogs.asp.net/scottgu/archive/2010/09/16/windows-phone-7-developer-tools-released.aspx "Windows Phone 7 Developer tools") *(archived)*. That’s great news!

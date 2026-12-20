@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-05-20T08:03:25.102375-07:00
+image:
+  path: /images/topics/music.png
+  alt: "Music"
 ---
 
 And this time I don't mean the song by [House of pain](http://www.youtube.com/watch?v=ZZZADbubu0Y) (upon which I also danced when I was way younger :-)).

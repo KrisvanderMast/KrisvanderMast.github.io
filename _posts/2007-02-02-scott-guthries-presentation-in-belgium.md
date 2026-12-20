@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-02-04T01:05:55.100000-08:00
+image:
+  path: /images/topics/visualstudio.png
+  alt: "Visual Studio"
 ---
 
 Yesterday evening I had the pleasure to attend the [presentations by Scott Guthrie](/2007/01/22/scott-guthries-coming-to-belgium.html). It was very interesting to see what's coming up in the new version of Visual Studio codenamed 'Orcas'. I like the multi-targeting feature, now you can choose which .NET framework you want to target your solution to: 2.0, 3.0 or 3.5. Another nice feature, and something I'm looking forward to is Javascript intellisense. This'll be a great feature once someone starts developing with ASP.NET AJAX.

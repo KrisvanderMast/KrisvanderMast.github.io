@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2011-12-12T05:37:23.637693-05:00
+image:
+  path: /images/topics/aspnetweb.png
+  alt: "ASP.NET MVC & Web"
 ---
 
 Yesterday evening I gave my first presentation in evening school for adults. The topic of the session was an introduction to [WebMatrix](http://www.microsoft.com/web/webmatrix/ "WebMatrix"). The reactions were great and it turned out to be that their regular teacher himself was a big fan of it for creating PHP based websites. It was the first encounter for the students with this technology stack but it clearly appealed to them.

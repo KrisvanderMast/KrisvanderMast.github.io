@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2008-05-20T02:26:44.222375-07:00
+image:
+  path: /images/topics/community.png
+  alt: "Community & Events"
 ---
 
 In case you're still unaware of it, **[Community day](http://www.communityday.be/CD/)** is going to be held on June 26th. This is a free day with interesting technical content provided by the combined forces of several **[Belgian user groups](https://web.archive.org/web/20090210085139/http://communityday.be:80/cd/Usergroups/tabid/59/Default.aspx) *(archived)***. Be sure to check out the **[agenda](https://web.archive.org/web/20090207162721/http://communityday.be:80/cd/Agenda/tabid/57/Default.aspx) *(archived)*** of what's provided that day.

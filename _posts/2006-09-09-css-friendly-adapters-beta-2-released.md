@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-09-09T08:12:21.296875-07:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 Just found this on the blog of [Brian Goldfarb](http://blogs.msdn.com/bgold/archive/2006/09/08/746510.aspx). [Get the goods here](http://www.asp.net/cssadapters/).

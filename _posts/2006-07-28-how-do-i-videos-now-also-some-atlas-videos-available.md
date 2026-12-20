@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-07-28T10:30:02-07:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 Learning new technologies is always some part fun, some excitement but also can cause some frustration when something doesn't work like you would expect it. For the first part there are a huge amount of books available but Microsoft is also being busy creating videos for their ASP.NET technology and since recently also for the upcoming Atlas technology. [You can find the videos here](http://www.asp.net/learn/videos/default.aspx?tabid=63).

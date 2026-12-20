@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2012-05-31T04:43:11.981804-04:00
+image:
+  path: /images/topics/visualstudio.png
+  alt: "Visual Studio"
 ---
 
 I just noticed that the Developer Tools blog got an update and now try to get things more closely together [from one starting screen on](http://blogs.msdn.com/b/developer-tools/ "Microsoft Developer Tools blog"). If you want to read more about it all I suggest you [take a look at the announcement made by Lisa Feigenbaum](http://blogs.msdn.com/b/visualstudio/archive/2012/05/30/welcome-to-the-developer-tools-blog-network.aspx "Microsoft updated Developer Tools Blog").

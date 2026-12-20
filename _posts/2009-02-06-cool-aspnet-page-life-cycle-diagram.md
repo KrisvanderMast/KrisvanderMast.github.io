@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2009-02-06T07:28:33.710875-08:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 In 2006 I put on my blog a diagram about the [ASP.NET Page Life Cycle](/2006/07/10/aspnet-20-page-life-cycle.html) which I found once on the internet, saved a copy of it but later on couldn’t find anywhere else.

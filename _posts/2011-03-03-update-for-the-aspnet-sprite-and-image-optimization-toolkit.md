@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2011-03-04T15:50:41.693002-05:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 Last year the [ASP.NET](http://asp.net/) team released a Sprite and Image Optimization Toolkit which allows [ASP.NET](http://asp.net/) web sites to be optimized for higher performance where applicable by merging images together and lowering the number of request the browser must make to serve a page. Microsoft just released a new version of the toolkit today with many enhancements including support for MVC 3 and Web Pages 1. Here is a short list of the updates:

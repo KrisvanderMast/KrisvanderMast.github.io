@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2013-09-25T04:16:03.974565-04:00
+image:
+  path: /images/topics/azure.png
+  alt: "Azure"
 ---
 
 It’s great to see that an awesome platform like [Windows Azure](http://www.windowsazure.com/ "Windows Azure") is gaining more and more traction along the way. Recently it was announced that Oracle is partnering with Microsoft. This enables users to run Oracle software on [Windows Azure](http://www.windowsazure.com/ "Windows Azure") with the following benefits:

@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2017-03-16T16:07:36.162742-04:00
+image:
+  path: /images/topics/community.png
+  alt: "Community & Events"
 ---
 
 If you’re interested in data, analytics and artificial intelligence or just like to see Scott Guthrie talk you likely would like to join Microsoft on April 19th at [Data Amp – where data goes](https://web.archive.org/web/20240617082111/https://www.microsoft.com/en-us/sql-server/data-amp "Microsoft online event Data Amp") *(archived)*.

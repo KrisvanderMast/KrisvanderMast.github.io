@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["MVP"]
 author: Kris van der Mast
+image:
+  path: /images/mvp-card.png
+  alt: "Microsoft Most Valuable Professional (MVP) logo"
 ---
 I’m happy and honored to announce I got awarded as an Azure MVP for the coming year.  
 

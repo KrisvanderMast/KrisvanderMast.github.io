@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-01-13T03:12:38.270874-08:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 Though I'm already quite familiar with ASP.NET I'm just now starting to experiment with ASP.NET AJAX for real. I did some testing with the early alpha's about a year ago.

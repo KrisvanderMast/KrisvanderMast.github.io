@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2010-04-13T04:47:40.597346-04:00
+image:
+  path: /images/topics/jquery.png
+  alt: "jQuery"
 ---
 
 Yesterday I had the pleasure to deliver my first international presentation in Lebanon. The talk was about ASP.NET MVC 2 which got recently released topped with some jQuery. Since I knew that most people didn’t have hands on experience with MVC I made a more entry level presentation, explaining why it was introduced by Microsoft and what it was. Then I used several demos especially crafted to demonstrate some of the handy and powerful additions like data annotations and the interaction with jQuery validation, templated helpers, partial views, using a JsonResult together with jQuery to fill up html elements dynamically, …

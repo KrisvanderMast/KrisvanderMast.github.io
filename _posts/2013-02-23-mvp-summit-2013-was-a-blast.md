@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2013-05-06T04:37:24.395647-04:00
+image:
+  path: /images/mvp-card.png
+  alt: "Microsoft Most Valuable Professional (MVP) logo"
 ---
 
 This year I went again to the MVP summit in Redmond and Belle Vue. I had a blast to see so many familiar faces again, get to know many more people and having lots of interactions and networking. The technical sessions were interesting but the most awesome times were the after hours meetups. As I got awarded as MVP of the year this year I also got the opportunity to go out on a nice dinner with several other MVPs holding that title and several high ranking managers at Microsoft. The day after I also met up with people from the TFS online group and several program managers of the Windows Azure Web Sites group. It was very nice to interact and provide feedback.

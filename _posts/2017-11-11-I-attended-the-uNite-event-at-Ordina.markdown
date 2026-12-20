@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["Learn", "Ordina", "Sessions", "uNite"]
 author: Kris van der Mast
+image:
+  path: /images/topics/microsoft.png
+  alt: "Microsoft"
 ---
 Last Thursday I was invited to come to the free local _conference_ uNite at [Ordina](http://www.ordina.be). It was an interesting agenda (see below) and because [I used to work there for 4.5 years](https://www.linkedin.com/in/krisvandermast/) it was also a nice opportunity to meet up with former colleagues.  
 

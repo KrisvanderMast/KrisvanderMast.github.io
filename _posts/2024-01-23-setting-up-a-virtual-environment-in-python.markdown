@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["python"]
 author: Kris van der Mast
+image:
+  path: /images/topics/python.png
+  alt: "Python"
 ---
 ### Intro
 

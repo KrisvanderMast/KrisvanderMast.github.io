@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2012-07-01T14:50:05.944811-04:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 Today is a bit of a special day for me. I started exactly 10 years ago on a professional level with [ASP.NET](http://www.asp.net "ASP.NET"). I has given me quite an interesting journey and quite a lot of interesting projects to work on with other dedicated people with whom I could exchange views and insights.

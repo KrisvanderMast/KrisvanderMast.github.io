@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-06-11T04:46:39.871125-07:00
+image:
+  path: /images/topics/dotnet.png
+  alt: ".NET Framework"
 ---
 
 Just read [.NET Framework 3.0](http://blogs.msdn.com/somasegar/archive/2006/06/09/624300.aspx) at Somasegar's blog.

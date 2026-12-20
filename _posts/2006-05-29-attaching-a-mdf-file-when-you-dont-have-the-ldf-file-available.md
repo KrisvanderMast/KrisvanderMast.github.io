@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-05-31T12:05:33.484375-07:00
+image:
+  path: /images/topics/sqlserver.png
+  alt: "SQL Server"
 ---
 
 Hi,

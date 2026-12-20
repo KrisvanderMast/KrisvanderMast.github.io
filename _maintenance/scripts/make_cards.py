@@ -1,0 +1,165 @@
+"""Generate the 1200x630 post cards (front matter `image:`) used for speaking, MVP and ASP.NET posts.
+
+Everything is rendered at SS x resolution and downscaled, so edges and text are smooth.
+Usage: python _maintenance\\scripts\\make_cards.py   (re-creates every card in images\\)
+"""
+import os
+from PIL import Image, ImageDraw, ImageFont
+
+REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+IMAGES = os.path.join(REPO, "images")
+LOGOS = os.path.join(IMAGES, "logos")
+W, H = 1200, 630
+SS = 3  # supersampling factor
+
+PURPLE = (101, 54, 213)
+WHITE = (255, 255, 255)
+SOFT = (225, 218, 250)
+
+
+def font(name, px):
+    return ImageFont.truetype(os.path.join(r"C:\Windows\Fonts", name), int(px * SS))
+
+
+def load(name):
+    return Image.open(os.path.join(LOGOS, name)).convert("RGBA")
+
+
+def fit(im, w, h, max_up=2.2):
+    """Scale an image to fit inside w x h (in final pixels), high quality, never enlarging by more than max_up."""
+    s = min(w * SS / im.width, h * SS / im.height, max_up * SS)
+    return im.resize((max(1, round(im.width * s)), max(1, round(im.height * s))), Image.LANCZOS)
+
+
+def mic(d, cx, cy, s, color):
+    """Microphone glyph centred on cx, cy (canvas px); s = overall height."""
+    w = s * 0.34
+    d.rounded_rectangle([cx - w / 2, cy - s / 2, cx + w / 2, cy + s * 0.08], radius=w / 2, fill=color)
+    r = s * 0.31
+    lw = max(3, round(s * 0.07))
+    d.arc([cx - r, cy - s * 0.30, cx + r, cy + s * 0.30], 0, 180, fill=color, width=lw)
+    d.line([cx, cy + s * 0.30, cx, cy + s * 0.46], fill=color, width=lw)
+    d.line([cx - s * 0.17, cy + s * 0.46, cx + s * 0.17, cy + s * 0.46], fill=color, width=lw)
+
+
+def badge_image(color=PURPLE, outline=True):
+    """The reusable 'Speaking' badge as an RGBA image at SS x its 300x84 design size."""
+    bw, bh = 300 * SS, 84 * SS
+    img = Image.new("RGBA", (bw, bh), (255, 255, 255, 0))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle([0, 0, bw - 1, bh - 1], radius=bh // 2, fill=WHITE + (255,),
+                        outline=color + (255,) if outline else None, width=3 * SS)
+    mic(d, 52 * SS, bh // 2, 52 * SS, color)
+    d.text((92 * SS, 20 * SS), "Speaking", font=font("segoeuib.ttf", 38), fill=color)
+    return img
+
+
+def save(card, name):
+    out = card.convert("RGB").resize((W, H), Image.LANCZOS)
+    out.save(os.path.join(IMAGES, name), optimize=True)
+    print("wrote", name)
+
+
+def speaking_card(name, logo, lines, subtitle, bg=PURPLE, logo_style="panel", logo_bg=None):
+    """Left: event logo. Right: event name, subtitle and the Speaking badge.
+
+    logo_style 'blend'  -> logo has its own solid background equal to `bg`, drawn straight on the card
+                'panel'  -> logo is drawn on a white rounded panel
+    """
+    card = Image.new("RGBA", (W * SS, H * SS), bg + (255,))
+    d = ImageDraw.Draw(card)
+    lg = load(logo)
+    cx, cy = 60 + 250, H // 2
+    if logo_style == "panel":
+        fl = fit(lg, 430, 400)
+        ph = min(500, fl.height // SS + 90)
+        px0, py0 = cx - 250, cy - ph // 2
+        d.rounded_rectangle([px0 * SS, py0 * SS, (px0 + 500) * SS, (py0 + ph) * SS], radius=36 * SS,
+                            fill=(logo_bg or WHITE) + (255,))
+    else:
+        fl = fit(lg, 520, 520)
+    card.alpha_composite(fl, (cx * SS - fl.width // 2, cy * SS - fl.height // 2))
+
+    x = 620
+    big = 74
+    while max(font("segoeuib.ttf", big).getlength(l) for l in lines) > (W - x - 40) * SS:
+        big -= 2
+    y = 150 if len(lines) == 3 else 190
+    for line in lines:
+        d.text((x * SS, y * SS), line, font=font("segoeuib.ttf", big), fill=WHITE)
+        y += big + 12
+    d.text(((x + 2) * SS, (y + 18) * SS), subtitle, font=font("segoeui.ttf", 30), fill=SOFT)
+    b = badge_image(bg)
+    card.alpha_composite(b, (x * SS, 500 * SS))
+    save(card, name)
+
+
+def logo_card(name, logo, bg=WHITE, logo_w=560, logo_h=300, accent=None):
+    card = Image.new("RGBA", (W * SS, H * SS), bg + (255,))
+    d = ImageDraw.Draw(card)
+    if accent:
+        d.rectangle([0, (H - 34) * SS, W * SS, H * SS], fill=accent + (255,))
+    fl = fit(load(logo), logo_w, logo_h)
+    card.alpha_composite(fl, ((W * SS - fl.width) // 2, (H * SS - fl.height) // 2 - 10 * SS))
+    save(card, name)
+
+
+def aspnet_card(name, with_mvp=False):
+    bg = (81, 43, 212)  # .NET purple #512bd4
+    card = Image.new("RGBA", (W * SS, H * SS), bg + (255,))
+    d = ImageDraw.Draw(card)
+    fl = fit(load("dotnet-logo.png"), 420, 420)
+    card.alpha_composite(fl, (90 * SS, (H * SS - fl.height) // 2))
+    d.text((590 * SS, 205 * SS), "ASP.NET", font=font("segoeuib.ttf", 112), fill=WHITE)
+    if with_mvp:
+        pw, ph = 330, 120
+        d.rounded_rectangle([590 * SS, 380 * SS, (590 + pw) * SS, (380 + ph) * SS], radius=24 * SS, fill=WHITE + (255,))
+        m = fit(load("MVP_Logo_Horizontal_Preferred_Cyan300_CMYK_72ppi.png"), pw - 50, ph - 30)
+        card.alpha_composite(m, ((590 + pw // 2) * SS - m.width // 2, (380 + ph // 2) * SS - m.height // 2))
+    save(card, name)
+
+
+def save_badge():
+    b = badge_image()
+    out = b.resize((b.width * 2 // SS, b.height * 2 // SS), Image.LANCZOS)
+    out.save(os.path.join(IMAGES, "speaking-badge.png"), optimize=True)
+    print("wrote speaking-badge.png")
+
+
+SPEAKING = [
+    # (output name, logo file, name lines, subtitle, bg colour, logo style)
+    ("adriatics-tech-summit-2026-card.png", "adriatics-tech-summit.png", ["Adriatics", "Tech Summit", "2026"],
+     "Sarajevo  |  Speaker session", PURPLE, "blend"),
+    ("cloudbrew-2026-card.png", "cloudbrew.png", ["CloudBrew", "2026"],
+     "Mechelen  |  Organizer and speaker", (9, 27, 104), "blend"),
+    ("azure-saturday-cologne-2019-card.png", "azure-saturday-cologne-2019.png", ["Azure Saturday", "Cologne 2019"],
+     "Cologne, Germany", (0, 84, 150), "panel"),
+    ("devdays-europe-2022-card.png", "devdays-europe-2022.png", ["DevDays", "Europe 2022"],
+     "Vilnius, Lithuania (online)", (22, 32, 64), "panel"),
+    ("ams-berlin-2022-card.png", "ams-berlin-2022.png", ["aMS Berlin", "2022"],
+     "Berlin, Germany (online)", (38, 50, 66), "panel"),
+    ("poweraddicts-powertalk-leuven-2022-card.png", "poweraddicts-powertalk-leuven-2022.png",
+     ["Belgian", "PowerAddicts", "PowerTalk"], "Leuven, Belgium", (34, 34, 34), "panel"),
+    ("ams-delhi-2022-card.png", "ams-delhi-2022.png", ["aMS Delhi", "2022"],
+     "Delhi, India (online)", (38, 50, 66), "panel"),
+    ("global-ai-bootcamp-2023-card.png", "global-ai-bootcamp-2023.png", ["Global AI", "Bootcamp 2023"],
+     "Belgian chapter  |  Mechelen", (21, 29, 78), "panel"),
+    ("team4talent-2023-card.png", "team4talent-2023.png", ["Team4Talent", ".NET event"],
+     "Breda, Netherlands", (29, 39, 48), "blend"),
+    ("microsoft-webcamps-2012-card.png", "microsoft-webcamps-2012.png", ["Microsoft", "WebCamps 2012"],
+     "Utrecht, Netherlands", (45, 45, 45), "blend"),
+]
+
+
+def main():
+    save_badge()
+    for name, logo, lines, sub, bg, style in SPEAKING:
+        speaking_card(name, logo, lines, sub, bg, style)
+    logo_card("mvp-card.png", "MVP_Logo_Horizontal_Preferred_Cyan300_CMYK_72ppi.png", bg=(244, 247, 252),
+              logo_w=620, logo_h=260, accent=(0, 120, 212))
+    aspnet_card("aspnet-card.png")
+    aspnet_card("aspnet-mvp-card.png", with_mvp=True)
+
+
+if __name__ == "__main__":
+    main()

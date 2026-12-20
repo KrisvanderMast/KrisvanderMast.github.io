@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2008-09-05T05:02:13.416125-07:00
+image:
+  path: /images/topics/community.png
+  alt: "Community & Events"
 ---
 
 Oh man, I just found out about this sad news. The following news statement is taken from the site of U2U, the company that he cofounded:

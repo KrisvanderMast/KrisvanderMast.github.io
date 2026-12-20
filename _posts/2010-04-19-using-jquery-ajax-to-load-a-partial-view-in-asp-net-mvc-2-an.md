@@ -13,6 +13,9 @@ redirect_from:
 published: true
 comments: true
 show_on_front: true
+image:
+  path: /images/topics/jquery.png
+  alt: "jQuery"
 ---
 
 jQuery is a powerful javascript library which ships by default when you create an application based on the template of [ASP.NET MVC 2](http://www.asp.net/mvc/ "ASP.NET MVC").

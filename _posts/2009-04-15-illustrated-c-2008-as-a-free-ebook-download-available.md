@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2009-04-15T05:36:28.520750-07:00
+image:
+  path: /images/topics/books.png
+  alt: "Books & Reading"
 ---
 
 [Grab your copy here](http://www.red-gate.com/products/ants_profiler/boost_app_performance_ebook5.htm?utm_source=infoq&utm_medium=textad&utm_term=1506&utm_content=boostappperf-ebook2&utm_campaign=antsprofiler).

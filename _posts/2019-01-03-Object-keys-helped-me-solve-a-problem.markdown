@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["JavaScript", "Debugging"]
 author: Kris van der Mast
+image:
+  path: /images/topics/javascript.png
+  alt: "JavaScript"
 ---
 Last week I took a day out of my holiday to help out a colleague. I basically already left the client but didn't want to leave my follow up in the cold.  
 

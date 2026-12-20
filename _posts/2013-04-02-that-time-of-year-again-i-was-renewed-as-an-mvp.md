@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2013-04-02T04:36:29.057227-04:00
+image:
+  path: /images/mvp-card.png
+  alt: "Microsoft Most Valuable Professional (MVP) logo"
 ---
 
 Yes! I got the email message in my inbox yesterday evening that [I got renewed as an MVP](http://mvp.microsoft.com/en-us/mvp/Kris%20van%20der%20Mast-38656 "Kris van der Mast - MVP"). I’m of course very happy to be renewed for the efforts I made during the past year in the community.

@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2009-03-19T10:30:29.238250-07:00
+image:
+  path: /images/topics/browsers.png
+  alt: "Internet Explorer & Edge"
 ---
 
 Grab it here: [www.microsoft.com/ie8](http://www.microsoft.com/ie8). Better security included, faster rendering on pages and more standards based.

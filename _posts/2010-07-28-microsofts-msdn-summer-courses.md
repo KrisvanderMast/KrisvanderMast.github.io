@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2010-07-28T14:28:07.757124-04:00
+image:
+  path: /images/topics/community.png
+  alt: "Community & Events"
 ---
 
 In Belgium you can never be sure of the weather. It might be great, it might be too hot, it might be too rainy, … You get the picture. Most of the time you simply sit with your beloved laptop surfing on the internet reading news, playing games or learning something new. Learn something new? Cool but where you might ask yourself. Well, Microsoft has released several lessons for the people who want to keep up to date. 

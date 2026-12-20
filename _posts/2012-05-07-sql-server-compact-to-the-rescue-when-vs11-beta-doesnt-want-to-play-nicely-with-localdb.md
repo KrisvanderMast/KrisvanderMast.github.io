@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2012-05-07T15:12:44.444642-04:00
+image:
+  path: /images/topics/sqlserver.png
+  alt: "SQL Server"
 ---
 
 Today I was trying to run a sample application for VS11 Beta that I found online: [Download Hands-on Lab Source Files](http://az12722.vo.msecnd.net/vs11trainingcourse1-2/labs/aspnetwebforms451-2-0/Source.zip "Download Hands-on Lab Source Files"). However when trying to run the pages I encountered the following error:

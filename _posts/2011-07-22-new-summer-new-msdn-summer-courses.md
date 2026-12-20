@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2011-07-22T16:18:17.747709-04:00
+image:
+  path: /images/topics/community.png
+  alt: "Community & Events"
 ---
 
 Either you’re melting away like an ice cream put in the oven or you’re being washed away by rains but there’s one certainty [since last summer](/2010/07/28/microsofts-msdn-summer-courses.html "Microsoft MSDN Summer Courses"): There are several dive in courses from Microsoft to keep you nice and comfortable in front of your pc trying out new stuff and enjoying updates on technologies.

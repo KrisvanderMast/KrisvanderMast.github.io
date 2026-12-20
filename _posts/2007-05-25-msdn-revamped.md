@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-05-25T10:40:02.524250-07:00
+image:
+  path: /images/topics/microsoft.png
+  alt: "Microsoft"
 ---
 
 In case you didn't notice it, the MSDN site got revamped. Actually I like the new look & feel. If you're tired of seeing the treeview on the left you can just press the "**T**" key to make it hiding itself.

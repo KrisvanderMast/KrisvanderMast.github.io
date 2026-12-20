@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-05-26T02:03:58.711750-07:00
+image:
+  path: /images/topics/blog.png
+  alt: "Personal"
 ---
 
 Yesterday evening I attended a presentation by the Flemish conflict reporter Rudi Vranckx who's the guy that has massive knowledge about the Middle East. He just got back from Israel was is probably right getting ready to fly to Lebanon. He talked about his insights he gained through 18 years of reporting about the conflicts and it was very interesting. One of the reasons why I attended this presentation was because I know an MVP and collegue ASP.NET forums moderator who lives there.

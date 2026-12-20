@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2011-08-03T10:54:45.643559-04:00
+image:
+  path: /images/topics/htmlcss.png
+  alt: "HTML & CSS"
 ---
 
 Today Adobe released it’s latest tool in preview mode: Edge.

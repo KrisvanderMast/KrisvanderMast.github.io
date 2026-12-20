@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-12-03T04:03:54.775596-08:00
+image:
+  path: /images/topics/tools.png
+  alt: "Tools & Tips"
 ---
 
 *To build software that meets your security objectives, you must integrate security activities into your software development lifecycle. This handbook captures and summarises the key security engineering activities that should be an integral part of your software development processes. 

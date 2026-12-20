@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2013-04-18T03:18:19.928484-04:00
+image:
+  path: /images/topics/windows.png
+  alt: "Windows"
 ---
 
 And win cool prices!

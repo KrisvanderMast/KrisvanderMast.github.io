@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2011-02-08T15:29:06.137996-05:00
+image:
+  path: /images/topics/aspnetweb.png
+  alt: "ASP.NET MVC & Web"
 ---
 
 Last week a Scott Hanselman came to Belgium for the first [Webcamps](https://web.archive.org/web/20111025055613/http://www.webcamps.ms:80/ "Webcamps") *(archived)*. I could only attend the first 2 hours due to client obligations but I was glad to see quite some familiar faces and Scott performing in his usual way during the first part of the whole show. Luckily for everyone who couldn’t attend, or only partially like myself, the entire day got recorded. You can watch the shows here: <http://channel9.msdn.com/Series/Web-Camp-Belgium-2011/>.

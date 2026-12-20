@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2010-12-27T04:59:27.837918-05:00
+image:
+  path: /images/topics/presentation.png
+  alt: "Presentation"
 ---
 
 Since several months now I’m one of the board members of [Azug](http://www.azug.be "Azug"), the Belgian Windows Azure User Group. [Feweb](http://www.feweb.be/ "Feweb"), the Belgian organisation for web developers/designers, loved to put several Belgian user groups in the spotlight and asked them to give a short presentation about their workings, their common intrest, … Since I enjoy giving presentations I signed myself up and gave the following slidedeck:

@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2013-03-14T11:09:04.917963-04:00
+image:
+  path: /images/topics/microsoft.png
+  alt: "Microsoft"
 ---
 
 One day – four locations – on site experts – prizes – fun. That’s basically what’s going to happen on March 27th at four different locations in our cozy Belgian country. You can opt between:

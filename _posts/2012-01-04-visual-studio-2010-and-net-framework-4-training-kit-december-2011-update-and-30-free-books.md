@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2012-01-04T16:13:49.112973-05:00
+image:
+  path: /images/topics/visualstudio.png
+  alt: "Visual Studio"
 ---
 
 Just noticed via [Twitter](http://www.twitter.com "Twitter") that there’s a new December 2011 update available: [Visual Studio 2010 and .NET Framework 4 Training Kit December 2011 update](https://web.archive.org/web/20120418160550/http://www.microsoft.com:80/download/en/details.aspx?id=23507 "Visual Studio 2010 and .NET Framework 4 Training Kit December 2011 update") *(archived)*. This training kit holds a lot of interesting small videos, demos, code, … oh my.

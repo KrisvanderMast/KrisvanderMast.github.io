@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-02-01T02:02:02.937500-08:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 Yesterday evening I gave a presentation about ASP.NET AJAX. About 30 attendees came to see some small demos about the UpdatePanel, giving precedence to certain async callbacks or cancelling one. Apparently everyone liked the demo material and the response was good.

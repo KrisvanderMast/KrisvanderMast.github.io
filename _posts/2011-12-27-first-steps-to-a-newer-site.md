@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2011-12-27T17:01:21.603905-05:00
+image:
+  path: /images/topics/blog.png
+  alt: "Personal"
 ---
 
 Today I’ve spent some time on getting the first pages right for a new site. Since 2006 I’ve only had a blog but no particular pages handy on my site. Due to demand by people I decided to take this part up and already crafted several pages:

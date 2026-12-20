@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2011-12-28T15:28:02.580804-05:00
+image:
+  path: /images/topics/community.png
+  alt: "Community & Events"
 ---
 
 I got informed that I became a MEET member by my Belgian DPE representative at Microsoft. MEET stands for Microsoft Extended Experts Team.

@@ -20,6 +20,7 @@ If you want me to deliver a talk at your user group or conference, feel free to 
 
 | **Date**   | **Title**                                                     | **Event**                                 | **Where**                  | **Slides** | **Recording**   |
 |------------|---------------------------------------------------------------|-------------------------------------------|----------------------------|------------|-----------------|
+| 2026-12-10 | The journey and joy of adding AI into an existing application | [CloudBrew 2026][31] | Mechelen, Belgium | | |
 | 2026-03-31 | Orchestrating the Future: How Multi-Agent Systems and Semantic Kernel are Automating Business Intelligence | [Adriatics Tech Summit 2026][29] | Sarajevo, Bosnia and Herzegovina | | [Demos][30] |
 | 2024-02-24 | Python - Power BI                                             | [Global Power Platform Bootcamp][28]      | Waregem, Belgium           |            |                 |
 | 2023-11-23 | The stuff you don't want to write: documentation              | [Big Data Conference Europe][27]          | Vilnius, Lithuania         |            |                 |
@@ -86,3 +87,4 @@ If you want me to deliver a talk at your user group or conference, feel free to 
 [28]: https://sessionize.com/view/f5nzznpw/GridSmart?format=Embed_Styled_Html&isDark=True&title=Global%20Power%20Platform%20Bootcamp%202024%20-%20Belgium%20Edition
 [29]: https://adriaticstechsummit.com/
 [30]: https://github.com/KrisvanderMast/Presentation-Semantic-Kernel
+[31]: https://www.cloudbrew.be/2026/#agenda

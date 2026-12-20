@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2014-01-29T02:14:04.413947-05:00
+image:
+  path: /images/topics/azure.png
+  alt: "Azure"
 ---
 
 Or for short [WAWDDL](http://www.microsoftvirtualacademy.com/colleges/windows-azure-deep-dive#?fbid=e1P1OkGR15W) ![Smile](/images/wlEmoticon-smile_2-bf0e5ffc.png).

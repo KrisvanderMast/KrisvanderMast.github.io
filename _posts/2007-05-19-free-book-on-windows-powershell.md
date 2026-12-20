@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-05-19T05:40:27.414875-07:00
+image:
+  path: /images/topics/powershell.png
+  alt: "PowerShell"
 ---
 
 I didn't had much time to play around with PowerShell myself but I noticed yesterday evening that [Gill](http://www.snowball.be/English+Version+Of+Windows+PowerShell+Course+Book+Available.aspx) posted about a free eBook on the topic.

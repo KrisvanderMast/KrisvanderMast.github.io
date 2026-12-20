@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2010-11-16T14:16:00.689122-05:00
+image:
+  path: /images/topics/silverlight.png
+  alt: "Silverlight"
 ---
 
 Recently Microsoft presented quite a lot of sessions on PDC10. Unfortunately for a lot of adepts there was one technology missing somewhat: Silverlight. Quite soon a lot of news was spread around that Silverlight was dead or near to death… Not so actually. Microsoft apparently took the time to brew some new stuff for Silverlight vNext and will have a full dedicated day of presentations during the [Silverlight Firestarter on December 2nd](http://www.silverlight.net/news/events/firestarter/ "Silverlight Firestarter on December 2nd").

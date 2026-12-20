@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2016-09-30T07:05:40.986985-04:00
+image:
+  path: /images/topics/presentation.png
+  alt: "Presentation"
 ---
 
 In a couple of weeks there will be again a [Microsoft Tech Days in the Netherlands](https://web.archive.org/web/20180125081545/https://www.techdays.nl/ "Microsoft Tech Days NL") *(archived)*. As last year this edition I will be speaking as well. This time not about the F12 developer tools but Azure Web Jobs. I hope to see you there on October 4th as well.

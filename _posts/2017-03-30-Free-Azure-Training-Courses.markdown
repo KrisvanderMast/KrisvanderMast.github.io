@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["Azure", "Training"]
 author: Kris van der Mast
+image:
+  path: /images/topics/azure.png
+  alt: "Azure"
 ---
 If you would like to keep up date with Microsoft Azure and can spare some hours watching videos this might be something for you:  
 

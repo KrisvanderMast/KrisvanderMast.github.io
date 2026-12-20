@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-03-02T14:48:57.231584-08:00
+image:
+  path: /images/topics/microsoft.png
+  alt: "Microsoft"
 ---
 
 **I'm just announcing the upcoming [Microsoft Developer & IT pro days](http://www.microsoft.com/belux/devitprodays/agenda/overview.aspx). This year there's also a preconference day entirely dedicated to ASP.NET AJAX and WPF/e. The other 2 days are also packed with interesting sessions so [be sure to check them out](http://www.microsoft.com/belux/devitprodays/agenda/overview.aspx).**

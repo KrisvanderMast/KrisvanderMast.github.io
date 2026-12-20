@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2017-03-30T07:31:55.035772-04:00
+image:
+  path: /images/topics/azure.png
+  alt: "Azure"
 ---
 
 If you would like to keep up date with Microsoft Azure and can spare some hours watching videos this might be something for you:

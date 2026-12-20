@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["Personal"]
 author: Kris van der Mast
+image:
+  path: /images/20-years-of-blogging-card-silver.png
+  alt: Celebrating 20 years of blogging
 ---
 
 Twenty years ago today, on May 27, 2006, I published my [very first blog post][1]. The title was, how could it be otherwise for a developer, *Hello, world!*. I had been asked by several peers to start blogging and I read a lot of blogs myself, so I figured it was time to give back and share some of the technical things I was learning. I was mostly known for my work on the ASP.NET forums back then, and I honestly had no idea where this little blog would take me.

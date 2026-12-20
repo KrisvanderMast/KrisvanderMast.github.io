@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-10-24T05:56:18.653875-07:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 You can listen to the podcast from [Hanselminutes.com](http://www.hanselminutes.com/ "Hanselminutes.com"). [Podcast 37](https://web.archive.org/web/20090918085403/http://perseus.franklins.net/hanselminutes_0037.mp3) *(archived)* is an interview with [Scott Guthrie](http://weblogs.asp.net/scottgu "Weblog Scott Guthrie").

@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2012-07-09T07:12:14.038145-04:00
+image:
+  path: /images/topics/azure.png
+  alt: "Azure"
 ---
 
 The cloud is everywhere and now also in book format. I just noticed that Microsoft has put a couple of free books available about:

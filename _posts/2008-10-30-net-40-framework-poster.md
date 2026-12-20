@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2008-10-30T00:40:22.343750-07:00
+image:
+  path: /images/topics/silverlight.png
+  alt: "Silverlight"
 ---
 
 Cool! In the past Microsoft already released similar posters but this time you can also Deepzoom to view it. Looks great.

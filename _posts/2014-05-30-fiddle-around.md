@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2014-05-30T02:19:44.566737-04:00
+image:
+  path: /images/topics/tools.png
+  alt: "Tools & Tips"
 ---
 
 Sometimes you simply want to test out something without opening a new text editor, put basic things together just to make it work. Or you don’t want to create another new project3456 in Visual Studio. Well I got some good news if you also find yourself in that position. You can go to these websites to find yourself quickly checking something out, pass on that code to others and easily show it in a forum.

@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-10-11T13:24:28.575500-07:00
+image:
+  path: /images/topics/microsoft.png
+  alt: "Microsoft"
 ---
 
 Yesterday I went to the first of 5 sessions for my LEAP course. Taken from the website: 

@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-04-07T07:09:16.633625-07:00
+image:
+  path: /images/topics/office.png
+  alt: "Office & SharePoint"
 ---
 
 Thanks to [Bart Wessel's blog](https://web.archive.org/web/20080513071336/http://blogs.microsoft.nl:80/bartwe/archive/2007/04/03/10977.aspx) *(archived)* I found out about the existence of these posters:

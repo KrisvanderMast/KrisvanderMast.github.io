@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2012-04-01T11:14:04.215137-04:00
+image:
+  path: /images/mvp-card.png
+  alt: "Microsoft Most Valuable Professional (MVP) logo"
 ---
 
 Woohoo! And another year of being an MVP. I’m glad I made it again and that my contributions to the community get appreciated by that same community and Microsoft.

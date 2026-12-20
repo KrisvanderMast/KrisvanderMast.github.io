@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2008-05-19T12:06:05.189082-07:00
+image:
+  path: /images/topics/silverlight.png
+  alt: "Silverlight"
 ---
 
 Wow, this is a **[cool application](https://web.archive.org/web/20100510102414/http://www.mscui.net:80/patientjourneydemonstrator/) *(archived)***. Be sure to check it out and have Silverlight installed. Funny thing for me is that I worked in a team in 2001 that was also into adding/upgrading a software tool for patient handling in hospitals. If we only had the UI possibilities of Silverlight/WPF in those days to work out everything...

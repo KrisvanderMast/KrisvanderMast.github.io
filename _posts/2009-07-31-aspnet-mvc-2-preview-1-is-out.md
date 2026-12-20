@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2009-07-31T01:34:01.425875-07:00
+image:
+  path: /images/topics/aspnetweb.png
+  alt: "ASP.NET MVC & Web"
 ---
 
 Great news for the ASP.NET MVC fans. After a release of MVC 1 earlier this year today the first preview of version 2 has been [placed on the download servers](http://www.microsoft.com/downloads/details.aspx?displaylang=en&FamilyID=d34f9eaa-fcbe-4e20-b2fd-a9a03de7d6dd#tm "ASP.NET MVC 2 Preview 1").

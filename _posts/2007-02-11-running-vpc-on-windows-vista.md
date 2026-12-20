@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-02-11T07:29:36.728500-08:00
+image:
+  path: /images/topics/windows.png
+  alt: "Windows"
 ---
 
 For a course I'm going to follow, starting tomorrow, I needed VPC to run on my laptop. Unfortunately my old VPC software didn't run but one can obtain the [beta of VPC 2007](http://www.microsoft.com/windows/virtualpc/default.mspx "VPC 2007"). Just installing that and trying to add an existing vpc image gave this error:

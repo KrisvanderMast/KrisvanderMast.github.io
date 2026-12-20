@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2015-01-14T07:12:34.577765-05:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 Likely somewhere this year [ASP.NET 5, or vNext](http://www.asp.net/vnext/ "ASP.NET 5") as it’s been called in the past, will launch. From all we hear each time it’s going to be a major shift again, likely as big as the shift from classic ASP to ASP.NET back in 2002. To get to know what’s going to change the people from the ASP.NET team made a series of screencasts available for us. You can watch them at your convenience at [Microsoft Virtual Academy](https://web.archive.org/web/20250531232138/http://www.microsoftvirtualacademy.com/ "Microsoft Virtual Academy") *(archived)*.

@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2012-10-17T13:21:20.415857-04:00
+image:
+  path: /images/topics/javascript.png
+  alt: "JavaScript"
 ---
 
 Lately I’ve been fiddling around with node.js and like it a lot. Since I also like Windows Azure a lot I decided to try some of the [samples from the site](https://www.windowsazure.com/en-us/develop/nodejs/ "NODE.JS DEVELOPER CENTER").

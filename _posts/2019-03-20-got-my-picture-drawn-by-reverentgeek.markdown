@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["drawing"]
 author: Kris van der Mast
+image:
+  path: /images/topics/blog.png
+  alt: "Personal"
 ---
 At the MVP summit currently and there's a talented person which takes your picture and uses his iPad pro and pencil to make a nice looking drawing out of it. Here's mine:
 

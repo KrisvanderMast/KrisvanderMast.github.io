@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2013-10-14T13:36:35.829290-04:00
+image:
+  path: /images/topics/books.png
+  alt: "Books & Reading"
 ---
 
 Do you like posters? Do you like ASP.NET Web API? If both questions get answered by yes then check this one out: [ASP.NET Web API Poster](http://www.asp.net/posters/web-api/ASP.NET-Web-API-Poster.pdf "ASP.NET Web API Poster").

@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["Visual Studio", "Performance", "Tips and tricks"]
 author: Kris van der Mast
+image:
+  path: /images/topics/visualstudio.png
+  alt: "Visual Studio"
 ---
 Visual Studio 2017 is a great tool and I spend quite a lot of my professional days in it. On its own it's already a great editor but the power is in extensions to add that extra dedicated power to it to make ones life easier and get to production faster. I also like several extensions and usually on a fresh install of Visual Studio I install these extensions before even opening a project, I'm that much attached to them.  
 

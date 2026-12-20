@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-09-26T11:26:04.132500-07:00
+image:
+  path: /images/topics/dotnet.png
+  alt: ".NET Framework"
 ---
 
 Yesterday I visited the [.NET Framework 3.0 Development event provided by Microsoft](http://www.vsdotnet.be/blogs/tommer/2006/08/04/MSDNBeluxEventOnNETFramework30Development.aspx). It was a great introduction to the new upcoming technologies: WPF, Cardspace, WCF and WF.

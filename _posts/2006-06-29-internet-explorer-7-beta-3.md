@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-06-29T13:14:35.593750-07:00
+image:
+  path: /images/topics/browsers.png
+  alt: "Internet Explorer & Edge"
 ---
 
 Get it while it's hot: <http://www.microsoft.com/downloads/details.aspx?familyid=4C1A8FBE-FB6A-47AC-867D-BB1F17E477EE&displaylang=en>.

@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["Surface book"]
 author: Kris van der Mast
+image:
+  path: /images/topics/blog.png
+  alt: "Personal"
 ---
 A year ago I was at the MVP summit gathering with a bunch of international people which I can call friends and likeminded people. Not only a great trip to finally see each other again in real but also a place to exchange ideas, network, get to know new people.  
 

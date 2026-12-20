@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["Entity Framework", ".NET", "dotnet", "EF Core,", "SqlBulkCopy"]
 author: Kris van der Mast
+image:
+  path: /images/topics/efcore.png
+  alt: "Entity Framework & LINQ"
 ---
 Recently I was in a situation where I had to quickly inject loads of data into a [SQL database][1]. The basic setup of the application:
 

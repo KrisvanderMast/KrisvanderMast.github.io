@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2008-04-29T11:52:00.026875-07:00
+image:
+  path: /images/topics/windows.png
+  alt: "Windows"
 ---
 
 I just noticed at home that the look & feel of live search has changed. Steve Balmer recently stated that Microsoft is updating its whole live experience and certainly search. Could this be a new step forward to a renewed platform? Recently I found myself using live search more and more instead of google.

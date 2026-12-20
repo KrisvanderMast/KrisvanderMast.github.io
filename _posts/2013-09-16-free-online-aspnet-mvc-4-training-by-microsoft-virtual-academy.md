@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2013-09-16T03:13:55.113730-04:00
+image:
+  path: /images/topics/aspnetweb.png
+  alt: "ASP.NET MVC & Web"
 ---
 
 You want to know more about ASP.NET MVC (4) and Web API? Well tomorrow you can do just that. Simply join the Microsoft Virtual Academy broadcast and enjoy the ride of these awesome technologies.

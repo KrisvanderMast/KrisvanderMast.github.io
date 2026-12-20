@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2012-09-19T09:57:03.570555-04:00
+image:
+  path: /images/topics/windows.png
+  alt: "Windows"
 ---
 
 If you like to create apps for Windows 8 and want to join the community as one big happy group in Belgium then be sure not to miss the next app-a-thon on September 28.

@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2017-03-29T16:31:47.334873-04:00
+image:
+  path: /images/topics/visualstudio.png
+  alt: "Visual Studio"
 ---
 
 A couple of weeks Visual Studio 2017 was released to the public. If you want to see the announcements and keynotes be sure to navigate to [https://channel9.msdn.com/Events/Visual-Studio/Visual-Studio-2017-Launch/100](https://channel9.msdn.com/Events/Visual-Studio/Visual-Studio-2017-Launch/100 "https://channel9.msdn.com/Events/Visual-Studio/Visual-Studio-2017-Launch/100").

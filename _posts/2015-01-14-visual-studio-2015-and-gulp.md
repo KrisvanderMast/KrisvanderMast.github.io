@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2015-01-14T04:41:56.735631-05:00
+image:
+  path: /images/topics/visualstudio.png
+  alt: "Visual Studio"
 ---
 
 I’ve been fiddling around lately with [Gulp](http://gulpjs.com/ "Gulp") and [Bower](http://bower.io/ "Bower"). 2 tools that go hand in hand to make compelling web applications and… also integrate nicely in the new Visual Studio.

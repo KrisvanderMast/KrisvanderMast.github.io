@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["Global Azure Bootcamp"]
 author: Kris van der Mast
+image:
+  path: /images/topics/community.png
+  alt: "Community & Events"
 ---
 Last Saturday was not only beautiful weather in Belgium, actually it was really great weather, but it was also Global Azure Bootcamp. Me and [Tom Kerkhove](https://blog.tomkerkhove.be/) ran the Belgian chapter during the entire day and we collaborated with the great people of [ITnetx](http://itnetx.ch/) to host the event at their venue.  
 

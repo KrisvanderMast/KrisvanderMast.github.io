@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2016-12-31T09:40:41.946902-05:00
+image:
+  path: /images/topics/azure.png
+  alt: "Azure"
 ---
 
 It’s not the first time I speak in the Netherlands but I was happy to get asked again by the organizational team to come back this year. Unlike the year before when it was in The Hague, this year the venue was in the larger RAI building in Amsterdam. A lot of attendees showed up. From what I heard from the people at Microsoft Netherlands it was a record amount and they didn’t expect that many people showing up in the first place.

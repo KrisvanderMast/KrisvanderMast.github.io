@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: [".NET Core"]
 author: Kris van der Mast
+image:
+  path: /images/topics/dotnet.png
+  alt: ".NET Framework"
 ---
 Most samples one sees about using settings in .NET Core is about setting up an ASP.NET Core application. Very handy but sometimes I simply want to make use of a console application and have that run on some server.  
 

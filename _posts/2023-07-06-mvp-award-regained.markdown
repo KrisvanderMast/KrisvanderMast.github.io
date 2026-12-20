@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["MVP"]
 author: Kris van der Mast
+image:
+  path: /images/mvp-card.png
+  alt: "Microsoft Most Valuable Professional (MVP) logo"
 ---
 Last year I [didn't get renewed as an MVP][1]. I was disappointed but I understood the decision as many lost it that time due to the _culling_ after the Covid-19 era where the year before every MVP didn't loose her/his award and got automatically reawarded.  
 

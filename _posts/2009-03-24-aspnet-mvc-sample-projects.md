@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2009-03-24T14:53:39.575750-07:00
+image:
+  path: /images/topics/aspnetweb.png
+  alt: "ASP.NET MVC & Web"
 ---
 
 I was browsing on the new pages for [ASP.NET MVC](http://www.asp.net/MVC) on [www.asp.net](http://www.asp.net) and noticed that besides **Storefront** and **Nerddinner** there was another tutorial guide available: **Contact manager** by [Stephen Walther](https://web.archive.org/web/20120523032848/http://stephenwalther.com:80/blog/) *(archived)*. It has currently already 7 tutorials:

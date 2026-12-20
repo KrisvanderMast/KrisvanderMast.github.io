@@ -2,7 +2,7 @@
 layout: post
 title: "Delivered a WebCamps in the Netherlands"
 date: 2012-04-12T16:58:59.004351-04:00
-tags: ["Microsoft", "Webcamps"]
+tags: ["Microsoft", "Webcamps", "public speaking"]
 author: "adminKris"
 guid: "b454b5e9-c1af-4b40-b8b3-a8e5c9e98fe9"
 redirect_from:
@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2012-04-14T02:38:25.840249-04:00
+image:
+  path: /images/microsoft-webcamps-2012-card.png
+  alt: "Microsoft WebCamps logo with a Speaking badge"
 ---
 
 Yesterday I was the main presenter at Microsoft WebCamps in Utrecht, The Netherlands. A total of 122 people attended with a very diverse public. Ranging from beginners to hardcore developers, user experience specialists, network maintenance specialists, … Students and even a person of 71 with whom I had a very nice talk during lunch. I really enjoyed it and apparently so did the attendees. It was a very nice experience in a special place: an old factory: <http://www.defabrique.nl/>. The catering had a traditional Dutch delicacy: broodje kroket and the company hired to organize it all did a great job.

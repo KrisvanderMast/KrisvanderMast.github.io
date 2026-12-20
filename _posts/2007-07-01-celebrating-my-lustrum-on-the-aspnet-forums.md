@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-06-30T22:38:33.968000-07:00
+image:
+  path: /images/mvp-card.png
+  alt: "Microsoft Most Valuable Professional (MVP) logo"
 ---
 
 Today I'm celebrating my lustrum on the [ASP.NET forums](http://forums.asp.net/). That also means that I started developing with .NET 5 years ago officially. I learned a lot in those 5 years and not only on a technical level. With this post I would also like to thank Patrick Vanoverbeke for picking me out of the crowd to start developing ASP.NET applications back then and giving me the opportunity to grow on a steady pace.

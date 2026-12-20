@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2009-06-29T14:39:40.381298-07:00
+image:
+  path: /images/aspnet-card.png
+  alt: "ASP.NET logo"
 ---
 
 I’ve seen questions about this control over and over again on the forums and decided to write something about it. The most common questions seem to be these:

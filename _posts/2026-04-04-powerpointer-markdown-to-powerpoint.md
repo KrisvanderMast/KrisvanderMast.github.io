@@ -8,6 +8,9 @@ comments: true
 published: true
 categories: ["post"]
 author: Kris van der Mast 
+image:
+  path: /images/topics/python.png
+  alt: "Python"
 ---
 
 Have you ever spent more time fighting PowerPoint formatting than actually writing your slides?

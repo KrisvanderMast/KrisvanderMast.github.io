@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2008-09-06T02:30:20.541125-07:00
+image:
+  path: /images/topics/books.png
+  alt: "Books & Reading"
 ---
 
 Some time ago I received this book for reviewing and now I finally got the time to completely finish reading it. The nice thing about the book is that it covers the **[data presentation controls from all .NET frameworks (1.x, 2.0 and 3.5)](http://www.packtpub.com/)**. The repeater, datalist, datagrid, gridview and listview are covered. The book itself is less than 250 pages so a quick read when you dedicate the time to it.

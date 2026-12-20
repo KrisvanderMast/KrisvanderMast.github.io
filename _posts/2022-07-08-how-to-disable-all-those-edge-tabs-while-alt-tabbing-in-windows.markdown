@@ -7,6 +7,9 @@ published: true
 categories: ["post"]
 tags: ["Windows", "Edge", "alt tab"]
 author: Kris van der Mast
+image:
+  path: /images/topics/browsers.png
+  alt: "Internet Explorer & Edge"
 ---
 Likely due to some upgrade on my laptop but lately I've been seeing way more screens while <kbd>Alt</kbd>+<kbd>Tab</kbd> ing on Windows. Not annoying but still a load of screens to wade through when trying to find the one you're after while having a bunch of applications running.  
 

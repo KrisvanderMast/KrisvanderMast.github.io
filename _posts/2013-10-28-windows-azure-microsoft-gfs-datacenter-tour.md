@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2013-10-28T13:42:09.753625-04:00
+image:
+  path: /images/topics/azure.png
+  alt: "Azure"
 ---
 
 An interesting tour through the Microsoft data centers.

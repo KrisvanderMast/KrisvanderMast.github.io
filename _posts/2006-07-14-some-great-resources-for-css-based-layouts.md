@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-07-14T14:25:51.211972-07:00
+image:
+  path: /images/topics/htmlcss.png
+  alt: "HTML & CSS"
 ---
 
 Hi,

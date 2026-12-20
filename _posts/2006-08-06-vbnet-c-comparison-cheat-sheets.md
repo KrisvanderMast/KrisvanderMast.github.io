@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2006-08-06T07:25:00.682750-07:00
+image:
+  path: /images/topics/dotnet.png
+  alt: ".NET Framework"
 ---
 
 Because developing with the .NET framework gives you the freedom to use multiple languages it can be a bit of a hassle to choose between them. VB.NET and C# are probably the most wide spread languages and a question that gets asked regularly on the ASP.NET forums is which one to choose. My answer: learn one of them and when you're familiar with one learn the other. My former company used VB.NET as their default language. In my free time I learned C# though so I became familiar with both. The hardest part isn't actually learning another "dialect" language but learning which classes and namespaces there are available to you is.

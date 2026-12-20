@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2012-09-07T08:56:48.166936-04:00
+image:
+  path: /images/topics/aspnetweb.png
+  alt: "ASP.NET MVC & Web"
 ---
 
 I’ve been using this little gem since the first betas a couple of years ago, delivered tons of feedback to Microsoft when they were developing the betas of the new WebMatrix 2. Seriously there’s been a ton of cool, newly added, fresh smelling awesomeness to be found in this final version 2.0 release.
