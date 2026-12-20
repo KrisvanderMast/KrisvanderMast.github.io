@@ -2,7 +2,7 @@
 layout: post
 title: "What to do on a Saturday: Global Windows Azure Bootcamp presentation and Ingress Recursion"
 date: 2014-03-30T11:42:12.094924-04:00
-tags: ["Ingress", "brussels", "Enlightened", "genk", "GWAB"]
+tags: ["Ingress", "brussels", "Enlightened", "genk", "GWAB", "public speaking"]
 author: "adminKris"
 guid: "be8a08c8-0be9-4bd6-a951-c7556d349de2"
 redirect_from:
@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2014-03-30T12:52:48.992524-04:00
 image:
-  path: /images/posts/2014-03-30-what-to-do-on-a-saturday-global-windows-azure-bootcamp-presentation-and-ingress-recursion.png
-  alt: "What to do on a Saturday: Global Windows Azure Bootcamp presentation and Ingress Recursion"
+  path: /images/gwab-genk-2014-card.png
+  alt: "Global Windows Azure Bootcamp 2014 - Visual Studio Online, Genk, Belgium"
 ---
 
 Well, yesterday’s Saturday was different from others. I got up at 5:30 and after breakfast, cleaning up and a shower I drove 120 km to Genk at the Microsoft Innovation Center to deliver a presentation for GWAB, also known as the **[Global Windows Azure Bootcamp](https://web.archive.org/web/20261116101702/http://global.windowsazurebootcamp.com/ "Global Windows Azure Bootcamp") *(archived)***.
@@ -25,7 +25,7 @@ The talk itself that I did was about a cool Microsoft technology: Visual Studio 
 
 [![Kris van der Mast speaking about Visual Studio Online at GWAB Belgium](/images/Kris_van_der_Mast_speaking_about_Visual_Studio_Online_at_GWAB_Belgium_thumb.jpg "Kris van der Mast speaking about Visual Studio Online at GWAB Belgium")](/images/Kris_van_der_Mast_speaking_about_Visual_Studio_Online_at_GWAB_Belgium_2.jpg)
 
-I had a blast and an attentive audience who loved to ask questions, mainly in person after the talk ![Smile](/images/wlEmoticon-smile_2-7624c757.png).
+I had a blast and an attentive audience who loved to ask questions, mainly in person after the talk 🙂.
 
 The venue, MIC office Genk was set at the old mines over there. A beautiful place I for sure want to explore more in the future:
 
@@ -35,7 +35,7 @@ I was lucky that I could get the first slot as after I finished and answered que
 
 From the 3 clusters to conquer our faction, the Enlightened, only won 1 unfortunately. On the other hand we gave the other faction a good fight as they were with 150+ and we were more like 85. At the first cluster it was 4 against 12 so the team I was in was rather overwhelmed. The other 2 clusters we were the winning party. The nice team I was in was me and 3 people who came especially from Bonn Germany to play.
 
-At the end of the day the Antwerp Ingress team gathered for a small restaurant after a great day of fun and then I decided to take the car back to Essen, another 100 km worth of driving ![Smile](/images/wlEmoticon-smile_2-7624c757.png).
+At the end of the day the Antwerp Ingress team gathered for a small restaurant after a great day of fun and then I decided to take the car back to Essen, another 100 km worth of driving 🙂.
 
 [![IMG_20140329_115029](/images/IMG_20140329_115029_thumb.jpg "IMG_20140329_115029")](/images/IMG_20140329_115029_2.jpg)
 

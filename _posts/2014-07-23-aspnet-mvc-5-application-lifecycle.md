@@ -19,6 +19,10 @@ image:
   alt: "ASP.NET MVC 5 application lifecycle"
 ---
 
-I just came across a good looking overview of the [ASP.NET MVC 5 application lifecycle](https://web.archive.org/web/20140802130713/http://i3.asp.net:80/media/4773381/lifecycle-of-an-aspnet-mvc-5-application.pdf?version_id=&cdn_id=2014-07-01-001 "ASP.NET MVC 5 application lifecycle") *(archived)*. I thought I’d share it so here you go.
+I just came across a good looking overview of the ASP.NET MVC 5 application lifecycle. I thought I’d share it so here you go. The original download link is no longer available, so I now host a copy myself: [download the PDF]({{ '/assets/documents/lifecycle-of-an-aspnet-mvc-5-application.pdf' | relative_url }} "ASP.NET MVC 5 application lifecycle") (the original was [archived on the Wayback Machine](https://web.archive.org/web/20140802130713/http://i3.asp.net:80/media/4773381/lifecycle-of-an-aspnet-mvc-5-application.pdf?version_id=&cdn_id=2014-07-01-001 "ASP.NET MVC 5 application lifecycle")). The document was created by Cephas Lin.
+
+<object data="{{ '/assets/documents/lifecycle-of-an-aspnet-mvc-5-application.pdf' | relative_url }}#view=FitH" type="application/pdf" width="100%" height="800" aria-label="ASP.NET MVC 5 application lifecycle (PDF)">
+  <p>Your browser can't display the PDF inline. <a href="{{ '/assets/documents/lifecycle-of-an-aspnet-mvc-5-application.pdf' | relative_url }}">Download the ASP.NET MVC 5 application lifecycle PDF</a>.</p>
+</object>
 
 Grz, Kris.

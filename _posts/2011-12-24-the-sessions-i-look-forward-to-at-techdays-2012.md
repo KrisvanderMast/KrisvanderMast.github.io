@@ -19,7 +19,7 @@ image:
   alt: "Techdays Belgium 2012 - The sessions I look forward to, Antwerp, Belgium"
 ---
 
-The list of sessions of Techdays 2012 is practically at 100% so that makes it easy to start choosing the ones I would like to attend up front ![Smile](/images/wlEmoticon-smile_2.png).
+The list of sessions of Techdays 2012 is practically at 100% so that makes it easy to start choosing the ones I would like to attend up front 🙂.
 
 My todo list for those days are:
 

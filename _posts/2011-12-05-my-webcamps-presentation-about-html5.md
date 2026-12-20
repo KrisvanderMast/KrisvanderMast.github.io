@@ -2,7 +2,7 @@
 layout: post
 title: "My Webcamps presentation about HTML5"
 date: 2011-12-05T17:39:00-05:00
-tags: ["Microsoft", "Webmatrix", "Webcamps"]
+tags: ["Microsoft", "Webmatrix", "Webcamps", "public speaking", "Speaker", "Presentation"]
 author: "adminKris"
 guid: "e5b10584-3882-40f2-978b-7c8754e0b883"
 redirect_from:
@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-12-12T07:25:00.031791-05:00
 image:
-  path: /images/posts/2011-12-05-my-webcamps-presentation-about-html5.png
-  alt: "My Webcamps presentation about HTML5"
+  path: /images/webcamps-brussels-2011-card.png
+  alt: "Microsoft WebCamps 2011 - Practical HTML5, Brussels, Belgium"
 ---
 
 Today I gave my first [Webcamps](https://web.archive.org/web/20240608035156/https://www.devcamps.ms/web "Webcamps") *(archived)* session at Microsoft Belgium. The agenda for the day was

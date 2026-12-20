@@ -21,6 +21,6 @@ image:
 
 You like posters? You like Windows Azure? Then this one is for you: <http://www.microsoft.com/en-us/download/confirmation.aspx?id=35473>.
 
-Have fun printing it out and hanging it up near the office of the IT manager to convince him to move to Azure ![Smile](/images/wlEmoticon-smile_2-bf0e5ffc.png).
+Have fun printing it out and hanging it up near the office of the IT manager to convince him to move to Azure 🙂.
 
 Grz, Kris.

@@ -25,6 +25,7 @@ WHITE, DARK = (255, 255, 255), (28, 28, 30)
 
 # key, label, background, text/icon colour, icon ("si:<slug>" | "glyph:<hex>" | None), tags (lower case)
 TOPICS = [
+    ("ingress", "Ingress", (10, 16, 28), WHITE, [("si:ingress", (84, 190, 255))], ["ingress"]),
     # combos: both tags must be present; icon is a list of (spec, colour) drawn side by side
     ("dnn", "DNN (DotNetNuke)", (38, 38, 44), WHITE, "img:dnn.png", ["dnn"]),
     ("orchard", "Orchard CMS", (46, 140, 88), WHITE, "img:orchard.png", ["orchard"]),

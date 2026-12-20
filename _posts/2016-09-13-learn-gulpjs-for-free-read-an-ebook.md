@@ -23,7 +23,7 @@ If you are into web development you know there are a bunch of tools out there to
 
 [![Gulf_Succinctly_coverimage](/images/Gulf_Succinctly_coverimage_3.jpg "Gulf_Succinctly_coverimage")](https://www.syncfusion.com/resources/techportal/details/ebooks/Gulp_Succinctly)
 
-The name of the writer of this particular book should ring familiar: Kris van der Mast. Yes indeed, that’s me ![Smile](/images/wlEmoticon-smile_2-7624c757.png).
+The name of the writer of this particular book should ring familiar: Kris van der Mast. Yes indeed, that’s me 🙂.
 
 I made up a contract to write another book about Azure Web Jobs and I hope to have it ready by end of this year.
 

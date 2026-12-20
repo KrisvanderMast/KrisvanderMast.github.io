@@ -23,6 +23,6 @@ results in increasing my post count on the [ASP.NET forums](http://forums.asp.ne
 
 [![last30days](/images/last30days_thumb.png "last30days")](/images/last30days.png)
 
-Yep, that’s me on top ![Smile](/images/wlEmoticon-smile_2.png).
+Yep, that’s me on top 🙂.
 
 Grz, Kris.

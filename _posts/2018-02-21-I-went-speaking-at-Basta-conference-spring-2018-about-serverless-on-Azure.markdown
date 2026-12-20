@@ -5,11 +5,11 @@ date: 2018-02-21 18:18:00 +0100
 comments: true
 published: true
 categories: ["post"]
-tags: ["Azure", "Presentation", "Germany", "Frankfurt", "Serverless"]
+tags: ["Azure", "Presentation", "Germany", "Frankfurt", "Serverless", "public speaking"]
 author: Kris van der Mast
 image:
-  path: /images/posts/2018-02-21-I-went-speaking-at-Basta-conference-spring-2018-about-serverless-on-Azure.png
-  alt: "I went speaking at Basta conference spring 2018 about serverless on Azure"
+  path: /images/basta-spring-2018-card.png
+  alt: "Basta! Spring 2018 - Serverless on Azure, Frankfurt, Germany"
 ---
 Today I took the plane to Frankfurt, Germany to talk at Basta spring 2018 about __[Serverless on Azure][4]__.  
 

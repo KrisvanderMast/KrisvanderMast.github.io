@@ -21,6 +21,10 @@ DARK = (30, 30, 36)
 NAVY = (9, 27, 104)
 BLACK = (0, 0, 0)
 
+# cards that also get the "Speaking" badge next to the place pill
+BADGE = {"codecamp-romania-2018", "azure-day-poland-2018", "azure-day-poland-2019", "azure-low-lands-2019",
+         "tech-summit-frankfurt-2018", "basta-spring-2018", "basta-spring-2017", "techdays-nl-2017", "azure-day-poland-north-2016", "gwab-genk-2014", "webmatrix-2-hasselt-2012", "webcamps-brussels-2012", "webcamps-brussels-2011"}
+
 # (post date prefixes, output name, scene | None, [(logo, panel colour)], title lines, subtitle, place, fallback colour for scene=None)
 EVENTS = [
     (["2006-11-06"], "teched-2006-arrival", "barcelona", [("teched-2006.png", BLACK)], ["TechEd 2006"], "Arrival", "Barcelona, Spain", None),
@@ -56,6 +60,21 @@ EVENTS = [
     (["2018-01-30"], "iglooconf-2018", "helsinki", [("iglooconf.png", BLACK)], ["Iglooconf", "2018"], "Microsoft Bot Framework", "Helsinki, Finland", None),
     (["2018-04-24"], "global-azure-bootcamp-2018", None, [("global-azure-bootcamp.png", WHITE), ("azug.png", WHITE)], ["Global Azure", "Bootcamp 2018"], "Belgian edition", "Belgium", (0, 84, 150)),
     (["2022-05-10"], "azug-in-person-2022", None, [("azug.png", WHITE)], ["First in-person", "azug event"], "After a long time of virtual events", "Belgium", (22, 40, 100)),
+    (["2018-11-11"], "codecamp-romania-2018", "bucharest", [("codecamp-romania.png", (17, 17, 17))], ["CODECAMP", "Romania 2018"], "The good, the bad and the unexpected", "Bucharest, Romania", None),
+    (["2018-03-23"], "azure-day-poland-2018", "warsaw", [("azureday-logo-white.png", NAVY)], ["Azure Day", "Poland 2018"], "Bot Framework and cognitive services", "Warsaw, Poland", None),
+    (["2019-03-29"], "azure-day-poland-2019", "warsaw", [("azureday-logo-white.png", NAVY)], ["Azure Day", "Poland 2019"], "A revisit to the Azure App Service", "Warsaw, Poland", None),
+    (["2019-01-26"], "azure-low-lands-2019", "rotterdam", [("azure-low-lands-2019-a.png", (25, 35, 70))], ["Azure Low Lands", "2019"], "Chatbots with Bot Builder v4", "Rotterdam, Netherlands", None),
+    (["2018-02-22"], "tech-summit-frankfurt-2018", "frankfurt", [], ["Microsoft Tech Summit", "Frankfurt 2018"], "Build and manage your applications on Azure", "Frankfurt, Germany", None),
+    (["2018-02-21"], "basta-spring-2018", "frankfurt", [("basta.png", WHITE)], ["Basta!", "Spring 2018"], "Serverless on Azure", "Frankfurt, Germany", None),
+    (["2017-02-28"], "basta-spring-2017", "frankfurt", [("basta.png", WHITE)], ["Basta!", "Spring 2017"], "Visual Studio Code", "Frankfurt, Germany", None),
+    (["2016-10-03"], "azure-day-poland-north-2016", "gdynia", [("azureday-logo-white.png", NAVY)], ["Azure Day", "Poland North 2016"], "Azure Web Jobs", "Gdynia, Poland", None),
+    (["2014-03-30"], "gwab-genk-2014", "genk", [], ["Global Windows Azure", "Bootcamp 2014"], "Visual Studio Online", "Genk, Belgium", None),
+    (["2013-09-14"], "antwerp-night-run-2013", "rivierenhof", [], ["Antwerp", "Night Run 2013"], "9 km in the dark with headlights", "Rivierenhof, Antwerp", None),
+    (["2012-09-28"], "webmatrix-2-hasselt-2012", "hasselt", [], ["WebMatrix 2", "Microsoft WebCafe"], "PHL Hasselt, 10 minute sessions", "Hasselt, Belgium", None),
+    (["2012-09-19"], "dublin-datacenter-2012", "dublin", [("azug.png", WHITE)], ["Dublin", "Datacenter"], "A visit with the azug posse", "Dublin, Ireland", None),
+    (["2012-02-06"], "webcamps-brussels-2012", "brussels", [("microsoft-webcamps-2012.png", (45, 45, 45))], ["Microsoft", "WebCamps 2012"], "Goodbye Internet Explorer 6", "Brussels, Belgium", None),
+    (["2011-12-05"], "webcamps-brussels-2011", "brussels", [("microsoft-webcamps-2012.png", (45, 45, 45))], ["Microsoft", "WebCamps 2011"], "Practical HTML5", "Brussels, Belgium", None),
+    (["2017-11-06"], "techdays-nl-2017", "amsterdam", [], ["Tech Days NL", "2017"], "Visual Studio Code, now on YouTube", "Amsterdam, Netherlands", None),
     (["2016-04-13"], "azug-facebook", None, [("azug.png", WHITE)], ["azug is also", "on Facebook"], "Belgian Azure User Group", "Belgium", (22, 40, 100)),
     (["2006-12-11"], "visug-exceptions-logging", None, [("visug.png", WHITE)], ["Visug meeting", "Exceptions & logging"], "An open discussion", "Belgium", (30, 120, 190)),
     (["2006-12-22"], "visug-geek-dinner", None, [("visug.png", WHITE)], ["Visug", "Geek Dinner"], "Twelve geeks, one dinner", "Belgium", (30, 120, 190)),
@@ -115,6 +134,10 @@ def render(name, scene, logos, lines, subtitle, place, fallback):
     if place:
         p = mc.pill(place, color=pill_color)
         card.alpha_composite(p, (100 * SS, (H - 70) * SS - p.height))
+        if name in BADGE:
+            b = mc.badge_image(pill_color)
+            b = b.resize((round(b.width * p.height / b.height), p.height), Image.LANCZOS)
+            card.alpha_composite(b, (100 * SS + p.width + 18 * SS, (H - 70) * SS - p.height))
     mc.save(card, name + "-card.png")
 
 
@@ -123,7 +146,7 @@ def retarget(prefixes, name, alt):
     for pre in prefixes:
         for p in glob.glob(os.path.join(REPO, "_posts", pre + "-*")):
             t = open(p, encoding="utf-8", newline="").read()
-            new, c = re.subn(r"(image:\r?\n  path: )/images/topics/[^\r\n]+(\r?\n  alt: )\"[^\"]*\"",
+            new, c = re.subn(r"(image:\r?\n  path: )/images/(?:topics|posts)/[^\r\n]+(\r?\n  alt: )\"[^\"]*\"",
                              lambda m: m.group(1) + "/images/" + name + "-card.png" + m.group(2) + '"' + alt + '"', t, count=1)
             if c:
                 open(p, "w", encoding="utf-8", newline="").write(new)

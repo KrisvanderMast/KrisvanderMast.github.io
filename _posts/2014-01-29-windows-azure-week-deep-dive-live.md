@@ -19,7 +19,7 @@ image:
   alt: "Windows Azure Week Deep Dive Live"
 ---
 
-Or for short [WAWDDL](http://www.microsoftvirtualacademy.com/colleges/windows-azure-deep-dive#?fbid=e1P1OkGR15W) ![Smile](/images/wlEmoticon-smile_2-bf0e5ffc.png).
+Or for short [WAWDDL](http://www.microsoftvirtualacademy.com/colleges/windows-azure-deep-dive#?fbid=e1P1OkGR15W) 🙂.
 
 This week you can join up for a week of Windows Azure fun with a bunch of speakers every day that come and deliver interesting screen casts. People like Scott Guthrie, Scott Hanselman, Scott Hunter, … will provide you with insight and knowledge about this still emerging and great technology stack. Don’t miss out!
 

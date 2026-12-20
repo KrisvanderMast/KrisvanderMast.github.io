@@ -31,7 +31,7 @@ And
 
 [![vs11darktheme02](/images/vs11darktheme02_thumb.png "vs11darktheme02")](/images/vs11darktheme02_2.png)
 
-I think that’s awesome. Now the next thing on my wish list is that Microsoft Research Labs finally starts making those red lightsabers ![Smile](/images/wlEmoticon-smile_2.png).
+I think that’s awesome. Now the next thing on my wish list is that Microsoft Research Labs finally starts making those red lightsabers 🙂.
 
 And while we wait for all the great stuff coming we can still listen to some nice music:
 

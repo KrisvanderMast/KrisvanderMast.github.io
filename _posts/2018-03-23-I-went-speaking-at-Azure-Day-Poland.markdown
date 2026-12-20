@@ -5,11 +5,11 @@ date: 2018-03-23 18:18:00 +0100
 comments: true
 published: true
 categories: ["post"]
-tags: ["Azure", "Azure Day", "Presentation", "Chatbots", "Adaptive Cards", "Poland", "Bot Framework", "Cognitive services", "Warsaw"]
+tags: ["Azure", "Azure Day", "Presentation", "Chatbots", "Adaptive Cards", "Poland", "Bot Framework", "Cognitive services", "Warsaw", "public speaking"]
 author: Kris van der Mast
 image:
-  path: /images/posts/2018-03-23-I-went-speaking-at-Azure-Day-Poland.png
-  alt: "I went speaking at Azure Day Poland"
+  path: /images/azure-day-poland-2018-card.png
+  alt: "Azure Day Poland 2018 - Bot Framework and cognitive services, Warsaw, Poland"
 ---
 Today I was presenting in Poland. More specifically in Warsaw at the Microsoft building for [Azure Day Poland](http://azureday.pro/). It was a well organized event with a great atmosphere. Polish people seem to like making fun as there was a lot of laughter during the opening keynote, especially when someone tried to sneak in while being (fashionably?) late.  
 

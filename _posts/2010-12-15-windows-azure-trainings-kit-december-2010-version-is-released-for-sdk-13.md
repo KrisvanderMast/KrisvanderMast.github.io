@@ -19,7 +19,7 @@ image:
   alt: "Windows Azure trainings kit December 2010 version is released for SDK 1.3"
 ---
 
-With lots of goodies in it. Feels like Santa’s early this year ![Smile](/images/wlEmoticon-smile_2.png).
+With lots of goodies in it. Feels like Santa’s early this year 🙂.
 
 This is taken from the overview of the [download page](https://web.archive.org/web/20110604010531/http://www.microsoft.com:80/downloads/en/details.aspx?FamilyID=413e88f8-5966-4a83-b309-53b7b77edf78&displaylang=en "Windows Azure Training Kit download page") *(archived)*:
 

@@ -2,7 +2,7 @@
 layout: post
 title: "Spoke at the Basta! Conference in Frankfurt Germany about Visual Studio Code"
 date: 2017-02-28T15:41:00-05:00
-tags: ["Speaker", "Germany", "Visual Studio Code", "Basta conference"]
+tags: ["Speaker", "Germany", "Visual Studio Code", "Basta conference", "public speaking"]
 author: "adminKris"
 guid: "3fc05132-c4e5-442e-83a1-3a959e3e092f"
 redirect_from:
@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2017-02-26T11:18:45.905930-05:00
 image:
-  path: /images/posts/2017-02-28-spoke-at-the-basta-conference-in-frankfurt-germany-about-visual-studio-code.png
-  alt: "Spoke at the Basta! Conference in Frankfurt Germany about Visual Studio Code"
+  path: /images/basta-spring-2017-card.png
+  alt: "Basta! Spring 2017 - Visual Studio Code, Frankfurt, Germany"
 ---
 
 Last week Thursday I did my first presentation in Germany at the [Basta! conference in Frankfurt](https://basta.net/speaker/kris-van-der-mast/). I had a [fully packed room](https://twitter.com/BASTAcon/status/834692795466133504) and had a blast. Being one of the few English only sessions kind of made me to believe up front that I would only have a couple of attendees. Luckily for me that didn’t turn out to be the case. Attentive audience and interested in what I had to say and show. I got a good interaction and was able to make the German audience laugh on several occasions. Not sure if that happens a lot but I found it a positive indication.

@@ -2,7 +2,7 @@
 layout: post
 title: "Goodbye Internet Explorer 6"
 date: 2012-02-06T19:22:00-05:00
-tags: ["Webcamps", "Internet explorer"]
+tags: ["Webcamps", "Internet explorer", "public speaking"]
 author: "adminKris"
 guid: "d00c45f9-dee5-47c7-81d6-540cc9c299e4"
 redirect_from:
@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-02-19T15:07:59.336209-05:00
 image:
-  path: /images/posts/2012-02-06-goodbye-internet-explorer-6.png
-  alt: "Goodbye Internet Explorer 6"
+  path: /images/webcamps-brussels-2012-card.png
+  alt: "Microsoft WebCamps 2012 - Goodbye Internet Explorer 6, Brussels, Belgium"
 ---
 
 Today I gave another Webcamps session at Microsoft HQ in Brussels Belgium. A nice bunch of people and I had a small surprise for them later on the day… Microsoft chose this day to celebrate the fact that Internet explorer 6, the quite old browser, had gotten under 1% usage in Belgium. Something to celebrate! So we were presented a very, very tasty pie with a nice message on it:
