@@ -2,7 +2,7 @@
 layout: post
 title: "Microsoft Webcafe 2 was fun"
 date: 2011-02-18T08:21:00-05:00
-tags: ["msWebCafe"]
+tags: ["msWebCafe", "Microsoft", "Community", "Belgium", "Event"]
 author: "adminKris"
 guid: "2db1275f-3d5a-4688-bc0b-24066f92670e"
 redirect_from:
@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2011-02-19T12:57:48.262197-05:00
+image:
+  path: /images/topics/community.png
+  alt: "Community & Events"
 ---
 
 Yesterday I attended the second edition of Microsoft WebCafe. A social get together with tech people hosted by Microsoft and each time at a different location. This time it was at the offices of Combell, an important player in the hosting market.

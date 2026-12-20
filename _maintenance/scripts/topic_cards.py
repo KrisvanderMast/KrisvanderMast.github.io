@@ -26,6 +26,8 @@ WHITE, DARK = (255, 255, 255), (28, 28, 30)
 # key, label, background, text/icon colour, icon ("si:<slug>" | "glyph:<hex>" | None), tags (lower case)
 TOPICS = [
     # combos: both tags must be present; icon is a list of (spec, colour) drawn side by side
+    ("dnn", "DNN (DotNetNuke)", (38, 38, 44), WHITE, "img:dnn.png", ["dnn"]),
+    ("orchard", "Orchard CMS", (46, 140, 88), WHITE, "img:orchard.png", ["orchard"]),
     ("python-powerbi", "Python & Power BI", (48, 105, 152), WHITE, [("si:python", WHITE), ("si:powerbi", (242, 200, 17))],
      [("python", "power bi")]),
     ("python-jekyll", "Python & Jekyll", (48, 105, 152), WHITE, [("si:python", WHITE), ("si:jekyll", WHITE)],
@@ -95,6 +97,10 @@ def icon_image(spec, color, size):
     """Return a RGBA icon `size` px (final px) square, drawn in `color`."""
     kind, val = spec.split(":")
     px = size * SS
+    if kind == "img":
+        lg = Image.open(os.path.join(IMAGES, "logos", val)).convert("RGBA")
+        s = px / max(lg.size)
+        return lg.resize((round(lg.width * s), round(lg.height * s)), Image.LANCZOS)
     if kind == "si":
         import resvg_py
         svg = open(os.path.join(ICONS, val + ".svg"), encoding="utf-8").read()
@@ -138,10 +144,14 @@ def render(key, label, bg, fg, icon, out_path):
         icons = icon if isinstance(icon, list) else [(icon, fg)]
         cx, cy, r = 80 + 215, H // 2, 215
         overlay = Image.new("RGBA", card.size, (0, 0, 0, 0))
+        solid = any(s.startswith("img:") for s, _ in icons)
         ImageDraw.Draw(overlay).ellipse([(cx - r) * SS, (cy - r) * SS, (cx + r) * SS, (cy + r) * SS],
-                                        fill=(255, 255, 255, 28) if fg == WHITE else (0, 0, 0, 22))
+                                        fill=(255, 255, 255, 255) if solid else
+                                        (255, 255, 255, 28) if fg == WHITE else (0, 0, 0, 22))
         card.alpha_composite(overlay)
         isz = 330 if len(icons) == 1 else 170
+        if solid:
+            isz = 280
         for i, (spec, col) in enumerate(icons):
             ic = icon_image(spec, col, isz)
             ox = cx - isz // 2 if len(icons) == 1 else cx - isz - 5 + i * (isz + 10)

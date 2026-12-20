@@ -2,7 +2,7 @@
 layout: post
 title: "Silverlight presentation on September 20th"
 date: 2007-08-31T08:30:29.967250-07:00
-tags: []
+tags: ["Silverlight", "Visug", "Presentation", "Community", "Belgium"]
 author: "adminKris"
 guid: "4ef6833e-4413-4758-bee9-f2f8addcbe13"
 redirect_from:
@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2007-08-31T09:46:51.154750-07:00
+image:
+  path: /images/topics/silverlight.png
+  alt: "Silverlight"
 ---
 
 VISUG offers a presentation, given by my buddy Gill Cleeren, on Silverlight. I'll be attending it and I hope to see several of my other friends there as well. If you're in the neighbourhood and have interest in this new technology be sure to be there. You can still register but hurry up as places are being filled up rapidly.

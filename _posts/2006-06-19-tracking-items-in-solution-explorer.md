@@ -21,9 +21,10 @@ image:
 
 I like it when I'm in very large solutions with a lot of projects that my Solution Explorer of vs.net highlights the currently opened file instead of searching/scrolling around. In the previous versions this was enabled by default but for some reason Microsoft decided to don't have it as a default in vs.net 2005.
 
-You can however enable this small but helpfull feature by navigating to the menu bar. Click Tools | Options and open the node called **Projects and Solutions**. You should see a modal window like Figure 1. Just check the checkbox labeled Track Active Item in Solution Explorer and you're good to go.
+You can however enable this small but helpfull feature by navigating to the menu bar. Click Tools \| Options and open the node called **Projects and Solutions**. You should see a modal window like Figure 1. Just check the checkbox labeled Track Active Item in Solution Explorer and you're good to go.
 
-[![](/images/TrackActiveItemSmall.png)](/images/TrackActiveItemInSolutionEx.png "Track Active Item in Solution Explorer") 
-**Figure 1**: The options for Projects and Solutions.
+[![Track Active Item in Solution Explorer options](/images/TrackActiveItemSmall.png)](/images/TrackActiveItemInSolutionEx.png "Track Active Item in Solution Explorer")
+
+_**Figure 1**: The options for Projects and Solutions._
 
 Grz, Kris.

@@ -2,7 +2,7 @@
 layout: post
 title: "Windows 8 Visual Studio 2012 Entity Framework 5 and ASP.NET MVC 4 got released"
 date: 2012-08-15T17:40:16.420852-04:00
-tags: []
+tags: ["Microsoft", "Windows 8", "Visual Studio", "Visual Studio 2012", "Entity Framework", "ASP.NET", "ASP.NET MVC"]
 author: "adminKris"
 guid: "9f213f0a-7042-49d2-8fd8-c243e9053b8d"
 redirect_from:
@@ -14,6 +14,9 @@ published: true
 comments: true
 show_on_front: true
 last_modified_at: 2012-08-15T17:40:16.420852-04:00
+image:
+  path: /images/topics/visualstudio.png
+  alt: "Visual Studio"
 ---
 
 Ok, so today felt a bit like Christmas in summer. In case you didn’t know already Microsoft released it’s much anticipated [Windows 8 on MSDN](https://msdn.microsoft.com/en-us/subscriptions/ "Microsoft Windows 8 MSDN subscription download").
