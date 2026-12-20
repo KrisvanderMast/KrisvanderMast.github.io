@@ -2,7 +2,7 @@
 layout: post
 title: "Had my first foreign speaker experience in Lebanon"
 date: 2010-04-08T08:26:00-04:00
-tags: ["Presentation", "jQuery", "MVC", "User group", "Lebanon", "Lebdev"]
+tags: ["Presentation", "jQuery", "MVC", "User group", "Lebanon", "Lebdev", "public speaking"]
 author: "adminKris"
 guid: "8bd0bc7e-a538-424e-afaf-49b3e7337a25"
 redirect_from:
@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2010-04-13T04:47:40.597346-04:00
 image:
-  path: /images/posts/2010-04-08-had-my-first-foreign-speaker-experience-in-lebanon.png
-  alt: "Had my first foreign speaker experience in Lebanon"
+  path: /images/lebdev-beirut-2010-card.png
+  alt: "Lebdev ASP.NET MVC 2 - My first foreign talk, Beirut, Lebanon"
 ---
 
 Yesterday I had the pleasure to deliver my first international presentation in Lebanon. The talk was about ASP.NET MVC 2 which got recently released topped with some jQuery. Since I knew that most people didn’t have hands on experience with MVC I made a more entry level presentation, explaining why it was introduced by Microsoft and what it was. Then I used several demos especially crafted to demonstrate some of the handy and powerful additions like data annotations and the interaction with jQuery validation, templated helpers, partial views, using a JsonResult together with jQuery to fill up html elements dynamically, …
