@@ -61,7 +61,7 @@ If you want me to deliver a talk at your user group or conference, feel free to 
 | 2016-10-03 | Azure Web Jobs | [Azure Day Poland North 2016][35] | Gdynia, Poland | | |
 | 2016-05-03 | Meteor.js | [Techorama 2016][36] | Mechelen, Belgium | | |
 | 2015-09-26 | gulp.js | [WebNextConf 2015][37] | Milan, Italy | | |
-| 2015-05-28 | Developer tools F12 | [Microsoft Tech Days NL 2015][38] | The Hague, Netherlands | | |
+| 2015-05-28 | Testing web apps with Remote IE and F12 developer tools | [Microsoft Tech Days NL 2015][38] | The Hague, Netherlands | | |
 | 2014-03-29 | Visual Studio Online | [Global Windows Azure Bootcamp][39] | Genk, Belgium | | |
 | 2012-10-20 | Taking a walk in Orchard CMS land | [WebNetConf][40] | Milan, Italy | | |
 | 2012-10-03 | Windows Azure Web Sites | [Windows Server 2012 launch, Azure track][41] | Belgium | | |
@@ -118,7 +118,7 @@ If you want me to deliver a talk at your user group or conference, feel free to 
 [35]: {% post_url 2016-10-03-i-just-spoke-at-azure-day-poland-north-2016 %}
 [36]: {% post_url 2016-05-09-i-spoke-at-techorama-2016-about-meteorjs %}
 [37]: {% post_url 2015-09-20-i-will-be-talking-about-gulp-at-webnextconf-2015-next-week-in-milan-italy %}
-[38]: {% post_url 2016-09-14-speaking-at-microsoft-tech-days-nl-2016 %}
+[38]: {% post_url 2015-05-28-spoke-at-microsoft-tech-days-nl-2015-about-remote-ie-and-the-f12-developer-tools %}
 [39]: {% post_url 2014-03-30-what-to-do-on-a-saturday-global-windows-azure-bootcamp-presentation-and-ingress-recursion %}
 [40]: {% post_url 2012-10-20-taking-a-walk-in-orchard-cms-land-my-presentation-at-webnetconf-in-milan-italy %}
 [41]: {% post_url 2012-10-04-presentation-about-windows-azure-web-sites %}

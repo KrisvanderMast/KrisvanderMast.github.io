@@ -23,7 +23,7 @@ BLACK = (0, 0, 0)
 
 # cards that also get the "Speaking" badge next to the place pill
 BADGE = {"codecamp-romania-2018", "azure-day-poland-2018", "azure-day-poland-2019", "azure-low-lands-2019",
-         "tech-summit-frankfurt-2018", "basta-spring-2018", "basta-spring-2017", "techdays-nl-2017", "azure-day-poland-north-2016", "gwab-genk-2014", "webmatrix-2-hasselt-2012", "webcamps-brussels-2012", "webcamps-brussels-2011", "webmatrix-evening-school-2011", "microsoft-live-meeting-orchard-2011", "feweb10-azug-2010", "visug-pimp-without-silverlight-2010", "lebdev-beirut-2010", "espc-2024"}
+         "tech-summit-frankfurt-2018", "basta-spring-2018", "basta-spring-2017", "techdays-nl-2017", "azure-day-poland-north-2016", "gwab-genk-2014", "webmatrix-2-hasselt-2012", "webcamps-brussels-2012", "webcamps-brussels-2011", "webmatrix-evening-school-2011", "microsoft-live-meeting-orchard-2011", "feweb10-azug-2010", "visug-pimp-without-silverlight-2010", "lebdev-beirut-2010", "espc-2024", "techdays-nl-2015"}
 
 # (post date prefixes, output name, scene | None, [(logo, panel colour)], title lines, subtitle, place, fallback colour for scene=None)
 EVENTS = [
@@ -88,6 +88,7 @@ EVENTS = [
     (["2012-10-16"], "build-2012-live", None, [("build.png", DARK)], ["BUILD 2012", "Live stream"], "Watching together", "Zaventem, Belgium", (40, 40, 52)),
     (["2014-04-06"], "build-2014-videos", None, [("build.png", DARK)], ["Build 2014", "Videos online"], "Plenty to watch", "", (40, 40, 52)),
     (["2024-12-05"], "espc-2024", "stockholm", [("espc-2024.png", WHITE)], ["ESPC", "Stockholm 2024"], "Embracing Agile Documentation", "Stockholm, Sweden", None),
+    (["2015-05-28"], "techdays-nl-2015", "the-hague", [("techdays-nl-2015.png", WHITE)], ["Tech Days NL", "2015"], "Testing web apps with Remote IE and F12", "The Hague, Netherlands", None),
 ]
 
 
