@@ -8,7 +8,7 @@ categories: ["post"]
 tags: ["Personal"]
 author: Kris van der Mast
 image:
-  path: /images/20-years-of-blogging-card-silver.png
+  path: /images/20-years-of-blogging-card-silver.jpg
   alt: Celebrating 20 years of blogging
 ---
 

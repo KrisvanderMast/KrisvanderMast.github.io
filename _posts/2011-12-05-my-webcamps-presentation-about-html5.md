@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-12-12T07:25:00.031791-05:00
 image:
-  path: /images/webcamps-brussels-2011-card.png
+  path: /images/webcamps-brussels-2011-card.jpg
   alt: "Microsoft WebCamps 2011 - Practical HTML5, Brussels, Belgium"
 ---
 

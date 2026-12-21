@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-03-11T14:15:32.366901-04:00
 image:
-  path: /images/techdays-belgium-2012-online-card.png
+  path: /images/techdays-belgium-2012-online-card.jpg
   alt: "Techdays Belgium 2012 - All sessions online, Antwerp, Belgium"
 ---
 

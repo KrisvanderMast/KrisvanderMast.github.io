@@ -8,7 +8,7 @@ categories: ["post"]
 tags: ["Presentation", "Chatbots", "Codecamp", "Romania", "public speaking"]
 author: Kris van der Mast
 image:
-  path: /images/codecamp-romania-2018-card.png
+  path: /images/codecamp-romania-2018-card.jpg
   alt: "CODECAMP Romania 2018 - The good, the bad and the unexpected, Bucharest, Romania"
 ---
 Yesterday I went to Romania for the first time ever in my life. Reason: I went speaking at the CODECAMP conference Bucharest edition (apparently the first one they ever did in that city).  

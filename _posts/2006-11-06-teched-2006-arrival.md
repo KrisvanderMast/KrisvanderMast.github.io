@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-11-06T08:42:09.163000-08:00
 image:
-  path: /images/teched-2006-arrival-card.png
+  path: /images/teched-2006-arrival-card.jpg
   alt: "TechEd 2006 - Arrival, Barcelona, Spain"
 ---
 

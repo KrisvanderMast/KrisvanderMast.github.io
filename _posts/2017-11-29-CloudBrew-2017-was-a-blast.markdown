@@ -8,7 +8,7 @@ categories: ["post"]
 tags: ["Azug", "Conference", "CloudBrew", "Lamot", "Mechelen"]
 author: Kris van der Mast
 image:
-  path: /images/cloudbrew-2017-card.png
+  path: /images/cloudbrew-2017-card.jpg
   alt: "CloudBrew 2017 - Our fifth edition, Mechelen, Belgium"
 ---
 On Saturday November 25th 2017 me and my buddies from [azug][1] organized our annual [CloudBrew event][2] at the [Lamot][3] venue in pictoresque [Mechelen][4] city.  

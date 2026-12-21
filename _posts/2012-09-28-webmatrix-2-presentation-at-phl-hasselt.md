@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-09-30T06:15:38.872692-04:00
 image:
-  path: /images/webmatrix-2-hasselt-2012-card.png
+  path: /images/webmatrix-2-hasselt-2012-card.jpg
   alt: "WebMatrix 2 Microsoft WebCafe - PHL Hasselt, 10 minute sessions, Hasselt, Belgium"
 ---
 

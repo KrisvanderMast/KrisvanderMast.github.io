@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2013-05-27T11:05:37.117932-04:00
 image:
-  path: /images/community-day-2013-card.png
+  path: /images/community-day-2013-card.jpg
   alt: "Community Day 2013 - Coming up, Belgium"
 ---
 

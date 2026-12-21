@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2008-04-12T10:50:03.298875-07:00
 image:
-  path: /images/mvp-summit-2008-prep-card.png
+  path: /images/mvp-summit-2008-prep-card.jpg
   alt: "MVP Summit 2008 - Getting ready, Seattle, USA"
 ---
 

@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2008-04-13T22:14:02.236375-07:00
 image:
-  path: /images/mvp-summit-2008-arrival-card.png
+  path: /images/mvp-summit-2008-arrival-card.jpg
   alt: "MVP Summit 2008 - We arrived in Seattle, Seattle, USA"
 ---
 

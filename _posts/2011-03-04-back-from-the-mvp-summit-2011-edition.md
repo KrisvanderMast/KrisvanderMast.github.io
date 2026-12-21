@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-03-13T10:44:07.996974-04:00
 image:
-  path: /images/mvp-summit-2011-card.png
+  path: /images/mvp-summit-2011-card.jpg
   alt: "MVP Summit 2011 - Back from the summit, Seattle, USA"
 ---
 

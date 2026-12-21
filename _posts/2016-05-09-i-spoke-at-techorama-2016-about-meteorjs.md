@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2016-05-08T05:44:27.059469-04:00
 image:
-  path: /images/techorama-2016-card.png
+  path: /images/techorama-2016-card.jpg
   alt: "Techorama 2016 - Speaking about Meteor.js, Mechelen, Belgium"
 ---
 

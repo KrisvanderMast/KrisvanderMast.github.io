@@ -55,9 +55,17 @@ def badge_image(color=PURPLE, outline=True):
 
 
 def save(card, name):
+    """Photo-based cards are saved as JPEG (PNG is ~6x larger for photos); flat-colour cards stay PNG."""
     out = card.convert("RGB").resize((W, H), Image.LANCZOS)
-    out.save(os.path.join(IMAGES, name), optimize=True)
-    print("wrote", name)
+    path = os.path.join(IMAGES, name)
+    if name.lower().endswith(".jpg"):
+        out.save(path, quality=82, optimize=True, progressive=True)
+    else:
+        out.save(path, optimize=True)
+    kb = os.path.getsize(path) // 1024
+    print("wrote", name, "(%d KB)" % kb)
+    if kb > 250:
+        print("  WARNING: over the 250 KB card budget - use a .jpg name (see _maintenance/image-policy.md)")
 
 
 def speaking_card(name, logo, lines, subtitle, bg=PURPLE, logo_style="panel", logo_bg=None):
@@ -136,7 +144,10 @@ def pill(text, glyph="E707", color=PURPLE, size=34):
 
 
 def scene_card(name, scene, crop_y, logos, lines, subtitle, place, color=(40, 50, 140)):
-    """Illustrated-scene card: location artwork as backdrop, event logos on a white panel (left), title and place pill."""
+    """Illustrated-scene card: location artwork as backdrop, event logos on a white panel (left), title and place pill.
+
+    A photographic backdrop is always saved as JPEG, whatever extension `name` has."""
+    name = os.path.splitext(name)[0] + ".jpg"
     src = Image.open(os.path.join(IMAGES, "scenes", scene)).convert("RGB")
     ch = round(src.width * H / W)
     card = src.crop((0, crop_y, src.width, crop_y + ch)).resize((W * SS, H * SS), Image.LANCZOS).convert("RGBA")
@@ -204,7 +215,7 @@ def main():
               logo_w=620, logo_h=260, accent=(0, 120, 212))
     aspnet_card("aspnet-card.png")
     aspnet_card("aspnet-mvp-card.png", with_mvp=True)
-    scene_card("build-netherlands-2023-card.png", "utrecht.jpg", 20, ["global-ai-community.png"],
+    scene_card("build-netherlands-2023-card.jpg", "utrecht.jpg", 20, ["global-ai-community.png"],
                ["Microsoft Build", "Netherlands 2023"], "Booth duty at the Global AI booth", "Utrecht, Netherlands")
 
 

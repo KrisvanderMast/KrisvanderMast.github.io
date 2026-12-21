@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-02-19T15:07:59.336209-05:00
 image:
-  path: /images/webcamps-brussels-2012-card.png
+  path: /images/webcamps-brussels-2012-card.jpg
   alt: "Microsoft WebCamps 2012 - Goodbye Internet Explorer 6, Brussels, Belgium"
 ---
 

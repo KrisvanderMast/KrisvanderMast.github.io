@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2012-09-30T05:09:38.028713-04:00
 image:
-  path: /images/dublin-datacenter-2012-card.png
+  path: /images/dublin-datacenter-2012-card.jpg
   alt: "Dublin Datacenter - A visit with the azug posse, Dublin, Ireland"
 ---
 

@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2017-02-26T11:18:45.905930-05:00
 image:
-  path: /images/basta-spring-2017-card.png
+  path: /images/basta-spring-2017-card.jpg
   alt: "Basta! Spring 2017 - Visual Studio Code, Frankfurt, Germany"
 ---
 

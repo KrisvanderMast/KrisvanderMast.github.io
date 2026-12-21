@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-11-09T06:24:00.147375-08:00
 image:
-  path: /images/teched-2006-day2-card.png
+  path: /images/teched-2006-day2-card.jpg
   alt: "TechEd 2006 - Second day, Barcelona, Spain"
 ---
 

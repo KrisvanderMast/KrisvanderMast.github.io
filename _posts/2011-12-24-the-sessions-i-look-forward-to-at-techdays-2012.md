@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-12-24T17:01:05.255470-05:00
 image:
-  path: /images/techdays-belgium-2012-sessions-card.png
+  path: /images/techdays-belgium-2012-sessions-card.jpg
   alt: "Techdays Belgium 2012 - The sessions I look forward to, Antwerp, Belgium"
 ---
 

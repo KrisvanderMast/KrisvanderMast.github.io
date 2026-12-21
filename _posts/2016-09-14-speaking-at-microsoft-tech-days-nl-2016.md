@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2016-09-30T07:05:40.986985-04:00
 image:
-  path: /images/techdays-nl-2016-announce-card.png
+  path: /images/techdays-nl-2016-announce-card.jpg
   alt: "Tech Days NL 2016 - Speaking about Azure Web Jobs, Amsterdam, Netherlands"
 ---
 

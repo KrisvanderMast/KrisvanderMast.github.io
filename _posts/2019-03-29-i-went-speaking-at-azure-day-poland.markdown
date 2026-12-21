@@ -8,7 +8,7 @@ categories: ["post"]
 tags: ["Azure App Service", "Azure Day", "Poland", "Speaking", "public speaking"]
 author: Kris van der Mast
 image:
-  path: /images/azure-day-poland-2019-card.png
+  path: /images/azure-day-poland-2019-card.jpg
   alt: "Azure Day Poland 2019 - A revisit to the Azure App Service, Warsaw, Poland"
 ---
 Today I was in Poland for the annual Azure Day Poland. A great gathering of (inter)national speakers about Microsoft Azure technology in the beautiful city of Warsaw.  

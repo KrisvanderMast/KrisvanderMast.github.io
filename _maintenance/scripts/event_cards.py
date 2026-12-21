@@ -23,7 +23,7 @@ BLACK = (0, 0, 0)
 
 # cards that also get the "Speaking" badge next to the place pill
 BADGE = {"codecamp-romania-2018", "azure-day-poland-2018", "azure-day-poland-2019", "azure-low-lands-2019",
-         "tech-summit-frankfurt-2018", "basta-spring-2018", "basta-spring-2017", "techdays-nl-2017", "azure-day-poland-north-2016", "gwab-genk-2014", "webmatrix-2-hasselt-2012", "webcamps-brussels-2012", "webcamps-brussels-2011", "webmatrix-evening-school-2011", "microsoft-live-meeting-orchard-2011", "feweb10-azug-2010", "visug-pimp-without-silverlight-2010", "lebdev-beirut-2010"}
+         "tech-summit-frankfurt-2018", "basta-spring-2018", "basta-spring-2017", "techdays-nl-2017", "azure-day-poland-north-2016", "gwab-genk-2014", "webmatrix-2-hasselt-2012", "webcamps-brussels-2012", "webcamps-brussels-2011", "webmatrix-evening-school-2011", "microsoft-live-meeting-orchard-2011", "feweb10-azug-2010", "visug-pimp-without-silverlight-2010", "lebdev-beirut-2010", "espc-2024"}
 
 # (post date prefixes, output name, scene | None, [(logo, panel colour)], title lines, subtitle, place, fallback colour for scene=None)
 EVENTS = [
@@ -87,6 +87,7 @@ EVENTS = [
     (["2007-01-22"], "scott-guthrie-visug", None, [("visug.png", WHITE)], ["Scott Guthrie", "comes to Belgium"], "Visug and Microsoft Belux", "Belgium", (30, 120, 190)),
     (["2012-10-16"], "build-2012-live", None, [("build.png", DARK)], ["BUILD 2012", "Live stream"], "Watching together", "Zaventem, Belgium", (40, 40, 52)),
     (["2014-04-06"], "build-2014-videos", None, [("build.png", DARK)], ["Build 2014", "Videos online"], "Plenty to watch", "", (40, 40, 52)),
+    (["2024-12-05"], "espc-2024", "stockholm", [("espc-2024.png", WHITE)], ["ESPC", "Stockholm 2024"], "Embracing Agile Documentation", "Stockholm, Sweden", None),
 ]
 
 
@@ -144,16 +145,16 @@ def render(name, scene, logos, lines, subtitle, place, fallback):
             b = mc.badge_image(pill_color)
             b = b.resize((round(b.width * p.height / b.height), p.height), Image.LANCZOS)
             card.alpha_composite(b, (100 * SS + p.width + 18 * SS, (H - 70) * SS - p.height))
-    mc.save(card, name + "-card.png")
+    mc.save(card, name + ("-card.jpg" if scene else "-card.png"))
 
 
-def retarget(prefixes, name, alt):
+def retarget(prefixes, name, alt, ext):
     n = 0
     for pre in prefixes:
         for p in glob.glob(os.path.join(REPO, "_posts", pre + "-*")):
             t = open(p, encoding="utf-8", newline="").read()
             new, c = re.subn(r"(image:\r?\n  path: )/images/(?:topics|posts)/[^\r\n]+(\r?\n  alt: )\"[^\"]*\"",
-                             lambda m: m.group(1) + "/images/" + name + "-card.png" + m.group(2) + '"' + alt + '"', t, count=1)
+                             lambda m: m.group(1) + "/images/" + name + "-card." + ext + m.group(2) + '"' + alt + '"', t, count=1)
             if c:
                 open(p, "w", encoding="utf-8", newline="").write(new)
                 n += 1
@@ -167,7 +168,7 @@ def main():
     for prefixes, name, scene, logos, lines, subtitle, place, fallback in EVENTS:
         render(name, scene, logos, lines, subtitle, place, fallback)
         alt = " ".join(lines) + " - " + subtitle + (", " + place if place else "")
-        total += retarget(prefixes, name, alt)
+        total += retarget(prefixes, name, alt, "jpg" if scene else "png")
     print("posts updated:", total)
 
 

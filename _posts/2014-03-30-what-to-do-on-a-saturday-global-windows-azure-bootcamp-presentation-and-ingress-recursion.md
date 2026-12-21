@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2014-03-30T12:52:48.992524-04:00
 image:
-  path: /images/gwab-genk-2014-card.png
+  path: /images/gwab-genk-2014-card.jpg
   alt: "Global Windows Azure Bootcamp 2014 - Visual Studio Online, Genk, Belgium"
 ---
 
