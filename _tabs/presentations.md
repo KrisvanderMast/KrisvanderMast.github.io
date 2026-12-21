@@ -22,6 +22,7 @@ If you want me to deliver a talk at your user group or conference, feel free to 
 |------------|---------------------------------------------------------------|-------------------------------------------|----------------------------|------------|-----------------|
 | 2026-12-10 | The journey and joy of adding AI into an existing application | [CloudBrew 2026][31] | Mechelen, Belgium | | |
 | 2026-03-31 | Orchestrating the Future: How Multi-Agent Systems and Semantic Kernel are Automating Business Intelligence | [Adriatics Tech Summit 2026][29] | Sarajevo, Bosnia and Herzegovina | | [Demos][30] |
+| 2024-12-05 | Embracing Agile Documentation: A professional approach to streamline your technical writing process | [ESPC 2024][54] | Stockholm, Sweden | | |
 | 2024-02-24 | Python - Power BI                                             | [Global Power Platform Bootcamp][28]      | Waregem, Belgium           |            |                 |
 | 2023-11-23 | The stuff you don't want to write: documentation              | [Big Data Conference Europe][27]          | Vilnius, Lithuania         |            |                 |
 | 2023-05-10 | The stuff you don't want to write: documentation              | [Team4Talent .NET event][26]              | Breda, Netherlands         |            |                 |
@@ -60,11 +61,12 @@ If you want me to deliver a talk at your user group or conference, feel free to 
 | 2016-10-03 | Azure Web Jobs | [Azure Day Poland North 2016][35] | Gdynia, Poland | | |
 | 2016-05-03 | Meteor.js | [Techorama 2016][36] | Mechelen, Belgium | | |
 | 2015-09-26 | gulp.js | [WebNextConf 2015][37] | Milan, Italy | | |
-| 2015-05-28 | Developer tools F12 | [Microsoft Tech Days NL 2015][38] | The Hague, Netherlands | | |
+| 2015-05-28 | Testing web apps with Remote IE and F12 developer tools | [Microsoft Tech Days NL 2015][38] | The Hague, Netherlands | | |
 | 2014-03-29 | Visual Studio Online | [Global Windows Azure Bootcamp][39] | Genk, Belgium | | |
 | 2012-10-20 | Taking a walk in Orchard CMS land | [WebNetConf][40] | Milan, Italy | | |
 | 2012-10-03 | Windows Azure Web Sites | [Windows Server 2012 launch, Azure track][41] | Belgium | | |
 | 2012-09-27 | WebMatrix 2 | [Microsoft WebCafe][42] | PHL Hasselt, Belgium | | |
+| 2012-06-07 | HTML 5 | [Ordina course][55] | Belgium | | |
 | 2012-04-11 | Microsoft WebCamps (main presenter) | [Microsoft WebCamps][43] | Utrecht, Netherlands | | |
 | 2012-02-06 | Microsoft WebCamps session | [Microsoft WebCamps][44] | Brussels, Belgium | | |
 | 2011-12-05 | Web platform overview and Practical HTML5 | [Microsoft WebCamps][45] | Brussels, Belgium | | |
@@ -116,7 +118,7 @@ If you want me to deliver a talk at your user group or conference, feel free to 
 [35]: {% post_url 2016-10-03-i-just-spoke-at-azure-day-poland-north-2016 %}
 [36]: {% post_url 2016-05-09-i-spoke-at-techorama-2016-about-meteorjs %}
 [37]: {% post_url 2015-09-20-i-will-be-talking-about-gulp-at-webnextconf-2015-next-week-in-milan-italy %}
-[38]: {% post_url 2016-09-14-speaking-at-microsoft-tech-days-nl-2016 %}
+[38]: {% post_url 2015-05-28-spoke-at-microsoft-tech-days-nl-2015-about-remote-ie-and-the-f12-developer-tools %}
 [39]: {% post_url 2014-03-30-what-to-do-on-a-saturday-global-windows-azure-bootcamp-presentation-and-ingress-recursion %}
 [40]: {% post_url 2012-10-20-taking-a-walk-in-orchard-cms-land-my-presentation-at-webnetconf-in-milan-italy %}
 [41]: {% post_url 2012-10-04-presentation-about-windows-azure-web-sites %}
@@ -132,3 +134,5 @@ If you want me to deliver a talk at your user group or conference, feel free to 
 [51]: {% post_url 2010-04-08-had-my-first-foreign-speaker-experience-in-lebanon %}
 [52]: {% post_url 2011-01-01-goodbye-2010-hello-2011 %}
 [53]: {% post_url 2007-02-01-aspnet-ajax-presentation %}
+[54]: {% post_url 2024-12-05-spoke-at-espc-2024-in-stockholm-about-agile-documentation %}
+[55]: {% post_url 2012-06-08-meet-windows-azure %}

@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2009-12-07T12:39:45.012614-08:00
 image:
-  path: /images/scott-guthrie-belgium-card.png
+  path: /images/scott-guthrie-belgium-card.jpg
   alt: "Scott Guthrie in Belgium - An afternoon at Kinepolis, Brussels, Belgium"
 ---
 

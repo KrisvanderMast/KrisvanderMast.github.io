@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2006-11-07T10:22:26.709875-08:00
 image:
-  path: /images/teched-2006-day1-card.png
+  path: /images/teched-2006-day1-card.jpg
   alt: "TechEd 2006 - The first day of sessions, Barcelona, Spain"
 ---
 

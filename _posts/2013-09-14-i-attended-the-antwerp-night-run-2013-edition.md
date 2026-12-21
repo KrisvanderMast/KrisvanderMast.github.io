@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2013-09-15T07:34:26.566427-04:00
 image:
-  path: /images/antwerp-night-run-2013-card.png
+  path: /images/antwerp-night-run-2013-card.jpg
   alt: "Antwerp Night Run 2013 - 9 km in the dark with headlights, Rivierenhof, Antwerp"
 ---
 

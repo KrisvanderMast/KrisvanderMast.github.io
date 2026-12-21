@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2015-09-20T01:32:04.154457-04:00
 image:
-  path: /images/webnextconf-2015-card.png
+  path: /images/webnextconf-2015-card.jpg
   alt: "WebNextConf 2015 - Talking about gulp.js, Milan, Italy"
 ---
 

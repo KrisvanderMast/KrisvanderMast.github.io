@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2009-02-11T07:08:03-08:00
 image:
-  path: /images/techdays-belgium-2009-card.png
+  path: /images/techdays-belgium-2009-card.jpg
   alt: "Techdays Belgium 2009 - Coming to Antwerp, Antwerp, Belgium"
 ---
 

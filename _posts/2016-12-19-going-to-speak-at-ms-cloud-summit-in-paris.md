@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2017-02-10T14:29:42.260406-05:00
 image:
-  path: /images/ms-cloud-summit-2017-card.png
+  path: /images/ms-cloud-summit-2017-card.jpg
   alt: "MS Cloud Summit Paris 2017 - Speaking about Azure Functions, Paris, France"
 ---
 

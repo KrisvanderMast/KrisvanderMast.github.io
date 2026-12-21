@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2011-05-31T15:28:43.943615-04:00
 image:
-  path: /images/techdays-belgium-2011-card.png
+  path: /images/techdays-belgium-2011-card.jpg
   alt: "Techdays Belgium 2011 - Videos online, Antwerp, Belgium"
 ---
 

@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2010-04-13T04:47:40.597346-04:00
 image:
-  path: /images/lebdev-beirut-2010-card.png
+  path: /images/lebdev-beirut-2010-card.jpg
   alt: "Lebdev ASP.NET MVC 2 - My first foreign talk, Beirut, Lebanon"
 ---
 

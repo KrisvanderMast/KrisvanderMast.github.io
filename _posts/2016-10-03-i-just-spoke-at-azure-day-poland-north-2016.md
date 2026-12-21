@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2016-12-31T09:28:30.518995-05:00
 image:
-  path: /images/azure-day-poland-north-2016-card.png
+  path: /images/azure-day-poland-north-2016-card.jpg
   alt: "Azure Day Poland North 2016 - Azure Web Jobs, Gdynia, Poland"
 ---
 

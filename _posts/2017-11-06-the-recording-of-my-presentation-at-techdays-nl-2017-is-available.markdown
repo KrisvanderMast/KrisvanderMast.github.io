@@ -8,7 +8,7 @@ categories: ["post"]
 tags: ["Presentation", "Recording", "Visual Studio Code", "Microsoft Tech Days", "public speaking"]
 author: Kris van der Mast
 image:
-  path: /images/techdays-nl-2017-card.png
+  path: /images/techdays-nl-2017-card.jpg
   alt: "Tech Days NL 2017 - Visual Studio Code, now on YouTube, Amsterdam, Netherlands"
 ---
 
