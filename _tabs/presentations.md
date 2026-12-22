@@ -36,6 +36,7 @@ If you want me to deliver a talk at your user group or conference, feel free to 
 | 2022-04-27 | The things you don't want to write: documentation             | [DevDays Europe][19]                      | Vilnius, Lithuania (online)|            |                 |
 | 2022-02-23 | Python for .NET Developers                                    | [Basta.net][1]                            | Frankfurt, Germany         |            |                 |
 | 2022-02-23 | Use Visual Studio Code for Your Machine Learning Environments | [Basta.net][15]                           | Frankfurt, Germany         |            |                 |
+| 2019-12-13 | The good, the bad and the unexpected - a BOT story           | [CloudBrew 2019][org-cloudbrew-2019]      | Mechelen, Belgium          |            |                 |
 | 2019-12-07 | Visual Studio Code | [Azure Saturday Cologne 2019][32] | Cologne, Germany | | |
 | 2019-05-22 | A revisit to the Azure App Services                           | Techorama                                 | Antwerp, Belgium           |            |                 |
 | 2019-05-17 | The good, the bad and the unexpected, a BOT story             | Azure Saturday                            | Munich, Germany            |            |                 |
@@ -94,7 +95,9 @@ Next to speaking I also help organize community events, mostly as a board member
 | 2023-03-04 | Global AI Bootcamp, Belgian chapter                | Mechelen, Belgium        | [Post][org-global-ai-2023]    |
 | 2022-11-18 | CloudBrew 2022 (two days)                          | Mechelen, Belgium        | [Post][org-cloudbrew-2022]    |
 | 2022-05-10 | First in-person azug event since a long time       | Leuven, Belgium          | [Post][org-azug-leuven-2022]  |
+| 2020-03-31 | Virtual Azure Community Day (with several other user groups) | Online          | [Event page][org-vacd-2020]   |
 | 2019-12-13 | CloudBrew 2019 (two days)                          | Mechelen, Belgium        | [Post][org-cloudbrew-2019]    |
+| 2019-04-27 | Global Azure Bootcamp 2019, Belgian edition        | Temse, Belgium           | [Event page][org-gab-2019]    |
 | 2018-10-12 | CloudBrew 2018 (two days)                          | Mechelen, Belgium        | [Post][org-cloudbrew-2018]    |
 | 2018-04-21 | Global Azure Bootcamp, Belgian edition             | Temse, Belgium           | [Post][org-gab-2018]          |
 | 2017-11-25 | CloudBrew 2017                                     | Mechelen, Belgium        | [Post][org-cloudbrew-2017]    |
@@ -102,6 +105,7 @@ Next to speaking I also help organize community events, mostly as a board member
 | 2015-11-28 | CloudBrew 2015                                     | Lubbeek, Belgium         | [Post][org-cloudbrew-2015]    |
 | 2014-11-29 | CloudBrew 2014                                     | Lubbeek, Belgium         | [Post][org-cloudbrew-2014]    |
 | 2012-09-25 | azug event with Brady Gaster about Windows Azure Web Sites | Mechelen, Belgium | [Post][org-azug-brady-2012]  |
+| 2012-06-02 | Windows Azure Saturday (coding and barbecue)       | Huizingen, Belgium       | [Event page][org-was-2012]    |
 | 2010-2026  | Regular azug meetups                               | Various places, Belgium  | [All azug events][azug-events] |
 
 [azug]: https://www.azug.be/
@@ -121,6 +125,9 @@ Next to speaking I also help organize community events, mostly as a board member
 [org-cloudbrew-2015]: {% post_url 2015-11-29-cloudbrew-2015-at-craywinckelhof %}
 [org-cloudbrew-2014]: {% post_url 2014-11-30-cloudbrew-2014-at-craywinckelhof %}
 [org-azug-brady-2012]: {% post_url 2012-09-26-azug-event-with-brady-gaster-about-windows-azure-web-sites %}
+[org-vacd-2020]: https://www.azug.be/events/2020/03/31/virtual-azure-community-day
+[org-gab-2019]: https://www.azug.be/events/2019/04/27/global-azure-bootcamp
+[org-was-2012]: https://www.azug.be/events/2012/06/02/windows-azure-saturday
 
 [1]: https://basta.net/net-framework-c/python-for-net-developers/
 [2]: https://www.azurelowlands.com/

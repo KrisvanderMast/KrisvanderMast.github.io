@@ -5,16 +5,16 @@ date: 2019-12-15 12:00:00 +0100
 comments: true
 published: true
 categories: ["post"]
-tags: ["Community", "Azug", "Conference", "CloudBrew", "organizing", "Lamot", "Mechelen"]
+tags: ["public speaking", "Community", "Azug", "Conference", "CloudBrew", "organizing", "Lamot", "Mechelen"]
 author: Kris van der Mast
 image:
   path: /images/cloudbrew-2019-card.jpg
-  alt: "CloudBrew 2019 - Two days of Azure, Mechelen, Belgium"
+  alt: "CloudBrew 2019 - Organizer and speaker, Mechelen, Belgium"
 ---
 
 On Friday December 13 and Saturday December 14, 2019 the seventh edition of [CloudBrew][1] took place at [Lamot][2] in Mechelen. Organized by [azug][3], the Belgian Azure User Group, and led by Maarten Balliauw and me.
 
-This edition grew to four rooms (Alcazar, Auditorium, Dijlezaal and Herten Aas) and 45 sessions given by 40 speakers over two days. Some of the sessions:
+This edition grew to four rooms (Alcazar, Auditorium, Dijlezaal and Herten Aas), the first time CloudBrew ran four tracks in parallel, with 45 sessions given by 40 speakers over two days. I also delivered a session myself on Friday: *The good, the bad and the unexpected - a BOT story*. Some of the other sessions:
 
 * Alan Smith - *Evolving Self-Driving Game AI and Self-Destructing Rockets using Genetic Algorithms, Neural Networks*
 * Adi Polak - *How to do AI at Scale*
