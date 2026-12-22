@@ -42,6 +42,16 @@ def mic(d, cx, cy, s, color):
     d.line([cx - s * 0.17, cy + s * 0.46, cx + s * 0.17, cy + s * 0.46], fill=color, width=lw)
 
 
+def mic_badge_image(color=PURPLE, size=70):
+    """Round 'speaking' badge: white circle with a microphone glyph, `size` px (final) wide, at SS x resolution."""
+    n = size * SS
+    img = Image.new("RGBA", (n, n), (255, 255, 255, 0))
+    d = ImageDraw.Draw(img)
+    d.ellipse([0, 0, n - 1, n - 1], fill=WHITE + (255,), outline=color + (255,), width=3 * SS)
+    mic(d, n // 2, n // 2, n * 0.55, color)
+    return img
+
+
 def badge_image(color=PURPLE, outline=True):
     """The reusable 'Speaking' badge as an RGBA image at SS x its 300x84 design size."""
     bw, bh = 300 * SS, 84 * SS
@@ -197,31 +207,8 @@ def save_badge():
     print("wrote speaking-badge.png")
 
 
-SPEAKING = [
-    # (output name, logo file, name lines, subtitle, bg colour, logo style, place pill)
-    # CloudBrew 2026 and Global AI Bootcamp 2023 (Mechelen) are scene cards in event_cards.py
-    ("adriatics-tech-summit-2026-card.png", "adriatics-tech-summit.png", ["Adriatics", "Tech Summit", "2026"],
-     "Speaker session", PURPLE, "blend", "Sarajevo, Bosnia and Herzegovina"),
-    ("azure-saturday-cologne-2019-card.png", "azure-saturday-cologne-2019.png", ["Azure Saturday", "Cologne 2019"],
-     "", (0, 84, 150), "panel", "Cologne, Germany"),
-    ("devdays-europe-2022-card.png", "devdays-europe-2022.png", ["DevDays", "Europe 2022"],
-     "", (22, 32, 64), "panel", "Vilnius, Lithuania (online)"),
-    ("ams-berlin-2022-card.png", "ams-berlin-2022.png", ["aMS Berlin", "2022"],
-     "", (38, 50, 66), "panel", "Berlin, Germany (online)"),
-    ("poweraddicts-powertalk-leuven-2022-card.png", "poweraddicts-powertalk-leuven-2022.png",
-     ["Belgian", "PowerAddicts", "PowerTalk"], "", (34, 34, 34), "panel", "Leuven, Belgium"),
-    ("ams-delhi-2022-card.png", "ams-delhi-2022.png", ["aMS Delhi", "2022"],
-     "", (38, 50, 66), "panel", "Delhi, India (online)"),
-    ("team4talent-2023-card.png", "team4talent-2023.png", ["Team4Talent", ".NET event"],
-     "", (29, 39, 48), "blend", "Breda, Netherlands"),
-    ("microsoft-webcamps-2012-card.png", "microsoft-webcamps-2012.png", ["Microsoft", "WebCamps 2012"],
-     "", (45, 45, 45), "blend", "Utrecht, Netherlands"),
-]
-
 def main():
     save_badge()
-    for name, logo, lines, sub, bg, style, place in SPEAKING:
-        speaking_card(name, logo, lines, sub, bg, style, place=place)
     logo_card("mvp-card.png", "MVP_Logo_Horizontal_Preferred_Cyan300_CMYK_72ppi.png", bg=(244, 247, 252),
               logo_w=620, logo_h=260, accent=(0, 120, 212))
     aspnet_card("aspnet-card.png")

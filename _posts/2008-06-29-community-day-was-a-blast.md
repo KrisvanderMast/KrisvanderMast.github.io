@@ -15,7 +15,7 @@ comments: true
 show_on_front: true
 last_modified_at: 2008-06-29T10:32:31.563000-07:00
 image:
-  path: /images/community-day-2008-card.png
+  path: /images/community-day-2008-card.jpg
   alt: "Community Day 2008 - Was a blast, Keerbergen, Belgium"
 ---
 

@@ -21,9 +21,12 @@ DARK = (30, 30, 36)
 NAVY = (9, 27, 104)
 BLACK = (0, 0, 0)
 
-# cards that also get the "Speaking" badge next to the place pill
+# square logos that get a taller slot on the card
+TALL_LOGO = {"adriatics-tech-summit-2026", "ams-delhi-2022", "poweraddicts-powertalk-leuven-2022"}
+
+# cards that also get a round microphone icon next to the place pill
 BADGE = {"codecamp-romania-2018", "azure-day-poland-2018", "azure-day-poland-2019", "azure-low-lands-2019",
-         "tech-summit-frankfurt-2018", "basta-spring-2018", "basta-spring-2017", "techdays-nl-2017", "azure-day-poland-north-2016", "gwab-genk-2014", "webmatrix-2-hasselt-2012", "webcamps-brussels-2012", "webcamps-brussels-2011", "webmatrix-evening-school-2011", "microsoft-live-meeting-orchard-2011", "feweb10-azug-2010", "visug-pimp-without-silverlight-2010", "lebdev-beirut-2010", "espc-2024", "techdays-nl-2015", "cloudbrew-2026", "global-ai-bootcamp-2023"}
+         "tech-summit-frankfurt-2018", "basta-spring-2018", "basta-spring-2017", "techdays-nl-2017", "azure-day-poland-north-2016", "gwab-genk-2014", "webmatrix-2-hasselt-2012", "webcamps-brussels-2012", "webcamps-brussels-2011", "webmatrix-evening-school-2011", "microsoft-live-meeting-orchard-2011", "feweb10-azug-2010", "visug-pimp-without-silverlight-2010", "lebdev-beirut-2010", "espc-2024", "techdays-nl-2015", "cloudbrew-2026", "global-ai-bootcamp-2023", "azure-saturday-cologne-2019", "devdays-europe-2022", "ams-berlin-2022", "poweraddicts-powertalk-leuven-2022", "ams-delhi-2022", "team4talent-2023", "adriatics-tech-summit-2026", "microsoft-webcamps-2012", "iglooconf-2018", "webnextconf-2015", "techorama-2016", "techdays-nl-2016-announce", "techdays-nl-2016", "ms-cloud-summit-2017", "basta-2017", "community-day-2011"}
 
 # (post date prefixes, output name, scene | None, [(logo, panel colour)], title lines, subtitle, place, fallback colour for scene=None)
 EVENTS = [
@@ -40,16 +43,16 @@ EVENTS = [
     (["2011-12-24"], "techdays-belgium-2012-sessions", "antwerp", [("techdays-belgium.png", WHITE)], ["Techdays", "Belgium 2012"], "The sessions I look forward to", "Antwerp, Belgium", None),
     (["2012-03-09"], "techdays-belgium-2012-online", "antwerp", [("techdays-belgium.png", WHITE)], ["Techdays", "Belgium 2012"], "All sessions online", "Antwerp, Belgium", None),
     (["2009-12-04"], "scott-guthrie-belgium", "brussels", [], ["Scott Guthrie", "in Belgium"], "An afternoon at Kinepolis", "Brussels, Belgium", None),
-    (["2013-05-27"], "community-day-2013", "brussels", [("community-day-belgium.png", WHITE)], ["Community Day", "2013"], "Coming up", "Belgium", None),
+    (["2013-05-27"], "community-day-2013", "mechelen", [("community-day-belgium.png", WHITE)], ["Community Day", "2013"], "Coming up", "Mechelen, Belgium", None),
     (["2007-06-11"], "community-day-2007", None, [], ["Community Day", "2007"], "Belgian user groups together", "Belgium", (0, 128, 117)),
-    (["2008-05-20"], "community-day-2008-announce", None, [], ["Community Day", "2008"], "June 26th", "Belgium", (0, 128, 117)),
-    (["2008-06-29"], "community-day-2008", None, [], ["Community Day", "2008"], "Was a blast", "Keerbergen, Belgium", (0, 128, 117)),
-    (["2009-04-17"], "community-day-2009", None, [], ["Community Day", "2009"], "A full blown day", "Belgium", (0, 128, 117)),
-    (["2010-06-23"], "community-day-2010-prep", None, [], ["Community Day", "2010"], "I'm going", "Belgium", (0, 128, 117)),
-    (["2010-06-24"], "community-day-2010", None, [], ["Community Day", "2010"], "Was a blast", "Belgium", (0, 128, 117)),
-    (["2011-06-16"], "community-day-2011", None, [], ["Community Day", "2011"], "The fifth edition", "Belgium", (0, 128, 117)),
-    (["2012-05-09"], "community-day-2012-prep", None, [], ["Community Day", "2012"], "I just registered", "Belgium", (0, 128, 117)),
-    (["2012-06-22"], "community-day-2012", None, [], ["Community Day", "2012"], "Recap", "Belgium", (0, 128, 117)),
+    (["2008-05-20"], "community-day-2008-announce", "keerbergen", [], ["Community Day", "2008"], "June 26th", "Keerbergen, Belgium", None),
+    (["2008-06-29"], "community-day-2008", "keerbergen", [], ["Community Day", "2008"], "Was a blast", "Keerbergen, Belgium", None),
+    (["2009-04-17"], "community-day-2009", "mechelen", [], ["Community Day", "2009"], "A full blown day", "Mechelen, Belgium", None),
+    (["2010-06-23"], "community-day-2010-prep", "mechelen", [], ["Community Day", "2010"], "I'm going", "Mechelen, Belgium", None),
+    (["2010-06-24"], "community-day-2010", "mechelen", [], ["Community Day", "2010"], "Was a blast", "Mechelen, Belgium", None),
+    (["2011-06-16"], "community-day-2011", "mechelen", [], ["Community Day", "2011"], "The fifth edition", "Mechelen, Belgium", None),
+    (["2012-05-09"], "community-day-2012-prep", "mechelen", [], ["Community Day", "2012"], "I just registered", "Mechelen, Belgium", None),
+    (["2012-06-22"], "community-day-2012", "mechelen", [], ["Community Day", "2012"], "Recap", "Mechelen, Belgium", None),
     (["2015-09-20"], "webnextconf-2015", "milan", [("webnextconf.png", WHITE)], ["WebNextConf", "2015"], "Talking about gulp.js", "Milan, Italy", None),
     (["2016-05-09"], "techorama-2016", "mechelen", [("techorama.png", WHITE)], ["Techorama", "2016"], "Speaking about Meteor.js", "Mechelen, Belgium", None),
     (["2016-09-14"], "techdays-nl-2016-announce", "amsterdam", [("techdays-nl.png", WHITE)], ["Tech Days NL", "2016"], "Speaking about Azure Web Jobs", "Amsterdam, Netherlands", None),
@@ -59,7 +62,7 @@ EVENTS = [
     (["2017-11-29"], "cloudbrew-2017", "mechelen", [("cloudbrew.png", NAVY)], ["CloudBrew", "2017"], "Our fifth edition", "Mechelen, Belgium", None),
     (["2018-01-30"], "iglooconf-2018", "helsinki", [("iglooconf.png", BLACK)], ["Iglooconf", "2018"], "Microsoft Bot Framework", "Helsinki, Finland", None),
     (["2018-04-24"], "global-azure-bootcamp-2018", None, [("global-azure-bootcamp.png", WHITE), ("azug.png", WHITE)], ["Global Azure", "Bootcamp 2018"], "Belgian edition", "Belgium", (0, 84, 150)),
-    (["2022-05-10"], "azug-in-person-2022", None, [("azug.png", WHITE)], ["First in-person", "azug event"], "After a long time of virtual events", "Belgium", (22, 40, 100)),
+    (["2022-05-10"], "azug-in-person-2022", "leuven", [("azug.png", WHITE)], ["First in-person", "azug event"], "After a long time of virtual events", "Leuven, Belgium", None),
     (["2018-11-11"], "codecamp-romania-2018", "bucharest", [("codecamp-romania.png", (17, 17, 17))], ["CODECAMP", "Romania 2018"], "The good, the bad and the unexpected", "Bucharest, Romania", None),
     (["2018-03-23"], "azure-day-poland-2018", "warsaw", [("azureday-logo-white.png", NAVY)], ["Azure Day", "Poland 2018"], "Bot Framework and cognitive services", "Warsaw, Poland", None),
     (["2019-03-29"], "azure-day-poland-2019", "warsaw", [("azureday-logo-white.png", NAVY)], ["Azure Day", "Poland 2019"], "A revisit to the Azure App Service", "Warsaw, Poland", None),
@@ -83,14 +86,22 @@ EVENTS = [
     (["2017-11-06"], "techdays-nl-2017", "amsterdam", [], ["Tech Days NL", "2017"], "Visual Studio Code, now on YouTube", "Amsterdam, Netherlands", None),
     (["2016-04-13"], "azug-facebook", None, [("azug.png", WHITE)], ["azug is also", "on Facebook"], "Belgian Azure User Group", "Belgium", (22, 40, 100)),
     (["2006-12-11"], "visug-exceptions-logging", None, [("visug.png", WHITE)], ["Visug meeting", "Exceptions & logging"], "An open discussion", "Belgium", (30, 120, 190)),
-    (["2006-12-22"], "visug-geek-dinner", None, [("visug.png", WHITE)], ["Visug", "Geek Dinner"], "Twelve geeks, one dinner", "Belgium", (30, 120, 190)),
-    (["2007-01-22"], "scott-guthrie-visug", None, [("visug.png", WHITE)], ["Scott Guthrie", "comes to Belgium"], "Visug and Microsoft Belux", "Belgium", (30, 120, 190)),
+    (["2006-12-22"], "visug-geek-dinner", "antwerp", [("visug.png", WHITE)], ["Visug", "Geek Dinner"], "Twelve geeks, one dinner", "Antwerp, Belgium", None),
+    (["2007-01-22"], "scott-guthrie-visug", "mechelen", [("visug.png", WHITE)], ["Scott Guthrie", "comes to Belgium"], "Visug and Microsoft Belux", "Mechelen, Belgium", None),
     (["2012-10-16"], "build-2012-live", None, [("build.png", DARK)], ["BUILD 2012", "Live stream"], "Watching together", "Zaventem, Belgium", (40, 40, 52)),
     (["2014-04-06"], "build-2014-videos", None, [("build.png", DARK)], ["Build 2014", "Videos online"], "Plenty to watch", "", (40, 40, 52)),
     (["2024-12-05"], "espc-2024", "stockholm", [("espc-2024.png", WHITE)], ["ESPC", "Stockholm 2024"], "Embracing Agile Documentation", "Stockholm, Sweden", None),
     (["2015-05-28"], "techdays-nl-2015", "the-hague", [("techdays-nl-2015.png", WHITE)], ["Tech Days NL", "2015"], "Testing web apps with Remote IE and F12", "The Hague, Netherlands", None),
         (["2026-12-14"], "cloudbrew-2026", "mechelen", [("cloudbrew.png", NAVY)], ["CloudBrew", "2026"], "Organizer and speaker", "Mechelen, Belgium", None),
         (["2023-03-04"], "global-ai-bootcamp-2023", "mechelen", [("global-ai-bootcamp-2023.png", WHITE)], ["Global AI", "Bootcamp 2023"], "Belgian chapter", "Mechelen, Belgium", None),
+    (["2019-12-08"], "azure-saturday-cologne-2019", "cologne", [("azure-saturday-cologne-2019.png", WHITE)], ["Azure Saturday", "Cologne 2019"], "", "Cologne, Germany", None),
+    (["2022-04-27"], "devdays-europe-2022", "vilnius", [("devdays-europe-2022.png", WHITE)], ["DevDays", "Europe 2022"], "", "Vilnius, Lithuania (online)", None),
+    (["2022-05-19"], "ams-berlin-2022", "berlin", [("ams-berlin-2022.png", WHITE)], ["aMS Berlin", "2022"], "Power to the Virtual Agents", "Berlin, Germany (online)", None),
+    (["2022-06-24"], "poweraddicts-powertalk-leuven-2022", "leuven", [("poweraddicts-powertalk-leuven-2022.png", WHITE)], ["Belgian PowerAddicts", "PowerTalk"], "Power Virtual Agents technical preview", "Leuven, Belgium", None),
+    (["2022-06-25"], "ams-delhi-2022", "delhi", [("ams-delhi-2022.png", WHITE)], ["aMS Delhi", "2022"], "Power Virtual Agents technical preview", "Delhi, India (online)", None),
+    (["2023-05-10"], "team4talent-2023", "breda", [("team4talent-2023.png", (29, 39, 48))], ["Team4Talent", ".NET event"], "", "Breda, Netherlands", None),
+    (["2026-04-04-spoke"], "adriatics-tech-summit-2026", "sarajevo", [("adriatics-tech-summit.png", (101, 54, 213))], ["Adriatics Tech", "Summit 2026"], "Multi-Agent Systems and Semantic Kernel", "Sarajevo, Bosnia and Herzegovina", None),
+    (["2012-04-12"], "microsoft-webcamps-2012", "utrecht", [("microsoft-webcamps-2012.png", (45, 45, 45))], ["Microsoft", "WebCamps 2012"], "", "Utrecht, Netherlands", None),
 ]
 
 
@@ -119,7 +130,8 @@ def render(name, scene, logos, lines, subtitle, place, fallback):
     many = len(logos) > 1
     row_h = 0
     for lg, panel in logos:
-        im = mc.fit(mc.load(lg), 230 if many else 400, 110 if many else 130, max_up=5)
+        tall = 140 if not many and name in TALL_LOGO else 130
+        im = mc.fit(mc.load(lg), 230 if many else 400, 110 if many else tall, max_up=5)
         pw, ph = im.width // SS + 48, im.height // SS + 36
         d.rounded_rectangle([x * SS, y * SS, (x + pw) * SS, (y + ph) * SS], radius=22 * SS, fill=panel + (255,))
         card.alpha_composite(im, (x * SS + 24 * SS, y * SS + 18 * SS))
@@ -145,9 +157,8 @@ def render(name, scene, logos, lines, subtitle, place, fallback):
         p = mc.pill(place, color=pill_color)
         card.alpha_composite(p, (100 * SS, (H - 70) * SS - p.height))
         if name in BADGE:
-            b = mc.badge_image(pill_color)
-            b = b.resize((round(b.width * p.height / b.height), p.height), Image.LANCZOS)
-            card.alpha_composite(b, (100 * SS + p.width + 18 * SS, (H - 70) * SS - p.height))
+            b = mc.mic_badge_image(pill_color, p.height // SS)
+            card.alpha_composite(b, (100 * SS + p.width + 14 * SS, (H - 70) * SS - p.height))
     mc.save(card, name + ("-card.jpg" if scene else "-card.png"))
 
 
@@ -170,7 +181,7 @@ def main():
     total = 0
     for prefixes, name, scene, logos, lines, subtitle, place, fallback in EVENTS:
         render(name, scene, logos, lines, subtitle, place, fallback)
-        alt = " ".join(lines) + " - " + subtitle + (", " + place if place else "")
+        alt = " ".join(lines) + (" - " + subtitle if subtitle else "") + (", " + place if place else "")
         total += retarget(prefixes, name, alt, "jpg" if scene else "png")
     print("posts updated:", total)
 

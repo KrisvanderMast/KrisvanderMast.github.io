@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Presentation", "public speaking"]
 author: Kris van der Mast
 image:
-  path: /images/team4talent-2023-card.png
-  alt: "Team4Talent logo with a Speaking badge"
+  path: /images/team4talent-2023-card.jpg
+  alt: "Team4Talent .NET event, Breda, Netherlands"
 ---
 I just finished my talk at the Team4Talent Netherlands .NET event. I gave me popular session _The stuff you don't want to write: Documentation_. The session was well received and I got some good questions. During the session I also got some good feedback from the audience which was very nice. After the sessions we concluded the evening with some drinks and snacks and I had some good conversations with the attendees.  
 

@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Community", "Azug", "mvpbuzz"]
 author: Kris van der Mast
 image:
-  path: /images/azug-in-person-2022-card.png
-  alt: "First in-person azug event - After a long time of virtual events, Belgium"
+  path: /images/azug-in-person-2022-card.jpg
+  alt: "First in-person azug event - After a long time of virtual events, Leuven, Belgium"
 ---
 This felt so great!  
 
