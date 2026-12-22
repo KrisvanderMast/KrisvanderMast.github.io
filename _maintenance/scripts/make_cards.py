@@ -52,6 +52,17 @@ def mic_badge_image(color=PURPLE, size=70):
     return img
 
 
+def organizer_badge_image(color=PURPLE, size=70, glyph=0xF0E3):
+    """Round 'organizer' badge: white circle with a Segoe icon glyph (default clipboard), same look as mic_badge_image."""
+    n = size * SS
+    img = Image.new("RGBA", (n, n), (255, 255, 255, 0))
+    d = ImageDraw.Draw(img)
+    d.ellipse([0, 0, n - 1, n - 1], fill=WHITE + (255,), outline=color + (255,), width=3 * SS)
+    gf = ImageFont.truetype(r"C:\Windows\Fonts\SegoeIcons.ttf", int(n * 0.56))
+    d.text((n // 2, n // 2), chr(glyph), font=gf, fill=color, anchor="mm")
+    return img
+
+
 def badge_image(color=PURPLE, outline=True):
     """The reusable 'Speaking' badge as an RGBA image at SS x its 300x84 design size."""
     bw, bh = 300 * SS, 84 * SS

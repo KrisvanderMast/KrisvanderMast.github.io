@@ -28,6 +28,9 @@ TALL_LOGO = {"adriatics-tech-summit-2026", "ams-delhi-2022", "poweraddicts-power
 BADGE = {"codecamp-romania-2018", "azure-day-poland-2018", "azure-day-poland-2019", "azure-low-lands-2019",
          "tech-summit-frankfurt-2018", "basta-spring-2018", "basta-spring-2017", "techdays-nl-2017", "azure-day-poland-north-2016", "gwab-genk-2014", "webmatrix-2-hasselt-2012", "webcamps-brussels-2012", "webcamps-brussels-2011", "webmatrix-evening-school-2011", "microsoft-live-meeting-orchard-2011", "feweb10-azug-2010", "visug-pimp-without-silverlight-2010", "lebdev-beirut-2010", "espc-2024", "techdays-nl-2015", "cloudbrew-2026", "global-ai-bootcamp-2023", "azure-saturday-cologne-2019", "devdays-europe-2022", "ams-berlin-2022", "poweraddicts-powertalk-leuven-2022", "ams-delhi-2022", "team4talent-2023", "adriatics-tech-summit-2026", "microsoft-webcamps-2012", "iglooconf-2018", "webnextconf-2015", "techorama-2016", "techdays-nl-2016-announce", "techdays-nl-2016", "ms-cloud-summit-2017", "basta-2017", "community-day-2011"}
 
+# cards that also get a round clipboard icon: events I helped organise
+ORGANIZER = {"cloudbrew-2017", "cloudbrew-2026", "global-azure-bootcamp-2018", "global-ai-bootcamp-2023", "azug-in-person-2022"}
+
 # (post date prefixes, output name, scene | None, [(logo, panel colour)], title lines, subtitle, place, fallback colour for scene=None)
 EVENTS = [
     (["2006-11-06"], "teched-2006-arrival", "barcelona", [("teched-2006.png", BLACK)], ["TechEd 2006"], "Arrival", "Barcelona, Spain", None),
@@ -156,9 +159,16 @@ def render(name, scene, logos, lines, subtitle, place, fallback):
     if place:
         p = mc.pill(place, color=pill_color)
         card.alpha_composite(p, (100 * SS, (H - 70) * SS - p.height))
+        icons = []
         if name in BADGE:
-            b = mc.mic_badge_image(pill_color, p.height // SS)
-            card.alpha_composite(b, (100 * SS + p.width + 14 * SS, (H - 70) * SS - p.height))
+            icons.append(mc.mic_badge_image)
+        if name in ORGANIZER:
+            icons.append(mc.organizer_badge_image)
+        ix = 100 * SS + p.width + 14 * SS
+        for make in icons:
+            b = make(pill_color, p.height // SS)
+            card.alpha_composite(b, (ix, (H - 70) * SS - p.height))
+            ix += b.width + 12 * SS
     mc.save(card, name + ("-card.jpg" if scene else "-card.png"))
 
 
