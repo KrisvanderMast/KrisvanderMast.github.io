@@ -28,7 +28,7 @@ Blogging and sharing knowledge also opened a lot of doors:
 
 * I became a **Microsoft MVP**, a recognition I'm still proud of and grateful for.
 * I started **leading [Azug][4]**, the Belgian Azure user group, which gave me the chance to bring the community together on a regular basis.
-* Together with a great team, we organized **12 editions of [CloudBrew][5]** already, and this year, in December, our **13th edition** will take place. Mark your calendar!
+* Together with a great team, we organized **11 editions of [CloudBrew][5]** already, and this year, in December, our **12th edition** will take place. Mark your calendar!
 * I got to know a lot of new people, many of whom became good friends.
 * I traveled a lot more than I ever expected and spoke at quite a few (inter)national conferences.
 * And on a personal note: I **got married**, which is by far the best thing that happened in these 20 years.

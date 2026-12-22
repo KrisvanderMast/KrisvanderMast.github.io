@@ -12,7 +12,7 @@ image:
   alt: "CloudBrew 2026 - Organizer and speaker, Mechelen, Belgium"
 ---
 
-Last week, on December 10 and 11, 2026, we organized the **13th edition of [CloudBrew][1]**, the two-day Azure community conference in Mechelen, Belgium. It was great! Thirteen editions, and every year I'm again amazed that this community event keeps growing and keeps being such a fun couple of days.
+Last week, on December 10 and 11, 2026, we organized the **12th edition of [CloudBrew][1]**, the two-day Azure community conference in Mechelen, Belgium. It was great! Twelve editions, and every year I'm again amazed that this community event keeps growing and keeps being such a fun couple of days.
 
 As one of the organizers I'm responsible for the **partners** and the **agenda**. Without our partners the event simply couldn't happen, so a big thank you to all of them for believing in CloudBrew again. The agenda is a team effort: together with the content team we went through all the submissions and tried to build a program with a good mix of topics, speakers and levels.
 
