@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["CloudBrew", "Azug", "Conference", "Community", "public speaking", "Presentation", "AI", "Azure"]
 author: Kris van der Mast
 image:
-  path: /images/cloudbrew-2026-card.png
-  alt: CloudBrew 2026 logo with a Speaking badge
+  path: /images/cloudbrew-2026-card.jpg
+  alt: "CloudBrew 2026 - Organizer and speaker, Mechelen, Belgium"
 ---
 
 Last week, on December 10 and 11, 2026, we organized the **13th edition of [CloudBrew][1]**, the two-day Azure community conference in Mechelen, Belgium. It was great! Thirteen editions, and every year I'm again amazed that this community event keeps growing and keeps being such a fun couple of days.

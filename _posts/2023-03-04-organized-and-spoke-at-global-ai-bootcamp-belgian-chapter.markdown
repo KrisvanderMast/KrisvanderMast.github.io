@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Presentation", "public speaking"]
 author: Kris van der Mast
 image:
-  path: /images/global-ai-bootcamp-2023-card.png
-  alt: "Global AI Bootcamp 2023 logo with a Speaking badge"
+  path: /images/global-ai-bootcamp-2023-card.jpg
+  alt: "Global AI Bootcamp 2023 - Belgian chapter, Mechelen, Belgium"
 ---
 Today I organized and spoke at [the Belgian chapter of the Global AI bootcamp][1]. The event was held at [Spoor 18][2] offices in Mechelen. We had 4 interesting sessionss. The sessions were:
 

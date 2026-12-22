@@ -68,8 +68,8 @@ def save(card, name):
         print("  WARNING: over the 250 KB card budget - use a .jpg name (see _maintenance/image-policy.md)")
 
 
-def speaking_card(name, logo, lines, subtitle, bg=PURPLE, logo_style="panel", logo_bg=None):
-    """Left: event logo. Right: event name, subtitle and the Speaking badge.
+def speaking_card(name, logo, lines, subtitle, bg=PURPLE, logo_style="panel", logo_bg=None, place=""):
+    """Left: event logo. Right: event name, subtitle, the place pill (city, country) and the Speaking badge.
 
     logo_style 'blend'  -> logo has its own solid background equal to `bg`, drawn straight on the card
                 'panel'  -> logo is drawn on a white rounded panel
@@ -92,13 +92,28 @@ def speaking_card(name, logo, lines, subtitle, bg=PURPLE, logo_style="panel", lo
     big = 74
     while max(font("segoeuib.ttf", big).getlength(l) for l in lines) > (W - x - 90) * SS:
         big -= 2
-    y = 150 if len(lines) == 3 else 190
+    b = badge_image(bg)
+    by = H - 60 - b.height // SS
+    if place:
+        psize = 34
+        while True:
+            p = pill(place, color=bg, size=psize)
+            if p.width <= (W - 40 - x) * SS or psize <= 22:
+                break
+            psize -= 2
+        py = by - 16 - p.height // SS
+        card.alpha_composite(p, (x * SS, py * SS))
+        top = 50 + (3 - len(lines)) * 35
+    else:
+        py = by
+        top = 150 if len(lines) == 3 else 190
+    y = top
     for line in lines:
         d.text((x * SS, y * SS), line, font=font("segoeuib.ttf", big), fill=WHITE)
         y += big + 12
-    d.text(((x + 2) * SS, (y + 18) * SS), subtitle, font=font("segoeui.ttf", 30), fill=SOFT)
-    b = badge_image(bg)
-    card.alpha_composite(b, (x * SS, 500 * SS))
+    if subtitle:
+        d.text(((x + 2) * SS, (y + 10) * SS), subtitle, font=font("segoeui.ttf", 30), fill=SOFT)
+    card.alpha_composite(b, (x * SS, by * SS))
     save(card, name)
 
 
@@ -183,34 +198,30 @@ def save_badge():
 
 
 SPEAKING = [
-    # (output name, logo file, name lines, subtitle, bg colour, logo style)
+    # (output name, logo file, name lines, subtitle, bg colour, logo style, place pill)
+    # CloudBrew 2026 and Global AI Bootcamp 2023 (Mechelen) are scene cards in event_cards.py
     ("adriatics-tech-summit-2026-card.png", "adriatics-tech-summit.png", ["Adriatics", "Tech Summit", "2026"],
-     "Sarajevo  |  Speaker session", PURPLE, "blend"),
-    ("cloudbrew-2026-card.png", "cloudbrew.png", ["CloudBrew", "2026"],
-     "Mechelen  |  Organizer and speaker", (9, 27, 104), "blend"),
+     "Speaker session", PURPLE, "blend", "Sarajevo, Bosnia and Herzegovina"),
     ("azure-saturday-cologne-2019-card.png", "azure-saturday-cologne-2019.png", ["Azure Saturday", "Cologne 2019"],
-     "Cologne, Germany", (0, 84, 150), "panel"),
+     "", (0, 84, 150), "panel", "Cologne, Germany"),
     ("devdays-europe-2022-card.png", "devdays-europe-2022.png", ["DevDays", "Europe 2022"],
-     "Vilnius, Lithuania (online)", (22, 32, 64), "panel"),
+     "", (22, 32, 64), "panel", "Vilnius, Lithuania (online)"),
     ("ams-berlin-2022-card.png", "ams-berlin-2022.png", ["aMS Berlin", "2022"],
-     "Berlin, Germany (online)", (38, 50, 66), "panel"),
+     "", (38, 50, 66), "panel", "Berlin, Germany (online)"),
     ("poweraddicts-powertalk-leuven-2022-card.png", "poweraddicts-powertalk-leuven-2022.png",
-     ["Belgian", "PowerAddicts", "PowerTalk"], "Leuven, Belgium", (34, 34, 34), "panel"),
+     ["Belgian", "PowerAddicts", "PowerTalk"], "", (34, 34, 34), "panel", "Leuven, Belgium"),
     ("ams-delhi-2022-card.png", "ams-delhi-2022.png", ["aMS Delhi", "2022"],
-     "Delhi, India (online)", (38, 50, 66), "panel"),
-    ("global-ai-bootcamp-2023-card.png", "global-ai-bootcamp-2023.png", ["Global AI", "Bootcamp 2023"],
-     "Belgian chapter  |  Mechelen", (21, 29, 78), "panel"),
+     "", (38, 50, 66), "panel", "Delhi, India (online)"),
     ("team4talent-2023-card.png", "team4talent-2023.png", ["Team4Talent", ".NET event"],
-     "Breda, Netherlands", (29, 39, 48), "blend"),
+     "", (29, 39, 48), "blend", "Breda, Netherlands"),
     ("microsoft-webcamps-2012-card.png", "microsoft-webcamps-2012.png", ["Microsoft", "WebCamps 2012"],
-     "Utrecht, Netherlands", (45, 45, 45), "blend"),
+     "", (45, 45, 45), "blend", "Utrecht, Netherlands"),
 ]
-
 
 def main():
     save_badge()
-    for name, logo, lines, sub, bg, style in SPEAKING:
-        speaking_card(name, logo, lines, sub, bg, style)
+    for name, logo, lines, sub, bg, style, place in SPEAKING:
+        speaking_card(name, logo, lines, sub, bg, style, place=place)
     logo_card("mvp-card.png", "MVP_Logo_Horizontal_Preferred_Cyan300_CMYK_72ppi.png", bg=(244, 247, 252),
               logo_w=620, logo_h=260, accent=(0, 120, 212))
     aspnet_card("aspnet-card.png")

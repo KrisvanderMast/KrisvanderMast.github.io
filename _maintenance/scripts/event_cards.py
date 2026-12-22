@@ -3,7 +3,7 @@
   python _maintenance\\scripts\\event_cards.py          render the cards and point the matching posts at them
 
 Posts are matched on the date prefix of their file name. Only posts that still use a generic
-images\\topics card are touched. Needs the helpers of make_cards.py (same folder).
+images\\topics card or an earlier event card are touched. Needs the helpers of make_cards.py (same folder).
 """
 import glob
 import os
@@ -23,7 +23,7 @@ BLACK = (0, 0, 0)
 
 # cards that also get the "Speaking" badge next to the place pill
 BADGE = {"codecamp-romania-2018", "azure-day-poland-2018", "azure-day-poland-2019", "azure-low-lands-2019",
-         "tech-summit-frankfurt-2018", "basta-spring-2018", "basta-spring-2017", "techdays-nl-2017", "azure-day-poland-north-2016", "gwab-genk-2014", "webmatrix-2-hasselt-2012", "webcamps-brussels-2012", "webcamps-brussels-2011", "webmatrix-evening-school-2011", "microsoft-live-meeting-orchard-2011", "feweb10-azug-2010", "visug-pimp-without-silverlight-2010", "lebdev-beirut-2010", "espc-2024", "techdays-nl-2015"}
+         "tech-summit-frankfurt-2018", "basta-spring-2018", "basta-spring-2017", "techdays-nl-2017", "azure-day-poland-north-2016", "gwab-genk-2014", "webmatrix-2-hasselt-2012", "webcamps-brussels-2012", "webcamps-brussels-2011", "webmatrix-evening-school-2011", "microsoft-live-meeting-orchard-2011", "feweb10-azug-2010", "visug-pimp-without-silverlight-2010", "lebdev-beirut-2010", "espc-2024", "techdays-nl-2015", "cloudbrew-2026", "global-ai-bootcamp-2023"}
 
 # (post date prefixes, output name, scene | None, [(logo, panel colour)], title lines, subtitle, place, fallback colour for scene=None)
 EVENTS = [
@@ -89,6 +89,8 @@ EVENTS = [
     (["2014-04-06"], "build-2014-videos", None, [("build.png", DARK)], ["Build 2014", "Videos online"], "Plenty to watch", "", (40, 40, 52)),
     (["2024-12-05"], "espc-2024", "stockholm", [("espc-2024.png", WHITE)], ["ESPC", "Stockholm 2024"], "Embracing Agile Documentation", "Stockholm, Sweden", None),
     (["2015-05-28"], "techdays-nl-2015", "the-hague", [("techdays-nl-2015.png", WHITE)], ["Tech Days NL", "2015"], "Testing web apps with Remote IE and F12", "The Hague, Netherlands", None),
+        (["2026-12-14"], "cloudbrew-2026", "mechelen", [("cloudbrew.png", NAVY)], ["CloudBrew", "2026"], "Organizer and speaker", "Mechelen, Belgium", None),
+        (["2023-03-04"], "global-ai-bootcamp-2023", "mechelen", [("global-ai-bootcamp-2023.png", WHITE)], ["Global AI", "Bootcamp 2023"], "Belgian chapter", "Mechelen, Belgium", None),
 ]
 
 
@@ -154,7 +156,7 @@ def retarget(prefixes, name, alt, ext):
     for pre in prefixes:
         for p in glob.glob(os.path.join(REPO, "_posts", pre + "-*")):
             t = open(p, encoding="utf-8", newline="").read()
-            new, c = re.subn(r"(image:\r?\n  path: )/images/(?:topics|posts)/[^\r\n]+(\r?\n  alt: )\"[^\"]*\"",
+            new, c = re.subn(r"(image:\r?\n  path: )/images/(?:(?:topics|posts)/[^\r\n]+|[^\r\n/]+-card\.(?:png|jpg))(\r?\n  alt: )\"[^\"]*\"",
                              lambda m: m.group(1) + "/images/" + name + "-card." + ext + m.group(2) + '"' + alt + '"', t, count=1)
             if c:
                 open(p, "w", encoding="utf-8", newline="").write(new)
