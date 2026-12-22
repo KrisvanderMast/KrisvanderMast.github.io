@@ -81,6 +81,47 @@ If you want me to deliver a talk at your user group or conference, feel free to 
 | 2007-01-31 | ASP.NET AJAX | [Presentation][53] | Belgium | | |
 |            | I need some time to update the rest of the list               |                                           |                            |            |                 |
 
+## Events I organized
+
+Next to speaking I also help organize community events, mostly as a board member of [azug][azug], the Belgian Azure User Group.
+
+| **Date**   | **Event**                                          | **Where**                | **More**                      |
+|------------|----------------------------------------------------|--------------------------|-------------------------------|
+| 2026-12-10 | CloudBrew 2026 (two days)                          | Mechelen, Belgium        | [Post][org-cloudbrew-2026]    |
+| 2025-12-11 | CloudBrew 2025 (two days)                          | Mechelen, Belgium        | [Post][org-cloudbrew-2025]    |
+| 2024-12-12 | CloudBrew 2024 (two days)                          | Mechelen, Belgium        | [Post][org-cloudbrew-2024]    |
+| 2023-12-07 | CloudBrew 2023 (two days)                          | Mechelen, Belgium        | [Post][org-cloudbrew-2023]    |
+| 2023-03-04 | Global AI Bootcamp, Belgian chapter                | Mechelen, Belgium        | [Post][org-global-ai-2023]    |
+| 2022-11-18 | CloudBrew 2022 (two days)                          | Mechelen, Belgium        | [Post][org-cloudbrew-2022]    |
+| 2022-05-10 | First in-person azug event since a long time       | Leuven, Belgium          | [Post][org-azug-leuven-2022]  |
+| 2019-12-13 | CloudBrew 2019 (two days)                          | Mechelen, Belgium        | [Post][org-cloudbrew-2019]    |
+| 2018-10-12 | CloudBrew 2018 (two days)                          | Mechelen, Belgium        | [Post][org-cloudbrew-2018]    |
+| 2018-04-21 | Global Azure Bootcamp, Belgian edition             | Temse, Belgium           | [Post][org-gab-2018]          |
+| 2017-11-25 | CloudBrew 2017                                     | Mechelen, Belgium        | [Post][org-cloudbrew-2017]    |
+| 2016-12-03 | CloudBrew 2016                                     | Mechelen, Belgium        | [Post][org-cloudbrew-2016]    |
+| 2015-11-28 | CloudBrew 2015                                     | Lubbeek, Belgium         | [Post][org-cloudbrew-2015]    |
+| 2014-11-29 | CloudBrew 2014                                     | Lubbeek, Belgium         | [Post][org-cloudbrew-2014]    |
+| 2012-09-25 | azug event with Brady Gaster about Windows Azure Web Sites | Mechelen, Belgium | [Post][org-azug-brady-2012]  |
+| 2010-2026  | Regular azug meetups                               | Various places, Belgium  | [All azug events][azug-events] |
+
+[azug]: https://www.azug.be/
+[azug-events]: https://www.azug.be/events
+[org-cloudbrew-2026]: {% post_url 2026-12-14-cloudbrew-2026-edition-was-great %}
+[org-cloudbrew-2025]: {% post_url 2025-12-13-cloudbrew-2025-two-days-of-azure-in-mechelen %}
+[org-cloudbrew-2024]: {% post_url 2024-12-14-cloudbrew-2024-two-days-of-azure-in-mechelen %}
+[org-cloudbrew-2023]: {% post_url 2023-12-09-cloudbrew-2023-two-days-of-azure-in-mechelen %}
+[org-global-ai-2023]: {% post_url 2023-03-04-organized-and-spoke-at-global-ai-bootcamp-belgian-chapter %}
+[org-cloudbrew-2022]: {% post_url 2022-11-20-cloudbrew-2022-back-after-three-years %}
+[org-azug-leuven-2022]: {% post_url 2022-05-10-first-in-person-azug-event-since-quite-some-time %}
+[org-cloudbrew-2019]: {% post_url 2019-12-15-cloudbrew-2019-two-days-of-azure-in-mechelen %}
+[org-cloudbrew-2018]: {% post_url 2018-10-14-cloudbrew-2018-two-days-of-azure-in-mechelen %}
+[org-gab-2018]: {% post_url 2018-04-24-Global-Azure-Bootcamp-Belgian-Edition %}
+[org-cloudbrew-2017]: {% post_url 2017-11-29-CloudBrew-2017-was-a-blast %}
+[org-cloudbrew-2016]: {% post_url 2016-12-04-cloudbrew-2016-moved-to-lamot %}
+[org-cloudbrew-2015]: {% post_url 2015-11-29-cloudbrew-2015-at-craywinckelhof %}
+[org-cloudbrew-2014]: {% post_url 2014-11-30-cloudbrew-2014-at-craywinckelhof %}
+[org-azug-brady-2012]: {% post_url 2012-09-26-azug-event-with-brady-gaster-about-windows-azure-web-sites %}
+
 [1]: https://basta.net/net-framework-c/python-for-net-developers/
 [2]: https://www.azurelowlands.com/
 [3]: https://bucuresti.codecamp.ro/

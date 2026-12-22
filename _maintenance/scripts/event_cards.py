@@ -29,7 +29,7 @@ BADGE = {"codecamp-romania-2018", "azure-day-poland-2018", "azure-day-poland-201
          "tech-summit-frankfurt-2018", "basta-spring-2018", "basta-spring-2017", "techdays-nl-2017", "azure-day-poland-north-2016", "gwab-genk-2014", "webmatrix-2-hasselt-2012", "webcamps-brussels-2012", "webcamps-brussels-2011", "webmatrix-evening-school-2011", "microsoft-live-meeting-orchard-2011", "feweb10-azug-2010", "visug-pimp-without-silverlight-2010", "lebdev-beirut-2010", "espc-2024", "techdays-nl-2015", "cloudbrew-2026", "global-ai-bootcamp-2023", "azure-saturday-cologne-2019", "devdays-europe-2022", "ams-berlin-2022", "poweraddicts-powertalk-leuven-2022", "ams-delhi-2022", "team4talent-2023", "adriatics-tech-summit-2026", "microsoft-webcamps-2012", "iglooconf-2018", "webnextconf-2015", "techorama-2016", "techdays-nl-2016-announce", "techdays-nl-2016", "ms-cloud-summit-2017", "basta-2017", "community-day-2011"}
 
 # cards that also get a round clipboard icon: events I helped organise
-ORGANIZER = {"cloudbrew-2017", "cloudbrew-2026", "global-azure-bootcamp-2018", "global-ai-bootcamp-2023", "azug-in-person-2022", "azug-brady-gaster-2012"}
+ORGANIZER = {"cloudbrew-2014", "cloudbrew-2015", "cloudbrew-2016", "cloudbrew-2017", "cloudbrew-2018", "cloudbrew-2019", "cloudbrew-2022", "cloudbrew-2023", "cloudbrew-2024", "cloudbrew-2025", "cloudbrew-2026", "global-azure-bootcamp-2018", "global-ai-bootcamp-2023", "azug-in-person-2022", "azug-brady-gaster-2012"}
 
 # (post date prefixes, output name, scene | None, [(logo, panel colour)], title lines, subtitle, place, fallback colour for scene=None)
 EVENTS = [
@@ -96,7 +96,16 @@ EVENTS = [
     (["2014-04-06"], "build-2014-videos", None, [("build.png", DARK)], ["Build 2014", "Videos online"], "Plenty to watch", "", (40, 40, 52)),
     (["2024-12-05"], "espc-2024", "stockholm", [("espc-2024.png", WHITE)], ["ESPC", "Stockholm 2024"], "Embracing Agile Documentation", "Stockholm, Sweden", None),
     (["2015-05-28"], "techdays-nl-2015", "the-hague", [("techdays-nl-2015.png", WHITE)], ["Tech Days NL", "2015"], "Testing web apps with Remote IE and F12", "The Hague, Netherlands", None),
-        (["2026-12-14"], "cloudbrew-2026", "mechelen", [("cloudbrew.png", NAVY)], ["CloudBrew", "2026"], "Organizer and speaker", "Mechelen, Belgium", None),
+        (["2014-11-30"], "cloudbrew-2014", "lubbeek", [("cloudbrew.png", NAVY)], ["CloudBrew", "2014"], "A full day of Azure at a brewery", "Lubbeek, Belgium", None),
+    (["2015-11-29"], "cloudbrew-2015", "lubbeek", [("cloudbrew.png", NAVY)], ["CloudBrew", "2015"], "Two tracks and a brewery tour", "Lubbeek, Belgium", None),
+    (["2016-12-04"], "cloudbrew-2016", "mechelen", [("cloudbrew.png", NAVY)], ["CloudBrew", "2016"], "Our first edition at Lamot", "Mechelen, Belgium", None),
+    (["2018-10-14"], "cloudbrew-2018", "mechelen", [("cloudbrew.png", NAVY)], ["CloudBrew", "2018"], "Our first two-day edition", "Mechelen, Belgium", None),
+    (["2019-12-15"], "cloudbrew-2019", "mechelen", [("cloudbrew.png", NAVY)], ["CloudBrew", "2019"], "Two days of Azure", "Mechelen, Belgium", None),
+    (["2022-11-20"], "cloudbrew-2022", "mechelen", [("cloudbrew.png", NAVY)], ["CloudBrew", "2022"], "Back after three years", "Mechelen, Belgium", None),
+    (["2023-12-09"], "cloudbrew-2023", "mechelen", [("cloudbrew.png", NAVY)], ["CloudBrew", "2023"], "Two days of Azure", "Mechelen, Belgium", None),
+    (["2024-12-14"], "cloudbrew-2024", "mechelen", [("cloudbrew.png", NAVY)], ["CloudBrew", "2024"], "Two days of Azure", "Mechelen, Belgium", None),
+    (["2025-12-13"], "cloudbrew-2025", "mechelen", [("cloudbrew.png", NAVY)], ["CloudBrew", "2025"], "Two days of Azure", "Mechelen, Belgium", None),
+    (["2026-12-14"], "cloudbrew-2026", "mechelen", [("cloudbrew.png", NAVY)], ["CloudBrew", "2026"], "Organizer and speaker", "Mechelen, Belgium", None),
         (["2023-03-04"], "global-ai-bootcamp-2023", "mechelen", [("global-ai-bootcamp-2023.png", WHITE)], ["Global AI", "Bootcamp 2023"], "Belgian chapter", "Mechelen, Belgium", None),
     (["2019-12-08"], "azure-saturday-cologne-2019", "cologne", [("azure-saturday-cologne-2019.png", WHITE)], ["Azure Saturday", "Cologne 2019"], "", "Cologne, Germany", None),
     (["2022-04-27"], "devdays-europe-2022", "vilnius", [("devdays-europe-2022.png", WHITE)], ["DevDays", "Europe 2022"], "", "Vilnius, Lithuania (online)", None),
