@@ -78,6 +78,7 @@ EVENTS = [
     (["2013-09-14"], "antwerp-night-run-2013", "rivierenhof", [], ["Antwerp", "Night Run 2013"], "9 km in the dark with headlights", "Rivierenhof, Antwerp", None),
     (["2012-09-28"], "webmatrix-2-hasselt-2012", "hasselt", [], ["WebMatrix 2", "Microsoft WebCafe"], "PHL Hasselt, 10 minute sessions", "Hasselt, Belgium", None),
     (["2012-09-26-azug"], "azug-brady-gaster-2012", "mechelen", [("azug.png", WHITE)], ["AZUG event", "Brady Gaster"], "Windows Azure Web Sites", "Mechelen, Belgium", None),
+    (["2006-05-27-hello"], "hello-world-2006", "globe-earth-night", [], ["Hello,", "world!"], "My very first post", "", None),
     (["2012-09-19"], "dublin-datacenter-2012", "dublin", [("azug.png", WHITE)], ["Dublin", "Datacenter"], "A visit with the azug posse", "Dublin, Ireland", None),
     (["2009-03-31-irsquove"], "asp-insider-2009", None, [("aspinsiders-2009.png", WHITE)], ["I've become an", "ASP Insider"], "Welcomed into the ASPInsiders crew", "", (36, 41, 47)),
     (["2010-12-09"], "feweb10-azug-2010", None, [("azug.png", WHITE)], ["Feweb10"], "What is Azug", "Belgium", (22, 40, 100)),
