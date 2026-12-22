@@ -5,7 +5,7 @@ date: 2022-05-10 22:59:55 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["Community", "Azug", "mvpbuzz"]
+tags: ["Community", "Azug", "mvpbuzz", "organizing"]
 author: Kris van der Mast
 image:
   path: /images/azug-in-person-2022-card.jpg

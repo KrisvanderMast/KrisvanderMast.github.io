@@ -2,7 +2,7 @@
 layout: post
 title: "AZUG event with Brady Gaster about Windows Azure Web Sites"
 date: 2012-09-26T09:11:00-04:00
-tags: ["Azure", "Windows Azure", "Windows Azure Web Sites", "Azug"]
+tags: ["Azure", "Windows Azure", "Windows Azure Web Sites", "Azug", "organizing"]
 author: "adminKris"
 guid: "fd470c6e-a664-40de-bc61-99d52e77b107"
 redirect_from:

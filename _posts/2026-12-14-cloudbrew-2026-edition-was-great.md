@@ -5,7 +5,7 @@ date: 2026-12-14 12:00:00 +0100
 comments: true
 published: true
 categories: ["post"]
-tags: ["CloudBrew", "Azug", "Conference", "Community", "public speaking", "Presentation", "AI", "Azure"]
+tags: ["CloudBrew", "Azug", "Conference", "Community", "public speaking", "Presentation", "AI", "Azure", "organizing"]
 author: Kris van der Mast
 image:
   path: /images/cloudbrew-2026-card.jpg

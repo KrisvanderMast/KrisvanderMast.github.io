@@ -5,7 +5,7 @@ date: 2018-04-24 22:10:00 +0100
 comments: true
 published: true
 categories: ["post"]
-tags: ["Global Azure Bootcamp"]
+tags: ["Global Azure Bootcamp", "organizing"]
 author: Kris van der Mast
 image:
   path: /images/global-azure-bootcamp-2018-card.png

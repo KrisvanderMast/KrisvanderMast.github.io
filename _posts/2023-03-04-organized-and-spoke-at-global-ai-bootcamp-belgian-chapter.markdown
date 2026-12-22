@@ -5,7 +5,7 @@ date: 2023-03-04 19:46:28 +0200
 comments: true
 published: true
 categories: ["post"]
-tags: ["Presentation", "public speaking"]
+tags: ["Presentation", "public speaking", "organizing"]
 author: Kris van der Mast
 image:
   path: /images/global-ai-bootcamp-2023-card.jpg

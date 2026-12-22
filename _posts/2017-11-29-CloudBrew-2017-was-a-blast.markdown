@@ -5,7 +5,7 @@ date: 2017-11-29 06:43:03 +0100
 comments: true
 published: true
 categories: ["post"]
-tags: ["Azug", "Conference", "CloudBrew", "Lamot", "Mechelen"]
+tags: ["Azug", "Conference", "CloudBrew", "Lamot", "Mechelen", "organizing"]
 author: Kris van der Mast
 image:
   path: /images/cloudbrew-2017-card.jpg
