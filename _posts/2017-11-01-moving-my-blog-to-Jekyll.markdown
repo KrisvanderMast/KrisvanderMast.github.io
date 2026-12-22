@@ -5,7 +5,7 @@ date: 2017-11-01 06:43:03 +0100
 comments: true
 published: true
 categories: ["post"]
-tags: ["Blog", "General"]
+tags: ["Blog", "General", "Jekyll"]
 author: Kris van der Mast
 image:
   path: /images/posts/2017-11-01-moving-my-blog-to-Jekyll.png
