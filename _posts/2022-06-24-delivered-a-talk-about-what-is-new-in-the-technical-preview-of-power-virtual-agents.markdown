@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Presentation", "mvpbuzz", "public speaking", "Chatbots", "Adaptive Cards", "power virtual agents"]
 author: Kris van der Mast
 image:
-  path: /images/poweraddicts-powertalk-leuven-2022-card.png
-  alt: "Belgian PowerAddicts PowerTalk logo with a Speaking badge"
+  path: /images/poweraddicts-powertalk-leuven-2022-card.jpg
+  alt: "Belgian PowerAddicts PowerTalk - Power Virtual Agents technical preview, Leuven, Belgium"
 ---
 Yesterday evening I had the pleasure to speak at an in person event in Belgium for the [Belgian poweraddicts community][1].  
 

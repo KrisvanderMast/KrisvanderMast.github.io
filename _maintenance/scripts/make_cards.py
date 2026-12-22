@@ -42,6 +42,27 @@ def mic(d, cx, cy, s, color):
     d.line([cx - s * 0.17, cy + s * 0.46, cx + s * 0.17, cy + s * 0.46], fill=color, width=lw)
 
 
+def mic_badge_image(color=PURPLE, size=70):
+    """Round 'speaking' badge: white circle with a microphone glyph, `size` px (final) wide, at SS x resolution."""
+    n = size * SS
+    img = Image.new("RGBA", (n, n), (255, 255, 255, 0))
+    d = ImageDraw.Draw(img)
+    d.ellipse([0, 0, n - 1, n - 1], fill=WHITE + (255,), outline=color + (255,), width=3 * SS)
+    mic(d, n // 2, n // 2, n * 0.55, color)
+    return img
+
+
+def organizer_badge_image(color=PURPLE, size=70, glyph=0xF0E3):
+    """Round 'organizer' badge: white circle with a Segoe icon glyph (default clipboard), same look as mic_badge_image."""
+    n = size * SS
+    img = Image.new("RGBA", (n, n), (255, 255, 255, 0))
+    d = ImageDraw.Draw(img)
+    d.ellipse([0, 0, n - 1, n - 1], fill=WHITE + (255,), outline=color + (255,), width=3 * SS)
+    gf = ImageFont.truetype(r"C:\Windows\Fonts\SegoeIcons.ttf", int(n * 0.56))
+    d.text((n // 2, n // 2), chr(glyph), font=gf, fill=color, anchor="mm")
+    return img
+
+
 def badge_image(color=PURPLE, outline=True):
     """The reusable 'Speaking' badge as an RGBA image at SS x its 300x84 design size."""
     bw, bh = 300 * SS, 84 * SS
@@ -68,8 +89,8 @@ def save(card, name):
         print("  WARNING: over the 250 KB card budget - use a .jpg name (see _maintenance/image-policy.md)")
 
 
-def speaking_card(name, logo, lines, subtitle, bg=PURPLE, logo_style="panel", logo_bg=None):
-    """Left: event logo. Right: event name, subtitle and the Speaking badge.
+def speaking_card(name, logo, lines, subtitle, bg=PURPLE, logo_style="panel", logo_bg=None, place=""):
+    """Left: event logo. Right: event name, subtitle, the place pill (city, country) and the Speaking badge.
 
     logo_style 'blend'  -> logo has its own solid background equal to `bg`, drawn straight on the card
                 'panel'  -> logo is drawn on a white rounded panel
@@ -92,13 +113,28 @@ def speaking_card(name, logo, lines, subtitle, bg=PURPLE, logo_style="panel", lo
     big = 74
     while max(font("segoeuib.ttf", big).getlength(l) for l in lines) > (W - x - 90) * SS:
         big -= 2
-    y = 150 if len(lines) == 3 else 190
+    b = badge_image(bg)
+    by = H - 60 - b.height // SS
+    if place:
+        psize = 34
+        while True:
+            p = pill(place, color=bg, size=psize)
+            if p.width <= (W - 40 - x) * SS or psize <= 22:
+                break
+            psize -= 2
+        py = by - 16 - p.height // SS
+        card.alpha_composite(p, (x * SS, py * SS))
+        top = 50 + (3 - len(lines)) * 35
+    else:
+        py = by
+        top = 150 if len(lines) == 3 else 190
+    y = top
     for line in lines:
         d.text((x * SS, y * SS), line, font=font("segoeuib.ttf", big), fill=WHITE)
         y += big + 12
-    d.text(((x + 2) * SS, (y + 18) * SS), subtitle, font=font("segoeui.ttf", 30), fill=SOFT)
-    b = badge_image(bg)
-    card.alpha_composite(b, (x * SS, 500 * SS))
+    if subtitle:
+        d.text(((x + 2) * SS, (y + 10) * SS), subtitle, font=font("segoeui.ttf", 30), fill=SOFT)
+    card.alpha_composite(b, (x * SS, by * SS))
     save(card, name)
 
 
@@ -182,35 +218,8 @@ def save_badge():
     print("wrote speaking-badge.png")
 
 
-SPEAKING = [
-    # (output name, logo file, name lines, subtitle, bg colour, logo style)
-    ("adriatics-tech-summit-2026-card.png", "adriatics-tech-summit.png", ["Adriatics", "Tech Summit", "2026"],
-     "Sarajevo  |  Speaker session", PURPLE, "blend"),
-    ("cloudbrew-2026-card.png", "cloudbrew.png", ["CloudBrew", "2026"],
-     "Mechelen  |  Organizer and speaker", (9, 27, 104), "blend"),
-    ("azure-saturday-cologne-2019-card.png", "azure-saturday-cologne-2019.png", ["Azure Saturday", "Cologne 2019"],
-     "Cologne, Germany", (0, 84, 150), "panel"),
-    ("devdays-europe-2022-card.png", "devdays-europe-2022.png", ["DevDays", "Europe 2022"],
-     "Vilnius, Lithuania (online)", (22, 32, 64), "panel"),
-    ("ams-berlin-2022-card.png", "ams-berlin-2022.png", ["aMS Berlin", "2022"],
-     "Berlin, Germany (online)", (38, 50, 66), "panel"),
-    ("poweraddicts-powertalk-leuven-2022-card.png", "poweraddicts-powertalk-leuven-2022.png",
-     ["Belgian", "PowerAddicts", "PowerTalk"], "Leuven, Belgium", (34, 34, 34), "panel"),
-    ("ams-delhi-2022-card.png", "ams-delhi-2022.png", ["aMS Delhi", "2022"],
-     "Delhi, India (online)", (38, 50, 66), "panel"),
-    ("global-ai-bootcamp-2023-card.png", "global-ai-bootcamp-2023.png", ["Global AI", "Bootcamp 2023"],
-     "Belgian chapter  |  Mechelen", (21, 29, 78), "panel"),
-    ("team4talent-2023-card.png", "team4talent-2023.png", ["Team4Talent", ".NET event"],
-     "Breda, Netherlands", (29, 39, 48), "blend"),
-    ("microsoft-webcamps-2012-card.png", "microsoft-webcamps-2012.png", ["Microsoft", "WebCamps 2012"],
-     "Utrecht, Netherlands", (45, 45, 45), "blend"),
-]
-
-
 def main():
     save_badge()
-    for name, logo, lines, sub, bg, style in SPEAKING:
-        speaking_card(name, logo, lines, sub, bg, style)
     logo_card("mvp-card.png", "MVP_Logo_Horizontal_Preferred_Cyan300_CMYK_72ppi.png", bg=(244, 247, 252),
               logo_w=620, logo_h=260, accent=(0, 120, 212))
     aspnet_card("aspnet-card.png")

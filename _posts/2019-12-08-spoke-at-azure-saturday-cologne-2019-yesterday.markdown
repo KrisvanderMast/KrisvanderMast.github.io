@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Presentation", "public speaking", "Germany", "Visual Studio Code", "Azure Saturday", "Cologne"]
 author: Kris van der Mast
 image:
-  path: /images/azure-saturday-cologne-2019-card.png
-  alt: "Azure Saturday Cologne 2019 logo with a Speaking badge"
+  path: /images/azure-saturday-cologne-2019-card.jpg
+  alt: "Azure Saturday Cologne 2019, Cologne, Germany"
 ---
 Yesterday I had the pleasure to speak at [Azure Saturday Cologne, Germany][1] about [Visual Studio Code][2]. The room was filled with interested people and I went off script on quite the occasion as I got a great interaction with the attendees in the room. Showing things they asked for on the spot was a great way to show the usage of extensions and giving value for the attendees time.  
 

@@ -15,8 +15,8 @@ comments: true
 show_on_front: true
 last_modified_at: 2010-06-23T15:49:11.421972-04:00
 image:
-  path: /images/community-day-2010-prep-card.png
-  alt: "Community Day 2010 - I'm going, Belgium"
+  path: /images/community-day-2010-prep-card.jpg
+  alt: "Community Day 2010 - I'm going, Mechelen, Belgium"
 ---
 
 Tomorrow’s Community day in Belgium. Meaning: a day full of great content provided by all Belgian user groups. I plan on following these courses:

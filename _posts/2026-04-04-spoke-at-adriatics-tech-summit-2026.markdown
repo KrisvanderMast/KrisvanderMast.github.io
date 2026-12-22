@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Presentation", "mvpbuzz", "public speaking", "AI", "multi-agent", "semantic kernel"]
 author: Kris van der Mast
 image:
-  path: /images/adriatics-tech-summit-2026-card.png
-  alt: I spoke at the Adriatics Tech Summit 2026
+  path: /images/adriatics-tech-summit-2026-card.jpg
+  alt: "Adriatics Tech Summit 2026 - Multi-Agent Systems and Semantic Kernel, Sarajevo, Bosnia and Herzegovina"
 ---
 
 Last week I had the pleasure of speaking at [Adriatics Tech Summit 2026][1], which was held from March 30 to April 1, 2026 in Sarajevo, Bosnia and Herzegovina. The conference gathered a great mix of Microsoft MVPs, Regional Directors, Microsoft executives, and hundreds of passionate tech professionals in what was truly a great event. If you haven't been yet, make sure to keep an eye on next year's edition!
