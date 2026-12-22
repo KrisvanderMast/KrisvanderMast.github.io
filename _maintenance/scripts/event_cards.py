@@ -29,7 +29,7 @@ BADGE = {"codecamp-romania-2018", "azure-day-poland-2018", "azure-day-poland-201
          "tech-summit-frankfurt-2018", "basta-spring-2018", "basta-spring-2017", "techdays-nl-2017", "azure-day-poland-north-2016", "gwab-genk-2014", "webmatrix-2-hasselt-2012", "webcamps-brussels-2012", "webcamps-brussels-2011", "webmatrix-evening-school-2011", "microsoft-live-meeting-orchard-2011", "feweb10-azug-2010", "visug-pimp-without-silverlight-2010", "lebdev-beirut-2010", "espc-2024", "techdays-nl-2015", "cloudbrew-2026", "global-ai-bootcamp-2023", "azure-saturday-cologne-2019", "devdays-europe-2022", "ams-berlin-2022", "poweraddicts-powertalk-leuven-2022", "ams-delhi-2022", "team4talent-2023", "adriatics-tech-summit-2026", "microsoft-webcamps-2012", "iglooconf-2018", "webnextconf-2015", "techorama-2016", "techdays-nl-2016-announce", "techdays-nl-2016", "ms-cloud-summit-2017", "basta-2017", "community-day-2011"}
 
 # cards that also get a round clipboard icon: events I helped organise
-ORGANIZER = {"cloudbrew-2017", "cloudbrew-2026", "global-azure-bootcamp-2018", "global-ai-bootcamp-2023", "azug-in-person-2022"}
+ORGANIZER = {"cloudbrew-2017", "cloudbrew-2026", "global-azure-bootcamp-2018", "global-ai-bootcamp-2023", "azug-in-person-2022", "azug-brady-gaster-2012"}
 
 # (post date prefixes, output name, scene | None, [(logo, panel colour)], title lines, subtitle, place, fallback colour for scene=None)
 EVENTS = [
@@ -77,6 +77,7 @@ EVENTS = [
     (["2014-03-30"], "gwab-genk-2014", "genk", [], ["Global Windows Azure", "Bootcamp 2014"], "Visual Studio Online", "Genk, Belgium", None),
     (["2013-09-14"], "antwerp-night-run-2013", "rivierenhof", [], ["Antwerp", "Night Run 2013"], "9 km in the dark with headlights", "Rivierenhof, Antwerp", None),
     (["2012-09-28"], "webmatrix-2-hasselt-2012", "hasselt", [], ["WebMatrix 2", "Microsoft WebCafe"], "PHL Hasselt, 10 minute sessions", "Hasselt, Belgium", None),
+    (["2012-09-26-azug"], "azug-brady-gaster-2012", "mechelen", [("azug.png", WHITE)], ["AZUG event", "Brady Gaster"], "Windows Azure Web Sites", "Mechelen, Belgium", None),
     (["2012-09-19"], "dublin-datacenter-2012", "dublin", [("azug.png", WHITE)], ["Dublin", "Datacenter"], "A visit with the azug posse", "Dublin, Ireland", None),
     (["2009-03-31-irsquove"], "asp-insider-2009", None, [("aspinsiders-2009.png", WHITE)], ["I've become an", "ASP Insider"], "Welcomed into the ASPInsiders crew", "", (36, 41, 47)),
     (["2010-12-09"], "feweb10-azug-2010", None, [("azug.png", WHITE)], ["Feweb10"], "What is Azug", "Belgium", (22, 40, 100)),
