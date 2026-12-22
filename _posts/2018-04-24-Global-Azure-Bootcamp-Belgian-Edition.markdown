@@ -8,8 +8,8 @@ categories: ["post"]
 tags: ["Global Azure Bootcamp", "organizing"]
 author: Kris van der Mast
 image:
-  path: /images/global-azure-bootcamp-2018-card.png
-  alt: "Global Azure Bootcamp 2018 - Belgian edition, Belgium"
+  path: /images/global-azure-bootcamp-2018-card.jpg
+  alt: "Global Azure Bootcamp 2018 - Belgian edition, Temse, Belgium"
 ---
 Last Saturday was not only beautiful weather in Belgium, actually it was really great weather, but it was also Global Azure Bootcamp. Me and [Tom Kerkhove](https://blog.tomkerkhove.be/) ran the Belgian chapter during the entire day and we collaborated with the great people of [ITnetx](http://itnetx.ch/) to host the event at their venue.  
 

@@ -64,7 +64,7 @@ EVENTS = [
     (["2017-01-02"], "basta-2017", "frankfurt", [("basta.png", WHITE)], ["Basta!", "Spring 2017"], "Speaking about Visual Studio Code", "Frankfurt, Germany", None),
     (["2017-11-29"], "cloudbrew-2017", "mechelen", [("cloudbrew.png", NAVY)], ["CloudBrew", "2017"], "Our fifth edition", "Mechelen, Belgium", None),
     (["2018-01-30"], "iglooconf-2018", "helsinki", [("iglooconf.png", BLACK)], ["Iglooconf", "2018"], "Microsoft Bot Framework", "Helsinki, Finland", None),
-    (["2018-04-24"], "global-azure-bootcamp-2018", None, [("global-azure-bootcamp.png", WHITE), ("azug.png", WHITE)], ["Global Azure", "Bootcamp 2018"], "Belgian edition", "Belgium", (0, 84, 150)),
+    (["2018-04-24"], "global-azure-bootcamp-2018", "temse", [("global-azure-bootcamp.png", WHITE), ("azug.png", WHITE)], ["Global Azure", "Bootcamp 2018"], "Belgian edition", "Temse, Belgium", None),
     (["2022-05-10"], "azug-in-person-2022", "leuven", [("azug.png", WHITE)], ["First in-person", "azug event"], "After a long time of virtual events", "Leuven, Belgium", None),
     (["2018-11-11"], "codecamp-romania-2018", "bucharest", [("codecamp-romania.png", (17, 17, 17))], ["CODECAMP", "Romania 2018"], "The good, the bad and the unexpected", "Bucharest, Romania", None),
     (["2018-03-23"], "azure-day-poland-2018", "warsaw", [("azureday-logo-white.png", NAVY)], ["Azure Day", "Poland 2018"], "Bot Framework and cognitive services", "Warsaw, Poland", None),
